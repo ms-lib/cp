@@ -16,8 +16,8 @@
 **Layout:** Cover page  
 **Visual Note:** High-resolution hero background with elegant typography overlay and brand logo badge.  
 **Text:**
-- Title: EXPLORE THE WORLD WITH SALFORD & CO. TRAVEL
-- Subtitle: Tailored Vacations, Certified Tour Guides & Seamless Travel Experiences
+- Title: GLOBAL GROUP JOURNEYS
+- Subtitle: Seamless International Group Tours & Coordinated Logistics
 - Brand: Salford & Co. Travel
 
 ---

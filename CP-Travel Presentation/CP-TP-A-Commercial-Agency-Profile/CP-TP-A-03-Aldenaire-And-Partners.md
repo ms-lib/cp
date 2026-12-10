@@ -16,8 +16,8 @@
 **Layout:** Cover page  
 **Visual Note:** High-resolution hero background with elegant typography overlay and brand logo badge.  
 **Text:**
-- Title: EXPLORE THE WORLD WITH ALDENAIRE & PARTNERS TOURS
-- Subtitle: Tailored Vacations, Certified Tour Guides & Seamless Travel Experiences
+- Title: LUXURY & VIP ESCAPES
+- Subtitle: Private Resorts, Yacht Charters & Bespoke Concierge Travel
 - Brand: Aldenaire & Partners Tours
 
 ---

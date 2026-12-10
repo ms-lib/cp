@@ -16,8 +16,8 @@
 **Layout:** Cover page  
 **Visual Note:** High-resolution hero background with elegant typography overlay and brand logo badge.  
 **Text:**
-- Title: EXPLORE THE WORLD WITH GINYARD INTERNATIONAL TOURS
-- Subtitle: Tailored Vacations, Certified Tour Guides & Seamless Travel Experiences
+- Title: RESORT & CRUISE VOYAGES
+- Subtitle: Luxury Ocean Cruises, Island Resorts & Guided Shore Excursions
 - Brand: Ginyard International Tours
 
 ---

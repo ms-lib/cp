@@ -16,8 +16,8 @@
 **Layout:** Cover page  
 **Visual Note:** High-resolution hero background with elegant typography overlay and brand logo badge.  
 **Text:**
-- Title: EXPLORE THE WORLD WITH LICERIA TRAVEL
-- Subtitle: Tailored Vacations, Certified Tour Guides & Seamless Travel Experiences
+- Title: EXPLORE THE WORLD TODAY
+- Subtitle: Tailored Global Tours, Certified Guides & Seamless Journeys
 - Brand: Liceria Travel
 
 ---

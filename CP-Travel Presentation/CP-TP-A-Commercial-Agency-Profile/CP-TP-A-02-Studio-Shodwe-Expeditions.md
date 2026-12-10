@@ -16,8 +16,8 @@
 **Layout:** Cover page  
 **Visual Note:** High-resolution hero background with elegant typography overlay and brand logo badge.  
 **Text:**
-- Title: EXPLORE THE WORLD WITH STUDIO SHODWE EXPEDITIONS
-- Subtitle: Tailored Vacations, Certified Tour Guides & Seamless Travel Experiences
+- Title: BOUTIQUE GLOBAL EXPEDITIONS
+- Subtitle: Handcrafted Cultural Trails, Eco-Lodges & Heritage Journeys
 - Brand: Studio Shodwe Expeditions
 
 ---

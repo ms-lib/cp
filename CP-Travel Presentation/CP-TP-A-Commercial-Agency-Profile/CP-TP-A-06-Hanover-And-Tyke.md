@@ -16,8 +16,8 @@
 **Layout:** Cover page  
 **Visual Note:** High-resolution hero background with elegant typography overlay and brand logo badge.  
 **Text:**
-- Title: EXPLORE THE WORLD WITH HANOVER & TYKE EXPEDITIONS
-- Subtitle: Tailored Vacations, Certified Tour Guides & Seamless Travel Experiences
+- Title: CORPORATE TRAVEL & RETREATS
+- Subtitle: Executive Business Travel, Conferences & Leadership Summits
 - Brand: Hanover & Tyke Expeditions
 
 ---
