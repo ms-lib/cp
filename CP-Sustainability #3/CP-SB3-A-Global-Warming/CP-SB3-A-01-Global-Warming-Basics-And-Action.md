@@ -4,7 +4,7 @@
 **Sub-Topic:** CP-SB3-A-Global-Warming  
 **Main Keywords:** global warming, climate balance, greenhouse gases, green technology, climate action, everyday habits  
 **Audience:** Students, General Public, Community Groups, Eco-Advocates  
-**Style:** Infographic, Modern, Digital, Clean  
+**Style:** Illustrated, Bold, Vibrant, Clean  
 **Tone:** Clear, inspiring, positive  
 
 **Total Pages:** 10 halaman  
@@ -14,8 +14,8 @@
 
 ### PAGE 1 - COVER
 **Layout:** Cover page  
-**Visual Style:** Data Infographic Vector — Visuals needed: target bullseye with arrow, chart board, binoculars, and strategist character.  
-**Visual Note:** Clean strategy infographic vector style combining target bullseyes, chart boards, binoculars, and presenter character graphics.  
+**Visual Style:** Outline with Icon — Visuals needed: crisp black-outline character and bold icon centerpiece in cobalt blue, orange, and yellow for Global Warming: Understanding The Heat & Action.  
+**Visual Note:** Clean white cover featuring crisp black-outline character and bold blue, orange, and yellow strategy icons.  
 
 **Text:**
 - Title: Global Warming Basics
@@ -35,8 +35,8 @@
 |---------|
 | Global warming is the gradual rise in Earth's average surface temperature over time. Excess greenhouse gases trap warm heat inside the atmosphere and shift natural climate patterns. Understanding these changes helps families, schools, and communities take practical daily steps toward a cooler, balanced planet. |
 
-**Visual Style:** Data Infographic Vector — Visuals needed: presenter character standing beside a clean summary chart board.  
-**Visual Note:** Clean 1-column layout with warm cream card and generous 40% white space.
+**Visual Style:** Outline with Icon — Visuals needed: bold black-outline presenter character beside a clean chart board or globe spot icon.  
+**Visual Note:** Clean 1-column intro box paired with an outline character and summary spot icon.
 
 ---
 
@@ -50,8 +50,8 @@
 |---------|---------|---------|
 | **01. Forest Clearing:**<br>Fewer trees mean less carbon dioxide gets absorbed naturally. | **02. Farming Practices:**<br>Certain livestock and crop methods release extra methane gas. | **03. Fossil Fuel Use:**<br>Burning coal, oil, and gas adds heat-trapping emissions. |
 
-**Visual Style:** Data Infographic Vector — Visuals needed: 3 clean infographic icons (charts, gauges, coins, badges) illustrating Forest Clearing, Farming Practices, Fossil Fuel Use.  
-**Visual Note:** 3 numbered vertical cards with minimalist line icons.
+**Visual Style:** Outline with Icon — Visuals needed: 3 bold black-outline icons in cobalt blue, orange, and yellow illustrating Forest Clearing, Farming Practices, Fossil Fuel Use.  
+**Visual Note:** 3 clean vector cards featuring crisp black-outline icons in blue, orange, and yellow.
 
 ---
 
@@ -65,8 +65,8 @@
 |---------|---------|---------|---------|
 | **Rising Sea Levels:**<br>Warming oceans expand and gradually reach low coastal shores. | **Melting Ice Caps:**<br>Polar glaciers shrink faster during warmer summer months. | **Shifting Weather:**<br>Heatwaves and heavy rainstorms happen more frequently worldwide. | **Habitat Changes:**<br>Plants and wildlife adapt as local seasons shift earlier. |
 
-**Visual Style:** Data Infographic Vector — Visuals needed: 4 clean infographic icons (charts, gauges, coins, badges) illustrating Rising Sea Levels, Melting Ice Caps, Shifting Weather, Habitat Changes.  
-**Visual Note:** 4 clean icon cards arranged horizontally with soft sky-blue tones.
+**Visual Style:** Outline with Icon — Visuals needed: 4 bold black-outline icons in cobalt blue, orange, and yellow illustrating Rising Sea Levels, Melting Ice Caps, Shifting Weather, Habitat Changes.  
+**Visual Note:** 4 clean vector cards featuring crisp black-outline icons in blue, orange, and yellow.
 
 ---
 
@@ -80,8 +80,8 @@
 |---------|---------|
 | **Communities & Wellbeing:**<br>Warmer temperatures influence clean water access, crop harvests, and daily comfort. | **Jobs & Local Economies:**<br>Changing weather patterns shape farming, shipping, and outdoor work schedules. |
 
-**Visual Style:** Data Infographic Vector — Visuals needed: 2 clean infographic icons (charts, gauges, coins, badges) illustrating Communities & Wellbeing, Jobs & Local Economies.  
-**Visual Note:** 2 balanced split cards pairing clean infographic illustrations with concise text.
+**Visual Style:** Outline with Icon — Visuals needed: 2 bold black-outline icons in cobalt blue, orange, and yellow illustrating Communities & Wellbeing, Jobs & Local Economies.  
+**Visual Note:** 2 clean vector cards featuring crisp black-outline icons in blue, orange, and yellow.
 
 ---
 
@@ -95,8 +95,8 @@
 |---------|---------|---------|
 | **Shared Climate Goals:**<br>Nations cooperate under agreements to keep global warming under 1.5 degrees. | **Clean Technology:**<br>Solar panels, wind turbines, and hydro power replace fossil fuels. | **Youth & Community Voices:**<br>Local groups encourage smart green policies and tree-planting drives. |
 
-**Visual Style:** Data Infographic Vector — Visuals needed: 3 clean infographic icons (charts, gauges, coins, badges) illustrating Shared Climate Goals, Clean Technology, Youth & Community Voices.  
-**Visual Note:** 3 clean vertical columns featuring green energy and world cooperation icons.
+**Visual Style:** Outline with Icon — Visuals needed: 3 bold black-outline icons in cobalt blue, orange, and yellow illustrating Shared Climate Goals, Clean Technology, Youth & Community Voices.  
+**Visual Note:** 3 clean vector cards featuring crisp black-outline icons in blue, orange, and yellow.
 
 ---
 
@@ -110,8 +110,8 @@
 |---------|---------|---------|
 | **Ride Public Transit:**<br>Choosing buses, trains, or bikes lowers daily travel emissions. | **Enjoy More Plant Meals:**<br>Adding plant-based dishes each week trims food-related methane. | **Save Power At Home:**<br>Turn off unused lights and pick energy-efficient home appliances. |
 
-**Visual Style:** Data Infographic Vector — Visuals needed: 3 clean infographic icons (charts, gauges, coins, badges) illustrating Ride Public Transit, Enjoy More Plant Meals, Save Power At Home.  
-**Visual Note:** 3 bright action cards with friendly daily habit illustrations.
+**Visual Style:** Outline with Icon — Visuals needed: 3 bold black-outline icons in cobalt blue, orange, and yellow illustrating Ride Public Transit, Enjoy More Plant Meals, Save Power At Home.  
+**Visual Note:** 3 clean vector cards featuring crisp black-outline icons in blue, orange, and yellow.
 
 ---
 
@@ -125,8 +125,8 @@
 |---------|
 | Caring for Earth's climate today protects healthy harvests, fresh water, and thriving ecosystems for tomorrow. Every thoughtful habit—from saving electricity to supporting clean local transport—helps keep nature balanced and builds a brighter, steadier future for the next generation to enjoy. |
 
-**Visual Style:** Data Infographic Vector — Visuals needed: clean strategic horizon panel with rising arrow and target emblem.  
-**Visual Note:** Inspiring full-width atmospheric sunrise clean infographic illustration with single centered paragraph.
+**Visual Style:** Outline with Icon — Visuals needed: optimistic black-outline character scene with rising arrow and target icon framing the reflection.  
+**Visual Note:** Warm wide vector banner in bold black-outline blue, orange, and yellow centering one clean paragraph.
 
 ---
 
@@ -140,15 +140,15 @@
 |---------|---------|
 | **Support Smart Innovation:**<br>Welcome clean energy upgrades and vote for climate-aware community plans. | **Build Daily Eco Habits:**<br>Share practical tips with neighbors and keep learning at `www.reallygreatsite.com`. |
 
-**Visual Style:** Data Infographic Vector — Visuals needed: presenter character pointing at action clipboard + clean phone and website icons.  
-**Visual Note:** 2-column closing callout with warm green accent bar.
+**Visual Style:** Outline with Icon — Visuals needed: black-outline character holding a megaphone beside practical checklist and website icons.  
+**Visual Note:** 2 balanced closing columns with bold black-outline checklist and contact icons.
 
 ---
 
 ### PAGE 10 - BACK COVER
 **Layout:** Back cover page  
-**Visual Style:** Data Infographic Vector — Visuals needed: minimalist target-and-globe closing badge matching Page 1 cover.  
-**Visual Note:** Minimalist closing slide matching Cover layout with centered brand details.  
+**Visual Style:** Outline with Icon — Visuals needed: clean bold black-outline closing emblem in blue, orange, and yellow matching Page 1 cover.  
+**Visual Note:** Minimalist white closing slide with bold black-outline emblem matching Page 1 cover.  
 
 **Text:**
 - Title: Thank You For Caring

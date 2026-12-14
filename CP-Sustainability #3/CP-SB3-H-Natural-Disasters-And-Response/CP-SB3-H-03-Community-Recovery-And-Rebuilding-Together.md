@@ -4,7 +4,7 @@
 **Sub-Topic:** CP-SB3-H-Natural-Disasters-And-Response  
 **Main Keywords:** community recovery, rebuilding stronger, disaster relief, neighbor support, town resilience, volunteering  
 **Audience:** Community Leaders, Volunteers, Local Businesses, Civic Groups  
-**Style:** Professional, Corporate, Clean, Geometric  
+**Style:** Illustration, Texture, Organic, Natural  
 **Tone:** Hopeful, resilient, supportive  
 
 **Total Pages:** 10 halaman  
@@ -14,8 +14,8 @@
 
 ### PAGE 1 - COVER
 **Layout:** Cover page  
-**Visual Style:** Professional Urban & Safety Vector — Visuals needed: city planner or hard-hat engineer character holding green-roof buildings or magnifying glass.  
-**Visual Note:** Professional safety-engineer vector style pairing yellow safety helmets, sturdy town blocks, and community tree icons.  
+**Visual Style:** Flat Textured — Visuals needed: warm grainy flat textured eco elements (Earth globe, leafy sprouts, hands, or natural scenes) for Community Recovery & Rebuilding Stronger.  
+**Visual Note:** Warm cream cover featuring lineless grainy flat textured eco illustrations in sage green, mustard, and coral.  
 
 **Text:**
 - Title: Rebuilding Stronger Together
@@ -35,8 +35,8 @@
 |---------|
 | When weather events pause town routines, recovery turns into a shared community journey. From restoring neighborhood power and reopening local schools to listening kindly to neighbors, steady teamwork helps communities heal smoothly and rebuild neighborhoods better prepared for tomorrow. |
 
-**Visual Style:** Professional Urban & Safety Vector — Visuals needed: clean geometric city-and-shield spot graphic beside the intro paragraph.  
-**Visual Note:** Clean 1-column intro box on warm sunlit ivory background.
+**Visual Style:** Flat Textured — Visuals needed: soft grainy textured flat spot illustration of Earth, leaves, or hands beside the intro box.  
+**Visual Note:** Clean 1-column intro box with soft grainy textured organic spot illustration and ample white space.
 
 ---
 
@@ -50,8 +50,8 @@
 |---------|---------|
 | **First-Week Essentials:**<br>Restoring clean water, safe streets, phone signals, and warm community meals. | **Long-Term Rebuilding:**<br>Upgrading roofs, drainage gardens, and neighborhood centers for stronger resilience. |
 
-**Visual Style:** Professional Urban & Safety Vector — Visuals needed: 2 clean structured icons (buildings, safety helmets, maps, clipboards) for First-Week Essentials, Long-Term Rebuilding.  
-**Visual Note:** 2 structured timeline cards comparing immediate relief and future strength.
+**Visual Style:** Flat Textured — Visuals needed: 2 warm grainy flat textured vector elements in olive green, mustard, and coral illustrating First-Week Essentials, Long-Term Rebuilding.  
+**Visual Note:** 2 clean textured flat vector cards with soft organic grain and warm earthy colors.
 
 ---
 
@@ -65,8 +65,8 @@
 |---------|---------|---------|
 | **Clean Water & Power:**<br>Utility crews work calmly around the clock to reconnect neighborhood homes. | **Clear Roads & Bridges:**<br>Public engineers inspect routes promptly so food trucks roll again safely. | **Schools & Shops:**<br>Reopening classrooms and corner groceries quickly restores comforting daily rhythm. |
 
-**Visual Style:** Professional Urban & Safety Vector — Visuals needed: 3 clean structured icons (buildings, safety helmets, maps, clipboards) for Clean Water & Power, Clear Roads & Bridges, Schools & Shops.  
-**Visual Note:** 3 crisp vertical cards with utility, bridge, and storefront icons.
+**Visual Style:** Flat Textured — Visuals needed: 3 warm grainy flat textured vector elements in olive green, mustard, and coral illustrating Clean Water & Power, Clear Roads & Bridges, Schools & Shops.  
+**Visual Note:** 3 clean textured flat vector cards with soft organic grain and warm earthy colors.
 
 ---
 
@@ -80,8 +80,8 @@
 |---------|---------|---------|---------|
 | **Share Meals:**<br>Help pack hot lunches at local community kitchens. | **Clear Yards:**<br>Rake fallen branches for elderly neighbors down the street. | **Donate Cash:**<br>Financial gifts let relief teams buy exact needed supplies. | **Drive Supplies:**<br>Offer van space to deliver water cases to nearby halls. |
 
-**Visual Style:** Professional Urban & Safety Vector — Visuals needed: 4 clean structured icons (buildings, safety helmets, maps, clipboards) for Share Meals, Clear Yards, Donate Cash, Drive Supplies.  
-**Visual Note:** 4 friendly volunteer icon tiles in warm teal and amber.
+**Visual Style:** Flat Textured — Visuals needed: 4 warm grainy flat textured vector elements in olive green, mustard, and coral illustrating Share Meals, Clear Yards, Donate Cash, Drive Supplies.  
+**Visual Note:** 4 clean textured flat vector cards with soft organic grain and warm earthy colors.
 
 ---
 
@@ -95,8 +95,8 @@
 |---------|---------|---------|
 | **Local Solar Grids:**<br>Battery-backed neighborhood solar panels keep local clinics powered during grid repairs. | **Green Flood Parks:**<br>Sunken meadow parks absorb heavy rainwater while offering sunny playgrounds otherwise. | **Elevated Wiring:**<br>Placing home utility boxes higher protects appliances from future high water. |
 
-**Visual Style:** Professional Urban & Safety Vector — Visuals needed: 3 clean structured icons (buildings, safety helmets, maps, clipboards) for Local Solar Grids, Green Flood Parks, Elevated Wiring.  
-**Visual Note:** 3 modern resilience-design cards with solar and park icons.
+**Visual Style:** Flat Textured — Visuals needed: 3 warm grainy flat textured vector elements in olive green, mustard, and coral illustrating Local Solar Grids, Green Flood Parks, Elevated Wiring.  
+**Visual Note:** 3 clean textured flat vector cards with soft organic grain and warm earthy colors.
 
 ---
 
@@ -110,8 +110,8 @@
 |---------|---------|
 | **Check On Neighbors:**<br>A friendly porch chat and warm cup of tea brighten long cleanup weeks. | **Community Gatherings:**<br>Simple weekend park picnics celebrate hard-earned rebuilding milestones together. |
 
-**Visual Style:** Professional Urban & Safety Vector — Visuals needed: 2 clean structured icons (buildings, safety helmets, maps, clipboards) for Check On Neighbors, Community Gatherings.  
-**Visual Note:** 2 warm human-connection cards highlighting neighbor kindness.
+**Visual Style:** Flat Textured — Visuals needed: 2 warm grainy flat textured vector elements in olive green, mustard, and coral illustrating Check On Neighbors, Community Gatherings.  
+**Visual Note:** 2 clean textured flat vector cards with soft organic grain and warm earthy colors.
 
 ---
 
@@ -125,8 +125,8 @@
 |---------|
 | Bricks and power lines rebuild streets, yet neighborly kindness truly rebuilds the heart of a town. Every shared meal, borrowed hammer, and encouraging smile reminds families they never walk alone while turning hard weeks into stories of lasting unity. |
 
-**Visual Style:** Professional Urban & Safety Vector — Visuals needed: wide clean town-and-community vector scene showing resilient streets.  
-**Visual Note:** Panoramic golden sunset over cheerful town square with centered paragraph.
+**Visual Style:** Flat Textured — Visuals needed: warm wide grainy flat textured nature illustration framing the reflective paragraph.  
+**Visual Note:** Full-width warm grainy flat textured illustration scene behind a single centered paragraph.
 
 ---
 
@@ -140,15 +140,15 @@
 |---------|---------|
 | **Join Local Corps:**<br>Join local community readiness workshops before storm seasons arrive. | **Community Support:**<br>Learn how local volunteer groups help at `www.reallygreatsite.com`. |
 
-**Visual Style:** Professional Urban & Safety Vector — Visuals needed: safety coordinator character beside route map, phone, and website icons.  
-**Visual Note:** 2 clean closing columns with helping-hands motifs.
+**Visual Style:** Flat Textured — Visuals needed: textured flat organic leaf, Earth, and community care icons beside practical next steps.  
+**Visual Note:** 2 balanced closing columns paired with warm grainy flat textured eco icons.
 
 ---
 
 ### PAGE 10 - BACK COVER
 **Layout:** Back cover page  
-**Visual Style:** Professional Urban & Safety Vector — Visuals needed: clean geometric city-and-shield closing emblem matching Page 1 cover.  
-**Visual Note:** Warm hopeful blue-and-cream closing slide matching Cover layout.  
+**Visual Style:** Flat Textured — Visuals needed: simple warm grainy flat textured Earth-and-leaf emblem matching Page 1 cover.  
+**Visual Note:** Minimalist cream closing slide with grainy flat textured emblem matching Page 1 cover.  
 
 **Text:**
 - Title: Thank You For Caring

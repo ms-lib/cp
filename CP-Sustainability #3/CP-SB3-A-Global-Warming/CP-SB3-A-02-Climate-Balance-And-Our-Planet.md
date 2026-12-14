@@ -4,7 +4,7 @@
 **Sub-Topic:** CP-SB3-A-Global-Warming  
 **Main Keywords:** climate balance, global warming, nature solutions, renewable power, forest care, community action  
 **Audience:** Community Leaders, Families, Teachers, General Public  
-**Style:** Illustrative, Organic, Natural, Positive  
+**Style:** Illustration, Texture, Organic, Natural  
 **Tone:** Warm, hopeful, practical  
 
 **Total Pages:** 10 halaman  
@@ -14,8 +14,8 @@
 
 ### PAGE 1 - COVER
 **Layout:** Cover page  
-**Visual Style:** Eco-Green Flat Vector — Visuals needed: Earth globe with green leaves, growing sprout, and sunny sky accent matching the cover theme.  
-**Visual Note:** Eco-green flat vector illustration style featuring Earth globe, green sprout, and recycling leaf speech bubbles on a clean cream canvas.  
+**Visual Style:** Flat Textured — Visuals needed: warm grainy flat textured eco elements (Earth globe, leafy sprouts, hands, or natural scenes) for Protecting Our Climate Balance Together.  
+**Visual Note:** Warm cream cover featuring lineless grainy flat textured eco illustrations in sage green, mustard, and coral.  
 
 **Text:**
 - Title: Our Climate Balance
@@ -35,8 +35,8 @@
 |---------|
 | Earth relies on a natural layer of gases, healthy oceans, and green forests to stay comfortably warm. When human activities add too much carbon to the sky, that balance shifts upward. Restoring steady climate conditions starts with understanding how nature, energy, and daily life connect. |
 
-**Visual Style:** Eco-Green Flat Vector — Visuals needed: welcoming eco-character holding a green planet or leaf emblem beside the intro box.  
-**Visual Note:** Clean 1-column text frame on soft sage backdrop.
+**Visual Style:** Flat Textured — Visuals needed: soft grainy textured flat spot illustration of Earth, leaves, or hands beside the intro box.  
+**Visual Note:** Clean 1-column intro box with soft grainy textured organic spot illustration and ample white space.
 
 ---
 
@@ -50,8 +50,8 @@
 |---------|---------|
 | **Living Forests:**<br>Healthy woodlands store carbon naturally and shade warm soil below. | **Thriving Oceans:**<br>Seas absorb vast heat and help regulate seasonal global winds. |
 
-**Visual Style:** Eco-Green Flat Vector — Visuals needed: 2 clean flat-vector nature/eco icons illustrating Living Forests, Thriving Oceans.  
-**Visual Note:** Two side-by-side illustrated cards showing green woods and blue ocean waves.
+**Visual Style:** Flat Textured — Visuals needed: 2 warm grainy flat textured vector elements in olive green, mustard, and coral illustrating Living Forests, Thriving Oceans.  
+**Visual Note:** 2 clean textured flat vector cards with soft organic grain and warm earthy colors.
 
 ---
 
@@ -65,8 +65,8 @@
 |---------|---------|---------|
 | **Busy Power Plants:**<br>Coal and gas stations emit steady carbon during power generation. | **Heavy Road Traffic:**<br>Daily fuel-powered commutes release warm exhaust into city air. | **Excess Land Waste:**<br>Decomposing landfill trash creates methane gas when left unsorted. |
 
-**Visual Style:** Eco-Green Flat Vector — Visuals needed: 3 clean flat-vector nature/eco icons illustrating Busy Power Plants, Heavy Road Traffic, Excess Land Waste.  
-**Visual Note:** 3 clean vertical columns with simple outline icons.
+**Visual Style:** Flat Textured — Visuals needed: 3 warm grainy flat textured vector elements in olive green, mustard, and coral illustrating Busy Power Plants, Heavy Road Traffic, Excess Land Waste.  
+**Visual Note:** 3 clean textured flat vector cards with soft organic grain and warm earthy colors.
 
 ---
 
@@ -80,8 +80,8 @@
 |---------|---------|---------|---------|
 | **Forest Care:**<br>Plant native trees to rebuild green cooling canopies. | **Clean Power:**<br>Bring solar rooftops to homes and local schools. | **Smart Farming:**<br>Use compost and soil cover to lock carbon underground. | **Green Mobility:**<br>Expand safe bike lanes and electric transit routes. |
 
-**Visual Style:** Eco-Green Flat Vector — Visuals needed: 4 clean flat-vector nature/eco icons illustrating Forest Care, Clean Power, Smart Farming, Green Mobility.  
-**Visual Note:** 4 modular squares arranged in an even grid.
+**Visual Style:** Flat Textured — Visuals needed: 4 warm grainy flat textured vector elements in olive green, mustard, and coral illustrating Forest Care, Clean Power, Smart Farming, Green Mobility.  
+**Visual Note:** 4 clean textured flat vector cards with soft organic grain and warm earthy colors.
 
 ---
 
@@ -95,8 +95,8 @@
 |---------|---------|---------|
 | **Cleaner Utility Grids:**<br>More towns now generate daytime electricity directly from sunlight. | **Efficient Buildings:**<br>Better window insulation keeps rooms cool with less energy. | **Reforestation Projects:**<br>Volunteers restore green belts around growing neighborhoods. |
 
-**Visual Style:** Eco-Green Flat Vector — Visuals needed: 3 clean flat-vector nature/eco icons illustrating Cleaner Utility Grids, Efficient Buildings, Reforestation Projects.  
-**Visual Note:** 3 vertical highlight cards with subtle rounded borders.
+**Visual Style:** Flat Textured — Visuals needed: 3 warm grainy flat textured vector elements in olive green, mustard, and coral illustrating Cleaner Utility Grids, Efficient Buildings, Reforestation Projects.  
+**Visual Note:** 3 clean textured flat vector cards with soft organic grain and warm earthy colors.
 
 ---
 
@@ -110,8 +110,8 @@
 |---------|---------|
 | **Shop Local Produce:**<br>Picking neighborhood farm goods cuts long-distance transport fuel. | **Join Local Tree Planting:**<br>Spend a morning helping green your neighborhood parks. |
 
-**Visual Style:** Eco-Green Flat Vector — Visuals needed: 2 clean flat-vector nature/eco icons illustrating Shop Local Produce, Join Local Tree Planting.  
-**Visual Note:** Two friendly illustrated cards highlighting community action.
+**Visual Style:** Flat Textured — Visuals needed: 2 warm grainy flat textured vector elements in olive green, mustard, and coral illustrating Shop Local Produce, Join Local Tree Planting.  
+**Visual Note:** 2 clean textured flat vector cards with soft organic grain and warm earthy colors.
 
 ---
 
@@ -125,8 +125,8 @@
 |---------|
 | A balanced climate means reliable harvests for farmers, thriving wildlife habitats, and comfortable summers for children playing outdoors. When neighborhoods work together with patience and care, small everyday improvements steadily grow into lasting protection for our shared home. |
 
-**Visual Style:** Eco-Green Flat Vector — Visuals needed: wide organic landscape scene with thriving trees, Earth emblem, and warm sunlight.  
-**Visual Note:** Full-bleed meadow sunlight flat vector illustration with single centered paragraph.
+**Visual Style:** Flat Textured — Visuals needed: warm wide grainy flat textured nature illustration framing the reflective paragraph.  
+**Visual Note:** Full-width warm grainy flat textured illustration scene behind a single centered paragraph.
 
 ---
 
@@ -140,15 +140,15 @@
 |---------|---------|
 | **Pick One Weekly Goal:**<br>Walk short errands or unplug idle plugged-in electronics every evening. | **Connect With Us:**<br>Explore local climate events at `www.reallygreatsite.com` or `+123-456-7890`. |
 
-**Visual Style:** Eco-Green Flat Vector — Visuals needed: eco volunteer character pointing to checklist board plus leaf and web icons.  
-**Visual Note:** 2 balanced columns with clean icon bullets.
+**Visual Style:** Flat Textured — Visuals needed: textured flat organic leaf, Earth, and community care icons beside practical next steps.  
+**Visual Note:** 2 balanced closing columns paired with warm grainy flat textured eco icons.
 
 ---
 
 ### PAGE 10 - BACK COVER
 **Layout:** Back cover page  
-**Visual Style:** Eco-Green Flat Vector — Visuals needed: simple Earth-and-sprout closing emblem matching Page 1 cover.  
-**Visual Note:** Minimalist sage closing slide with centered brand name.  
+**Visual Style:** Flat Textured — Visuals needed: simple warm grainy flat textured Earth-and-leaf emblem matching Page 1 cover.  
+**Visual Note:** Minimalist cream closing slide with grainy flat textured emblem matching Page 1 cover.  
 
 **Text:**
 - Title: Thank You For Caring

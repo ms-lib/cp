@@ -4,7 +4,7 @@
 **Sub-Topic:** CP-SB3-E-Refresh-Your-Life-Hydration  
 **Main Keywords:** reusable water bottle, eco hydration, cut plastic bottles, sustainable wellness, refill stations, green habits  
 **Audience:** Commuters, Campus Students, Travelers, Gym Visitors  
-**Style:** Illustrated, Vibrant, Colorful, Modern  
+**Style:** Illustrated, Bold, Vibrant, Clean  
 **Tone:** Fresh, eco-conscious, upbeat  
 
 **Total Pages:** 10 halaman  
@@ -14,8 +14,8 @@
 
 ### PAGE 1 - COVER
 **Layout:** Cover page  
-**Visual Style:** Bold Colorful Character Vector — Visuals needed: energetic colorful flat character with megaphone, tablet, or outdoor gear + topic hero icon.  
-**Visual Note:** Bold colorful flat character illustration style showing smiling outdoor commuters carrying bright reusable bottles and backpacks.  
+**Visual Style:** Outline with Icon — Visuals needed: crisp black-outline character and bold icon centerpiece in cobalt blue, orange, and yellow for Eco-Friendly Hydration With Reusable Bottles.  
+**Visual Note:** Clean white cover featuring crisp black-outline character and bold blue, orange, and yellow strategy icons.  
 
 **Text:**
 - Title: Eco-Friendly Hydration
@@ -35,8 +35,8 @@
 |---------|
 | Staying hydrated every day does not have to leave behind hundreds of disposable plastic bottles. Choosing one sturdy reusable bottle keeps water cool and crisp on busy commutes while protecting local parks, waterways, and oceans from unnecessary single-use plastic waste. |
 
-**Visual Style:** Bold Colorful Character Vector — Visuals needed: friendly colorful presenter character holding a tablet or speech bubble beside the intro text.  
-**Visual Note:** Clean 1-column intro box on fresh mint-cream background.
+**Visual Style:** Outline with Icon — Visuals needed: bold black-outline presenter character beside a clean chart board or globe spot icon.  
+**Visual Note:** Clean 1-column intro box paired with an outline character and summary spot icon.
 
 ---
 
@@ -50,8 +50,8 @@
 |---------|---------|---------|
 | **Saves Real Money:**<br>Tap and fountain refills cost pennies compared to bottled water daily. | **Keeps Drinks Cold:**<br>Insulated steel holds ice crisp for hours during sunny errands. | **Cuts Plastic Trash:**<br>One bottle easily replaces over two hundred disposable bottles yearly. |
 
-**Visual Style:** Bold Colorful Character Vector — Visuals needed: 3 vibrant multi-color vector character & object icons showing Saves Real Money, Keeps Drinks Cold, Cuts Plastic Trash.  
-**Visual Note:** 3 bright eco-wellness cards with clear icons.
+**Visual Style:** Outline with Icon — Visuals needed: 3 bold black-outline icons in cobalt blue, orange, and yellow illustrating Saves Real Money, Keeps Drinks Cold, Cuts Plastic Trash.  
+**Visual Note:** 3 clean vector cards featuring crisp black-outline icons in blue, orange, and yellow.
 
 ---
 
@@ -65,8 +65,8 @@
 |---------|---------|
 | **Stainless Steel:**<br>Durable, lightweight, and temperature-friendly for commutes, hikes, and sports. | **Tempered Glass:**<br>Flavor-neutral and crystal clear—great for home desks and study tables. |
 
-**Visual Style:** Bold Colorful Character Vector — Visuals needed: 2 vibrant multi-color vector character & object icons showing Stainless Steel, Tempered Glass.  
-**Visual Note:** 2 clean side-by-side product showcase cards.
+**Visual Style:** Outline with Icon — Visuals needed: 2 bold black-outline icons in cobalt blue, orange, and yellow illustrating Stainless Steel, Tempered Glass.  
+**Visual Note:** 2 clean vector cards featuring crisp black-outline icons in blue, orange, and yellow.
 
 ---
 
@@ -80,8 +80,8 @@
 |---------|---------|---------|
 | **Daily Warm Rinse:**<br>Wash caps and mouthpieces every evening with mild dish soap. | **Baking Soda Refresh:**<br>Soak with warm water and baking soda weekly to lift odors. | **Dry Uncapped Overnight:**<br>Leave bottles open on drying racks so fresh air circulates inside. |
 
-**Visual Style:** Bold Colorful Character Vector — Visuals needed: 3 vibrant multi-color vector character & object icons showing Daily Warm Rinse, Baking Soda Refresh, Dry Uncapped Overnight.  
-**Visual Note:** 3 crisp care cards with clean kitchen icons.
+**Visual Style:** Outline with Icon — Visuals needed: 3 bold black-outline icons in cobalt blue, orange, and yellow illustrating Daily Warm Rinse, Baking Soda Refresh, Dry Uncapped Overnight.  
+**Visual Note:** 3 clean vector cards featuring crisp black-outline icons in blue, orange, and yellow.
 
 ---
 
@@ -95,8 +95,8 @@
 |---------|---------|---------|---------|
 | **Campus Stations:**<br>Cool filtered fountains sit beside hallways and gyms. | **City Parks:**<br>Trailhead fountains refresh walkers and weekend cyclists. | **Airports:**<br>Pack empty past security and fill inside gates free. | **Local Cafes:**<br>Friendly coffee counters gladly top up clean bottles. |
 
-**Visual Style:** Bold Colorful Character Vector — Visuals needed: 4 vibrant multi-color vector character & object icons showing Campus Stations, City Parks, Airports, Local Cafes.  
-**Visual Note:** 4 bright square location tiles with map-pin icons.
+**Visual Style:** Outline with Icon — Visuals needed: 4 bold black-outline icons in cobalt blue, orange, and yellow illustrating Campus Stations, City Parks, Airports, Local Cafes.  
+**Visual Note:** 4 clean vector cards featuring crisp black-outline icons in blue, orange, and yellow.
 
 ---
 
@@ -110,8 +110,8 @@
 |---------|---------|
 | **Bring-Your-Bottle Sports:**<br>Provide chilled water jugs at team practices instead of plastic packs. | **Custom Sticker Pride:**<br>Personalize your everyday bottle so it stays memorable and never lost. |
 
-**Visual Style:** Bold Colorful Character Vector — Visuals needed: 2 vibrant multi-color vector character & object icons showing Bring-Your-Bottle Sports, Custom Sticker Pride.  
-**Visual Note:** 2 cheerful team lifestyle cards.
+**Visual Style:** Outline with Icon — Visuals needed: 2 bold black-outline icons in cobalt blue, orange, and yellow illustrating Bring-Your-Bottle Sports, Custom Sticker Pride.  
+**Visual Note:** 2 clean vector cards featuring crisp black-outline icons in blue, orange, and yellow.
 
 ---
 
@@ -125,8 +125,8 @@
 |---------|
 | Slipping a trusty reusable bottle into your bag each morning is one of the easiest green habits on Earth. You nourish your focus with cool water all day long while quietly preventing dozens of plastic bottles from ever reaching a bin. |
 
-**Visual Style:** Bold Colorful Character Vector — Visuals needed: wide colorful scene of community members collaborating outdoors.  
-**Visual Note:** Full-width sunny trail hiker refilling bottle colorful flat character illustration with centered paragraph.
+**Visual Style:** Outline with Icon — Visuals needed: optimistic black-outline character scene with rising arrow and target icon framing the reflection.  
+**Visual Note:** Warm wide vector banner in bold black-outline blue, orange, and yellow centering one clean paragraph.
 
 ---
 
@@ -140,15 +140,15 @@
 |---------|---------|
 | **Test Tomorrow Morning:**<br>Fill your favorite reusable bottle before stepping out the door. | **Refill Station Map:**<br>Find public water stations at `www.reallygreatsite.com`. |
 
-**Visual Style:** Bold Colorful Character Vector — Visuals needed: colorful character holding a megaphone calling out next steps + phone and web icons.  
-**Visual Note:** 2 clean closing columns with green droplet accents.
+**Visual Style:** Outline with Icon — Visuals needed: black-outline character holding a megaphone beside practical checklist and website icons.  
+**Visual Note:** 2 balanced closing columns with bold black-outline checklist and contact icons.
 
 ---
 
 ### PAGE 10 - BACK COVER
 **Layout:** Back cover page  
-**Visual Style:** Bold Colorful Character Vector — Visuals needed: cheerful waving character badge matching Page 1 cover palette.  
-**Visual Note:** Fresh mint-and-white closing slide matching Cover layout.  
+**Visual Style:** Outline with Icon — Visuals needed: clean bold black-outline closing emblem in blue, orange, and yellow matching Page 1 cover.  
+**Visual Note:** Minimalist white closing slide with bold black-outline emblem matching Page 1 cover.  
 
 **Text:**
 - Title: Thank You For Refilling

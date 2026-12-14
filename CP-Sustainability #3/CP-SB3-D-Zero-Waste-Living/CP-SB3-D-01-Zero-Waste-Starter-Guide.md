@@ -14,8 +14,8 @@
 
 ### PAGE 1 - COVER
 **Layout:** Cover page  
-**Visual Style:** Textured Flat Eco Vector — Visuals needed: textured flat eco icons (green & yellow recycle bins, cloth tote bags, hands holding sprout & Earth, no-plastic-bottle badge) on warm cream.  
-**Visual Note:** Grainy textured flat vector illustration featuring cloth tote bags, green recycle bins, hands holding Earth, and a potted sprout on warm cream.  
+**Visual Style:** Flat Textured — Visuals needed: warm grainy flat textured eco elements (Earth globe, leafy sprouts, hands, or natural scenes) for Zero Waste Basics: Everyday Low-Trash Living.  
+**Visual Note:** Warm cream cover featuring lineless grainy flat textured eco illustrations in sage green, mustard, and coral.  
 
 **Text:**
 - Title: Zero Waste Living Basics
@@ -35,8 +35,8 @@
 |---------|
 | Zero waste is a thoughtful lifestyle focused on keeping everyday trash out of crowded landfills. By rethinking what we buy, reusing durable containers, recycling cleanly, and composting kitchen scraps, ordinary households give valuable materials a second life while living simply and lightly. |
 
-**Visual Style:** Textured Flat Eco Vector — Visuals needed: textured flat vector illustration of hands cradling Earth and sprout beside the opening text.  
-**Visual Note:** Clean 1-column intro box with minimalist recycled-leaf icon.
+**Visual Style:** Flat Textured — Visuals needed: soft grainy textured flat spot illustration of Earth, leaves, or hands beside the intro box.  
+**Visual Note:** Clean 1-column intro box with soft grainy textured organic spot illustration and ample white space.
 
 ---
 
@@ -50,8 +50,8 @@
 |---------|---------|---------|
 | **Lighter Landfills:**<br>Creating less daily trash keeps surrounding soil and groundwater cleaner. | **Saved Resources:**<br>Buying only what we use spares forests, fresh water, and energy. | **Thriving Habitats:**<br>Clean meadows and streams welcome healthy plants, birds, and bees. |
 
-**Visual Style:** Textured Flat Eco Vector — Visuals needed: 3 warm grainy textured flat vector icons (bins, totes, sprouts, no-plastic badges) illustrating Lighter Landfills, Saved Resources, Thriving Habitats.  
-**Visual Note:** 3 crisp vertical columns with warm earthy olive headers.
+**Visual Style:** Flat Textured — Visuals needed: 3 warm grainy flat textured vector elements in olive green, mustard, and coral illustrating Lighter Landfills, Saved Resources, Thriving Habitats.  
+**Visual Note:** 3 clean textured flat vector cards with soft organic grain and warm earthy colors.
 
 ---
 
@@ -65,8 +65,8 @@
 |---------|---------|---------|---------|---------|
 | **Refuse:**<br>Skip freebies and wrappers you do not need. | **Reduce:**<br>Keep shopping lists simple and intentional. | **Reuse:**<br>Pick sturdy jars, mugs, and cloth totes daily. | **Recycle:**<br>Sort clean paper, glass, and metal properly. | **Rot:**<br>Turn fruit peels into rich garden compost. |
 
-**Visual Style:** Textured Flat Eco Vector — Visuals needed: 5 warm grainy textured flat vector icons (bins, totes, sprouts, no-plastic badges) illustrating Refuse, Reduce, Reuse, Recycle, Rot.  
-**Visual Note:** 5 compact icon columns arranged evenly across the slide.
+**Visual Style:** Flat Textured — Visuals needed: 5 warm grainy flat textured vector elements in olive green, mustard, and coral illustrating Refuse, Reduce, Reuse, Recycle, Rot.  
+**Visual Note:** 5 clean textured flat vector cards with soft organic grain and warm earthy colors.
 
 ---
 
@@ -80,8 +80,8 @@
 |---------|---------|
 | **Choose Reusables Daily:**<br>Carrying cloth totes and water bottles prevents hundreds of single-use wrappers yearly. | **Spend With Purpose:**<br>Borrowing tools and skipping impulse buys saves real household money fast. |
 
-**Visual Style:** Textured Flat Eco Vector — Visuals needed: 2 warm grainy textured flat vector icons (bins, totes, sprouts, no-plastic badges) illustrating Choose Reusables Daily, Spend With Purpose.  
-**Visual Note:** 2 cozy textured vector cards featuring canvas bags and refillable bottles.
+**Visual Style:** Flat Textured — Visuals needed: 2 warm grainy flat textured vector elements in olive green, mustard, and coral illustrating Choose Reusables Daily, Spend With Purpose.  
+**Visual Note:** 2 clean textured flat vector cards with soft organic grain and warm earthy colors.
 
 ---
 
@@ -95,8 +95,8 @@
 |---------|---------|---------|
 | **Inspire Friends:**<br>Bringing reusable mugs to study groups sparks natural curiosity in others. | **Support Refill Shops:**<br>Shopping at zero-packaging stores helps green neighborhood businesses grow. | **Ease Resource Strain:**<br>Thoughtful buying gives local farms and factories room to operate cleanly. |
 
-**Visual Style:** Textured Flat Eco Vector — Visuals needed: 3 warm grainy textured flat vector icons (bins, totes, sprouts, no-plastic badges) illustrating Inspire Friends, Support Refill Shops, Ease Resource Strain.  
-**Visual Note:** 3 soft sage cards with community-oriented icons.
+**Visual Style:** Flat Textured — Visuals needed: 3 warm grainy flat textured vector elements in olive green, mustard, and coral illustrating Inspire Friends, Support Refill Shops, Ease Resource Strain.  
+**Visual Note:** 3 clean textured flat vector cards with soft organic grain and warm earthy colors.
 
 ---
 
@@ -110,8 +110,8 @@
 |---------|---------|---------|
 | **01. Check Your Bin:**<br>Notice the top three wrappers tossed out each week at home. | **02. Plastic-Free Day:**<br>Pick one day weekly to try smart reusable food swaps. | **03. Bring Bulk Jars:**<br>Refill oats, rice, and spices cleanly using home glass jars. |
 
-**Visual Style:** Textured Flat Eco Vector — Visuals needed: 3 warm grainy textured flat vector icons (bins, totes, sprouts, no-plastic badges) illustrating Check Your Bin, Plastic-Free Day, Bring Bulk Jars.  
-**Visual Note:** 3 numbered challenge cards with clean checklist icons.
+**Visual Style:** Flat Textured — Visuals needed: 3 warm grainy flat textured vector elements in olive green, mustard, and coral illustrating Check Your Bin, Plastic-Free Day, Bring Bulk Jars.  
+**Visual Note:** 3 clean textured flat vector cards with soft organic grain and warm earthy colors.
 
 ---
 
@@ -125,8 +125,8 @@
 |---------|
 | Zero waste living never requires filling just one tiny jar overnight. Real change grows gently through patience, curiosity, and flexible daily adjustments. Every small swap you enjoy—from cloth napkins to home composting—steadily builds a cleaner, calmer future for everyone. |
 
-**Visual Style:** Textured Flat Eco Vector — Visuals needed: warm textured flat cluster of hands holding soil, Earth globe, and watering can with sprouts behind the reflection.  
-**Visual Note:** Warm minimalist kitchen counter warm textured flat illustration with centered 1-paragraph reflection.
+**Visual Style:** Flat Textured — Visuals needed: warm wide grainy flat textured nature illustration framing the reflective paragraph.  
+**Visual Note:** Full-width warm grainy flat textured illustration scene behind a single centered paragraph.
 
 ---
 
@@ -140,15 +140,15 @@
 |---------|---------|
 | **Shop Local Refills:**<br>Visit nearby bulk aisles and share encouraging progress with friends. | **Starter Checklists:**<br>Keep exploring practical home swap guides at `www.reallygreatsite.com`. |
 
-**Visual Style:** Textured Flat Eco Vector — Visuals needed: textured flat reusable tote bag and green recycle arrows beside practical next-step links.  
-**Visual Note:** 2 clean closing columns with eco-bag icons.
+**Visual Style:** Flat Textured — Visuals needed: textured flat organic leaf, Earth, and community care icons beside practical next steps.  
+**Visual Note:** 2 balanced closing columns paired with warm grainy flat textured eco icons.
 
 ---
 
 ### PAGE 10 - BACK COVER
 **Layout:** Back cover page  
-**Visual Style:** Textured Flat Eco Vector — Visuals needed: clean textured flat Earth-in-hands closing illustration matching Page 1 cover.  
-**Visual Note:** Warm cream closing slide matching Cover layout.  
+**Visual Style:** Flat Textured — Visuals needed: simple warm grainy flat textured Earth-and-leaf emblem matching Page 1 cover.  
+**Visual Note:** Minimalist cream closing slide with grainy flat textured emblem matching Page 1 cover.  
 
 **Text:**
 - Title: Thanks For Exploring

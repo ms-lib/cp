@@ -4,7 +4,7 @@
 **Sub-Topic:** CP-SB3-C-Air-Quality-And-Pollution  
 **Main Keywords:** clean transport, walking biking, public transit, electric buses, clearer air, urban mobility  
 **Audience:** Commuters, Students, City Planners, Youth Advocates  
-**Style:** Illustrated, Vibrant, Colorful, Modern  
+**Style:** Illustrated, Bold, Vibrant, Clean  
 **Tone:** Energetic, practical, forward-looking  
 
 **Total Pages:** 10 halaman  
@@ -14,8 +14,8 @@
 
 ### PAGE 1 - COVER
 **Layout:** Cover page  
-**Visual Style:** Bold Colorful Character Vector — Visuals needed: energetic colorful flat character with megaphone, tablet, or outdoor gear + topic hero icon.  
-**Visual Note:** Bold colorful flat character illustration style showcasing active commuters with backpacks, bikes, and vibrant urban accents.  
+**Visual Style:** Outline with Icon — Visuals needed: crisp black-outline character and bold icon centerpiece in cobalt blue, orange, and yellow for Clean Transport & Clearer Urban Air.  
+**Visual Note:** Clean white cover featuring crisp black-outline character and bold blue, orange, and yellow strategy icons.  
 
 **Text:**
 - Title: Clean Urban Transport
@@ -35,8 +35,8 @@
 |---------|
 | How we travel to school, work, and weekend shops shapes the air right above our sidewalks. Traditional solo car commutes create heavy street exhaust and crowded lanes. Embracing walking, cycling, and clean public transit brings quieter streets and fresher skies for everyone. |
 
-**Visual Style:** Bold Colorful Character Vector — Visuals needed: friendly colorful presenter character holding a tablet or speech bubble beside the intro text.  
-**Visual Note:** Clean 1-column intro box on crisp cool-blue background.
+**Visual Style:** Outline with Icon — Visuals needed: bold black-outline presenter character beside a clean chart board or globe spot icon.  
+**Visual Note:** Clean 1-column intro box paired with an outline character and summary spot icon.
 
 ---
 
@@ -50,8 +50,8 @@
 |---------|---------|---------|---------|
 | **Brisk Walking:**<br>Zero-emission errands that boost daily fitness and mood. | **City Cycling:**<br>Quick bike rides glide smoothly past midday traffic jams. | **Public Buses:**<br>One shared bus replaces dozens of solo passenger cars. | **Electric Trains:**<br>Clean rail lines move thousands quietly across busy districts. |
 
-**Visual Style:** Bold Colorful Character Vector — Visuals needed: 4 vibrant multi-color vector character & object icons showing Brisk Walking, City Cycling, Public Buses, Electric Trains.  
-**Visual Note:** 4 clean transport cards with vibrant outline icons.
+**Visual Style:** Outline with Icon — Visuals needed: 4 bold black-outline icons in cobalt blue, orange, and yellow illustrating Brisk Walking, City Cycling, Public Buses, Electric Trains.  
+**Visual Note:** 4 clean vector cards featuring crisp black-outline icons in blue, orange, and yellow.
 
 ---
 
@@ -65,8 +65,8 @@
 |---------|---------|
 | **Idling In Traffic:**<br>Engines stuck at slow signals burn fuel without moving anyone forward. | **Short Cold Trips:**<br>Very brief drives emit extra exhaust before engines warm up properly. |
 
-**Visual Style:** Bold Colorful Character Vector — Visuals needed: 2 vibrant multi-color vector character & object icons showing Idling In Traffic, Short Cold Trips.  
-**Visual Note:** 2 clean explanatory cards contrasting traffic stalls and short trips.
+**Visual Style:** Outline with Icon — Visuals needed: 2 bold black-outline icons in cobalt blue, orange, and yellow illustrating Idling In Traffic, Short Cold Trips.  
+**Visual Note:** 2 clean vector cards featuring crisp black-outline icons in blue, orange, and yellow.
 
 ---
 
@@ -80,8 +80,8 @@
 |---------|---------|---------|
 | **Shaded Bike Paths:**<br>Safe separated bike lanes encourage families to ride on weekends. | **Electric Bus Fleets:**<br>Battery-powered buses run silently without leaving dark tailpipe smoke. | **Shared Carpools:**<br>Neighbor ride-sharing cuts daily road traffic and fuel bills in half. |
 
-**Visual Style:** Bold Colorful Character Vector — Visuals needed: 3 vibrant multi-color vector character & object icons showing Shaded Bike Paths, Electric Bus Fleets, Shared Carpools.  
-**Visual Note:** 3 crisp teal-accented cards showing clean city mobility.
+**Visual Style:** Outline with Icon — Visuals needed: 3 bold black-outline icons in cobalt blue, orange, and yellow illustrating Shaded Bike Paths, Electric Bus Fleets, Shared Carpools.  
+**Visual Note:** 3 clean vector cards featuring crisp black-outline icons in blue, orange, and yellow.
 
 ---
 
@@ -95,8 +95,8 @@
 |---------|---------|---------|
 | **Lower Monthly Costs:**<br>Skipping extra fuel and parking passes leaves more savings at home. | **Built-In Exercise:**<br>Walking to transit stops adds easy daily movement without gym fees. | **Calmer Mornings:**<br>Reading on a train beats staring at brake lights on highways. |
 
-**Visual Style:** Bold Colorful Character Vector — Visuals needed: 3 vibrant multi-color vector character & object icons showing Lower Monthly Costs, Built-In Exercise, Calmer Mornings.  
-**Visual Note:** 3 bright lifestyle cards highlighting wallet, health, and time benefits.
+**Visual Style:** Outline with Icon — Visuals needed: 3 bold black-outline icons in cobalt blue, orange, and yellow illustrating Lower Monthly Costs, Built-In Exercise, Calmer Mornings.  
+**Visual Note:** 3 clean vector cards featuring crisp black-outline icons in blue, orange, and yellow.
 
 ---
 
@@ -110,8 +110,8 @@
 |---------|---------|
 | **Walk Nearby Errands:**<br>Grab a canvas tote and walk for trips under one mile. | **Try Car-Free Fridays:**<br>Pick one workday each week to ride a bike or bus. |
 
-**Visual Style:** Bold Colorful Character Vector — Visuals needed: 2 vibrant multi-color vector character & object icons showing Walk Nearby Errands, Try Car-Free Fridays.  
-**Visual Note:** 2 friendly action cards with bold numbered badges.
+**Visual Style:** Outline with Icon — Visuals needed: 2 bold black-outline icons in cobalt blue, orange, and yellow illustrating Walk Nearby Errands, Try Car-Free Fridays.  
+**Visual Note:** 2 clean vector cards featuring crisp black-outline icons in blue, orange, and yellow.
 
 ---
 
@@ -125,8 +125,8 @@
 |---------|
 | Cities feel more welcoming when sidewalks hum with friendly footsteps and bicycle bells instead of noisy horns. Every time we share a ride, hop on a clean bus, or walk under shaded trees, we help return crisp air and joy to our streets. |
 
-**Visual Style:** Bold Colorful Character Vector — Visuals needed: wide colorful scene of community members collaborating outdoors.  
-**Visual Note:** Wide golden-hour city avenue colorful flat character illustration with cyclists and 1 centered paragraph.
+**Visual Style:** Outline with Icon — Visuals needed: optimistic black-outline character scene with rising arrow and target icon framing the reflection.  
+**Visual Note:** Warm wide vector banner in bold black-outline blue, orange, and yellow centering one clean paragraph.
 
 ---
 
@@ -140,15 +140,15 @@
 |---------|---------|
 | **Map Local Routes:**<br>Check neighborhood bike maps and bus schedules this week. | **Community Transit Club:**<br>Join local car-free challenges at `www.reallygreatsite.com`. |
 
-**Visual Style:** Bold Colorful Character Vector — Visuals needed: colorful character holding a megaphone calling out next steps + phone and web icons.  
-**Visual Note:** 2 clean closing boxes with bike and compass icons.
+**Visual Style:** Outline with Icon — Visuals needed: black-outline character holding a megaphone beside practical checklist and website icons.  
+**Visual Note:** 2 balanced closing columns with bold black-outline checklist and contact icons.
 
 ---
 
 ### PAGE 10 - BACK COVER
 **Layout:** Back cover page  
-**Visual Style:** Bold Colorful Character Vector — Visuals needed: cheerful waving character badge matching Page 1 cover palette.  
-**Visual Note:** Modern cool-blue closing slide matching Cover style.  
+**Visual Style:** Outline with Icon — Visuals needed: clean bold black-outline closing emblem in blue, orange, and yellow matching Page 1 cover.  
+**Visual Note:** Minimalist white closing slide with bold black-outline emblem matching Page 1 cover.  
 
 **Text:**
 - Title: Thank You For Moving Green

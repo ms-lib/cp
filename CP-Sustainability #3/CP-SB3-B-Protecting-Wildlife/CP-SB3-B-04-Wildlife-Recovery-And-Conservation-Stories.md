@@ -4,7 +4,7 @@
 **Sub-Topic:** CP-SB3-B-Protecting-Wildlife  
 **Main Keywords:** wildlife recovery, conservation success, mountain gorillas, sea turtles, habitat renewal, eco hope  
 **Audience:** Students, Youth Groups, General Public, Educators  
-**Style:** Photo, Natural, Clean, Aesthetic  
+**Style:** Illustrated, Bold, Vibrant, Clean  
 **Tone:** Uplifting, encouraging, celebratory  
 
 **Total Pages:** 10 halaman  
@@ -14,8 +14,8 @@
 
 ### PAGE 1 - COVER
 **Layout:** Cover page  
-**Visual Style:** Nature Photo & Minimal Vector — Visuals needed: full-bleed high-resolution nature/ocean hero photo with clean minimal vector frame.  
-**Visual Note:** Complementary editorial wildlife photography style showcasing uplifting habitat recovery photos and clean minimalist overlays.  
+**Visual Style:** Outline with Icon — Visuals needed: crisp black-outline character and bold icon centerpiece in cobalt blue, orange, and yellow for Inspiring Wildlife Recovery & Conservation Guide.  
+**Visual Note:** Clean white cover featuring crisp black-outline character and bold blue, orange, and yellow strategy icons.  
 
 **Text:**
 - Title: Wildlife Recovery Stories
@@ -35,8 +35,8 @@
 |---------|
 | Wildlife news does not only share challenges—it also celebrates remarkable comebacks. Across mountains, rivers, and oceans, dedicated teams and caring neighbors have helped once-rare species rebound strongly. Studying these success stories shows us exactly which simple protections work best. |
 
-**Visual Style:** Nature Photo & Minimal Vector — Visuals needed: soft-toned nature background photograph paired with a simple vector divider icon.  
-**Visual Note:** Clean 1-column intro box with warm sunlight highlight.
+**Visual Style:** Outline with Icon — Visuals needed: bold black-outline presenter character beside a clean chart board or globe spot icon.  
+**Visual Note:** Clean 1-column intro box paired with an outline character and summary spot icon.
 
 ---
 
@@ -50,8 +50,8 @@
 |---------|---------|---------|
 | **Strong Protection Laws:**<br>Clear rules keep vital habitats quiet and respected by everyone. | **Local Community Pride:**<br>Nearby towns flourish through eco-tourism and guiding work. | **Patient Restoration:**<br>Planting food trees rebuilds steady homes year after year. |
 
-**Visual Style:** Nature Photo & Minimal Vector — Visuals needed: 3 crisp nature photo cards paired with minimal outline icons for Strong Protection Laws, Local Community Pride, Patient Restoration.  
-**Visual Note:** 3 crisp vertical cards with green badge icons.
+**Visual Style:** Outline with Icon — Visuals needed: 3 bold black-outline icons in cobalt blue, orange, and yellow illustrating Strong Protection Laws, Local Community Pride, Patient Restoration.  
+**Visual Note:** 3 clean vector cards featuring crisp black-outline icons in blue, orange, and yellow.
 
 ---
 
@@ -65,8 +65,8 @@
 |---------|---------|
 | **Mountain Gorillas:**<br>Dedicated park rangers and healthy forest protection doubled wild family groups. | **Giant Pandas:**<br>Connected bamboo reserves lifted wild panda numbers to encouraging levels. |
 
-**Visual Style:** Nature Photo & Minimal Vector — Visuals needed: 2 crisp nature photo cards paired with minimal outline icons for Mountain Gorillas, Giant Pandas.  
-**Visual Note:** 2 large photo cards featuring mountain gorillas and giant pandas.
+**Visual Style:** Outline with Icon — Visuals needed: 2 bold black-outline icons in cobalt blue, orange, and yellow illustrating Mountain Gorillas, Giant Pandas.  
+**Visual Note:** 2 clean vector cards featuring crisp black-outline icons in blue, orange, and yellow.
 
 ---
 
@@ -80,8 +80,8 @@
 |---------|---------|---------|
 | **Bald Eagles:**<br>Cleaner waterways helped North American eagles return across river valleys. | **Green Sea Turtles:**<br>Protected nesting beaches guided record numbers of baby turtles to sea. | **Humpback Whales:**<br>Global ocean agreements allowed majestic whale migrations to rebound smoothly. |
 
-**Visual Style:** Nature Photo & Minimal Vector — Visuals needed: 3 crisp nature photo cards paired with minimal outline icons for Bald Eagles, Green Sea Turtles, Humpback Whales.  
-**Visual Note:** 3 bright sky-and-ocean themed wildlife recovery cards.
+**Visual Style:** Outline with Icon — Visuals needed: 3 bold black-outline icons in cobalt blue, orange, and yellow illustrating Bald Eagles, Green Sea Turtles, Humpback Whales.  
+**Visual Note:** 3 clean vector cards featuring crisp black-outline icons in blue, orange, and yellow.
 
 ---
 
@@ -95,8 +95,8 @@
 |---------|---------|---------|
 | **Solar Ranger Posts:**<br>Clean solar power supports field researchers in remote valleys. | **Acoustic Sensors:**<br>Small sound monitors map songbird health without disturbing nests. | **Seed Drones:**<br>Gentle aerial seeding helps replant steep, hard-to-reach hillsides. |
 
-**Visual Style:** Nature Photo & Minimal Vector — Visuals needed: 3 crisp nature photo cards paired with minimal outline icons for Solar Ranger Posts, Acoustic Sensors, Seed Drones.  
-**Visual Note:** 3 modern green-tech icons paired with clean labels.
+**Visual Style:** Outline with Icon — Visuals needed: 3 bold black-outline icons in cobalt blue, orange, and yellow illustrating Solar Ranger Posts, Acoustic Sensors, Seed Drones.  
+**Visual Note:** 3 clean vector cards featuring crisp black-outline icons in blue, orange, and yellow.
 
 ---
 
@@ -110,8 +110,8 @@
 |---------|---------|---------|---------|
 | **Choose Certified:**<br>Look for sustainably sourced wood and paper labels. | **Cut Plastic:**<br>Bring reusable bags to protect coastal wildlife. | **Respect Parks:**<br>Stay on marked trails during nature hikes. | **Share Wins:**<br>Tell encouraging conservation stories in your group. |
 
-**Visual Style:** Nature Photo & Minimal Vector — Visuals needed: 4 crisp nature photo cards paired with minimal outline icons for Choose Certified, Cut Plastic, Respect Parks, Share Wins.  
-**Visual Note:** 4 clean checklist cards arranged in a neat horizontal row.
+**Visual Style:** Outline with Icon — Visuals needed: 4 bold black-outline icons in cobalt blue, orange, and yellow illustrating Choose Certified, Cut Plastic, Respect Parks, Share Wins.  
+**Visual Note:** 4 clean vector cards featuring crisp black-outline icons in blue, orange, and yellow.
 
 ---
 
@@ -125,8 +125,8 @@
 |---------|
 | Every recovered species proves one inspiring truth: caring action truly changes outcomes for Earth's wildlife. When science, thoughtful laws, and everyday kindness work hand in hand, silent woods fill with wingsong again and rivers welcome back healthy native fish. |
 
-**Visual Style:** Nature Photo & Minimal Vector — Visuals needed: inspiring full-width sunset wildlife or ocean photo behind centered text box.  
-**Visual Note:** Warm golden-hour mountain peak visual with centered paragraph.
+**Visual Style:** Outline with Icon — Visuals needed: optimistic black-outline character scene with rising arrow and target icon framing the reflection.  
+**Visual Note:** Warm wide vector banner in bold black-outline blue, orange, and yellow centering one clean paragraph.
 
 ---
 
@@ -140,15 +140,15 @@
 |---------|---------|
 | **Visit A Local Reserve:**<br>Support park conservation simply by buying an entry pass. | **Learn More Online:**<br>Read recovery updates at `www.reallygreatsite.com`. |
 
-**Visual Style:** Nature Photo & Minimal Vector — Visuals needed: vertical nature photo panel beside clean outline contact and web icons.  
-**Visual Note:** 2 clean closing boxes with minimalist mountain icons.
+**Visual Style:** Outline with Icon — Visuals needed: black-outline character holding a megaphone beside practical checklist and website icons.  
+**Visual Note:** 2 balanced closing columns with bold black-outline checklist and contact icons.
 
 ---
 
 ### PAGE 10 - BACK COVER
 **Layout:** Back cover page  
-**Visual Style:** Nature Photo & Minimal Vector — Visuals needed: atmospheric nature horizon photo matching Page 1 cover.  
-**Visual Note:** Uplifting light green back cover matching Cover layout.  
+**Visual Style:** Outline with Icon — Visuals needed: clean bold black-outline closing emblem in blue, orange, and yellow matching Page 1 cover.  
+**Visual Note:** Minimalist white closing slide with bold black-outline emblem matching Page 1 cover.  
 
 **Text:**
 - Title: Thank You For Caring

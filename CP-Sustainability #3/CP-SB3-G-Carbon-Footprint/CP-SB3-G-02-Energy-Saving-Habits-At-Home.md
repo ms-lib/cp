@@ -4,7 +4,7 @@
 **Sub-Topic:** CP-SB3-G-Carbon-Footprint  
 **Main Keywords:** home energy efficiency, save electricity, LED lighting, lower carbon footprint, eco home, utility savings  
 **Audience:** Homeowners, Renters, Families, Students  
-**Style:** Illustration, Bold, Clean, Natural  
+**Style:** Illustrated, Bold, Vibrant, Clean  
 **Tone:** Practical, money-saving, reassuring  
 
 **Total Pages:** 10 halaman  
@@ -14,8 +14,8 @@
 
 ### PAGE 1 - COVER
 **Layout:** Cover page  
-**Visual Style:** Bold Outline Eco Icon Vector — Visuals needed: CFL energy-saving bulb, glowing yellow heart-filament bulb, solar panel, and Earth globe in bold-outline cel-shaded style.  
-**Visual Note:** Bold-outline cel-shaded eco icon sticker set highlighting an energy-saving spiral bulb, yellow lightbulb, and green shield.  
+**Visual Style:** Outline with Icon — Visuals needed: crisp black-outline character and bold icon centerpiece in cobalt blue, orange, and yellow for Home Energy Efficiency & Lower Footprint.  
+**Visual Note:** Clean white cover featuring crisp black-outline character and bold blue, orange, and yellow strategy icons.  
 
 **Text:**
 - Title: Home Energy Efficiency
@@ -35,8 +35,8 @@
 |---------|
 | Heating rooms, chilling groceries, and running home electronics quietly make up a huge share of daily carbon footprints. Improving home energy efficiency means getting the exact same cozy comfort while using far less electricity, helping both family budgets and our shared sky. |
 
-**Visual Style:** Bold Outline Eco Icon Vector — Visuals needed: two or three standalone bold-outline cel-shaded eco object stickers matching the opening topic.  
-**Visual Note:** Clean 1-column intro box with minimalist house-and-leaf graphic.
+**Visual Style:** Outline with Icon — Visuals needed: bold black-outline presenter character beside a clean chart board or globe spot icon.  
+**Visual Note:** Clean 1-column intro box paired with an outline character and summary spot icon.
 
 ---
 
@@ -50,8 +50,8 @@
 |---------|---------|---------|
 | **Room Climate:**<br>Heating in winter and air cooling in summer use the most power. | **Water Heating:**<br>Warm showers, dishwashers, and laundry cycles draw steady energy daily. | **Kitchen & Screens:**<br>Always-on fridges, ovens, and idle chargers run around the clock. |
 
-**Visual Style:** Bold Outline Eco Icon Vector — Visuals needed: 3 clean bold-outline cel-shaded vector object icons illustrating Room Climate, Water Heating, Kitchen & Screens.  
-**Visual Note:** 3 clean vertical cards showing temperature dial, shower, and kitchen icons.
+**Visual Style:** Outline with Icon — Visuals needed: 3 bold black-outline icons in cobalt blue, orange, and yellow illustrating Room Climate, Water Heating, Kitchen & Screens.  
+**Visual Note:** 3 clean vector cards featuring crisp black-outline icons in blue, orange, and yellow.
 
 ---
 
@@ -65,8 +65,8 @@
 |---------|---------|
 | **Adjust Room Temperature:**<br>Adjusting rooms by one or two degrees trims heating power invisibly. | **Clean Fridge Coils:**<br>Dusting behind refrigerators helps cooling motors glide smoothly using less wattage. |
 
-**Visual Style:** Bold Outline Eco Icon Vector — Visuals needed: 2 clean bold-outline cel-shaded vector object icons illustrating Adjust Room Temperature, Clean Fridge Coils.  
-**Visual Note:** 2 crisp practical home cards with easy zero-cost tips.
+**Visual Style:** Outline with Icon — Visuals needed: 2 bold black-outline icons in cobalt blue, orange, and yellow illustrating Adjust Room Temperature, Clean Fridge Coils.  
+**Visual Note:** 2 clean vector cards featuring crisp black-outline icons in blue, orange, and yellow.
 
 ---
 
@@ -80,8 +80,8 @@
 |---------|---------|---------|---------|
 | **LED Lighting:**<br>Bright LEDs use far less power than old bulbs. | **Power Strips:**<br>Switch off clustered TVs and consoles with one click. | **Draft Stoppers:**<br>Tuck simple fabric door snakes under chilly gaps. | **Low-Flow Heads:**<br>Water-saving showerheads keep pressure crisp with less hot water. |
 
-**Visual Style:** Bold Outline Eco Icon Vector — Visuals needed: 4 clean bold-outline cel-shaded vector object icons illustrating LED Lighting, Power Strips, Draft Stoppers, Low-Flow Heads.  
-**Visual Note:** 4 neat square upgrade cards with household icons.
+**Visual Style:** Outline with Icon — Visuals needed: 4 bold black-outline icons in cobalt blue, orange, and yellow illustrating LED Lighting, Power Strips, Draft Stoppers, Low-Flow Heads.  
+**Visual Note:** 4 clean vector cards featuring crisp black-outline icons in blue, orange, and yellow.
 
 ---
 
@@ -95,8 +95,8 @@
 |---------|---------|---------|
 | **Use Pot Lids:**<br>Covering simmering saucepans traps heat so meals cook faster cleanly. | **Match Burner Size:**<br>Pair small pans with small stove rings to avoid wasted heat. | **Batch Bake Meals:**<br>Roast two trays together whenever the kitchen oven is warm. |
 
-**Visual Style:** Bold Outline Eco Icon Vector — Visuals needed: 3 clean bold-outline cel-shaded vector object icons illustrating Use Pot Lids, Match Burner Size, Batch Bake Meals.  
-**Visual Note:** 3 appetizing kitchen efficiency cards with pot and oven icons.
+**Visual Style:** Outline with Icon — Visuals needed: 3 bold black-outline icons in cobalt blue, orange, and yellow illustrating Use Pot Lids, Match Burner Size, Batch Bake Meals.  
+**Visual Note:** 3 clean vector cards featuring crisp black-outline icons in blue, orange, and yellow.
 
 ---
 
@@ -110,8 +110,8 @@
 |---------|---------|
 | **Swap Two Old Bulbs:**<br>Replace your two most-used hallway bulbs with warm-glow LEDs first. | **Check Sunny Curtains:**<br>Open shades during winter sun and draw them on hot afternoons. |
 
-**Visual Style:** Bold Outline Eco Icon Vector — Visuals needed: 2 clean bold-outline cel-shaded vector object icons illustrating Swap Two Old Bulbs, Check Sunny Curtains.  
-**Visual Note:** 2 friendly weekend checklist cards.
+**Visual Style:** Outline with Icon — Visuals needed: 2 bold black-outline icons in cobalt blue, orange, and yellow illustrating Swap Two Old Bulbs, Check Sunny Curtains.  
+**Visual Note:** 2 clean vector cards featuring crisp black-outline icons in blue, orange, and yellow.
 
 ---
 
@@ -125,8 +125,8 @@
 |---------|
 | Energy efficiency never asks families to sit in chilly, dim rooms—it simply cuts hidden waste so every watt truly counts. With cozy window seals, smart cooking habits, and bright LEDs, homes feel comfortable while shrinking monthly bills and carbon emissions. |
 
-**Visual Style:** Bold Outline Eco Icon Vector — Visuals needed: harmonious cluster of Earth globe, potted sprout, flower, and checkmark shield icons behind the reflection.  
-**Visual Note:** Warm cozy sunlit armchair bold-outline sticker icon cluster with centered 1-paragraph reflection.
+**Visual Style:** Outline with Icon — Visuals needed: optimistic black-outline character scene with rising arrow and target icon framing the reflection.  
+**Visual Note:** Warm wide vector banner in bold black-outline blue, orange, and yellow centering one clean paragraph.
 
 ---
 
@@ -140,15 +140,15 @@
 |---------|---------|
 | **Flip One Switch:**<br>Unplug idle guest-room chargers before stepping out today. | **Home Energy Checklist:**<br>Grab room-by-room saving guides at `www.reallygreatsite.com`. |
 
-**Visual Style:** Bold Outline Eco Icon Vector — Visuals needed: green checkmark shield, recycle bin, and lightbulb sticker icons beside practical action links.  
-**Visual Note:** 2 clean closing columns with lightbulb accents.
+**Visual Style:** Outline with Icon — Visuals needed: black-outline character holding a megaphone beside practical checklist and website icons.  
+**Visual Note:** 2 balanced closing columns with bold black-outline checklist and contact icons.
 
 ---
 
 ### PAGE 10 - BACK COVER
 **Layout:** Back cover page  
-**Visual Style:** Bold Outline Eco Icon Vector — Visuals needed: clean bold-outline Earth globe and sprout closing sticker matching Page 1 cover.  
-**Visual Note:** Crisp off-white closing slide matching Cover layout.  
+**Visual Style:** Outline with Icon — Visuals needed: clean bold black-outline closing emblem in blue, orange, and yellow matching Page 1 cover.  
+**Visual Note:** Minimalist white closing slide with bold black-outline emblem matching Page 1 cover.  
 
 **Text:**
 - Title: Thank You For Reading

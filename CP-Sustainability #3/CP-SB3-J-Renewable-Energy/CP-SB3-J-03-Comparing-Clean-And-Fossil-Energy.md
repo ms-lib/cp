@@ -4,7 +4,7 @@
 **Sub-Topic:** CP-SB3-J-Renewable-Energy  
 **Main Keywords:** renewable vs non-renewable, clean energy, fossil fuels, energy transition, sustainable power, long term value  
 **Audience:** Students, Business Owners, Decision Makers, General Public  
-**Style:** Infographic, Grid, Tech, Modern  
+**Style:** Illustrated, Bold, Vibrant, Clean  
 **Tone:** Balanced, clear, insightful  
 
 **Total Pages:** 10 halaman  
@@ -14,8 +14,8 @@
 
 ### PAGE 1 - COVER
 **Layout:** Cover page  
-**Visual Style:** Data Infographic Vector — Visuals needed: modern grid infographic with bar charts, target arrow, and tech presenter character.  
-**Visual Note:** Clean strategy infographic vector style with bar-chart comparisons, coin stacks, and balanced energy scorecards.  
+**Visual Style:** Outline with Icon — Visuals needed: crisp black-outline character and bold icon centerpiece in cobalt blue, orange, and yellow for Clean Energy vs Traditional Fuel Choices.  
+**Visual Note:** Clean white cover featuring crisp black-outline character and bold blue, orange, and yellow strategy icons.  
 
 **Text:**
 - Title: Clean vs Traditional Energy
@@ -35,8 +35,8 @@
 |---------|
 | For over a century, coal, oil, and natural gas powered trains, homes, and busy factories around the world. Today, growing clean alternatives—solar, wind, and hydro—let communities keep all that modern comfort while cutting air pollution and saving finite Earth resources. |
 
-**Visual Style:** Data Infographic Vector — Visuals needed: clean two-tone comparison diagram introducing the topic beside the opener text.  
-**Visual Note:** Clean 1-column spotlight box on crisp light-slate background.
+**Visual Style:** Outline with Icon — Visuals needed: bold black-outline presenter character beside a clean chart board or globe spot icon.  
+**Visual Note:** Clean 1-column intro box paired with an outline character and summary spot icon.
 
 ---
 
@@ -50,8 +50,8 @@
 |---------|---------|
 | **Renewable Clean Energy:**<br>Sun, wind, and rivers refill naturally with clean air and falling costs. | **Non-Renewable Fossil Fuels:**<br>Coal, oil, and gas rely on limited deposits and add carbon emissions. |
 
-**Visual Style:** Data Infographic Vector — Visuals needed: 2 structured tech infographic icons (grids, batteries, charts) showing Renewable Clean Energy, Non-Renewable Fossil Fuels.  
-**Visual Note:** 2 crystal-clear side-by-side comparison cards accurately aligned to headers.
+**Visual Style:** Outline with Icon — Visuals needed: 2 bold black-outline icons in cobalt blue, orange, and yellow illustrating Renewable Clean Energy, Non-Renewable Fossil Fuels.  
+**Visual Note:** 2 clean vector cards featuring crisp black-outline icons in blue, orange, and yellow.
 
 ---
 
@@ -65,8 +65,8 @@
 |---------|---------|---------|
 | **Fuel Price Stability:**<br>Sunlight and wind cost zero per hour once clean equipment sits installed. | **Lower Tech Costs:**<br>Solar panels and batteries become noticeably more affordable every single year. | **Long-Term Savings:**<br>Clean local power protects towns from sudden imported fuel price jumps. |
 
-**Visual Style:** Data Infographic Vector — Visuals needed: 3 structured tech infographic icons (grids, batteries, charts) showing Fuel Price Stability, Lower Tech Costs, Long-Term Savings.  
-**Visual Note:** 3 crisp analytical cards with coin, chart, and sun icons.
+**Visual Style:** Outline with Icon — Visuals needed: 3 bold black-outline icons in cobalt blue, orange, and yellow illustrating Fuel Price Stability, Lower Tech Costs, Long-Term Savings.  
+**Visual Note:** 3 clean vector cards featuring crisp black-outline icons in blue, orange, and yellow.
 
 ---
 
@@ -80,8 +80,8 @@
 |---------|---------|
 | **Fewer Smog Days:**<br>Replacing coal boilers keeps neighborhood skies clearer and reduces healthcare bills. | **Cleaner Waterways:**<br>Sun and wind projects need far less cooling water than steam power plants. |
 
-**Visual Style:** Data Infographic Vector — Visuals needed: 2 structured tech infographic icons (grids, batteries, charts) showing Fewer Smog Days, Cleaner Waterways.  
-**Visual Note:** 2 clean community-benefit cards comparing skies and rivers.
+**Visual Style:** Outline with Icon — Visuals needed: 2 bold black-outline icons in cobalt blue, orange, and yellow illustrating Fewer Smog Days, Cleaner Waterways.  
+**Visual Note:** 2 clean vector cards featuring crisp black-outline icons in blue, orange, and yellow.
 
 ---
 
@@ -95,8 +95,8 @@
 |---------|---------|---------|---------|
 | **Electric Buses:**<br>Cities shift quietly from diesel to clean transit fleets. | **Worker Training:**<br>Technicians bring prized mechanical skills into wind careers. | **Grid Storage:**<br>Big batteries keep clean evening power steady and smooth. | **Green Factories:**<br>Makers run daytime assembly lines on solar power. |
 
-**Visual Style:** Data Infographic Vector — Visuals needed: 4 structured tech infographic icons (grids, batteries, charts) showing Electric Buses, Worker Training, Grid Storage, Green Factories.  
-**Visual Note:** 4 neat transition tiles with modern industrial icons.
+**Visual Style:** Outline with Icon — Visuals needed: 4 bold black-outline icons in cobalt blue, orange, and yellow illustrating Electric Buses, Worker Training, Grid Storage, Green Factories.  
+**Visual Note:** 4 clean vector cards featuring crisp black-outline icons in blue, orange, and yellow.
 
 ---
 
@@ -110,8 +110,8 @@
 |---------|---------|---------|
 | **Check Power Mix:**<br>Look at your utility bill to see how much energy is green. | **Compare Lifetime Cost:**<br>Calculate five-year fuel savings before picking new home heating appliances. | **Ask Employers:**<br>Encourage office buildings to explore rooftop panels or green power contracts. |
 
-**Visual Style:** Data Infographic Vector — Visuals needed: 3 structured tech infographic icons (grids, batteries, charts) showing Check Power Mix, Compare Lifetime Cost, Ask Employers.  
-**Visual Note:** 3 practical decision-guide cards with checklist icons.
+**Visual Style:** Outline with Icon — Visuals needed: 3 bold black-outline icons in cobalt blue, orange, and yellow illustrating Check Power Mix, Compare Lifetime Cost, Ask Employers.  
+**Visual Note:** 3 clean vector cards featuring crisp black-outline icons in blue, orange, and yellow.
 
 ---
 
@@ -125,8 +125,8 @@
 |---------|
 | Moving from fossil fuels to renewable energy is not stepping backward—it is upgrading to cleaner air, steadier utility bills, and endless natural sunshine. Every thoughtful upgrade brings towns closer to an energetic, healthy future built to last for generations. |
 
-**Visual Style:** Data Infographic Vector — Visuals needed: clean digital grid backdrop framing the centered forward-looking summary.  
-**Visual Note:** Full-width bright modern green city powered by solar and wind with centered paragraph.
+**Visual Style:** Outline with Icon — Visuals needed: optimistic black-outline character scene with rising arrow and target icon framing the reflection.  
+**Visual Note:** Warm wide vector banner in bold black-outline blue, orange, and yellow centering one clean paragraph.
 
 ---
 
@@ -140,15 +140,15 @@
 |---------|---------|
 | **Pick Clean Upgrades:**<br>Choose electric heat pumps or LED lighting when replacing old home gear. | **Comparison Charts:**<br>Compare clean and traditional energy facts at `www.reallygreatsite.com`. |
 
-**Visual Style:** Data Infographic Vector — Visuals needed: strategy chart character highlighting action steps and downloadable guides.  
-**Visual Note:** 2 clean closing columns with balance-scale icons.
+**Visual Style:** Outline with Icon — Visuals needed: black-outline character holding a megaphone beside practical checklist and website icons.  
+**Visual Note:** 2 balanced closing columns with bold black-outline checklist and contact icons.
 
 ---
 
 ### PAGE 10 - BACK COVER
 **Layout:** Back cover page  
-**Visual Style:** Data Infographic Vector — Visuals needed: crisp geometric tech closing emblem matching Page 1 cover.  
-**Visual Note:** Clean modern slate-and-teal closing slide matching Cover layout.  
+**Visual Style:** Outline with Icon — Visuals needed: clean bold black-outline closing emblem in blue, orange, and yellow matching Page 1 cover.  
+**Visual Note:** Minimalist white closing slide with bold black-outline emblem matching Page 1 cover.  
 
 **Text:**
 - Title: Thank You For Listening

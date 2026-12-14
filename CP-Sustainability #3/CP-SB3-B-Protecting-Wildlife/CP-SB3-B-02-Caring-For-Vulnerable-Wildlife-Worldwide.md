@@ -4,7 +4,7 @@
 **Sub-Topic:** CP-SB3-B-Protecting-Wildlife  
 **Main Keywords:** vulnerable wildlife, endangered species, global conservation, biodiversity protection, ethical tourism, wildlife care  
 **Audience:** Eco-Travelers, General Public, Youth Advocates, Conservation Volunteers  
-**Style:** Photo, Natural, Clean, Aesthetic  
+**Style:** Illustration, Texture, Organic, Natural  
 **Tone:** Respectful, hopeful, informative  
 
 **Total Pages:** 10 halaman  
@@ -14,8 +14,8 @@
 
 ### PAGE 1 - COVER
 **Layout:** Cover page  
-**Visual Style:** Nature Photo & Minimal Vector — Visuals needed: full-bleed high-resolution nature/ocean hero photo with clean minimal vector frame.  
-**Visual Note:** Complementary editorial wildlife photography style pairing crisp animal portraits with soft organic vector badges.  
+**Visual Style:** Flat Textured — Visuals needed: warm grainy flat textured eco elements (Earth globe, leafy sprouts, hands, or natural scenes) for Caring For Vulnerable Wildlife Worldwide.  
+**Visual Note:** Warm cream cover featuring lineless grainy flat textured eco illustrations in sage green, mustard, and coral.  
 
 **Text:**
 - Title: Caring For Wildlife
@@ -35,8 +35,8 @@
 |---------|
 | Across oceans, rainforests, and grasslands, thousands of unique animal species face growing pressure from rapid development. Protecting vulnerable wildlife keeps ecosystems resilient and diverse. When communities learn what these animals need, compassionate conservation choices become part of everyday life. |
 
-**Visual Style:** Nature Photo & Minimal Vector — Visuals needed: soft-toned nature background photograph paired with a simple vector divider icon.  
-**Visual Note:** Clean 1-column spotlight box on warm sand backdrop.
+**Visual Style:** Flat Textured — Visuals needed: soft grainy textured flat spot illustration of Earth, leaves, or hands beside the intro box.  
+**Visual Note:** Clean 1-column intro box with soft grainy textured organic spot illustration and ample white space.
 
 ---
 
@@ -50,8 +50,8 @@
 |---------|---------|
 | **Shrinking Ranges:**<br>Roads and farms often divide once-continuous forest and meadow homes. | **Changing Climates:**<br>Shifting seasons alter when flowers bloom and rivers run full. |
 
-**Visual Style:** Nature Photo & Minimal Vector — Visuals needed: 2 crisp nature photo cards paired with minimal outline icons for Shrinking Ranges, Changing Climates.  
-**Visual Note:** Two clear photo cards showing natural landscapes and rivers.
+**Visual Style:** Flat Textured — Visuals needed: 2 warm grainy flat textured vector elements in olive green, mustard, and coral illustrating Shrinking Ranges, Changing Climates.  
+**Visual Note:** 2 clean textured flat vector cards with soft organic grain and warm earthy colors.
 
 ---
 
@@ -65,8 +65,8 @@
 |---------|---------|---------|
 | **International Pacts:**<br>Nations cooperate across borders to guide responsible wildlife trade rules. | **National Parks:**<br>Designated green reserves protect vital nesting and feeding grounds. | **Science Tracking:**<br>Gentle camera traps help teams count and study shy animals. |
 
-**Visual Style:** Nature Photo & Minimal Vector — Visuals needed: 3 crisp nature photo cards paired with minimal outline icons for International Pacts, National Parks, Science Tracking.  
-**Visual Note:** 3 crisp vertical cards with globe, map, and camera icons.
+**Visual Style:** Flat Textured — Visuals needed: 3 warm grainy flat textured vector elements in olive green, mustard, and coral illustrating International Pacts, National Parks, Science Tracking.  
+**Visual Note:** 3 clean textured flat vector cards with soft organic grain and warm earthy colors.
 
 ---
 
@@ -80,8 +80,8 @@
 |---------|---------|---------|
 | **Keep A Quiet Distance:**<br>Observing animals calmly lets them feed and rest in peace. | **Pick Ethical Guides:**<br>Tour fees should support local park rangers and habitat upkeep. | **Leave No Trace:**<br>Carry out every wrapper and bottle when exploring nature trails. |
 
-**Visual Style:** Nature Photo & Minimal Vector — Visuals needed: 3 crisp nature photo cards paired with minimal outline icons for Keep A Quiet Distance, Pick Ethical Guides, Leave No Trace.  
-**Visual Note:** 3 friendly travel-style tip cards with outdoor icons.
+**Visual Style:** Flat Textured — Visuals needed: 3 warm grainy flat textured vector elements in olive green, mustard, and coral illustrating Keep A Quiet Distance, Pick Ethical Guides, Leave No Trace.  
+**Visual Note:** 3 clean textured flat vector cards with soft organic grain and warm earthy colors.
 
 ---
 
@@ -95,8 +95,8 @@
 |---------|---------|---------|---------|
 | **Fair Goods:**<br>Buy forest-friendly coffee and certified paper products. | **Less Plastic:**<br>Keep bags and bottles away from rivers and lakes. | **Garden Flowers:**<br>Plant native blooms to feed bees and butterflies. | **Share Facts:**<br>Talk positively about local species with friends. |
 
-**Visual Style:** Nature Photo & Minimal Vector — Visuals needed: 4 crisp nature photo cards paired with minimal outline icons for Fair Goods, Less Plastic, Garden Flowers, Share Facts.  
-**Visual Note:** 4 clean pastel green square tiles with simple icons.
+**Visual Style:** Flat Textured — Visuals needed: 4 warm grainy flat textured vector elements in olive green, mustard, and coral illustrating Fair Goods, Less Plastic, Garden Flowers, Share Facts.  
+**Visual Note:** 4 clean textured flat vector cards with soft organic grain and warm earthy colors.
 
 ---
 
@@ -110,8 +110,8 @@
 |---------|---------|
 | **Coastal Turtle Watches:**<br>Volunteers mark beach nests and guide baby turtles toward moonlit waves. | **Butterfly Paths:**<br>Neighbors link backyard flower beds into thriving butterfly paths. |
 
-**Visual Style:** Nature Photo & Minimal Vector — Visuals needed: 2 crisp nature photo cards paired with minimal outline icons for Coastal Turtle Watches, Butterfly Paths.  
-**Visual Note:** Two uplifting community story cards with coastal and garden photos.
+**Visual Style:** Flat Textured — Visuals needed: 2 warm grainy flat textured vector elements in olive green, mustard, and coral illustrating Coastal Turtle Watches, Butterfly Paths.  
+**Visual Note:** 2 clean textured flat vector cards with soft organic grain and warm earthy colors.
 
 ---
 
@@ -125,8 +125,8 @@
 |---------|
 | Vulnerable animals cannot speak in town meetings, yet their presence enriches every forest, reef, and sky on Earth. Through thoughtful shopping, respectful travel, and steady community support, we give remarkable wild species the space they need to thrive again. |
 
-**Visual Style:** Nature Photo & Minimal Vector — Visuals needed: inspiring full-width sunset wildlife or ocean photo behind centered text box.  
-**Visual Note:** Warm twilight meadow photo with single centered paragraph.
+**Visual Style:** Flat Textured — Visuals needed: warm wide grainy flat textured nature illustration framing the reflective paragraph.  
+**Visual Note:** Full-width warm grainy flat textured illustration scene behind a single centered paragraph.
 
 ---
 
@@ -140,15 +140,15 @@
 |---------|---------|
 | **Adopt A Local Habit:**<br>Start a native flower pot for bees on your balcony or porch today. | **Explore Resources:**<br>Read ethical wildlife guides at `www.reallygreatsite.com`. |
 
-**Visual Style:** Nature Photo & Minimal Vector — Visuals needed: vertical nature photo panel beside clean outline contact and web icons.  
-**Visual Note:** 2-column closing panel with subtle animal silhouette icons.
+**Visual Style:** Flat Textured — Visuals needed: textured flat organic leaf, Earth, and community care icons beside practical next steps.  
+**Visual Note:** 2 balanced closing columns paired with warm grainy flat textured eco icons.
 
 ---
 
 ### PAGE 10 - BACK COVER
 **Layout:** Back cover page  
-**Visual Style:** Nature Photo & Minimal Vector — Visuals needed: atmospheric nature horizon photo matching Page 1 cover.  
-**Visual Note:** Minimalist sand-and-olive closing slide matching Cover style.  
+**Visual Style:** Flat Textured — Visuals needed: simple warm grainy flat textured Earth-and-leaf emblem matching Page 1 cover.  
+**Visual Note:** Minimalist cream closing slide with grainy flat textured emblem matching Page 1 cover.  
 
 **Text:**
 - Title: Thank You For Caring

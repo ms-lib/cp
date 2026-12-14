@@ -4,7 +4,7 @@
 **Sub-Topic:** CP-SB3-H-Natural-Disasters-And-Response  
 **Main Keywords:** natural disasters, emergency response, disaster preparedness, community recovery, stay safe, family readiness  
 **Audience:** Families, Communities, Local Volunteers, Students  
-**Style:** Professional, Corporate, Clean, Geometric  
+**Style:** Illustrated, Bold, Vibrant, Clean  
 **Tone:** Calm, reassuring, practical  
 
 **Total Pages:** 10 halaman  
@@ -14,8 +14,8 @@
 
 ### PAGE 1 - COVER
 **Layout:** Cover page  
-**Visual Style:** Professional Urban & Safety Vector — Visuals needed: city planner or hard-hat engineer character holding green-roof buildings or magnifying glass.  
-**Visual Note:** Professional safety-engineer vector style featuring a hard-hat responder with magnifying glass inspecting resilient buildings.  
+**Visual Style:** Outline with Icon — Visuals needed: crisp black-outline character and bold icon centerpiece in cobalt blue, orange, and yellow for Disaster Readiness & Calm Community Care.  
+**Visual Note:** Clean white cover featuring crisp black-outline character and bold blue, orange, and yellow strategy icons.  
 
 **Text:**
 - Title: Disaster Readiness Guide
@@ -35,8 +35,8 @@
 |---------|
 | Natural disasters are sudden events shaped by Earth's weather or shifting ground, including storms, heavy floods, and earthquakes. They can pause daily routines and affect local roads and homes. Learning how these events work helps communities stay calm, prepared, and supportive. |
 
-**Visual Style:** Professional Urban & Safety Vector — Visuals needed: clean geometric city-and-shield spot graphic beside the intro paragraph.  
-**Visual Note:** Clean 1-column intro box with soft sky-blue frame.
+**Visual Style:** Outline with Icon — Visuals needed: bold black-outline presenter character beside a clean chart board or globe spot icon.  
+**Visual Note:** Clean 1-column intro box paired with an outline character and summary spot icon.
 
 ---
 
@@ -50,8 +50,8 @@
 |---------|---------|---------|---------|---------|
 | **Earthquake:**<br>Sudden shifting along deep underground rock plates. | **Flood:**<br>Rising river or rain water spilling across streets. | **Tsunami:**<br>Tall ocean waves triggered by offshore ground shifts. | **Volcano:**<br>Mountain vents releasing warm ash and mineral rock. | **Hurricane:**<br>Strong rotating ocean storms bringing wind and rain. |
 
-**Visual Style:** Professional Urban & Safety Vector — Visuals needed: 5 clean structured icons (buildings, safety helmets, maps, clipboards) for Earthquake, Flood, Tsunami, Volcano, Hurricane.  
-**Visual Note:** 5 clean icon columns arranged horizontally with simple outline symbols.
+**Visual Style:** Outline with Icon — Visuals needed: 5 bold black-outline icons in cobalt blue, orange, and yellow illustrating Earthquake, Flood, Tsunami, Volcano, Hurricane.  
+**Visual Note:** 5 clean vector cards featuring crisp black-outline icons in blue, orange, and yellow.
 
 ---
 
@@ -65,8 +65,8 @@
 |---------|---------|---------|
 | **Natural Cycles:**<br>Earth's crust and ocean winds naturally move on their own rhythms. | **Fewer Forest Trees:**<br>Bare hillsides hold less rainwater during heavy seasonal storms. | **Crowded Paved Cities:**<br>Dense concrete streets hold extra summer warmth and fast runoff. |
 
-**Visual Style:** Professional Urban & Safety Vector — Visuals needed: 3 clean structured icons (buildings, safety helmets, maps, clipboards) for Natural Cycles, Fewer Forest Trees, Crowded Paved Cities.  
-**Visual Note:** 3 crisp informational cards with earth and weather icons.
+**Visual Style:** Outline with Icon — Visuals needed: 3 bold black-outline icons in cobalt blue, orange, and yellow illustrating Natural Cycles, Fewer Forest Trees, Crowded Paved Cities.  
+**Visual Note:** 3 clean vector cards featuring crisp black-outline icons in blue, orange, and yellow.
 
 ---
 
@@ -80,8 +80,8 @@
 |---------|---------|---------|
 | **Temporary Shelters:**<br>Families pause daily routines in warm community halls while winds pass. | **Roads & Homes:**<br>Bridges, roofs, and power lines need patient inspection and repair afterward. | **Water & Work:**<br>Local shops and water lines rely on steady teamwork to reopen smoothly. |
 
-**Visual Style:** Professional Urban & Safety Vector — Visuals needed: 3 clean structured icons (buildings, safety helmets, maps, clipboards) for Temporary Shelters, Roads & Homes, Water & Work.  
-**Visual Note:** 3 balanced vertical cards in calm muted blue tones.
+**Visual Style:** Outline with Icon — Visuals needed: 3 bold black-outline icons in cobalt blue, orange, and yellow illustrating Temporary Shelters, Roads & Homes, Water & Work.  
+**Visual Note:** 3 clean vector cards featuring crisp black-outline icons in blue, orange, and yellow.
 
 ---
 
@@ -95,8 +95,8 @@
 |---------|---------|
 | **Early Planning Helps All:**<br>Practicing simple family exit plans keeps everyone calm before storms arrive. | **Ready Supply Kits:**<br>Keeping bottled water, flashlights, and radios packed supports quick peace of mind. |
 
-**Visual Style:** Professional Urban & Safety Vector — Visuals needed: 2 clean structured icons (buildings, safety helmets, maps, clipboards) for Early Planning Helps All, Ready Supply Kits.  
-**Visual Note:** 2 reassuring preparedness cards with checklist and kit icons.
+**Visual Style:** Outline with Icon — Visuals needed: 2 bold black-outline icons in cobalt blue, orange, and yellow illustrating Early Planning Helps All, Ready Supply Kits.  
+**Visual Note:** 2 clean vector cards featuring crisp black-outline icons in blue, orange, and yellow.
 
 ---
 
@@ -110,8 +110,8 @@
 |---------|---------|---------|---------|
 | **Medical Care:**<br>Trained nurses and medics offer prompt care nearby. | **Essential Supplies:**<br>Aid groups share clean water, warm blankets, and meals. | **Rescue Crews:**<br>Skilled teams assist residents out of flooded lanes. | **Local Leaders:**<br>Town coordinators guide clear updates and open shelters. |
 
-**Visual Style:** Professional Urban & Safety Vector — Visuals needed: 4 clean structured icons (buildings, safety helmets, maps, clipboards) for Medical Care, Essential Supplies, Rescue Crews, Local Leaders.  
-**Visual Note:** 4 bright square community-support tiles with clean icons.
+**Visual Style:** Outline with Icon — Visuals needed: 4 bold black-outline icons in cobalt blue, orange, and yellow illustrating Medical Care, Essential Supplies, Rescue Crews, Local Leaders.  
+**Visual Note:** 4 clean vector cards featuring crisp black-outline icons in blue, orange, and yellow.
 
 ---
 
@@ -125,8 +125,8 @@
 |---------|
 | After any heavy storm passes, recovery shines brightest through human kindness. Neighbors clear fallen branches together, skilled crews restore clean water and power lines, and volunteers bring warm meals while towns rebuild stronger, steadier neighborhoods side by side. |
 
-**Visual Style:** Professional Urban & Safety Vector — Visuals needed: wide clean town-and-community vector scene showing resilient streets.  
-**Visual Note:** Full-width sunlit neighborhood volunteers rebuilding garden and porch clean urban vector illustration.
+**Visual Style:** Outline with Icon — Visuals needed: optimistic black-outline character scene with rising arrow and target icon framing the reflection.  
+**Visual Note:** Warm wide vector banner in bold black-outline blue, orange, and yellow centering one clean paragraph.
 
 ---
 
@@ -140,15 +140,15 @@
 |---------|---------|
 | **Know Local Plans:**<br>Review neighborhood evacuation maps and support trusted relief volunteers. | **Readiness Guides:**<br>Read simple family readiness guides at `www.reallygreatsite.com`. |
 
-**Visual Style:** Professional Urban & Safety Vector — Visuals needed: safety coordinator character beside route map, phone, and website icons.  
-**Visual Note:** 2 clean closing columns with map and heart icons.
+**Visual Style:** Outline with Icon — Visuals needed: black-outline character holding a megaphone beside practical checklist and website icons.  
+**Visual Note:** 2 balanced closing columns with bold black-outline checklist and contact icons.
 
 ---
 
 ### PAGE 10 - BACK COVER
 **Layout:** Back cover page  
-**Visual Style:** Professional Urban & Safety Vector — Visuals needed: clean geometric city-and-shield closing emblem matching Page 1 cover.  
-**Visual Note:** Calm modern slate-blue closing slide matching Cover aesthetic.  
+**Visual Style:** Outline with Icon — Visuals needed: clean bold black-outline closing emblem in blue, orange, and yellow matching Page 1 cover.  
+**Visual Note:** Minimalist white closing slide with bold black-outline emblem matching Page 1 cover.  
 
 **Text:**
 - Title: Thank You For Caring

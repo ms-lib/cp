@@ -4,7 +4,7 @@
 **Sub-Topic:** CP-SB3-I-Natures-Force-And-Readiness  
 **Main Keywords:** family drills, meeting points, evacuation routes, home safety plan, calm readiness, communication plan  
 **Audience:** Families, Parents, School Staff, Workplace Teams  
-**Style:** Line, Sketch, Minimalist, Clean  
+**Style:** Illustrated, Bold, Vibrant, Clean  
 **Tone:** Calm, organized, reassuring  
 
 **Total Pages:** 10 halaman  
@@ -14,8 +14,8 @@
 
 ### PAGE 1 - COVER
 **Layout:** Cover page  
-**Visual Style:** Minimalist Line-Art Sketch — Visuals needed: clean fine-line ink character illustration (with books, globe, or nature outline) on crisp white.  
-**Visual Note:** Minimalist ink line-art sketch style showing family members walking step-by-step route stairs toward clear meeting icons.  
+**Visual Style:** Outline with Icon — Visuals needed: crisp black-outline character and bold icon centerpiece in cobalt blue, orange, and yellow for Practical Drills & Clear Meeting Points.  
+**Visual Note:** Clean white cover featuring crisp black-outline character and bold blue, orange, and yellow strategy icons.  
 
 **Text:**
 - Title: Family Readiness Drills
@@ -35,8 +35,8 @@
 |---------|
 | In an unexpected power outage or sudden alarm, people rarely have time to read long instruction binders. Practicing a calm two-minute family drill once a season turns clear routes and shared meeting spots into friendly, automatic habits for kids and adults alike. |
 
-**Visual Style:** Minimalist Line-Art Sketch — Visuals needed: simple fine-line spot drawing of a character reading or exploring beside the intro text.  
-**Visual Note:** Clean 1-column intro box on crisp sky-cream backdrop.
+**Visual Style:** Outline with Icon — Visuals needed: bold black-outline presenter character beside a clean chart board or globe spot icon.  
+**Visual Note:** Clean 1-column intro box paired with an outline character and summary spot icon.
 
 ---
 
@@ -50,8 +50,8 @@
 |---------|---------|
 | **Two Ways Out Per Room:**<br>Spot both the main door and a clear reachable window or side path. | **One Clear Meeting Tree:**<br>Pick an unmistakable spot outside—like a neighbor's oak tree or mailbox. |
 
-**Visual Style:** Minimalist Line-Art Sketch — Visuals needed: 2 clean ink outline sketch icons for Two Ways Out Per Room, One Clear Meeting Tree.  
-**Visual Note:** 2 bright diagram-style cards showing exits and outdoor meeting spots.
+**Visual Style:** Outline with Icon — Visuals needed: 2 bold black-outline icons in cobalt blue, orange, and yellow illustrating Two Ways Out Per Room, One Clear Meeting Tree.  
+**Visual Note:** 2 clean vector cards featuring crisp black-outline icons in blue, orange, and yellow.
 
 ---
 
@@ -65,8 +65,8 @@
 |---------|---------|---------|---------|
 | **Walk Routes:**<br>Stroll calmly through exits together in daylight first. | **Pick Two Spots:**<br>Choose one yard spot and one nearby park landmark. | **Share Contacts:**<br>Save one out-of-town relative as family message hub. | **Post Clearly:**<br>Pin your bright one-page map inside a kitchen cabinet. |
 
-**Visual Style:** Minimalist Line-Art Sketch — Visuals needed: 4 clean ink outline sketch icons for Walk Routes, Pick Two Spots, Share Contacts, Post Clearly.  
-**Visual Note:** 4 neat square setup steps with clear directional icons.
+**Visual Style:** Outline with Icon — Visuals needed: 4 bold black-outline icons in cobalt blue, orange, and yellow illustrating Walk Routes, Pick Two Spots, Share Contacts, Post Clearly.  
+**Visual Note:** 4 clean vector cards featuring crisp black-outline icons in blue, orange, and yellow.
 
 ---
 
@@ -80,8 +80,8 @@
 |---------|---------|---------|
 | **Use Warm Calm Tone:**<br>Frame practice like an organized camping or scout readiness skill. | **Give Clear Roles:**<br>Let older children help guide family pets calmly toward the front lawn. | **Praise Good Teamwork:**<br>Celebrate finishing your two-minute drill with popsicles or backyard games. |
 
-**Visual Style:** Minimalist Line-Art Sketch — Visuals needed: 3 clean ink outline sketch icons for Use Warm Calm Tone, Give Clear Roles, Praise Good Teamwork.  
-**Visual Note:** 3 friendly family-oriented cards with gentle star icons.
+**Visual Style:** Outline with Icon — Visuals needed: 3 bold black-outline icons in cobalt blue, orange, and yellow illustrating Use Warm Calm Tone, Give Clear Roles, Praise Good Teamwork.  
+**Visual Note:** 3 clean vector cards featuring crisp black-outline icons in blue, orange, and yellow.
 
 ---
 
@@ -95,8 +95,8 @@
 |---------|---------|
 | **Short Texts Travel Faster:**<br>Send brief text updates instead of voice calls when local towers get busy. | **One Out-Of-Area Relay:**<br>Call one distant aunt or friend to share updates across family members. |
 
-**Visual Style:** Minimalist Line-Art Sketch — Visuals needed: 2 clean ink outline sketch icons for Short Texts Travel Faster, One Out-Of-Area Relay.  
-**Visual Note:** 2 clean communication cards with phone and text icons.
+**Visual Style:** Outline with Icon — Visuals needed: 2 bold black-outline icons in cobalt blue, orange, and yellow illustrating Short Texts Travel Faster, One Out-Of-Area Relay.  
+**Visual Note:** 2 clean vector cards featuring crisp black-outline icons in blue, orange, and yellow.
 
 ---
 
@@ -110,8 +110,8 @@
 |---------|---------|---------|
 | **Spring Walk:**<br>Test smoke alarms and practice walking out to your neighborhood tree. | **Autumn Check:**<br>Review school pickup backup contacts before winter weather arrives. | **Night Flashlight Fun:**<br>Try finding hallway shoes safely using bedside flashlights once yearly. |
 
-**Visual Style:** Minimalist Line-Art Sketch — Visuals needed: 3 clean ink outline sketch icons for Spring Walk, Autumn Check, Night Flashlight Fun.  
-**Visual Note:** 3 seasonal practice cards with leaf, snowflake, and flashlight icons.
+**Visual Style:** Outline with Icon — Visuals needed: 3 bold black-outline icons in cobalt blue, orange, and yellow illustrating Spring Walk, Autumn Check, Night Flashlight Fun.  
+**Visual Note:** 3 clean vector cards featuring crisp black-outline icons in blue, orange, and yellow.
 
 ---
 
@@ -125,8 +125,8 @@
 |---------|
 | A shared meeting spot and a practiced exit route give every household member quiet reassurance. Knowing that everyone—from youngest children to grandparents—understands where to walk and who to text makes preparedness feel empowering, practical, and deeply caring. |
 
-**Visual Style:** Minimalist Line-Art Sketch — Visuals needed: calm fine-line editorial vignette framing the single-paragraph takeaway.  
-**Visual Note:** Full-width sunny neighborhood front lawn with smiling family clean ink sketch vignette and centered paragraph.
+**Visual Style:** Outline with Icon — Visuals needed: optimistic black-outline character scene with rising arrow and target icon framing the reflection.  
+**Visual Note:** Warm wide vector banner in bold black-outline blue, orange, and yellow centering one clean paragraph.
 
 ---
 
@@ -140,15 +140,15 @@
 |---------|---------|
 | **Ten-Minute Dinner Chat:**<br>Choose your household's outdoor meeting spot around dinner tonight. | **Printable Plan Sheets:**<br>Review kid-friendly home route guides at `www.reallygreatsite.com`. |
 
-**Visual Style:** Minimalist Line-Art Sketch — Visuals needed: minimalist line-art character holding a clipboard beside checklist and website icons.  
-**Visual Note:** 2 clean closing columns with pencil and map icons.
+**Visual Style:** Outline with Icon — Visuals needed: black-outline character holding a megaphone beside practical checklist and website icons.  
+**Visual Note:** 2 balanced closing columns with bold black-outline checklist and contact icons.
 
 ---
 
 ### PAGE 10 - BACK COVER
 **Layout:** Back cover page  
-**Visual Style:** Minimalist Line-Art Sketch — Visuals needed: clean fine-line closing emblem matching Page 1 cover.  
-**Visual Note:** Crisp light-blue closing slide matching Cover aesthetic.  
+**Visual Style:** Outline with Icon — Visuals needed: clean bold black-outline closing emblem in blue, orange, and yellow matching Page 1 cover.  
+**Visual Note:** Minimalist white closing slide with bold black-outline emblem matching Page 1 cover.  
 
 **Text:**
 - Title: Thank You For Preparing

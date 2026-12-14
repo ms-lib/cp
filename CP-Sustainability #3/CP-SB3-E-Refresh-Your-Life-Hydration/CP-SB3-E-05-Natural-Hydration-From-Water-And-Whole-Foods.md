@@ -4,7 +4,7 @@
 **Sub-Topic:** CP-SB3-E-Refresh-Your-Life-Hydration  
 **Main Keywords:** natural hydration, hydrating foods, herbal tea, fruit infused water, healthy wellness, whole foods  
 **Audience:** Home Cooks, Wellness Readers, Families, Young Adults  
-**Style:** Cartoon, Playful, Positive, Simple  
+**Style:** Illustration, Texture, Organic, Natural  
 **Tone:** Warm, appetizing, inspiring  
 
 **Total Pages:** 10 halaman  
@@ -14,8 +14,8 @@
 
 ### PAGE 1 - COVER
 **Layout:** Cover page  
-**Visual Style:** Friendly Cartoon Illustration — Visuals needed: bold-outline cheerful cartoon character interacting with Earth, home, or habit props.  
-**Visual Note:** Friendly bold-outline cartoon illustration style featuring upbeat characters smiling beside colorful fruit pitchers and herbs.  
+**Visual Style:** Flat Textured — Visuals needed: warm grainy flat textured eco elements (Earth globe, leafy sprouts, hands, or natural scenes) for Natural Hydration Through Water & Fresh Foods.  
+**Visual Note:** Warm cream cover featuring lineless grainy flat textured eco illustrations in sage green, mustard, and coral.  
 
 **Text:**
 - Title: Natural Hydration Guide
@@ -35,8 +35,8 @@
 |---------|
 | Pure water always comes first, yet fresh produce and soothing herbal teas quietly supply nearly a fifth of our daily hydration too. Enjoying crisp seasonal fruits, garden vegetables, and sugar-free herbal teas makes staying hydrated delicious, colorful, and naturally packed with vitamins. |
 
-**Visual Style:** Friendly Cartoon Illustration — Visuals needed: expressive cartoon mascot waving or pointing warmly toward the opening message.  
-**Visual Note:** Clean 1-column spotlight box on soft cream-and-mint backdrop.
+**Visual Style:** Flat Textured — Visuals needed: soft grainy textured flat spot illustration of Earth, leaves, or hands beside the intro box.  
+**Visual Note:** Clean 1-column intro box with soft grainy textured organic spot illustration and ample white space.
 
 ---
 
@@ -50,8 +50,8 @@
 |---------|---------|
 | **Whole Food Hydration:**<br>Crisp melons and citrus offer clean fluids alongside natural fiber and vitamins. | **Sweet Bottled Drinks:**<br>Heavy syrups and artificial fizz bring afternoon energy dips without lasting refreshment. |
 
-**Visual Style:** Friendly Cartoon Illustration — Visuals needed: 2 bold-outline cartoon object & habit icons showing Whole Food Hydration, Sweet Bottled Drinks.  
-**Visual Note:** 2 clean visual comparison cards contrasting fresh fruit and sugary cans.
+**Visual Style:** Flat Textured — Visuals needed: 2 warm grainy flat textured vector elements in olive green, mustard, and coral illustrating Whole Food Hydration, Sweet Bottled Drinks.  
+**Visual Note:** 2 clean textured flat vector cards with soft organic grain and warm earthy colors.
 
 ---
 
@@ -65,8 +65,8 @@
 |---------|---------|---------|---------|
 | **Cucumber:**<br>Crisp slices made of over ninety percent water. | **Watermelon:**<br>Sweet summer wedges packed with natural refreshing juice. | **Strawberries:**<br>Bright juicy berries that flavor chilled water naturally. | **Celery & Greens:**<br>Crunchy garden stalks ideal for crisp lunch salads. |
 
-**Visual Style:** Friendly Cartoon Illustration — Visuals needed: 4 bold-outline cartoon object & habit icons showing Cucumber, Watermelon, Strawberries, Celery & Greens.  
-**Visual Note:** 4 colorful produce cards with crisp botanical illustrations.
+**Visual Style:** Flat Textured — Visuals needed: 4 warm grainy flat textured vector elements in olive green, mustard, and coral illustrating Cucumber, Watermelon, Strawberries, Celery & Greens.  
+**Visual Note:** 4 clean textured flat vector cards with soft organic grain and warm earthy colors.
 
 ---
 
@@ -80,8 +80,8 @@
 |---------|---------|---------|
 | **Citrus Mint Splash:**<br>Combine thin lemon wheels with crushed garden mint leaves in ice water. | **Berry Basil Blend:**<br>Steep halved strawberries and fresh basil leaves for bright afternoon flavor. | **Cucumber Lime Cooler:**<br>Drop crisp cucumber ribbons and lime slices into a glass pitcher. |
 
-**Visual Style:** Friendly Cartoon Illustration — Visuals needed: 3 bold-outline cartoon object & habit icons showing Citrus Mint Splash, Berry Basil Blend, Cucumber Lime Cooler.  
-**Visual Note:** 3 tall glass pitcher cards with bright fruit accents.
+**Visual Style:** Flat Textured — Visuals needed: 3 warm grainy flat textured vector elements in olive green, mustard, and coral illustrating Citrus Mint Splash, Berry Basil Blend, Cucumber Lime Cooler.  
+**Visual Note:** 3 clean textured flat vector cards with soft organic grain and warm earthy colors.
 
 ---
 
@@ -95,8 +95,8 @@
 |---------|---------|
 | **Caffeine-Free Blends:**<br>Peppermint, chamomile, and berry blends make bright sugar-free teas warm or iced. | **Nourishing Evening Broths:**<br>Light homemade vegetable broths bring cozy warmth, minerals, and hydration at dinner. |
 
-**Visual Style:** Friendly Cartoon Illustration — Visuals needed: 2 bold-outline cartoon object & habit icons showing Caffeine-Free Blends, Nourishing Evening Broths.  
-**Visual Note:** 2 cozy culinary cards showing tea steeping and warm soup bowls.
+**Visual Style:** Flat Textured — Visuals needed: 2 warm grainy flat textured vector elements in olive green, mustard, and coral illustrating Caffeine-Free Blends, Nourishing Evening Broths.  
+**Visual Note:** 2 clean textured flat vector cards with soft organic grain and warm earthy colors.
 
 ---
 
@@ -110,8 +110,8 @@
 |---------|---------|---------|
 | **Herbal Ice Cubes:**<br>Freeze edible mint leaves or berries inside clear ice trays beforehand. | **Wash Snack Tubs:**<br>Keep sliced cucumbers and melon cubes chilled at eye level inside fridges. | **Sunday Brew Carafe:**<br>Cold-steep a pitcher of berry mint tea overnight for sunny weekday lunches. |
 
-**Visual Style:** Friendly Cartoon Illustration — Visuals needed: 3 bold-outline cartoon object & habit icons showing Herbal Ice Cubes, Wash Snack Tubs, Sunday Brew Carafe.  
-**Visual Note:** 3 bright kitchen prep cards with colorful food icons.
+**Visual Style:** Flat Textured — Visuals needed: 3 warm grainy flat textured vector elements in olive green, mustard, and coral illustrating Herbal Ice Cubes, Wash Snack Tubs, Sunday Brew Carafe.  
+**Visual Note:** 3 clean textured flat vector cards with soft organic grain and warm earthy colors.
 
 ---
 
@@ -125,8 +125,8 @@
 |---------|
 | Refreshing your life becomes pure delight when bright seasonal fruits, garden herbs, and pure water sit on your table every day. Choosing simple whole ingredients supports vibrant energy, cuts packaged drink waste, and celebrates nature's freshest flavors in every season. |
 
-**Visual Style:** Friendly Cartoon Illustration — Visuals needed: warm smiling cartoon home or neighborhood scene framing the reflective message.  
-**Visual Note:** Warm sunlit picnic table with fruit pitchers and 1 centered paragraph.
+**Visual Style:** Flat Textured — Visuals needed: warm wide grainy flat textured nature illustration framing the reflective paragraph.  
+**Visual Note:** Full-width warm grainy flat textured illustration scene behind a single centered paragraph.
 
 ---
 
@@ -140,15 +140,15 @@
 |---------|---------|
 | **Try One Fruit Pitcher:**<br>Add two slices of orange or cucumber to tonight's dinner pitcher. | **Recipe Collection:**<br>Find more sugar-free drink recipes at `www.reallygreatsite.com`. |
 
-**Visual Style:** Friendly Cartoon Illustration — Visuals needed: smiling cartoon character giving a thumbs-up beside clear action buttons.  
-**Visual Note:** 2 clean closing boxes with citrus icons.
+**Visual Style:** Flat Textured — Visuals needed: textured flat organic leaf, Earth, and community care icons beside practical next steps.  
+**Visual Note:** 2 balanced closing columns paired with warm grainy flat textured eco icons.
 
 ---
 
 ### PAGE 10 - BACK COVER
 **Layout:** Back cover page  
-**Visual Style:** Friendly Cartoon Illustration — Visuals needed: friendly cartoon badge and tagline banner matching Page 1 cover.  
-**Visual Note:** Bright fresh cream closing slide matching Cover aesthetic.  
+**Visual Style:** Flat Textured — Visuals needed: simple warm grainy flat textured Earth-and-leaf emblem matching Page 1 cover.  
+**Visual Note:** Minimalist cream closing slide with grainy flat textured emblem matching Page 1 cover.  
 
 **Text:**
 - Title: Thank You For Exploring

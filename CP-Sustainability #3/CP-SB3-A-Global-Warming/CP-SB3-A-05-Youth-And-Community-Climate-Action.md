@@ -4,7 +4,7 @@
 **Sub-Topic:** CP-SB3-A-Global-Warming  
 **Main Keywords:** youth climate action, community sustainability, global warming, green initiatives, neighborhood impact, advocacy  
 **Audience:** Youth Clubs, Community Groups, Campus Organizations, Volunteers  
-**Style:** Illustrated, Vibrant, Colorful, Modern  
+**Style:** Illustrated, Bold, Vibrant, Clean  
 **Tone:** Energetic, empowering, collaborative  
 
 **Total Pages:** 10 halaman  
@@ -14,8 +14,8 @@
 
 ### PAGE 1 - COVER
 **Layout:** Cover page  
-**Visual Style:** Bold Colorful Character Vector — Visuals needed: energetic colorful flat character with megaphone, tablet, or outdoor gear + topic hero icon.  
-**Visual Note:** Bold colorful flat character illustration style featuring lively advocates with a megaphone, banners, and bright orange-blue accents.  
+**Visual Style:** Outline with Icon — Visuals needed: crisp black-outline character and bold icon centerpiece in cobalt blue, orange, and yellow for Community & Youth Climate Action Guide.  
+**Visual Note:** Clean white cover featuring crisp black-outline character and bold blue, orange, and yellow strategy icons.  
 
 **Text:**
 - Title: Community Climate Action
@@ -35,8 +35,8 @@
 |---------|
 | Global warming feels huge when we face it alone, yet neighborhoods hold remarkable power when people team up. Local parks, schools, and community centers can quickly lower emissions, spread clean energy ideas, and turn hopeful conversations into visible, lasting local action. |
 
-**Visual Style:** Bold Colorful Character Vector — Visuals needed: friendly colorful presenter character holding a tablet or speech bubble beside the intro text.  
-**Visual Note:** Clean 1-column spotlight box with bright community badge.
+**Visual Style:** Outline with Icon — Visuals needed: bold black-outline presenter character beside a clean chart board or globe spot icon.  
+**Visual Note:** Clean 1-column intro box paired with an outline character and summary spot icon.
 
 ---
 
@@ -50,8 +50,8 @@
 |---------|---------|---------|
 | **More Urban Shade:**<br>Leafy neighborhood trees naturally cool sidewalks on sunny afternoons. | **Less Neighborhood Waste:**<br>Shared recycling hubs keep useful materials circulating locally. | **Clean Shared Travel:**<br>Safe walking paths and bike racks encourage car-free errands. |
 
-**Visual Style:** Bold Colorful Character Vector — Visuals needed: 3 vibrant multi-color vector character & object icons showing More Urban Shade, Less Neighborhood Waste, Clean Shared Travel.  
-**Visual Note:** 3 energetic vertical columns with flat green icons.
+**Visual Style:** Outline with Icon — Visuals needed: 3 bold black-outline icons in cobalt blue, orange, and yellow illustrating More Urban Shade, Less Neighborhood Waste, Clean Shared Travel.  
+**Visual Note:** 3 clean vector cards featuring crisp black-outline icons in blue, orange, and yellow.
 
 ---
 
@@ -65,8 +65,8 @@
 |---------|---------|---------|
 | **Neighborhood Swap Fair:**<br>Host seasonal book and clothing swaps at local halls. | **Community Compost Spot:**<br>Turn shared garden trimmings into rich soil for flower beds. | **Clean Energy Talks:**<br>Invite local solar installers to share practical home tips. |
 
-**Visual Style:** Bold Colorful Character Vector — Visuals needed: 3 vibrant multi-color vector character & object icons showing Neighborhood Swap Fair, Community Compost Spot, Clean Energy Talks.  
-**Visual Note:** 3 crisp project cards with event-style icons.
+**Visual Style:** Outline with Icon — Visuals needed: 3 bold black-outline icons in cobalt blue, orange, and yellow illustrating Neighborhood Swap Fair, Community Compost Spot, Clean Energy Talks.  
+**Visual Note:** 3 clean vector cards featuring crisp black-outline icons in blue, orange, and yellow.
 
 ---
 
@@ -80,8 +80,8 @@
 |---------|---------|---------|---------|
 | **Organizers:**<br>Plan weekend park cleanups and local green workshops. | **Storytellers:**<br>Share encouraging local climate wins across social media. | **Builders:**<br>Repair bikes, tools, and furniture at weekend clinics. | **Supporters:**<br>Back local eco-shops and green city council projects. |
 
-**Visual Style:** Bold Colorful Character Vector — Visuals needed: 4 vibrant multi-color vector character & object icons showing Organizers, Storytellers, Builders, Supporters.  
-**Visual Note:** 4 rounded role badges arranged horizontally.
+**Visual Style:** Outline with Icon — Visuals needed: 4 bold black-outline icons in cobalt blue, orange, and yellow illustrating Organizers, Storytellers, Builders, Supporters.  
+**Visual Note:** 4 clean vector cards featuring crisp black-outline icons in blue, orange, and yellow.
 
 ---
 
@@ -95,8 +95,8 @@
 |---------|---------|
 | **Cooler Schoolyards:**<br>Shaded garden corners lower midday playground temperatures noticeably for kids. | **Shared Bike Networks:**<br>Neighborhood bike-share stations make quick zero-emission trips easy for everyone. |
 
-**Visual Style:** Bold Colorful Character Vector — Visuals needed: 2 vibrant multi-color vector character & object icons showing Cooler Schoolyards, Shared Bike Networks.  
-**Visual Note:** 2 wide highlight cards with bright colorful flat character illustrations.
+**Visual Style:** Outline with Icon — Visuals needed: 2 bold black-outline icons in cobalt blue, orange, and yellow illustrating Cooler Schoolyards, Shared Bike Networks.  
+**Visual Note:** 2 clean vector cards featuring crisp black-outline icons in blue, orange, and yellow.
 
 ---
 
@@ -110,8 +110,8 @@
 |---------|---------|---------|
 | **01. Gather Five Friends:**<br>Start small with neighbors who share care for local nature. | **02. Pick One Spot:**<br>Choose a nearby park, block, or school garden to improve. | **03. Celebrate Milestones:**<br>Post before-and-after photos to inspire more volunteers to join. |
 
-**Visual Style:** Bold Colorful Character Vector — Visuals needed: 3 vibrant multi-color vector character & object icons showing Gather Five Friends, Pick One Spot, Celebrate Milestones.  
-**Visual Note:** 3 numbered step cards with bright accent headers.
+**Visual Style:** Outline with Icon — Visuals needed: 3 bold black-outline icons in cobalt blue, orange, and yellow illustrating Gather Five Friends, Pick One Spot, Celebrate Milestones.  
+**Visual Note:** 3 clean vector cards featuring crisp black-outline icons in blue, orange, and yellow.
 
 ---
 
@@ -125,8 +125,8 @@
 |---------|
 | Every thriving green neighborhood started with a handful of caring people who decided to try. When we plant shade trees, support clean transport, and encourage one another, climate action stops feeling distant and becomes a joyful, shared gift for future generations. |
 
-**Visual Style:** Bold Colorful Character Vector — Visuals needed: wide colorful scene of community members collaborating outdoors.  
-**Visual Note:** Full-width smiling volunteer community colorful flat character illustration with 1 centered paragraph.
+**Visual Style:** Outline with Icon — Visuals needed: optimistic black-outline character scene with rising arrow and target icon framing the reflection.  
+**Visual Note:** Warm wide vector banner in bold black-outline blue, orange, and yellow centering one clean paragraph.
 
 ---
 
@@ -140,15 +140,15 @@
 |---------|---------|
 | **Next Weekend Meetup:**<br>Saturday, October 11, 2035 at 09:00 AM — City Park Pavilion. | **Reach Our Team:**<br>Details at `www.reallygreatsite.com` or `+123-456-7890`. |
 
-**Visual Style:** Bold Colorful Character Vector — Visuals needed: colorful character holding a megaphone calling out next steps + phone and web icons.  
-**Visual Note:** 2-column event footer with clean icons.
+**Visual Style:** Outline with Icon — Visuals needed: black-outline character holding a megaphone beside practical checklist and website icons.  
+**Visual Note:** 2 balanced closing columns with bold black-outline checklist and contact icons.
 
 ---
 
 ### PAGE 10 - BACK COVER
 **Layout:** Back cover page  
-**Visual Style:** Bold Colorful Character Vector — Visuals needed: cheerful waving character badge matching Page 1 cover palette.  
-**Visual Note:** Bright emerald back cover matching Cover layout.  
+**Visual Style:** Outline with Icon — Visuals needed: clean bold black-outline closing emblem in blue, orange, and yellow matching Page 1 cover.  
+**Visual Note:** Minimalist white closing slide with bold black-outline emblem matching Page 1 cover.  
 
 **Text:**
 - Title: Thank You For Showing Up

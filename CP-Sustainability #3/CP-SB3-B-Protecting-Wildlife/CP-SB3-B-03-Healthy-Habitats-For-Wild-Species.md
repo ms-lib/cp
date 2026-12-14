@@ -4,7 +4,7 @@
 **Sub-Topic:** CP-SB3-B-Protecting-Wildlife  
 **Main Keywords:** healthy habitats, forest paths, wetlands care, wildlife restoration, nature balance, biodiversity  
 **Audience:** Local Communities, City Planners, Gardeners, Students  
-**Style:** Illustrative, Organic, Natural, Positive  
+**Style:** Illustration, Texture, Organic, Natural  
 **Tone:** Practical, constructive, warm  
 
 **Total Pages:** 10 halaman  
@@ -14,8 +14,8 @@
 
 ### PAGE 1 - COVER
 **Layout:** Cover page  
-**Visual Style:** Eco-Green Flat Vector — Visuals needed: Earth globe with green leaves, growing sprout, and sunny sky accent matching the cover theme.  
-**Visual Note:** Eco-green flat vector illustration style pairing growing tree sprouts, earth-friendly recycle arrows, and woodland icons.  
+**Visual Style:** Flat Textured — Visuals needed: warm grainy flat textured eco elements (Earth globe, leafy sprouts, hands, or natural scenes) for Building Healthy Habitats For Wild Species.  
+**Visual Note:** Warm cream cover featuring lineless grainy flat textured eco illustrations in sage green, mustard, and coral.  
 
 **Text:**
 - Title: Healthy Wild Habitats
@@ -35,8 +35,8 @@
 |---------|
 | Every wild creature depends on clean water, varied food sources, and peaceful shelter to raise its young. Rather than isolated patches, connected forests, rivers, and meadows work like living neighborhoods. Restoring healthy habitats helps countless species recover naturally side by side. |
 
-**Visual Style:** Eco-Green Flat Vector — Visuals needed: welcoming eco-character holding a green planet or leaf emblem beside the intro box.  
-**Visual Note:** Clean 1-column intro layout with soft olive border.
+**Visual Style:** Flat Textured — Visuals needed: soft grainy textured flat spot illustration of Earth, leaves, or hands beside the intro box.  
+**Visual Note:** Clean 1-column intro box with soft grainy textured organic spot illustration and ample white space.
 
 ---
 
@@ -50,8 +50,8 @@
 |---------|---------|---------|---------|
 | **Old Forests:**<br>Tall canopies shelter owls, squirrels, and woodland songbirds. | **Fresh Wetlands:**<br>Reeds and ponds filter water for frogs and migratory birds. | **Wild Grasslands:**<br>Open meadows nourish wildflowers, bees, and grazing herds. | **Coastal Mangroves:**<br>Tangled roots shield young fish and calm ocean tides. |
 
-**Visual Style:** Eco-Green Flat Vector — Visuals needed: 4 clean flat-vector nature/eco icons illustrating Old Forests, Fresh Wetlands, Wild Grasslands, Coastal Mangroves.  
-**Visual Note:** 4 bright nature tiles with distinct landscape icons.
+**Visual Style:** Flat Textured — Visuals needed: 4 warm grainy flat textured vector elements in olive green, mustard, and coral illustrating Old Forests, Fresh Wetlands, Wild Grasslands, Coastal Mangroves.  
+**Visual Note:** 4 clean textured flat vector cards with soft organic grain and warm earthy colors.
 
 ---
 
@@ -65,8 +65,8 @@
 |---------|---------|---------|
 | **Fragmented Paths:**<br>Busy highways can split feeding grounds into tiny disconnected islands. | **Stream Litter:**<br>Discarded plastics and chemicals cloud once-clear forest creeks. | **Non-Native Weeds:**<br>Fast-spreading garden plants sometimes crowd out local wildflowers. |
 
-**Visual Style:** Eco-Green Flat Vector — Visuals needed: 3 clean flat-vector nature/eco icons illustrating Fragmented Paths, Stream Litter, Non-Native Weeds.  
-**Visual Note:** 3 crisp informational cards with simple outline icons.
+**Visual Style:** Flat Textured — Visuals needed: 3 warm grainy flat textured vector elements in olive green, mustard, and coral illustrating Fragmented Paths, Stream Litter, Non-Native Weeds.  
+**Visual Note:** 3 clean textured flat vector cards with soft organic grain and warm earthy colors.
 
 ---
 
@@ -80,8 +80,8 @@
 |---------|---------|
 | **Green Wildlife Bridges:**<br>Plant-covered overpasses let deer and foxes cross busy roads calmly. | **Clean Riverbanks:**<br>Shaded streamside bushes keep water cool and clear for fish. |
 
-**Visual Style:** Eco-Green Flat Vector — Visuals needed: 2 clean flat-vector nature/eco icons illustrating Green Wildlife Bridges, Clean Riverbanks.  
-**Visual Note:** 2 wide visual cards illustrating wildlife bridges and leafy creeks.
+**Visual Style:** Flat Textured — Visuals needed: 2 warm grainy flat textured vector elements in olive green, mustard, and coral illustrating Green Wildlife Bridges, Clean Riverbanks.  
+**Visual Note:** 2 clean textured flat vector cards with soft organic grain and warm earthy colors.
 
 ---
 
@@ -95,8 +95,8 @@
 |---------|---------|---------|
 | **Shallow Birdbaths:**<br>Fresh outdoor water bowls refresh thirsty birds on warm days. | **Native Plant Beds:**<br>Local blooms need less watering and feed local bees and butterflies. | **Leaf Pile Corners:**<br>Leaving quiet garden leaves shelters helpful beetles and hedgehogs. |
 
-**Visual Style:** Eco-Green Flat Vector — Visuals needed: 3 clean flat-vector nature/eco icons illustrating Shallow Birdbaths, Native Plant Beds, Leaf Pile Corners.  
-**Visual Note:** 3 charming garden-focused cards with illustrated icons.
+**Visual Style:** Flat Textured — Visuals needed: 3 warm grainy flat textured vector elements in olive green, mustard, and coral illustrating Shallow Birdbaths, Native Plant Beds, Leaf Pile Corners.  
+**Visual Note:** 3 clean textured flat vector cards with soft organic grain and warm earthy colors.
 
 ---
 
@@ -110,8 +110,8 @@
 |---------|---------|
 | **Weeding Days:**<br>Join neighbors to clear invasive vines and give saplings sunlight. | **Creek Cleanups:**<br>Spend two hours picking litter along local streams and trails. |
 
-**Visual Style:** Eco-Green Flat Vector — Visuals needed: 2 clean flat-vector nature/eco icons illustrating Weeding Days, Creek Cleanups.  
-**Visual Note:** 2 friendly volunteer activity cards with bright green headers.
+**Visual Style:** Flat Textured — Visuals needed: 2 warm grainy flat textured vector elements in olive green, mustard, and coral illustrating Weeding Days, Creek Cleanups.  
+**Visual Note:** 2 clean textured flat vector cards with soft organic grain and warm earthy colors.
 
 ---
 
@@ -125,8 +125,8 @@
 |---------|
 | Nature has an amazing ability to heal whenever we give it clean water, native seeds, and room to breathe. One planted tree or backyard flower patch might seem modest alone, yet together they weave living green pathways across entire cities. |
 
-**Visual Style:** Eco-Green Flat Vector — Visuals needed: wide organic landscape scene with thriving trees, Earth emblem, and warm sunlight.  
-**Visual Note:** Panoramic wildflower meadow flat vector illustration with 1 centered paragraph.
+**Visual Style:** Flat Textured — Visuals needed: warm wide grainy flat textured nature illustration framing the reflective paragraph.  
+**Visual Note:** Full-width warm grainy flat textured illustration scene behind a single centered paragraph.
 
 ---
 
@@ -140,15 +140,15 @@
 |---------|---------|
 | **Start Right Outside:**<br>Check native seed lists for your region before spring planting. | **Community Guide:**<br>Share backyard garden ideas with neighbors via `www.reallygreatsite.com`. |
 
-**Visual Style:** Eco-Green Flat Vector — Visuals needed: eco volunteer character pointing to checklist board plus leaf and web icons.  
-**Visual Note:** 2 clean closing boxes with flower and leaf graphics.
+**Visual Style:** Flat Textured — Visuals needed: textured flat organic leaf, Earth, and community care icons beside practical next steps.  
+**Visual Note:** 2 balanced closing columns paired with warm grainy flat textured eco icons.
 
 ---
 
 ### PAGE 10 - BACK COVER
 **Layout:** Back cover page  
-**Visual Style:** Eco-Green Flat Vector — Visuals needed: simple Earth-and-sprout closing emblem matching Page 1 cover.  
-**Visual Note:** Minimalist olive green back cover matching Cover layout.  
+**Visual Style:** Flat Textured — Visuals needed: simple warm grainy flat textured Earth-and-leaf emblem matching Page 1 cover.  
+**Visual Note:** Minimalist cream closing slide with grainy flat textured emblem matching Page 1 cover.  
 
 **Text:**
 - Title: Thank You For Exploring

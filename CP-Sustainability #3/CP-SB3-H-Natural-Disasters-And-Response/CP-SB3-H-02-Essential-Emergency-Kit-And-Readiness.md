@@ -4,7 +4,7 @@
 **Sub-Topic:** CP-SB3-H-Natural-Disasters-And-Response  
 **Main Keywords:** emergency kit, family readiness, go bag, disaster supplies, preparedness plan, household safety  
 **Audience:** Parents, Homeowners, Apartment Renters, Caregivers  
-**Style:** Cartoon, Playful, Positive, Simple  
+**Style:** Illustrated, Bold, Vibrant, Clean  
 **Tone:** Calm, organized, helpful  
 
 **Total Pages:** 10 halaman  
@@ -14,8 +14,8 @@
 
 ### PAGE 1 - COVER
 **Layout:** Cover page  
-**Visual Style:** Friendly Cartoon Illustration — Visuals needed: bold-outline cheerful cartoon character interacting with Earth, home, or habit props.  
-**Visual Note:** Friendly bold-outline cartoon illustration style depicting helpful family characters packing bright orange readiness kits.  
+**Visual Style:** Outline with Icon — Visuals needed: crisp black-outline character and bold icon centerpiece in cobalt blue, orange, and yellow for Essential Emergency Kit & Family Readiness.  
+**Visual Note:** Clean white cover featuring crisp black-outline character and bold blue, orange, and yellow strategy icons.  
 
 **Text:**
 - Title: Essential Emergency Kit
@@ -35,8 +35,8 @@
 |---------|
 | Packing a simple household kit on a calm sunny Saturday removes last-minute guesswork during sudden power outages or winter storms. With clean water, flashlights, and important copies tucked neatly in one hallway closet, every family member feels confident and ready. |
 
-**Visual Style:** Friendly Cartoon Illustration — Visuals needed: expressive cartoon mascot waving or pointing warmly toward the opening message.  
-**Visual Note:** Clean 1-column intro box on warm cream backdrop.
+**Visual Style:** Outline with Icon — Visuals needed: bold black-outline presenter character beside a clean chart board or globe spot icon.  
+**Visual Note:** Clean 1-column intro box paired with an outline character and summary spot icon.
 
 ---
 
@@ -50,8 +50,8 @@
 |---------|---------|---------|
 | **Aim For 72 Hours:**<br>Pack enough basic water and shelf snacks for three full days. | **Keep It Grab-Ready:**<br>Store supplies in one sturdy zipped backpack near the front door. | **Check Twice Yearly:**<br>Refresh snacks and flashlight batteries whenever clocks change seasonally. |
 
-**Visual Style:** Friendly Cartoon Illustration — Visuals needed: 3 bold-outline cartoon object & habit icons showing Aim For 72 Hours, Keep It Grab-Ready, Check Twice Yearly.  
-**Visual Note:** 3 crisp vertical cards with clock, bag, and checkmark icons.
+**Visual Style:** Outline with Icon — Visuals needed: 3 bold black-outline icons in cobalt blue, orange, and yellow illustrating Aim For 72 Hours, Keep It Grab-Ready, Check Twice Yearly.  
+**Visual Note:** 3 clean vector cards featuring crisp black-outline icons in blue, orange, and yellow.
 
 ---
 
@@ -65,8 +65,8 @@
 |---------|---------|---------|---------|
 | **Drinking Water:**<br>One gallon per person daily for sipping and hygiene. | **No-Cook Food:**<br>Canned beans, nut bars, crackers, and manual can openers. | **Light & Radio:**<br>LED flashlights plus battery-powered weather alert radios. | **First-Aid Kit:**<br>Clean bandages, antiseptic wipes, and daily prescriptions. |
 
-**Visual Style:** Friendly Cartoon Illustration — Visuals needed: 4 bold-outline cartoon object & habit icons showing Drinking Water, No-Cook Food, Light & Radio, First-Aid Kit.  
-**Visual Note:** 4 clean checklist tiles with bright orange header strips.
+**Visual Style:** Outline with Icon — Visuals needed: 4 bold black-outline icons in cobalt blue, orange, and yellow illustrating Drinking Water, No-Cook Food, Light & Radio, First-Aid Kit.  
+**Visual Note:** 4 clean vector cards featuring crisp black-outline icons in blue, orange, and yellow.
 
 ---
 
@@ -80,8 +80,8 @@
 |---------|---------|
 | **Waterproof Folder:**<br>Keep copies of family IDs, medical cards, and small cash bills sealed inside. | **Warmth & Hygiene:**<br>Pack compact rain ponchos, spare socks, hand wipes, and phone power banks. |
 
-**Visual Style:** Friendly Cartoon Illustration — Visuals needed: 2 bold-outline cartoon object & habit icons showing Waterproof Folder, Warmth & Hygiene.  
-**Visual Note:** 2 practical cards showing sealed document pouches and power banks.
+**Visual Style:** Outline with Icon — Visuals needed: 2 bold black-outline icons in cobalt blue, orange, and yellow illustrating Waterproof Folder, Warmth & Hygiene.  
+**Visual Note:** 2 clean vector cards featuring crisp black-outline icons in blue, orange, and yellow.
 
 ---
 
@@ -95,8 +95,8 @@
 |---------|---------|---------|
 | **Young Children:**<br>Include favorite compact storybooks, crayons, diapers, and gentle snacks. | **Older Adults:**<br>Pack spare reading glasses, medical notes, and comfortable walking shoes. | **Family Pets:**<br>Keep extra kibble pouches, collapsible bowls, and sturdy leashes ready. |
 
-**Visual Style:** Friendly Cartoon Illustration — Visuals needed: 3 bold-outline cartoon object & habit icons showing Young Children, Older Adults, Family Pets.  
-**Visual Note:** 3 warm family-care cards with child, elder, and pet icons.
+**Visual Style:** Outline with Icon — Visuals needed: 3 bold black-outline icons in cobalt blue, orange, and yellow illustrating Young Children, Older Adults, Family Pets.  
+**Visual Note:** 3 clean vector cards featuring crisp black-outline icons in blue, orange, and yellow.
 
 ---
 
@@ -110,8 +110,8 @@
 |---------|---------|
 | **Check Kitchen Pantry:**<br>Gather spare flashlights, batteries, and sealed snack bars around the house first. | **Charge Portable Banks:**<br>Top up backup phone chargers on the first Sunday of each month. |
 
-**Visual Style:** Friendly Cartoon Illustration — Visuals needed: 2 bold-outline cartoon object & habit icons showing Check Kitchen Pantry, Charge Portable Banks.  
-**Visual Note:** 2 friendly weekend habit cards.
+**Visual Style:** Outline with Icon — Visuals needed: 2 bold black-outline icons in cobalt blue, orange, and yellow illustrating Check Kitchen Pantry, Charge Portable Banks.  
+**Visual Note:** 2 clean vector cards featuring crisp black-outline icons in blue, orange, and yellow.
 
 ---
 
@@ -125,8 +125,8 @@
 |---------|
 | Preparing an emergency kit is really an act of love and calm care for the people under your roof. Once water bottles, batteries, and family contacts rest neatly together, you can welcome sunny days and sudden weather shifts with quiet confidence. |
 
-**Visual Style:** Friendly Cartoon Illustration — Visuals needed: warm smiling cartoon home or neighborhood scene framing the reflective message.  
-**Visual Note:** Warm family entryway warm cartoon scene with packed backpack and centered paragraph.
+**Visual Style:** Outline with Icon — Visuals needed: optimistic black-outline character scene with rising arrow and target icon framing the reflection.  
+**Visual Note:** Warm wide vector banner in bold black-outline blue, orange, and yellow centering one clean paragraph.
 
 ---
 
@@ -140,15 +140,15 @@
 |---------|---------|
 | **Start Tonight:**<br>Write emergency phone numbers on one laminated card for every bag. | **Printable Kit List:**<br>Review home 72-hour supply lists together at `www.reallygreatsite.com`. |
 
-**Visual Style:** Friendly Cartoon Illustration — Visuals needed: smiling cartoon character giving a thumbs-up beside clear action buttons.  
-**Visual Note:** 2 clean closing columns with clipboard icons.
+**Visual Style:** Outline with Icon — Visuals needed: black-outline character holding a megaphone beside practical checklist and website icons.  
+**Visual Note:** 2 balanced closing columns with bold black-outline checklist and contact icons.
 
 ---
 
 ### PAGE 10 - BACK COVER
 **Layout:** Back cover page  
-**Visual Style:** Friendly Cartoon Illustration — Visuals needed: friendly cartoon badge and tagline banner matching Page 1 cover.  
-**Visual Note:** Clean modern cream-and-teal closing slide matching Cover layout.  
+**Visual Style:** Outline with Icon — Visuals needed: clean bold black-outline closing emblem in blue, orange, and yellow matching Page 1 cover.  
+**Visual Note:** Minimalist white closing slide with bold black-outline emblem matching Page 1 cover.  
 
 **Text:**
 - Title: Thank You For Preparing
