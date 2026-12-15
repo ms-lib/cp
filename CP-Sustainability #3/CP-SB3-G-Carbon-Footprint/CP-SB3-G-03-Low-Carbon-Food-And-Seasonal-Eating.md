@@ -14,7 +14,8 @@
 
 ### PAGE 1 - COVER
 **Layout:** Cover page  
-**Visual Style:** Flat Textured — Visuals needed: warm grainy flat textured eco elements (Earth globe, leafy sprouts, hands, or natural scenes) for Food Sustainability & Low-Carbon Meals.  
+**Visual Style:** Flat Textured  
+**Visuals needed:** warm grainy flat textured eco elements (Earth globe, leafy sprouts, hands, or natural scenes) for Food Sustainability & Low-Carbon Meals.  
 **Visual Note:** Warm cream cover featuring lineless grainy flat textured eco illustrations in sage green, mustard, and coral.  
 
 **Text:**
@@ -35,7 +36,8 @@
 |---------|
 | From sunlit farm fields and cold delivery trucks to busy home kitchens, producing what we eat shapes nearly a quarter of global carbon emissions. Choosing more plant ingredients, enjoying seasonal harvests, and rescuing leftovers turns everyday cooking into tasty climate care. |
 
-**Visual Style:** Flat Textured — Visuals needed: soft grainy textured flat spot illustration of Earth, leaves, or hands beside the intro box.  
+**Visual Style:** Flat Textured  
+**Visuals needed:** soft grainy textured flat spot illustration of Earth, leaves, or hands beside the intro box.  
 **Visual Note:** Clean 1-column intro box with soft grainy textured organic spot illustration and ample white space.
 
 ---
@@ -50,7 +52,8 @@
 |---------|---------|
 | **Growing & Grazing:**<br>Heavy livestock herds require huge pasture land and release natural methane gas. | **Long Cold Journeys:**<br>Out-of-season berries flown across oceans burn jet fuel and cold storage power. |
 
-**Visual Style:** Flat Textured — Visuals needed: 2 warm grainy flat textured vector elements in olive green, mustard, and coral illustrating Growing & Grazing, Long Cold Journeys.  
+**Visual Style:** Flat Textured  
+**Visuals needed:** 2 warm grainy flat textured vector elements in olive green, mustard, and coral illustrating Growing & Grazing, Long Cold Journeys.  
 **Visual Note:** 2 clean textured flat vector cards with soft organic grain and warm earthy colors.
 
 ---
@@ -65,7 +68,8 @@
 |---------|---------|---------|
 | **Plant-Rich Plates:**<br>Lentils, chickpeas, and garden veggies nourish families using minimal land. | **Local Harvests:**<br>Buying apples and greens grown nearby keeps delivery routes short. | **In-Season Flavor:**<br>Sun-ripened summer tomatoes taste sweeter without heated winter greenhouses. |
 
-**Visual Style:** Flat Textured — Visuals needed: 3 warm grainy flat textured vector elements in olive green, mustard, and coral illustrating Plant-Rich Plates, Local Harvests, In-Season Flavor.  
+**Visual Style:** Flat Textured  
+**Visuals needed:** 3 warm grainy flat textured vector elements in olive green, mustard, and coral illustrating Plant-Rich Plates, Local Harvests, In-Season Flavor.  
 **Visual Note:** 3 clean textured flat vector cards with soft organic grain and warm earthy colors.
 
 ---
@@ -80,7 +84,8 @@
 |---------|---------|---------|
 | **Shop With A List:**<br>Checking crisper drawers first stops wilted duplicate lettuce from piling up. | **Love Ugly Produce:**<br>Curved carrots and spotted apples cook into wonderful soups and pies. | **Leftover Makeover:**<br>Toss roasted dinner veggies into quick morning egg dishes or warm wraps. |
 
-**Visual Style:** Flat Textured — Visuals needed: 3 warm grainy flat textured vector elements in olive green, mustard, and coral illustrating Shop With A List, Love Ugly Produce, Leftover Makeover.  
+**Visual Style:** Flat Textured  
+**Visuals needed:** 3 warm grainy flat textured vector elements in olive green, mustard, and coral illustrating Shop With A List, Love Ugly Produce, Leftover Makeover.  
 **Visual Note:** 3 clean textured flat vector cards with soft organic grain and warm earthy colors.
 
 ---
@@ -95,7 +100,8 @@
 |---------|---------|---------|---------|
 | **Oat Milk:**<br>Creamy plant milk uses minimal water and land. | **Bean Tacos:**<br>Spiced black beans shine on Tuesday taco nights. | **Loose Leaf Tea:**<br>Steep local herbs cleanly without individual paper tags. | **Bulk Grains:**<br>Stock lentils and brown rice in reusable pantry jars. |
 
-**Visual Style:** Flat Textured — Visuals needed: 4 warm grainy flat textured vector elements in olive green, mustard, and coral illustrating Oat Milk, Bean Tacos, Loose Leaf Tea, Bulk Grains.  
+**Visual Style:** Flat Textured  
+**Visuals needed:** 4 warm grainy flat textured vector elements in olive green, mustard, and coral illustrating Oat Milk, Bean Tacos, Loose Leaf Tea, Bulk Grains.  
 **Visual Note:** 4 clean textured flat vector cards with soft organic grain and warm earthy colors.
 
 ---
@@ -110,7 +116,8 @@
 |---------|---------|
 | **One Plant-Based Day:**<br>Pick Monday or Wednesday to explore hearty veggie soups and pasta. | **Eat-Me-First Shelf:**<br>Dedicate one visible fridge bin to items needing quick cooking. |
 
-**Visual Style:** Flat Textured — Visuals needed: 2 warm grainy flat textured vector elements in olive green, mustard, and coral illustrating One Plant-Based Day, Eat-Me-First Shelf.  
+**Visual Style:** Flat Textured  
+**Visuals needed:** 2 warm grainy flat textured vector elements in olive green, mustard, and coral illustrating One Plant-Based Day, Eat-Me-First Shelf.  
 **Visual Note:** 2 clean textured flat vector cards with soft organic grain and warm earthy colors.
 
 ---
@@ -125,7 +132,8 @@
 |---------|
 | Sustainable eating celebrates abundance rather than sacrifice—crisp market greens, aromatic herbs, warm crusty bread, and shared family recipes. When we honor farmers and finish what rests on our plates, every delicious dinner leaves a gentler footprint behind. |
 
-**Visual Style:** Flat Textured — Visuals needed: warm wide grainy flat textured nature illustration framing the reflective paragraph.  
+**Visual Style:** Flat Textured  
+**Visuals needed:** warm wide grainy flat textured nature illustration framing the reflective paragraph.  
 **Visual Note:** Full-width warm grainy flat textured illustration scene behind a single centered paragraph.
 
 ---
@@ -140,14 +148,16 @@
 |---------|---------|
 | **Visit A Weekend Market:**<br>Ask local growers what fruits and greens taste freshest this month. | **Seasonal Recipes:**<br>Explore low-carbon family recipes at `www.reallygreatsite.com`. |
 
-**Visual Style:** Flat Textured — Visuals needed: textured flat organic leaf, Earth, and community care icons beside practical next steps.  
+**Visual Style:** Flat Textured  
+**Visuals needed:** textured flat organic leaf, Earth, and community care icons beside practical next steps.  
 **Visual Note:** 2 balanced closing columns paired with warm grainy flat textured eco icons.
 
 ---
 
 ### PAGE 10 - BACK COVER
 **Layout:** Back cover page  
-**Visual Style:** Flat Textured — Visuals needed: simple warm grainy flat textured Earth-and-leaf emblem matching Page 1 cover.  
+**Visual Style:** Flat Textured  
+**Visuals needed:** simple warm grainy flat textured Earth-and-leaf emblem matching Page 1 cover.  
 **Visual Note:** Minimalist cream closing slide with grainy flat textured emblem matching Page 1 cover.  
 
 **Text:**

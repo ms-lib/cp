@@ -2,6 +2,7 @@
 ## Student Group Project Assessment Presentation
 
 **Sub-Topic:** D - Teacher & Educator Guides  
+**Style:** Creative, Illustrated, Sketch, Playful  
 
 **Total Pages:** 10 halaman  
 **Pattern Kolom:** 1→1→2→1→3→4→2→1→3→1  
@@ -10,6 +11,9 @@
 
 ### PAGE 1 - PROJECT PRESENTATION
 **Layout:** Cover page  
+**Visual Style:** Hand-Drawn Brush  
+**Visuals needed:** expressive brush-line team flowchart, smiling chalkboard or checklist sketch, and highlighter accents for Student Group Project Assessment Presentation.  
+**Visual Note:** Clean white cover with expressive hand-drawn brush flowchart, green chalkboard, and checklist accents.  
 
 **Text:**
 - Subtitle: Rubrics, Criteria, and Grading Models for Team Assignments
@@ -26,6 +30,10 @@
 |---------|
 | **Aaron Loeb** – Course Instructor  <br>**Claudia Alves** – Project Mentor  <br>**Samira Hadid** – Evaluator |
 
+**Visual Style:** Hand-Drawn Brush  
+**Visuals needed:** hand-drawn brush team conductor-and-collaborators sketch beside member roles.  
+**Visual Note:** Clean 1-column team roster framed with hand-drawn brush character doodles.
+
 ---
 
 ### PAGE 3 - INTRODUCTION
@@ -37,6 +45,10 @@
 | Kolom 1 | Kolom 2 |
 |---------|---------|
 | Lorem ipsum dolor sit amet, consectetur adipiscing elit.<br><br>Lorem ipsum dolor sit amet, consectetur adipiscing elit. | Lorem ipsum dolor sit amet, consectetur adipiscing elit. |
+
+**Visual Style:** Hand-Drawn Brush  
+**Visuals needed:** 2 brush-ink spot illustrations (teammates discussing over coffee & books or mind-map notes) illustrating Introduction.  
+**Visual Note:** 2 clean cards accented with expressive hand-drawn brush illustrations and organic ink strokes.
 
 ---
 
@@ -50,6 +62,10 @@
 |---------|
 | Lorem ipsum dolor sit amet, consectetur adipiscing elit. |
 
+**Visual Style:** Hand-Drawn Brush  
+**Visuals needed:** smiling green chalkboard illustration and hand-drawn notebook frame around the background summary.  
+**Visual Note:** Wide 1-column narrative card accented with hand-drawn chalkboard and highlighter border.
+
 ---
 
 ### PAGE 5 - PROJECT GOALS
@@ -61,6 +77,10 @@
 | Kolom 1 | Kolom 2 | Kolom 3 |
 |---------|---------|---------|
 | **Research & Literature:**<br>Lorem ipsum dolor sit amet, consectetur adipiscing elit. | **Data Collection Goals:**<br>Lorem ipsum dolor sit amet, consectetur adipiscing elit. | **Drafting & Synthesis:**<br>Lorem ipsum dolor sit amet, consectetur adipiscing elit. |
+
+**Visual Style:** Hand-Drawn Brush  
+**Visuals needed:** 3 brush-drawn icons (smiling highlighter marker, target note, checklist sheet) illustrating Research & Literature, Data Collection Goals, Drafting & Synthesis.  
+**Visual Note:** 3 clean cards accented with expressive hand-drawn brush illustrations and organic ink strokes.
 
 ---
 
@@ -74,6 +94,10 @@
 |---------|---------|---------|---------|
 | **Main Method:**<br>Lorem ipsum dolor sit amet, consectetur adipiscing elit. | **Execution Strategy:**<br>Lorem ipsum dolor sit amet, consectetur adipiscing elit. | **Quality Control:**<br>Lorem ipsum dolor sit amet, consectetur adipiscing elit. | **Final Review:**<br>Lorem ipsum dolor sit amet, consectetur adipiscing elit. |
 
+**Visual Style:** Hand-Drawn Brush  
+**Visuals needed:** 4 connected brush-drawn flowchart cards and hand-drawn arrows illustrating Main Method, Execution Strategy, Quality Control, Final Review.  
+**Visual Note:** 4 clean cards accented with expressive hand-drawn brush illustrations and organic ink strokes.
+
 ---
 
 ### PAGE 7 - ANALYSIS
@@ -85,6 +109,10 @@
 | Kolom 1 | Kolom 2 |
 |---------|---------|
 | **Evaluating Key Factors:**<br>Lorem ipsum dolor sit amet, consectetur adipiscing elit. | **Core Findings:**<br>Lorem ipsum dolor sit amet, consectetur adipiscing elit. |
+
+**Visual Style:** Hand-Drawn Brush  
+**Visuals needed:** 2 hand-drawn brush illustrations (team reviewing notes at table & checklist paper with red ticks) illustrating Evaluating Key Factors, Core Findings.  
+**Visual Note:** 2 clean cards accented with expressive hand-drawn brush illustrations and organic ink strokes.
 
 ---
 
@@ -98,6 +126,10 @@
 |---------|
 | Lorem ipsum dolor sit amet, consectetur adipiscing elit. |
 
+**Visual Style:** Hand-Drawn Brush  
+**Visuals needed:** proud team conductor or brush-ink checkmark badge highlighting the key result.  
+**Visual Note:** Centered 1-column highlight slide featuring bold brush-ink checkmark celebration badge.
+
 ---
 
 ### PAGE 9 - CONCLUSION
@@ -110,10 +142,17 @@
 |---------|---------|---------|
 | **Key Takeaways:**<br>Lorem ipsum dolor sit amet, consectetur adipiscing elit. | **Future Opportunities:**<br>Lorem ipsum dolor sit amet, consectetur adipiscing elit. | **Final Recommendations:**<br>Lorem ipsum dolor sit amet, consectetur adipiscing elit. |
 
+**Visual Style:** Hand-Drawn Brush  
+**Visuals needed:** 3 brush-ink takeaway icons (red-tick checklist, smiling highlighter, idea bulb note) illustrating Key Takeaways, Future Opportunities, Final Recommendations.  
+**Visual Note:** 3 clean cards accented with expressive hand-drawn brush illustrations and organic ink strokes.
+
 ---
 
 ### PAGE 10 - THANK YOU
 **Layout:** Back cover  
+**Visual Style:** Hand-Drawn Brush  
+**Visuals needed:** hand-drawn smiling chalkboard or waving team sketch badge matching Page 1 cover.  
+**Visual Note:** Minimalist closing slide with playful hand-drawn brush doodle matching Page 1 cover.  
 
 **Text:**
 - Thank You

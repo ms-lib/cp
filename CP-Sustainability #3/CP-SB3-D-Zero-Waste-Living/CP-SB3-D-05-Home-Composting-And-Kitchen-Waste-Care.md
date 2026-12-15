@@ -14,7 +14,8 @@
 
 ### PAGE 1 - COVER
 **Layout:** Cover page  
-**Visual Style:** Flat Textured — Visuals needed: warm grainy flat textured eco elements (Earth globe, leafy sprouts, hands, or natural scenes) for Easy Home Composting & Kitchen Waste Care.  
+**Visual Style:** Flat Textured  
+**Visuals needed:** warm grainy flat textured eco elements (Earth globe, leafy sprouts, hands, or natural scenes) for Easy Home Composting & Kitchen Waste Care.  
 **Visual Note:** Warm cream cover featuring lineless grainy flat textured eco illustrations in sage green, mustard, and coral.  
 
 **Text:**
@@ -35,7 +36,8 @@
 |---------|
 | Fruit peels, coffee grounds, and dry leaves make up nearly a third of typical household trash. When trapped in sealed bags at landfills, scraps release extra methane. Composting lets helpful microbes naturally transform everyday kitchen peels into dark, nutrient-rich garden soil. |
 
-**Visual Style:** Flat Textured — Visuals needed: soft grainy textured flat spot illustration of Earth, leaves, or hands beside the intro box.  
+**Visual Style:** Flat Textured  
+**Visuals needed:** soft grainy textured flat spot illustration of Earth, leaves, or hands beside the intro box.  
 **Visual Note:** Clean 1-column intro box with soft grainy textured organic spot illustration and ample white space.
 
 ---
@@ -50,7 +52,8 @@
 |---------|---------|
 | **Nitrogen Greens (Wet):**<br>Fresh veggie peels, fruit cores, eggshells, and morning coffee grounds. | **Carbon Browns (Dry):**<br>Crumbled dry autumn leaves, shredded brown paper, and plain cardboard. |
 
-**Visual Style:** Flat Textured — Visuals needed: 2 warm grainy flat textured vector elements in olive green, mustard, and coral illustrating Nitrogen Greens (Wet), Carbon Browns (Dry).  
+**Visual Style:** Flat Textured  
+**Visuals needed:** 2 warm grainy flat textured vector elements in olive green, mustard, and coral illustrating Nitrogen Greens (Wet), Carbon Browns (Dry).  
 **Visual Note:** 2 clean textured flat vector cards with soft organic grain and warm earthy colors.
 
 ---
@@ -65,7 +68,8 @@
 |---------|---------|---------|
 | **Backyard Pile:**<br>Toss yard clippings and kitchen scraps in a shaded garden corner. | **Countertop Bin:**<br>Collect daily vegetable peels neatly in a vented charcoal-lid pail. | **Balcony Worm Bin:**<br>Compact stacked trays let gentle worms turn scraps into liquid plant food. |
 
-**Visual Style:** Flat Textured — Visuals needed: 3 warm grainy flat textured vector elements in olive green, mustard, and coral illustrating Backyard Pile, Countertop Bin, Balcony Worm Bin.  
+**Visual Style:** Flat Textured  
+**Visuals needed:** 3 warm grainy flat textured vector elements in olive green, mustard, and coral illustrating Backyard Pile, Countertop Bin, Balcony Worm Bin.  
 **Visual Note:** 3 clean textured flat vector cards with soft organic grain and warm earthy colors.
 
 ---
@@ -80,7 +84,8 @@
 |---------|---------|---------|
 | **Cover Fresh Scraps:**<br>Always sprinkle dry leaves or shredded paper on top of peels. | **Skip Dairy & Meat:**<br>Stick to plant scraps, eggshells, and tea leaves for clean composting. | **Stir Weekly:**<br>Fluff the pile gently with a fork to invite fresh oxygen. |
 
-**Visual Style:** Flat Textured — Visuals needed: 3 warm grainy flat textured vector elements in olive green, mustard, and coral illustrating Cover Fresh Scraps, Skip Dairy & Meat, Stir Weekly.  
+**Visual Style:** Flat Textured  
+**Visuals needed:** 3 warm grainy flat textured vector elements in olive green, mustard, and coral illustrating Cover Fresh Scraps, Skip Dairy & Meat, Stir Weekly.  
 **Visual Note:** 3 clean textured flat vector cards with soft organic grain and warm earthy colors.
 
 ---
@@ -95,7 +100,8 @@
 |---------|---------|---------|---------|
 | **Half The Trash:**<br>Kitchen garbage bags stay lighter and cleaner all week. | **Free Plant Food:**<br>Garden herbs and tomatoes thrive without synthetic bags. | **Thirsty Soil Help:**<br>Rich compost holds morning rain evenly around roots. | **Less Methane:**<br>Keeping scraps in air prevents landfill gas buildup. |
 
-**Visual Style:** Flat Textured — Visuals needed: 4 warm grainy flat textured vector elements in olive green, mustard, and coral illustrating Half The Trash, Free Plant Food, Thirsty Soil Help, Less Methane.  
+**Visual Style:** Flat Textured  
+**Visuals needed:** 4 warm grainy flat textured vector elements in olive green, mustard, and coral illustrating Half The Trash, Free Plant Food, Thirsty Soil Help, Less Methane.  
 **Visual Note:** 4 clean textured flat vector cards with soft organic grain and warm earthy colors.
 
 ---
@@ -110,7 +116,8 @@
 |---------|---------|
 | **Freeze Scraps For Drop-Off:**<br>Store peels in a freezer bowl until weekend farmers market drop-offs. | **Neighborhood Garden Bins:**<br>Partner with local school or park gardens seeking kitchen greens. |
 
-**Visual Style:** Flat Textured — Visuals needed: 2 warm grainy flat textured vector elements in olive green, mustard, and coral illustrating Freeze Scraps For Drop-Off, Neighborhood Garden Bins.  
+**Visual Style:** Flat Textured  
+**Visuals needed:** 2 warm grainy flat textured vector elements in olive green, mustard, and coral illustrating Freeze Scraps For Drop-Off, Neighborhood Garden Bins.  
 **Visual Note:** 2 clean textured flat vector cards with soft organic grain and warm earthy colors.
 
 ---
@@ -125,7 +132,8 @@
 |---------|
 | Composting reminds us that nothing in nature is truly wasted—yesterday's apple cores and autumn leaves quietly nourish tomorrow's blooms. Starting even a small kitchen scrap pail reconnects households with earth's gentle rhythm and brings thriving life to every pot. |
 
-**Visual Style:** Flat Textured — Visuals needed: warm wide grainy flat textured nature illustration framing the reflective paragraph.  
+**Visual Style:** Flat Textured  
+**Visuals needed:** warm wide grainy flat textured nature illustration framing the reflective paragraph.  
 **Visual Note:** Full-width warm grainy flat textured illustration scene behind a single centered paragraph.
 
 ---
@@ -140,14 +148,16 @@
 |---------|---------|
 | **Gather One Counter Pail:**<br>Save coffee grounds and carrot tops starting with tonight's dinner. | **Compost Starter Guide:**<br>Read our printable green-and-brown chart at `www.reallygreatsite.com`. |
 
-**Visual Style:** Flat Textured — Visuals needed: textured flat organic leaf, Earth, and community care icons beside practical next steps.  
+**Visual Style:** Flat Textured  
+**Visuals needed:** textured flat organic leaf, Earth, and community care icons beside practical next steps.  
 **Visual Note:** 2 balanced closing columns paired with warm grainy flat textured eco icons.
 
 ---
 
 ### PAGE 10 - BACK COVER
 **Layout:** Back cover page  
-**Visual Style:** Flat Textured — Visuals needed: simple warm grainy flat textured Earth-and-leaf emblem matching Page 1 cover.  
+**Visual Style:** Flat Textured  
+**Visuals needed:** simple warm grainy flat textured Earth-and-leaf emblem matching Page 1 cover.  
 **Visual Note:** Minimalist cream closing slide with grainy flat textured emblem matching Page 1 cover.  
 
 **Text:**

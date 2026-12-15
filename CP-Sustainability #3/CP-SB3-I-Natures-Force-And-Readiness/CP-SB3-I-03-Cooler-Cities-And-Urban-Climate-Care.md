@@ -14,7 +14,8 @@
 
 ### PAGE 1 - COVER
 **Layout:** Cover page  
-**Visual Style:** Flat Textured — Visuals needed: warm grainy flat textured eco elements (Earth globe, leafy sprouts, hands, or natural scenes) for Cooler Cities & Urban Heat Readiness.  
+**Visual Style:** Flat Textured  
+**Visuals needed:** warm grainy flat textured eco elements (Earth globe, leafy sprouts, hands, or natural scenes) for Cooler Cities & Urban Heat Readiness.  
 **Visual Note:** Warm cream cover featuring lineless grainy flat textured eco illustrations in sage green, mustard, and coral.  
 
 **Text:**
@@ -35,7 +36,8 @@
 |---------|
 | Dark asphalt streets and tall concrete walls soak up afternoon sunshine and release lingering warmth long after sunset. That urban heat effect makes summer nights feel stuffier in cities than nearby woods. Smart city design and neighborly care keep everyone cool and comfortable. |
 
-**Visual Style:** Flat Textured — Visuals needed: soft grainy textured flat spot illustration of Earth, leaves, or hands beside the intro box.  
+**Visual Style:** Flat Textured  
+**Visuals needed:** soft grainy textured flat spot illustration of Earth, leaves, or hands beside the intro box.  
 **Visual Note:** Clean 1-column intro box with soft grainy textured organic spot illustration and ample white space.
 
 ---
@@ -50,7 +52,8 @@
 |---------|---------|---------|
 | **Hot Pavements:**<br>Dark roads warm up quickly under direct midday summer sunshine. | **Warm Night Air:**<br>Dense buildings hold heat indoors if evening breezes cannot flow. | **Busy Power Grids:**<br>Peak afternoon air conditioning puts heavy demand on town electricity. |
 
-**Visual Style:** Flat Textured — Visuals needed: 3 warm grainy flat textured vector elements in olive green, mustard, and coral illustrating Hot Pavements, Warm Night Air, Busy Power Grids.  
+**Visual Style:** Flat Textured  
+**Visuals needed:** 3 warm grainy flat textured vector elements in olive green, mustard, and coral illustrating Hot Pavements, Warm Night Air, Busy Power Grids.  
 **Visual Note:** 3 clean textured flat vector cards with soft organic grain and warm earthy colors.
 
 ---
@@ -65,7 +68,8 @@
 |---------|---------|
 | **Light-Colored Cool Roofs:**<br>Reflective white rooftop paint bounces bright afternoon sun back before warming bedrooms. | **Shaded Tree Canopies:**<br>Leafy street trees cool sidewalks noticeably underneath their natural green shade. |
 
-**Visual Style:** Flat Textured — Visuals needed: 2 warm grainy flat textured vector elements in olive green, mustard, and coral illustrating Light-Colored Cool Roofs, Shaded Tree Canopies.  
+**Visual Style:** Flat Textured  
+**Visuals needed:** 2 warm grainy flat textured vector elements in olive green, mustard, and coral illustrating Light-Colored Cool Roofs, Shaded Tree Canopies.  
 **Visual Note:** 2 clean textured flat vector cards with soft organic grain and warm earthy colors.
 
 ---
@@ -80,7 +84,8 @@
 |---------|---------|---------|---------|
 | **Morning Errands:**<br>Walk dogs and shop groceries before eleven AM sun peaks. | **Carry Cold Water:**<br>Keep an insulated bottle close during every sunny outing. | **Light Clothing:**<br>Pick breathable cotton shirts and wide sun hats outdoors. | **Evening Breeze:**<br>Open shaded windows once outdoor air cools past sunset. |
 
-**Visual Style:** Flat Textured — Visuals needed: 4 warm grainy flat textured vector elements in olive green, mustard, and coral illustrating Morning Errands, Carry Cold Water, Light Clothing, Evening Breeze.  
+**Visual Style:** Flat Textured  
+**Visuals needed:** 4 warm grainy flat textured vector elements in olive green, mustard, and coral illustrating Morning Errands, Carry Cold Water, Light Clothing, Evening Breeze.  
 **Visual Note:** 4 clean textured flat vector cards with soft organic grain and warm earthy colors.
 
 ---
@@ -95,7 +100,8 @@
 |---------|---------|---------|
 | **Public Libraries:**<br>Air-conditioned reading rooms welcome seniors and students calmly all afternoon. | **Park Water Misters:**<br>Shaded playgrounds with drinking fountains refresh kids safely during recess. | **Neighborhood Check-Ins:**<br>Quick afternoon calls make sure elderly neighbors stay cool and comfortable. |
 
-**Visual Style:** Flat Textured — Visuals needed: 3 warm grainy flat textured vector elements in olive green, mustard, and coral illustrating Public Libraries, Park Water Misters, Neighborhood Check-Ins.  
+**Visual Style:** Flat Textured  
+**Visuals needed:** 3 warm grainy flat textured vector elements in olive green, mustard, and coral illustrating Public Libraries, Park Water Misters, Neighborhood Check-Ins.  
 **Visual Note:** 3 clean textured flat vector cards with soft organic grain and warm earthy colors.
 
 ---
@@ -110,7 +116,8 @@
 |---------|---------|
 | **Close Sunlit Blinds:**<br>Draw light curtains on west-facing windows during bright afternoon hours. | **Simple Bowl-Of-Ice Breeze:**<br>Place a cool water bowl gently before table fans for crisp air. |
 
-**Visual Style:** Flat Textured — Visuals needed: 2 warm grainy flat textured vector elements in olive green, mustard, and coral illustrating Close Sunlit Blinds, Simple Bowl-Of-Ice Breeze.  
+**Visual Style:** Flat Textured  
+**Visuals needed:** 2 warm grainy flat textured vector elements in olive green, mustard, and coral illustrating Close Sunlit Blinds, Simple Bowl-Of-Ice Breeze.  
 **Visual Note:** 2 clean textured flat vector cards with soft organic grain and warm earthy colors.
 
 ---
@@ -125,7 +132,8 @@
 |---------|
 | Summer should feel like ice-cold lemonade under leafy park trees rather than rushing indoors from hot pavement. When towns plant shady streets, open cool community halls, and check warmly on neighbors, bright warm seasons stay joyful and comfortable for everyone. |
 
-**Visual Style:** Flat Textured — Visuals needed: warm wide grainy flat textured nature illustration framing the reflective paragraph.  
+**Visual Style:** Flat Textured  
+**Visuals needed:** warm wide grainy flat textured nature illustration framing the reflective paragraph.  
 **Visual Note:** Full-width warm grainy flat textured illustration scene behind a single centered paragraph.
 
 ---
@@ -140,14 +148,16 @@
 |---------|---------|
 | **Find Cooling Centers:**<br>Bookmark local library and park fountain maps before heatwaves arrive. | **Cool City Guide:**<br>Explore urban shade resources at `www.reallygreatsite.com`. |
 
-**Visual Style:** Flat Textured — Visuals needed: textured flat organic leaf, Earth, and community care icons beside practical next steps.  
+**Visual Style:** Flat Textured  
+**Visuals needed:** textured flat organic leaf, Earth, and community care icons beside practical next steps.  
 **Visual Note:** 2 balanced closing columns paired with warm grainy flat textured eco icons.
 
 ---
 
 ### PAGE 10 - BACK COVER
 **Layout:** Back cover page  
-**Visual Style:** Flat Textured — Visuals needed: simple warm grainy flat textured Earth-and-leaf emblem matching Page 1 cover.  
+**Visual Style:** Flat Textured  
+**Visuals needed:** simple warm grainy flat textured Earth-and-leaf emblem matching Page 1 cover.  
 **Visual Note:** Minimalist cream closing slide with grainy flat textured emblem matching Page 1 cover.  
 
 **Text:**

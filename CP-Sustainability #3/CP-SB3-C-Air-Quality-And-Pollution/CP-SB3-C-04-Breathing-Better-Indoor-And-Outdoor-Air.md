@@ -14,7 +14,8 @@
 
 ### PAGE 1 - COVER
 **Layout:** Cover page  
-**Visual Style:** Flat Textured — Visuals needed: warm grainy flat textured eco elements (Earth globe, leafy sprouts, hands, or natural scenes) for Breathing Better: Everyday Clean Air Choices.  
+**Visual Style:** Flat Textured  
+**Visuals needed:** warm grainy flat textured eco elements (Earth globe, leafy sprouts, hands, or natural scenes) for Breathing Better: Everyday Clean Air Choices.  
 **Visual Note:** Warm cream cover featuring lineless grainy flat textured eco illustrations in sage green, mustard, and coral.  
 
 **Text:**
@@ -35,7 +36,8 @@
 |---------|
 | Because most people spend hours indoors studying, cooking, and resting, the air inside our homes matters just as much as outdoor breezes. Simple habits like airing rooms regularly, picking gentle cleaners, and tending indoor greenery keep every breath crisp and refreshing. |
 
-**Visual Style:** Flat Textured — Visuals needed: soft grainy textured flat spot illustration of Earth, leaves, or hands beside the intro box.  
+**Visual Style:** Flat Textured  
+**Visuals needed:** soft grainy textured flat spot illustration of Earth, leaves, or hands beside the intro box.  
 **Visual Note:** Clean 1-column intro box with soft grainy textured organic spot illustration and ample white space.
 
 ---
@@ -50,7 +52,8 @@
 |---------|---------|---------|
 | **Strong Chemical Sprays:**<br>Strong synthetic scents leave lingering fumes inside closed rooms. | **Stagnant Corners:**<br>Tightly shut windows trap cooking steam and everyday household dust. | **Dusty Air Filters:**<br>Clogged fan and AC screens blow trapped specks back indoors. |
 
-**Visual Style:** Flat Textured — Visuals needed: 3 warm grainy flat textured vector elements in olive green, mustard, and coral illustrating Strong Chemical Sprays, Stagnant Corners, Dusty Air Filters.  
+**Visual Style:** Flat Textured  
+**Visuals needed:** 3 warm grainy flat textured vector elements in olive green, mustard, and coral illustrating Strong Chemical Sprays, Stagnant Corners, Dusty Air Filters.  
 **Visual Note:** 3 clean textured flat vector cards with soft organic grain and warm earthy colors.
 
 ---
@@ -65,7 +68,8 @@
 |---------|---------|---------|
 | **Plant-Based Cleaners:**<br>Vinegar, baking soda, and unscented soap clean effectively without heavy fumes. | **Fresh Morning Airflow:**<br>Ten minutes of cross-breeze swaps stale night air for outdoor freshness. | **Beeswax Or Soy Candles:**<br>Choose clean-burning natural wax instead of heavy artificial scents. |
 
-**Visual Style:** Flat Textured — Visuals needed: 3 warm grainy flat textured vector elements in olive green, mustard, and coral illustrating Plant-Based Cleaners, Fresh Morning Airflow, Beeswax Or Soy Candles.  
+**Visual Style:** Flat Textured  
+**Visuals needed:** 3 warm grainy flat textured vector elements in olive green, mustard, and coral illustrating Plant-Based Cleaners, Fresh Morning Airflow, Beeswax Or Soy Candles.  
 **Visual Note:** 3 clean textured flat vector cards with soft organic grain and warm earthy colors.
 
 ---
@@ -80,7 +84,8 @@
 |---------|---------|
 | **Hardy Leafy Plants:**<br>Spider plants and peace lilies add natural beauty and freshness indoors. | **Shoe-Free Entryways:**<br>Leaving outdoor shoes at the door keeps street dust off living rugs. |
 
-**Visual Style:** Flat Textured — Visuals needed: 2 warm grainy flat textured vector elements in olive green, mustard, and coral illustrating Hardy Leafy Plants, Shoe-Free Entryways.  
+**Visual Style:** Flat Textured  
+**Visuals needed:** 2 warm grainy flat textured vector elements in olive green, mustard, and coral illustrating Hardy Leafy Plants, Shoe-Free Entryways.  
 **Visual Note:** 2 clean textured flat vector cards with soft organic grain and warm earthy colors.
 
 ---
@@ -95,7 +100,8 @@
 |---------|---------|---------|---------|
 | **Rinse Filters:**<br>Clean fan and AC mesh monthly for smooth airflow. | **Damp Dusting:**<br>Wipe shelves with damp cloths so specks stay down. | **Cook With Fans:**<br>Run exhaust vents whenever frying or boiling meals. | **Air Bedding:**<br>Shake out sheets near sunny windows each weekend. |
 
-**Visual Style:** Flat Textured — Visuals needed: 4 warm grainy flat textured vector elements in olive green, mustard, and coral illustrating Rinse Filters, Damp Dusting, Cook With Fans, Air Bedding.  
+**Visual Style:** Flat Textured  
+**Visuals needed:** 4 warm grainy flat textured vector elements in olive green, mustard, and coral illustrating Rinse Filters, Damp Dusting, Cook With Fans, Air Bedding.  
 **Visual Note:** 4 clean textured flat vector cards with soft organic grain and warm earthy colors.
 
 ---
@@ -110,7 +116,8 @@
 |---------|---------|
 | **Outdoor Lunch Breaks:**<br>Step outside for fifteen minutes at noon for fresh natural sunlight. | **Desk Plant Corner:**<br>Keep a small pothos vine beside your workspace for visual calm. |
 
-**Visual Style:** Flat Textured — Visuals needed: 2 warm grainy flat textured vector elements in olive green, mustard, and coral illustrating Outdoor Lunch Breaks, Desk Plant Corner.  
+**Visual Style:** Flat Textured  
+**Visuals needed:** 2 warm grainy flat textured vector elements in olive green, mustard, and coral illustrating Outdoor Lunch Breaks, Desk Plant Corner.  
 **Visual Note:** 2 clean textured flat vector cards with soft organic grain and warm earthy colors.
 
 ---
@@ -125,7 +132,8 @@
 |---------|
 | Creating a fresh-air home does not require expensive machines or complex routines. With open morning windows, gentle natural cleaners, and leafy green corners, our living rooms become calm, energizing places where families rest well and greet every day clearly. |
 
-**Visual Style:** Flat Textured — Visuals needed: warm wide grainy flat textured nature illustration framing the reflective paragraph.  
+**Visual Style:** Flat Textured  
+**Visuals needed:** warm wide grainy flat textured nature illustration framing the reflective paragraph.  
 **Visual Note:** Full-width warm grainy flat textured illustration scene behind a single centered paragraph.
 
 ---
@@ -140,14 +148,16 @@
 |---------|---------|
 | **Open A Window Now:**<br>Let cool breeze circulate through your space for ten easy minutes. | **More Home Guides:**<br>Visit `www.reallygreatsite.com` for gentle DIY home-care recipes. |
 
-**Visual Style:** Flat Textured — Visuals needed: textured flat organic leaf, Earth, and community care icons beside practical next steps.  
+**Visual Style:** Flat Textured  
+**Visuals needed:** textured flat organic leaf, Earth, and community care icons beside practical next steps.  
 **Visual Note:** 2 balanced closing columns paired with warm grainy flat textured eco icons.
 
 ---
 
 ### PAGE 10 - BACK COVER
 **Layout:** Back cover page  
-**Visual Style:** Flat Textured — Visuals needed: simple warm grainy flat textured Earth-and-leaf emblem matching Page 1 cover.  
+**Visual Style:** Flat Textured  
+**Visuals needed:** simple warm grainy flat textured Earth-and-leaf emblem matching Page 1 cover.  
 **Visual Note:** Minimalist cream closing slide with grainy flat textured emblem matching Page 1 cover.  
 
 **Text:**

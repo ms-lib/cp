@@ -14,7 +14,8 @@
 
 ### PAGE 1 - COVER
 **Layout:** Cover page  
-**Visual Style:** Outline with Icon — Visuals needed: crisp black-outline character and bold icon centerpiece in cobalt blue, orange, and yellow for Daily Carbon Footprint: Lighter Living Guide.  
+**Visual Style:** Outline with Icon  
+**Visuals needed:** crisp black-outline character and bold icon centerpiece in cobalt blue, orange, and yellow for Daily Carbon Footprint: Lighter Living Guide.  
 **Visual Note:** Clean white cover featuring crisp black-outline character and bold blue, orange, and yellow strategy icons.  
 
 **Text:**
@@ -35,7 +36,8 @@
 |---------|
 | A carbon footprint is the total amount of greenhouse gases released by our daily activities—like traveling, heating rooms, cooking meals, and charging gadgets. Tracing where emissions come from makes it simple for households to pick lighter, cleaner habits every week. |
 
-**Visual Style:** Outline with Icon — Visuals needed: bold black-outline presenter character beside a clean chart board or globe spot icon.  
+**Visual Style:** Outline with Icon  
+**Visuals needed:** bold black-outline presenter character beside a clean chart board or globe spot icon.  
 **Visual Note:** Clean 1-column intro box paired with an outline character and summary spot icon.
 
 ---
@@ -50,7 +52,8 @@
 |---------|---------|
 | **Travel & Power:**<br>Planes, cars, and utility plants burn fossil fuels for energy. | **Food & Purchases:**<br>Growing, packaging, and shipping everyday goods add hidden energy use. |
 
-**Visual Style:** Outline with Icon — Visuals needed: 2 bold black-outline icons in cobalt blue, orange, and yellow illustrating Travel & Power, Food & Purchases.  
+**Visual Style:** Outline with Icon  
+**Visuals needed:** 2 bold black-outline icons in cobalt blue, orange, and yellow illustrating Travel & Power, Food & Purchases.  
 **Visual Note:** 2 clean vector cards featuring crisp black-outline icons in blue, orange, and yellow.
 
 ---
@@ -65,7 +68,8 @@
 |---------|---------|---------|
 | **Long Solo Drives:**<br>Daily solo commutes steadily raise personal travel emissions over time. | **Simple Active Swaps:**<br>Walking, biking, or carpooling with friends trims fuel use immediately. | **Mindful Digital Habits:**<br>Streaming video and cloud storage rely on busy data centers daily. |
 
-**Visual Style:** Outline with Icon — Visuals needed: 3 bold black-outline icons in cobalt blue, orange, and yellow illustrating Long Solo Drives, Simple Active Swaps, Mindful Digital Habits.  
+**Visual Style:** Outline with Icon  
+**Visuals needed:** 3 bold black-outline icons in cobalt blue, orange, and yellow illustrating Long Solo Drives, Simple Active Swaps, Mindful Digital Habits.  
 **Visual Note:** 3 clean vector cards featuring crisp black-outline icons in blue, orange, and yellow.
 
 ---
@@ -80,7 +84,8 @@
 |---------|---------|
 | **Smart Home Basics:**<br>Switch to bright LED bulbs and turn off idle room lights. | **Cozy Insulation:**<br>Seal window drafts and consider solar roofs to lower energy bills. |
 
-**Visual Style:** Outline with Icon — Visuals needed: 2 bold black-outline icons in cobalt blue, orange, and yellow illustrating Smart Home Basics, Cozy Insulation.  
+**Visual Style:** Outline with Icon  
+**Visuals needed:** 2 bold black-outline icons in cobalt blue, orange, and yellow illustrating Smart Home Basics, Cozy Insulation.  
 **Visual Note:** 2 clean vector cards featuring crisp black-outline icons in blue, orange, and yellow.
 
 ---
@@ -95,7 +100,8 @@
 |---------|---------|---------|
 | **Plant-Forward Meals:**<br>Enjoying more beans and veggies keeps weekly footprints noticeably lighter. | **Local Groceries:**<br>Choosing nearby farm produce trims long-distance refrigerated truck miles. | **Seasonal Eating:**<br>Picking foods grown naturally in season saves greenhouse heating energy. |
 
-**Visual Style:** Outline with Icon — Visuals needed: 3 bold black-outline icons in cobalt blue, orange, and yellow illustrating Plant-Forward Meals, Local Groceries, Seasonal Eating.  
+**Visual Style:** Outline with Icon  
+**Visuals needed:** 3 bold black-outline icons in cobalt blue, orange, and yellow illustrating Plant-Forward Meals, Local Groceries, Seasonal Eating.  
 **Visual Note:** 3 clean vector cards featuring crisp black-outline icons in blue, orange, and yellow.
 
 ---
@@ -110,7 +116,8 @@
 |---------|---------|---------|---------|
 | **Trash Less:**<br>Keep extra bags out of methane-producing landfills. | **Sort Cleanly:**<br>Recycle glass, paper, and clean cans reliably. | **Compost Peels:**<br>Turn kitchen scraps into dark garden soil. | **Reuse Longer:**<br>Repair sturdy items instead of buying new. |
 
-**Visual Style:** Outline with Icon — Visuals needed: 4 bold black-outline icons in cobalt blue, orange, and yellow illustrating Trash Less, Sort Cleanly, Compost Peels, Reuse Longer.  
+**Visual Style:** Outline with Icon  
+**Visuals needed:** 4 bold black-outline icons in cobalt blue, orange, and yellow illustrating Trash Less, Sort Cleanly, Compost Peels, Reuse Longer.  
 **Visual Note:** 4 clean vector cards featuring crisp black-outline icons in blue, orange, and yellow.
 
 ---
@@ -125,7 +132,8 @@
 |---------|
 | Reducing our carbon footprint is not about keeping strict scorecards—it is about choosing quality over clutter and clean energy over waste. When families buy things built to last and welcome renewable power, every small choice brightens tomorrow. |
 
-**Visual Style:** Outline with Icon — Visuals needed: optimistic black-outline character scene with rising arrow and target icon framing the reflection.  
+**Visual Style:** Outline with Icon  
+**Visuals needed:** optimistic black-outline character with rising arrow and target icon framing the reflection.  
 **Visual Note:** Warm wide vector banner in bold black-outline blue, orange, and yellow centering one clean paragraph.
 
 ---
@@ -140,14 +148,16 @@
 |---------|---------|
 | **Back Eco Brands:**<br>Support local makers committed to clean energy and lasting goods. | **Calculate & Track:**<br>Try our simple household footprint checklist at `www.reallygreatsite.com`. |
 
-**Visual Style:** Outline with Icon — Visuals needed: black-outline character holding a megaphone beside practical checklist and website icons.  
+**Visual Style:** Outline with Icon  
+**Visuals needed:** black-outline character holding a megaphone beside checklist and website icons.  
 **Visual Note:** 2 balanced closing columns with bold black-outline checklist and contact icons.
 
 ---
 
 ### PAGE 10 - BACK COVER
 **Layout:** Back cover page  
-**Visual Style:** Outline with Icon — Visuals needed: clean bold black-outline closing emblem in blue, orange, and yellow matching Page 1 cover.  
+**Visual Style:** Outline with Icon  
+**Visuals needed:** clean bold black-outline closing emblem in blue, orange, and yellow matching Page 1 cover.  
 **Visual Note:** Minimalist white closing slide with bold black-outline emblem matching Page 1 cover.  
 
 **Text:**

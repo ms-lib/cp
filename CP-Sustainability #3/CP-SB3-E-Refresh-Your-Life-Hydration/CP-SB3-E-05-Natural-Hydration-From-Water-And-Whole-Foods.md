@@ -14,7 +14,8 @@
 
 ### PAGE 1 - COVER
 **Layout:** Cover page  
-**Visual Style:** Flat Textured — Visuals needed: warm grainy flat textured eco elements (Earth globe, leafy sprouts, hands, or natural scenes) for Natural Hydration Through Water & Fresh Foods.  
+**Visual Style:** Flat Textured  
+**Visuals needed:** warm grainy flat textured eco elements (Earth globe, leafy sprouts, hands, or natural scenes) for Natural Hydration Through Water & Fresh Foods.  
 **Visual Note:** Warm cream cover featuring lineless grainy flat textured eco illustrations in sage green, mustard, and coral.  
 
 **Text:**
@@ -35,7 +36,8 @@
 |---------|
 | Pure water always comes first, yet fresh produce and soothing herbal teas quietly supply nearly a fifth of our daily hydration too. Enjoying crisp seasonal fruits, garden vegetables, and sugar-free herbal teas makes staying hydrated delicious, colorful, and naturally packed with vitamins. |
 
-**Visual Style:** Flat Textured — Visuals needed: soft grainy textured flat spot illustration of Earth, leaves, or hands beside the intro box.  
+**Visual Style:** Flat Textured  
+**Visuals needed:** soft grainy textured flat spot illustration of Earth, leaves, or hands beside the intro box.  
 **Visual Note:** Clean 1-column intro box with soft grainy textured organic spot illustration and ample white space.
 
 ---
@@ -50,7 +52,8 @@
 |---------|---------|
 | **Whole Food Hydration:**<br>Crisp melons and citrus offer clean fluids alongside natural fiber and vitamins. | **Sweet Bottled Drinks:**<br>Heavy syrups and artificial fizz bring afternoon energy dips without lasting refreshment. |
 
-**Visual Style:** Flat Textured — Visuals needed: 2 warm grainy flat textured vector elements in olive green, mustard, and coral illustrating Whole Food Hydration, Sweet Bottled Drinks.  
+**Visual Style:** Flat Textured  
+**Visuals needed:** 2 warm grainy flat textured vector elements in olive green, mustard, and coral illustrating Whole Food Hydration, Sweet Bottled Drinks.  
 **Visual Note:** 2 clean textured flat vector cards with soft organic grain and warm earthy colors.
 
 ---
@@ -65,7 +68,8 @@
 |---------|---------|---------|---------|
 | **Cucumber:**<br>Crisp slices made of over ninety percent water. | **Watermelon:**<br>Sweet summer wedges packed with natural refreshing juice. | **Strawberries:**<br>Bright juicy berries that flavor chilled water naturally. | **Celery & Greens:**<br>Crunchy garden stalks ideal for crisp lunch salads. |
 
-**Visual Style:** Flat Textured — Visuals needed: 4 warm grainy flat textured vector elements in olive green, mustard, and coral illustrating Cucumber, Watermelon, Strawberries, Celery & Greens.  
+**Visual Style:** Flat Textured  
+**Visuals needed:** 4 warm grainy flat textured vector elements in olive green, mustard, and coral illustrating Cucumber, Watermelon, Strawberries, Celery & Greens.  
 **Visual Note:** 4 clean textured flat vector cards with soft organic grain and warm earthy colors.
 
 ---
@@ -80,7 +84,8 @@
 |---------|---------|---------|
 | **Citrus Mint Splash:**<br>Combine thin lemon wheels with crushed garden mint leaves in ice water. | **Berry Basil Blend:**<br>Steep halved strawberries and fresh basil leaves for bright afternoon flavor. | **Cucumber Lime Cooler:**<br>Drop crisp cucumber ribbons and lime slices into a glass pitcher. |
 
-**Visual Style:** Flat Textured — Visuals needed: 3 warm grainy flat textured vector elements in olive green, mustard, and coral illustrating Citrus Mint Splash, Berry Basil Blend, Cucumber Lime Cooler.  
+**Visual Style:** Flat Textured  
+**Visuals needed:** 3 warm grainy flat textured vector elements in olive green, mustard, and coral illustrating Citrus Mint Splash, Berry Basil Blend, Cucumber Lime Cooler.  
 **Visual Note:** 3 clean textured flat vector cards with soft organic grain and warm earthy colors.
 
 ---
@@ -95,7 +100,8 @@
 |---------|---------|
 | **Caffeine-Free Blends:**<br>Peppermint, chamomile, and berry blends make bright sugar-free teas warm or iced. | **Nourishing Evening Broths:**<br>Light homemade vegetable broths bring cozy warmth, minerals, and hydration at dinner. |
 
-**Visual Style:** Flat Textured — Visuals needed: 2 warm grainy flat textured vector elements in olive green, mustard, and coral illustrating Caffeine-Free Blends, Nourishing Evening Broths.  
+**Visual Style:** Flat Textured  
+**Visuals needed:** 2 warm grainy flat textured vector elements in olive green, mustard, and coral illustrating Caffeine-Free Blends, Nourishing Evening Broths.  
 **Visual Note:** 2 clean textured flat vector cards with soft organic grain and warm earthy colors.
 
 ---
@@ -110,7 +116,8 @@
 |---------|---------|---------|
 | **Herbal Ice Cubes:**<br>Freeze edible mint leaves or berries inside clear ice trays beforehand. | **Wash Snack Tubs:**<br>Keep sliced cucumbers and melon cubes chilled at eye level inside fridges. | **Sunday Brew Carafe:**<br>Cold-steep a pitcher of berry mint tea overnight for sunny weekday lunches. |
 
-**Visual Style:** Flat Textured — Visuals needed: 3 warm grainy flat textured vector elements in olive green, mustard, and coral illustrating Herbal Ice Cubes, Wash Snack Tubs, Sunday Brew Carafe.  
+**Visual Style:** Flat Textured  
+**Visuals needed:** 3 warm grainy flat textured vector elements in olive green, mustard, and coral illustrating Herbal Ice Cubes, Wash Snack Tubs, Sunday Brew Carafe.  
 **Visual Note:** 3 clean textured flat vector cards with soft organic grain and warm earthy colors.
 
 ---
@@ -125,7 +132,8 @@
 |---------|
 | Refreshing your life becomes pure delight when bright seasonal fruits, garden herbs, and pure water sit on your table every day. Choosing simple whole ingredients supports vibrant energy, cuts packaged drink waste, and celebrates nature's freshest flavors in every season. |
 
-**Visual Style:** Flat Textured — Visuals needed: warm wide grainy flat textured nature illustration framing the reflective paragraph.  
+**Visual Style:** Flat Textured  
+**Visuals needed:** warm wide grainy flat textured nature illustration framing the reflective paragraph.  
 **Visual Note:** Full-width warm grainy flat textured illustration scene behind a single centered paragraph.
 
 ---
@@ -140,14 +148,16 @@
 |---------|---------|
 | **Try One Fruit Pitcher:**<br>Add two slices of orange or cucumber to tonight's dinner pitcher. | **Recipe Collection:**<br>Find more sugar-free drink recipes at `www.reallygreatsite.com`. |
 
-**Visual Style:** Flat Textured — Visuals needed: textured flat organic leaf, Earth, and community care icons beside practical next steps.  
+**Visual Style:** Flat Textured  
+**Visuals needed:** textured flat organic leaf, Earth, and community care icons beside practical next steps.  
 **Visual Note:** 2 balanced closing columns paired with warm grainy flat textured eco icons.
 
 ---
 
 ### PAGE 10 - BACK COVER
 **Layout:** Back cover page  
-**Visual Style:** Flat Textured — Visuals needed: simple warm grainy flat textured Earth-and-leaf emblem matching Page 1 cover.  
+**Visual Style:** Flat Textured  
+**Visuals needed:** simple warm grainy flat textured Earth-and-leaf emblem matching Page 1 cover.  
 **Visual Note:** Minimalist cream closing slide with grainy flat textured emblem matching Page 1 cover.  
 
 **Text:**
