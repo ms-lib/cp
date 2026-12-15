@@ -3,17 +3,16 @@
 
 **Sub-Topic:** E - Case Study, Pitch & Innovation  
 **Style:** Cartoon, Modern, Clean, Colorful  
+**Visual Style:** Flat Cartoon Illustration  
 
-**Total Pages:** 10 halaman  
+**Total Pages:** 10 halaman + Page 11 Resource Page (30 Illustration Elements)  
 **Pattern Kolom:** 1→1→2→1→3→4→2→1→3→1  
 
 ---
 
 ### PAGE 1 - GROUP PROJECT
 **Layout:** Cover page  
-**Visual Style:** Flat Cartoon  
-**Visuals needed:** friendly colorful flat cartoon team characters (holding tablet, building model, or magnifying glass) with clean modern layout for Group Project Feasibility Study Presentation.  
-**Visual Note:** Bright clean cover featuring friendly flat cartoon team characters in warm orange, navy, and soft pastel tones.  
+**Visual Note:** Bright modern white cover layout with deep navy and warm orange color blocks, clean geometric rounded framing, bold sans-serif title styling for Group Project Feasibility Study Presentation, and 40% white space. Use Title Case for the title.  
 
 **Text:**
 - Subtitle: Assessing Technical, Financial, and Operational Viability
@@ -30,9 +29,7 @@
 |---------|
 | **Morgan Maxwell**  <br>**Estelle Darcy**  <br>**Rowan Davis**  <br>**Taylor Brooks**  <br><br>Lorem ipsum dolor sit amet, consectetur adipiscing elit. |
 
-**Visual Style:** Flat Cartoon  
-**Visuals needed:** colorful flat cartoon character avatars (student with backpack, manager in blazer, hard-hat specialist, cheerful yellow mascot) for each member.  
-**Visual Note:** Clean 1-column team lineup paired with colorful flat cartoon portrait avatars.
+**Visual Note:** Clean 1-column white roster layout with soft pastel card block, navy heading bar, structured line spacing, and 40% breathing space.
 
 ---
 
@@ -46,9 +43,7 @@
 |---------|---------|
 | **Project Research Scope:**<br>Lorem ipsum dolor sit amet, consectetur adipiscing elit. | **Team Task Allocation:**<br>Lorem ipsum dolor sit amet, consectetur adipiscing elit. |
 
-**Visual Style:** Flat Cartoon  
-**Visuals needed:** 2 flat cartoon illustrations (character holding presentation board & mascot pointing upward) illustrating Project Research Scope, Team Task Allocation.  
-**Visual Note:** 2 clean rounded cards paired with colorful flat cartoon characters and soft pastel icons.
+**Visual Note:** 2 rounded white content cards in an even grid with bright orange and navy accent headers, crisp borders, and clear visual hierarchy.
 
 ---
 
@@ -62,9 +57,7 @@
 |---------|
 | Lorem ipsum dolor sit amet, consectetur adipiscing elit. |
 
-**Visual Style:** Flat Cartoon  
-**Visuals needed:** cozy flat cartoon bookshelf or character reading in armchair framing the background story.  
-**Visual Note:** Wide 1-column background card framed by cozy flat cartoon bookshelf and reading character.
+**Visual Note:** Wide rounded 1-column narrative container with light warm tint background, navy left accent bar, clean sans-serif alignment, and open side margins.
 
 ---
 
@@ -78,9 +71,7 @@
 |---------|---------|---------|
 | **Research & Literature:**<br>Lorem ipsum dolor sit amet, consectetur adipiscing elit. | **Data Collection Goals:**<br>Lorem ipsum dolor sit amet, consectetur adipiscing elit. | **Drafting & Synthesis:**<br>Lorem ipsum dolor sit amet, consectetur adipiscing elit. |
 
-**Visual Style:** Flat Cartoon  
-**Visuals needed:** 3 flat cartoon icons (mascot with smartphone, character holding tablet, mascot carrying pencil) illustrating Research & Literature, Data Collection Goals, Drafting & Synthesis.  
-**Visual Note:** 3 clean rounded cards paired with colorful flat cartoon characters and soft pastel icons.
+**Visual Note:** 3 rounded white content cards in an even grid with bright orange and navy accent headers, crisp borders, and clear visual hierarchy.
 
 ---
 
@@ -94,9 +85,7 @@
 |---------|---------|---------|---------|
 | **Main Method:**<br>Lorem ipsum dolor sit amet, consectetur adipiscing elit. | **Execution Strategy:**<br>Lorem ipsum dolor sit amet, consectetur adipiscing elit. | **Quality Control:**<br>Lorem ipsum dolor sit amet, consectetur adipiscing elit. | **Final Review:**<br>Lorem ipsum dolor sit amet, consectetur adipiscing elit. |
 
-**Visual Style:** Flat Cartoon  
-**Visuals needed:** 4 clean flat cartoon workflow characters (mascot on laptop, specialist with magnifying glass, planner, bookshelf) illustrating Main Method, Execution Strategy, Quality Control, Final Review.  
-**Visual Note:** 4 clean rounded cards paired with colorful flat cartoon characters and soft pastel icons.
+**Visual Note:** 4 rounded white content cards in an even grid with bright orange and navy accent headers, crisp borders, and clear visual hierarchy.
 
 ---
 
@@ -110,9 +99,7 @@
 |---------|---------|
 | **Evaluating Key Factors:**<br>Lorem ipsum dolor sit amet, consectetur adipiscing elit. | **Core Findings:**<br>Lorem ipsum dolor sit amet, consectetur adipiscing elit. |
 
-**Visual Style:** Flat Cartoon  
-**Visuals needed:** 2 flat cartoon analytical scenes (hard-hat engineer inspecting model & mascot studying laptop) illustrating Evaluating Key Factors, Core Findings.  
-**Visual Note:** 2 clean rounded cards paired with colorful flat cartoon characters and soft pastel icons.
+**Visual Note:** 2 rounded white content cards in an even grid with bright orange and navy accent headers, crisp borders, and clear visual hierarchy.
 
 ---
 
@@ -126,9 +113,7 @@
 |---------|
 | Lorem ipsum dolor sit amet, consectetur adipiscing elit. |
 
-**Visual Style:** Flat Cartoon  
-**Visuals needed:** flat cartoon character holding city model or cute mascot cheering with sparkles around the final result.  
-**Visual Note:** Centered 1-column result spotlight featuring cheerful flat cartoon character celebration.
+**Visual Note:** Wide rounded highlight banner in soft navy tint with bold orange header stripe centering key summary text and wide outer margins.
 
 ---
 
@@ -142,19 +127,64 @@
 |---------|---------|---------|
 | **Key Takeaways:**<br>Lorem ipsum dolor sit amet, consectetur adipiscing elit. | **Future Opportunities:**<br>Lorem ipsum dolor sit amet, consectetur adipiscing elit. | **Final Recommendations:**<br>Lorem ipsum dolor sit amet, consectetur adipiscing elit. |
 
-**Visual Style:** Flat Cartoon  
-**Visuals needed:** 3 clean flat cartoon icons (mascot raising hand with idea, bookshelf resource, smiling pair) illustrating Key Takeaways, Future Opportunities, Final Recommendations.  
-**Visual Note:** 3 clean rounded cards paired with colorful flat cartoon characters and soft pastel icons.
+**Visual Note:** 3 balanced rounded closing columns with pastel background tints, clean navy headings, tidy spacing, and open bottom margins.
 
 ---
 
 ### PAGE 10 - THANK YOU
 **Layout:** Back cover  
-**Visual Style:** Flat Cartoon  
-**Visuals needed:** smiling flat cartoon character wave and cute yellow mascot badge matching Page 1 cover.  
-**Visual Note:** Clean closing slide with friendly flat cartoon mascot wave matching Page 1 cover.  
+**Visual Note:** Minimalist clean closing slide matching Page 1 cover palette, centered geometric accent bar, neat website footer, and 45% white space.  
 
 **Text:**
 - Thank You
 - Group Project Feasibility Study Presentation
 - www.reallygreatsite.com
+
+---
+
+### PAGE 11 - RESOURCE PAGE (ILLUSTRATION ELEMENTS)
+**Layout:** Resource page (Canva reusable illustration set)  
+**Visual Style:** Flat Cartoon Illustration  
+**Illustration Theme:** Makeup & Beauty Care  
+
+#### Elements (30)
+Each is a complete standalone illustration or scene matching this theme, not a fragment.
+
+1. **Classic red velvet lipstick tube** — shiny gold case twisted open showing bright crimson tip
+2. **Fluffy pink powder blush brush** — soft wooden handle makeup brush dusted gently with rose
+3. **Round rose-gold compact mirror** — open pocket mirror showing pressed powder puff inside
+4. **Twelve-shade eyeshadow palette** — open pastel beauty case showing warm neutral and coral squares
+5. **Clear crystal glass perfume bottle** — elegant pink fragrance flacon topped with gold bow cap
+6. **Black mascara wand and tube** — sleek lash bottle beside neat spiral applicator brush
+7. **Glossy coral nail polish bottle** — square glass bottle with black cap beside tiny polish drop
+8. **Cream skincare moisturizer jar** — frosted glass jar uncapped showing silky white cream
+9. **Shiny pink lip gloss wand tube** — clear tube showing glittery rose gloss and soft tip
+10. **Teardrop peach makeup blending sponge** — soft bouncy beauty sponge sitting upright in holder
+11. **Dual-ended eyebrow brush pencil** — slim brown brow pencil featuring neat spoolie brush
+12. **Dropper bottle of golden face serum** — clean glass skincare bottle releasing single glowing drop
+13. **Pastel handheld vanity heart mirror** — cute pink mirror held upright by smooth handle
+14. **Refreshing rosewater facial mist spray** — sleek translucent spray bottle emitting fine cool mist
+15. **Glass jar of soft cotton rounds** — tidy vanity canister holding fluffy white cotton pads
+16. **Set of five slim eye brushes** — neat row of matching cream makeup brushes fanned out
+17. **Curling eyelash metal press tool** — silver lash curler with soft pink rubber cushion pad
+18. **Round jar of tinted cheek cream** — cute coral compact pot showing smooth creamy blush
+19. **Wooden wide-tooth hair detangling comb** — smooth peach wood comb resting beside silk hair tie
+20. **Tinted moisturizing sunscreen tube** — sunny yellow skincare squeeze tube ready for morning
+21. **Pink silk sleep eye mask and band** — soft fluffy spa headband resting neatly beside silk mask
+22. **Sheet facial hydration mask packet** — clean pastel foil skincare pouch decorated with aloe leaf
+23. **Slanted metal eyebrow tweezers** — precision rose-gold beauty tweezers lying cleanly flat
+24. **Chubby tinted berry lip balm stick** — cute pastel fruit lip care tube twisted slightly up
+25. **Mini travel beauty makeup zip bag** — quilted lavender pouch holding brushes and small mirror
+26. **Jade stone facial roller tool** — smooth green double-head roller used for calm skincare
+27. **Clear bottle of gentle micellar water** — tall clean cleanser bottle next to soft cotton pad
+28. **Dusting powder puff in velvet box** — round plush white puff resting inside mint beauty box
+29. **Glittery highlighter shimmer pan** — glowing champagne compact case catching bright light
+30. **Clean organized acrylic vanity tray** — neat clear tray arranging perfume, cream, and lipstick
+
+#### Composition Notes
+- Full standalone character, object, and scene illustrations ready for any slide
+- Every item works on its own for slide cards, cover accents, stickers, or social posts
+- Good mix of single items, friendly characters, tools, and simple scenes
+
+#### Reference Prompt
+Flat cartoon illustration set of makeup & beauty care — classic red velvet lipstick tube, fluffy pink powder blush brush, round rose-gold compact mirror, twelve-shade eyeshadow palette, clear crystal glass perfume bottle, black mascara wand and tube, glossy coral nail polish bottle, cream skincare moisturizer jar, and related standalone elements. Bright modern color palette of warm orange, navy blue, sunny yellow, soft teal, and cream white. Rounded friendly cartoon shapes, clean simple shapes, smooth flat color fills without heavy texture. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.

@@ -5,18 +5,17 @@
 **Main Keywords:** youth climate action, community sustainability, global warming, green initiatives, neighborhood impact, advocacy  
 **Audience:** Youth Clubs, Community Groups, Campus Organizations, Volunteers  
 **Style:** Illustrated, Bold, Vibrant, Clean  
+**Visual Style:** Illustration with Outline  
 **Tone:** Energetic, empowering, collaborative  
 
-**Total Pages:** 10 halaman  
+**Total Pages:** 10 halaman + Page 11 Resource Page (30 Illustration Elements)  
 **Pattern Kolom:** 1→1→3→3→4→2→3→1→2→1  
 
 ---
 
 ### PAGE 1 - COVER
 **Layout:** Cover page  
-**Visual Style:** Outline with Icon  
-**Visuals needed:** crisp black-outline character and bold icon centerpiece in cobalt blue, orange, and yellow for Community & Youth Climate Action Guide.  
-**Visual Note:** Clean white cover featuring crisp black-outline character and bold blue, orange, and yellow strategy icons.  
+**Visual Note:** Clean modern eco design. Crisp white background with cobalt blue, bright orange, and golden yellow accents, featuring bold black-outline character and eco icons for Community Climate Action. Use Title Case for the title.  
 
 **Text:**
 - Title: Community Climate Action
@@ -36,9 +35,7 @@
 |---------|
 | Global warming feels huge when we face it alone, yet neighborhoods hold remarkable power when people team up. Local parks, schools, and community centers can quickly lower emissions, spread clean energy ideas, and turn hopeful conversations into visible, lasting local action. |
 
-**Visual Style:** Outline with Icon  
-**Visuals needed:** bold black-outline presenter character beside a clean chart board or globe spot icon.  
-**Visual Note:** Clean 1-column intro box paired with an outline character and summary spot icon.
+**Visual Note:** White 1-column intro card with crisp black border, blue title header bar, spot illustration space, and 40% white space.
 
 ---
 
@@ -52,9 +49,7 @@
 |---------|---------|---------|
 | **More Urban Shade:**<br>Leafy neighborhood trees naturally cool sidewalks on sunny afternoons. | **Less Neighborhood Waste:**<br>Shared recycling hubs keep useful materials circulating locally. | **Clean Shared Travel:**<br>Safe walking paths and bike racks encourage car-free errands. |
 
-**Visual Style:** Outline with Icon  
-**Visuals needed:** 3 bold black-outline icons in cobalt blue, orange, and yellow illustrating More Urban Shade, Less Neighborhood Waste, Clean Shared Travel.  
-**Visual Note:** 3 clean vector cards featuring crisp black-outline icons in blue, orange, and yellow.
+**Visual Note:** 3 equal white cards in a clean grid with bold black borders, bright orange and yellow top accents, and clear sans-serif text.
 
 ---
 
@@ -68,9 +63,7 @@
 |---------|---------|---------|
 | **Neighborhood Swap Fair:**<br>Host seasonal book and clothing swaps at local halls. | **Community Compost Spot:**<br>Turn shared garden trimmings into rich soil for flower beds. | **Clean Energy Talks:**<br>Invite local solar installers to share practical home tips. |
 
-**Visual Style:** Outline with Icon  
-**Visuals needed:** 3 bold black-outline icons in cobalt blue, orange, and yellow illustrating Neighborhood Swap Fair, Community Compost Spot, Clean Energy Talks.  
-**Visual Note:** 3 clean vector cards featuring crisp black-outline icons in blue, orange, and yellow.
+**Visual Note:** 3 equal white cards in a clean grid with bold black borders, bright orange and yellow top accents, and clear sans-serif text.
 
 ---
 
@@ -84,9 +77,7 @@
 |---------|---------|---------|---------|
 | **Organizers:**<br>Plan weekend park cleanups and local green workshops. | **Storytellers:**<br>Share encouraging local climate wins across social media. | **Builders:**<br>Repair bikes, tools, and furniture at weekend clinics. | **Supporters:**<br>Back local eco-shops and green city council projects. |
 
-**Visual Style:** Outline with Icon  
-**Visuals needed:** 4 bold black-outline icons in cobalt blue, orange, and yellow illustrating Organizers, Storytellers, Builders, Supporters.  
-**Visual Note:** 4 clean vector cards featuring crisp black-outline icons in blue, orange, and yellow.
+**Visual Note:** 4 equal white cards in a clean grid with bold black borders, bright orange and yellow top accents, and clear sans-serif text.
 
 ---
 
@@ -100,9 +91,7 @@
 |---------|---------|
 | **Cooler Schoolyards:**<br>Shaded garden corners lower midday playground temperatures noticeably for kids. | **Shared Bike Networks:**<br>Neighborhood bike-share stations make quick zero-emission trips easy for everyone. |
 
-**Visual Style:** Outline with Icon  
-**Visuals needed:** 2 bold black-outline icons in cobalt blue, orange, and yellow illustrating Cooler Schoolyards, Shared Bike Networks.  
-**Visual Note:** 2 clean vector cards featuring crisp black-outline icons in blue, orange, and yellow.
+**Visual Note:** 2 equal white cards in a clean grid with bold black borders, bright orange and yellow top accents, and clear sans-serif text.
 
 ---
 
@@ -116,9 +105,7 @@
 |---------|---------|---------|
 | **01. Gather Five Friends:**<br>Start small with neighbors who share care for local nature. | **02. Pick One Spot:**<br>Choose a nearby park, block, or school garden to improve. | **03. Celebrate Milestones:**<br>Post before-and-after photos to inspire more volunteers to join. |
 
-**Visual Style:** Outline with Icon  
-**Visuals needed:** 3 bold black-outline icons in cobalt blue, orange, and yellow illustrating Gather Five Friends, Pick One Spot, Celebrate Milestones.  
-**Visual Note:** 3 clean vector cards featuring crisp black-outline icons in blue, orange, and yellow.
+**Visual Note:** 3 equal white cards in a clean grid with bold black borders, bright orange and yellow top accents, and clear sans-serif text.
 
 ---
 
@@ -132,9 +119,7 @@
 |---------|
 | Every thriving green neighborhood started with a handful of caring people who decided to try. When we plant shade trees, support clean transport, and encourage one another, climate action stops feeling distant and becomes a joyful, shared gift for future generations. |
 
-**Visual Style:** Outline with Icon  
-**Visuals needed:** optimistic black-outline character with rising arrow and target icon framing the reflection.  
-**Visual Note:** Warm wide vector banner in bold black-outline blue, orange, and yellow centering one clean paragraph.
+**Visual Note:** Wide white banner box with bold black outline frame and cobalt blue accent bar centering one short paragraph.
 
 ---
 
@@ -148,20 +133,64 @@
 |---------|---------|
 | **Next Weekend Meetup:**<br>Saturday, October 11, 2035 at 09:00 AM — City Park Pavilion. | **Reach Our Team:**<br>Details at `www.reallygreatsite.com` or `+123-456-7890`. |
 
-**Visual Style:** Outline with Icon  
-**Visuals needed:** black-outline character holding a megaphone beside checklist and website icons.  
-**Visual Note:** 2 balanced closing columns with bold black-outline checklist and contact icons.
+**Visual Note:** 2 balanced white closing columns in clean grid frames with bright orange contact icons and tidy footer bar.
 
 ---
 
 ### PAGE 10 - BACK COVER
 **Layout:** Back cover page  
-**Visual Style:** Outline with Icon  
-**Visuals needed:** clean bold black-outline closing emblem in blue, orange, and yellow matching Page 1 cover.  
-**Visual Note:** Minimalist white closing slide with bold black-outline emblem matching Page 1 cover.  
+**Visual Note:** Minimalist white closing slide matching Page 1 cover layout with centered typography and 45% open space.
 
 **Text:**
 - Title: Thank You For Showing Up
 - Subtitle: Together We Build A Cooler Tomorrow
 - Brand: Thynk Unlimited
 - Website: www.reallygreatsite.com
+
+---
+
+### PAGE 11 - RESOURCE PAGE (ILLUSTRATION ELEMENTS)
+**Layout:** Resource page (Canva reusable illustration set)  
+**Visual Style:** Illustration with Outline  
+
+#### Elements (30)
+Each is a complete standalone illustration or scene matching this topic, not a fragment.
+
+1. **Students holding green leaf posters** — kids standing together raising hand-drawn Earth and leaf signs
+2. **Youth group planting park trees** — three young friends planting a small tree beside a park path
+3. **Tall green forest trees scene** — leafy green trees shading mossy woodland ground
+4. **Fruit peels turning into compost** — apple cores and leaves turning into dark garden dirt
+5. **Happy person stretching in sunny park** — smiling person enjoying warm sun and green trees
+6. **Smiling cyclist on park bike lane** — person riding a bicycle along a leafy path
+7. **Sunburst thermometer in green zone** — round weather gauge resting in cool green zone
+8. **Row of sunny solar roof houses** — three cozy houses topped with blue solar panels
+9. **Youth speaker holding a megaphone** — young person shouting eco message with leaf signs
+10. **Hand flipping off wall power strip** — hand turning off an orange strip before bedtime
+11. **Two friends watering a park sapling** — boy and girl pouring water onto young tree
+12. **World map dotted with green pins** — flat world map marked with tiny green leaves
+13. **Fresh shirts drying on backyard line** — clean cotton shirts blowing gently in outdoor breeze
+14. **Ceramic coffee mug on sunny sill** — warm reusable cup sitting beside potted green fern
+15. **Washer dial set to cold wash** — front-load laundry machine set to cool blue leaf
+16. **Neighbors swapping books at park table** — friends trading books and tools under park shade
+17. **Students watering school herb beds** — kids tending raised vegetable boxes by sunny wall
+18. **Kitchen countertop compost scrap pail** — small lidded bin collecting vegetable peels cleanly
+19. **Wooden rain barrel beside garden shed** — sturdy barrel catching clean rainwater off shed roof
+20. **Cozy living room with sealed window** — warm indoor sofa lit by efficient floor lamp
+21. **Quiet electric tram passing city park** — clean streetcar gliding beside leafy green trees
+22. **Cloth tote filled with red apples** — reusable market bag loaded with crisp orchard apples
+23. **Wooden door with tight draft strip** — neat door seal keeping home air warm indoors
+24. **Family walking kids to school path** — parents and children walking down sunny sidewalk
+25. **Wooden ceiling fan spinning slowly** — simple room ceiling fan cooling living room sofa
+26. **Two hikers drinking from steel flasks** — friends resting on mountain rock with reusable bottles
+27. **Potted desk bamboo by sunny laptop** — clean study desk with green bamboo and notebook
+28. **Backyard clothesline holding white sheets** — fresh laundry hanging outside between two wooden posts
+29. **Bicycle basket carrying green groceries** — woven bike basket holding carrots and fresh bread
+30. **Neighborhood solar streetlamp at dusk** — modern sidewalk lamp topped with small solar panel
+
+#### Composition Notes
+- Full standalone character, object, and scene illustrations ready for any slide
+- Every item works on its own for slide cards, cover accents, stickers, or social posts
+- Good mix of single icons, characters, pairs, and simple outdoor scenes
+
+#### Reference Prompt
+Outline with icon vector illustration of community & youth climate action guide — students holding green leaf posters, youth group planting park trees, tall green forest trees scene, fruit peels turning into compost, happy person stretching in sunny park, smiling cyclist on park bike lane, sunburst thermometer in green zone, row of sunny solar roof houses, and related eco scenes. Bright flat color palette of cobalt blue, orange, yellow, and white. Crisp black outlines, bold simple shapes, flat color fill, no gradients or heavy texture. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.

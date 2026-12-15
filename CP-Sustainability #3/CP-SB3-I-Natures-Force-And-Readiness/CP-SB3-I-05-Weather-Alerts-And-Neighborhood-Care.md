@@ -5,18 +5,17 @@
 **Main Keywords:** weather alerts, neighborhood care, community network, emergency radio, neighbor check-in, local readiness  
 **Audience:** Neighborhood Associations, Community Volunteers, Seniors, Residents  
 **Style:** Illustrated, Bold, Vibrant, Clean  
+**Visual Style:** Illustration with Outline  
 **Tone:** Neighborly, steady, encouraging  
 
-**Total Pages:** 10 halaman  
+**Total Pages:** 10 halaman + Page 11 Resource Page (30 Illustration Elements)  
 **Pattern Kolom:** 1→1→3→2→4→3→2→1→2→1  
 
 ---
 
 ### PAGE 1 - COVER
 **Layout:** Cover page  
-**Visual Style:** Outline with Icon  
-**Visuals needed:** crisp black-outline character and bold icon centerpiece in cobalt blue, orange, and yellow for Staying Informed & Caring For Neighbors.  
-**Visual Note:** Clean white cover featuring crisp black-outline character and bold blue, orange, and yellow strategy icons.  
+**Visual Note:** Clean modern eco design. Crisp white background with cobalt blue, bright orange, and golden yellow accents, featuring bold black-outline character and eco icons for Weather Alerts & Neighbor Care. Use Title Case for the title.  
 
 **Text:**
 - Title: Weather Alerts & Neighbor Care
@@ -36,9 +35,7 @@
 |---------|
 | Timely weather alerts and friendly neighborhood connections are the strongest safety net any community owns. When neighbors know who lives next door, share trusted forecast channels, and lend a cheerful hand before heavy weather, every street handles changing seasons smoothly together. |
 
-**Visual Style:** Outline with Icon  
-**Visuals needed:** bold black-outline presenter character beside a clean chart board or globe spot icon.  
-**Visual Note:** Clean 1-column intro box paired with an outline character and summary spot icon.
+**Visual Note:** White 1-column intro card with crisp black border, blue title header bar, spot illustration space, and 40% white space.
 
 ---
 
@@ -52,9 +49,7 @@
 |---------|---------|---------|
 | **Official Weather Apps:**<br>Enable local town alerts for real-time storm and heat updates. | **Battery Alert Radios:**<br>Keep a crank or battery radio ready when home Wi-Fi rests. | **Community Sirens & Texts:**<br>Turn on city text alerts for fast road and shelter notices. |
 
-**Visual Style:** Outline with Icon  
-**Visuals needed:** 3 bold black-outline icons in cobalt blue, orange, and yellow illustrating Official Weather Apps, Battery Alert Radios, Community Sirens & Texts.  
-**Visual Note:** 3 clean vector cards featuring crisp black-outline icons in blue, orange, and yellow.
+**Visual Note:** 3 equal white cards in a clean grid with bold black borders, bright orange and yellow top accents, and clear sans-serif text.
 
 ---
 
@@ -68,9 +63,7 @@
 |---------|---------|
 | **Trade Porch Contacts:**<br>Keep a friendly note card with names and numbers of four nearest neighbors. | **Notice Extra Needs:**<br>Remember who uses medical devices, walks slowly, or cares for young babies nearby. |
 
-**Visual Style:** Outline with Icon  
-**Visuals needed:** 2 bold black-outline icons in cobalt blue, orange, and yellow illustrating Trade Porch Contacts, Notice Extra Needs.  
-**Visual Note:** 2 clean vector cards featuring crisp black-outline icons in blue, orange, and yellow.
+**Visual Note:** 2 equal white cards in a clean grid with bold black borders, bright orange and yellow top accents, and clear sans-serif text.
 
 ---
 
@@ -84,9 +77,7 @@
 |---------|---------|---------|---------|
 | **Share Chargers:**<br>Offer spare charged power banks during brief outages. | **Pick Up Milk:**<br>Grab extra groceries for elderly neighbors before storms. | **Clear Walkways:**<br>Sweep snow or wet autumn leaves off shared steps. | **Share Updates:**<br>Pass along official city opening times clearly and calmly. |
 
-**Visual Style:** Outline with Icon  
-**Visuals needed:** 4 bold black-outline icons in cobalt blue, orange, and yellow illustrating Share Chargers, Pick Up Milk, Clear Walkways, Share Updates.  
-**Visual Note:** 4 clean vector cards featuring crisp black-outline icons in blue, orange, and yellow.
+**Visual Note:** 4 equal white cards in a clean grid with bold black borders, bright orange and yellow top accents, and clear sans-serif text.
 
 ---
 
@@ -100,9 +91,7 @@
 |---------|---------|---------|
 | **Trust Verified Sources:**<br>Rely on official weather offices and city advisories over unverified rumors. | **Read Dates Carefully:**<br>Always check timestamps before reposting storm photos across group chats. | **Keep Tone Encouraging:**<br>Calm, factual neighborhood messages help everyone focus clearly on helpful steps. |
 
-**Visual Style:** Outline with Icon  
-**Visuals needed:** 3 bold black-outline icons in cobalt blue, orange, and yellow illustrating Trust Verified Sources, Read Dates Carefully, Keep Tone Encouraging.  
-**Visual Note:** 3 clean vector cards featuring crisp black-outline icons in blue, orange, and yellow.
+**Visual Note:** 3 equal white cards in a clean grid with bold black borders, bright orange and yellow top accents, and clear sans-serif text.
 
 ---
 
@@ -116,9 +105,7 @@
 |---------|---------|
 | **Ten-Minute Readiness Chat:**<br>Invite your block for morning tea to swap phone numbers and skills. | **Shared Tool List:**<br>Note who owns ladders, snow shovels, or camping lanterns for neighbor loans. |
 
-**Visual Style:** Outline with Icon  
-**Visuals needed:** 2 bold black-outline icons in cobalt blue, orange, and yellow illustrating Ten-Minute Readiness Chat, Shared Tool List.  
-**Visual Note:** 2 clean vector cards featuring crisp black-outline icons in blue, orange, and yellow.
+**Visual Note:** 2 equal white cards in a clean grid with bold black borders, bright orange and yellow top accents, and clear sans-serif text.
 
 ---
 
@@ -132,9 +119,7 @@
 |---------|
 | Long before utility trucks roll down the avenue, friendly neighbors are already checking on each other with warm flashlights and open smiles. A street where people know each other's names turns uncertain weather forecasts into calm reminders of true community care. |
 
-**Visual Style:** Outline with Icon  
-**Visuals needed:** optimistic black-outline character with rising arrow and target icon framing the reflection.  
-**Visual Note:** Warm wide vector banner in bold black-outline blue, orange, and yellow centering one clean paragraph.
+**Visual Note:** Wide white banner box with bold black outline frame and cobalt blue accent bar centering one short paragraph.
 
 ---
 
@@ -148,20 +133,64 @@
 |---------|---------|---------|
 | **Knock On One Door:**<br>Share a quick hello and swap phone numbers with one neighbor today. | **Block Readiness Kit:**<br>Share neighbor contact check-in tips at `www.reallygreatsite.com`. |
 
-**Visual Style:** Outline with Icon  
-**Visuals needed:** black-outline character holding a megaphone beside checklist and website icons.  
-**Visual Note:** 2 balanced closing columns with bold black-outline checklist and contact icons.
+**Visual Note:** 2 balanced white closing columns in clean grid frames with bright orange contact icons and tidy footer bar.
 
 ---
 
 ### PAGE 10 - BACK COVER
 **Layout:** Back cover page  
-**Visual Style:** Outline with Icon  
-**Visuals needed:** clean bold black-outline closing emblem in blue, orange, and yellow matching Page 1 cover.  
-**Visual Note:** Minimalist white closing slide with bold black-outline emblem matching Page 1 cover.  
+**Visual Note:** Minimalist white closing slide matching Page 1 cover layout with centered typography and 45% open space.
 
 **Text:**
 - Title: Thank You For Caring
 - Subtitle: Connected Neighbors Build Safer, Kinder Streets
 - Brand: Thynk Unlimited
 - Website: www.reallygreatsite.com
+
+---
+
+### PAGE 11 - RESOURCE PAGE (ILLUSTRATION ELEMENTS)
+**Layout:** Resource page (Canva reusable illustration set)  
+**Visual Style:** Illustration with Outline  
+
+#### Elements (30)
+Each is a complete standalone illustration or scene matching this topic, not a fragment.
+
+1. **Neighbors talking on a sunny front porch** — two friends chatting with warm tea mugs on wooden porch steps
+2. **Neighbor passing a charged power bank** — helpful neighbor handing a glowing phone charger across porch rail
+3. **Sun, cloud, and soft raindrops** — yellow sun peeking behind a blue cloud with rain
+4. **Home battery and green power meter** — clean white battery box next to an energy dial
+5. **Three friends planting young trees** — smiling volunteers digging and watering a small tree
+6. **Open checklist notepad and megaphone** — paper checklist with green ticks next to orange megaphone
+7. **Packed orange emergency backpack** — zipped go-bag with water bottle, torch, and bandages
+8. **Deep tree roots holding hillside earth** — strong interlocking roots keeping rocky slope steady
+9. **Sunny house topped with bright white roof** — cool city home reflecting sunlight beside yard tree
+10. **Family walking drill toward yard oak** — parents and kids strolling calmly to front lawn tree
+11. **Shaded public library cooling doorway** — brick library steps shaded by tall green park trees
+12. **Kids playing under park water mister** — children cooling off gently in sunny water mist
+13. **Kitchen wall map showing exit arrows** — bright house floorplan marking clear green doors outside
+14. **Willow trees lining a calm full river** — flexible green streamside branches beside rising river
+15. **Smartphone displaying town weather alert** — clear screen badge showing verified community readiness tip
+16. **Notepad listing neighborhood tools and ladders** — handy street checklist of shovels and lanterns
+17. **Light cotton shirt and wide sun hat** — cool summer clothes beside insulated water flask
+18. **Closed blinds blocking hot afternoon sun** — pale window shades keeping living room cool indoors
+19. **Sunny green valley with clean river town** — resilient village surrounded by healthy forests and paths
+20. **Bedroom diagram with door and window exit** — simple room card showing two clear safe ways out
+21. **Parent lighting shoes with hall flashlight** — parent and kid smiling with torch during practice
+22. **Small breeze fan blowing cool desk mist** — desk fan perched cleanly beside cool water bowl
+23. **Wallet contact card for distant aunt** — laminated family card showing out-of-town phone number
+24. **Tall marsh reeds soaking high creek water** — lush wetland grass gently holding seasonal water
+25. **Big leafy oak tree on sunny lawn** — shady yard oak marked as calm family meeting spot
+26. **Park stone drinking fountain cooling walkers** — fresh park fountain welcoming sunny afternoon joggers
+27. **Yellow hand-crank lantern and alert radio** — portable flashlight beside matching emergency forecast radio
+28. **Young pine saplings planted on hillside** — tidy rows of green baby pines anchoring slopes
+29. **Paper fan cooling person on warm afternoon** — colorful folding fan waving breeze on sunny porch
+30. **Clear glass thermometer showing safe blue mark** — simple room thermometer resting inside cool comfort zone
+
+#### Composition Notes
+- Full standalone character, object, and scene illustrations ready for any slide
+- Every item works on its own for slide cards, cover accents, stickers, or social posts
+- Good mix of single icons, characters, pairs, and simple outdoor scenes
+
+#### Reference Prompt
+Outline with icon vector illustration of staying informed & caring for neighbors — neighbors talking on a sunny front porch, neighbor passing a charged power bank, sun, cloud, and soft raindrops, home battery and green power meter, three friends planting young trees, open checklist notepad and megaphone, packed orange emergency backpack, deep tree roots holding hillside earth, and related eco scenes. Bright flat color palette of cobalt blue, orange, yellow, and white. Crisp black outlines, bold simple shapes, flat color fill, no gradients or heavy texture. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.

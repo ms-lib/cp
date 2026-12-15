@@ -5,18 +5,17 @@
 **Main Keywords:** clean waterways, river care, stormwater, ocean health, eco farming, water protection  
 **Audience:** Inland Residents, Gardeners, Students, Town Leaders  
 **Style:** Illustration, Texture, Organic, Natural  
+**Visual Style:** Illustration with Textured  
 **Tone:** Insightful, clear, collaborative  
 
-**Total Pages:** 10 halaman  
+**Total Pages:** 10 halaman + Page 11 Resource Page (30 Illustration Elements)  
 **Pattern Kolom:** 1→1→3→2→4→3→2→1→2→1  
 
 ---
 
 ### PAGE 1 - COVER
 **Layout:** Cover page  
-**Visual Style:** Flat Textured  
-**Visuals needed:** warm grainy flat textured eco elements (Earth globe, leafy sprouts, hands, or natural scenes) for Clean Waterways For Healthy Living Oceans.  
-**Visual Note:** Warm cream cover featuring lineless grainy flat textured eco illustrations in sage green, mustard, and coral.  
+**Visual Note:** Warm natural eco design. Soft cream background with olive green, mustard yellow, and warm coral accents, featuring lineless grainy flat textured nature illustrations for From Land To Sea. Use Title Case for the title.  
 
 **Text:**
 - Title: From Land To Sea
@@ -36,9 +35,7 @@
 |---------|
 | Even towns hundreds of miles inland connect directly to distant oceans through creeks, storm drains, and winding rivers. Whatever washes off driveways, lawns, and farm fields during rainstorms travels downstream toward coastal bays. Protecting local streams protects blue seas far away. |
 
-**Visual Style:** Flat Textured  
-**Visuals needed:** soft grainy textured flat spot illustration of Earth, leaves, or hands beside the intro box.  
-**Visual Note:** Clean 1-column intro box with soft grainy textured organic spot illustration and ample white space.
+**Visual Note:** Soft cream 1-column intro box with rounded corners, olive green heading accent, warm illustration space, and 40% breathing room.
 
 ---
 
@@ -52,9 +49,7 @@
 |---------|---------|---------|
 | **01. Sidewalk Runoff:**<br>Rain sweeps wrappers and loose leaf debris straight into street grates. | **02. Stream Channels:**<br>Storm pipes carry street rainwater directly into creeks without filtering. | **03. Coastal Bays:**<br>Creeks merge into major rivers that empty into thriving ocean bays. |
 
-**Visual Style:** Flat Textured  
-**Visuals needed:** 3 warm grainy flat textured vector elements in olive green, mustard, and coral illustrating Sidewalk Runoff, Stream Channels, Coastal Bays.  
-**Visual Note:** 3 clean textured flat vector cards with soft organic grain and warm earthy colors.
+**Visual Note:** 3 rounded cream cards arranged in a neat grid with soft sage and mustard accents and clean readable typography.
 
 ---
 
@@ -68,9 +63,7 @@
 |---------|---------|
 | **Excess Lawn Fertilizers:**<br>Extra nutrients trigger thick algae blooms that block sunlight from underwater plants. | **Soap & Oil Spots:**<br>Driveway car washes send soapy suds and tire dust straight down gutters. |
 
-**Visual Style:** Flat Textured  
-**Visuals needed:** 2 warm grainy flat textured vector elements in olive green, mustard, and coral illustrating Excess Lawn Fertilizers, Soap & Oil Spots.  
-**Visual Note:** 2 clean textured flat vector cards with soft organic grain and warm earthy colors.
+**Visual Note:** 2 rounded cream cards arranged in a neat grid with soft sage and mustard accents and clean readable typography.
 
 ---
 
@@ -84,9 +77,7 @@
 |---------|---------|---------|---------|
 | **Commercial Car Wash:**<br>Wash stations recycle soapy water cleanly instead of storm drains. | **Compost Feed:**<br>Use slow organic compost instead of synthetic lawn sprays. | **Sweep Driveways:**<br>Use brooms for leaves rather than hosing sidewalks down. | **Rain Barrels:**<br>Catch roof showers to water sunny garden beds later. |
 
-**Visual Style:** Flat Textured  
-**Visuals needed:** 4 warm grainy flat textured vector elements in olive green, mustard, and coral illustrating Commercial Car Wash, Compost Feed, Sweep Driveways, Rain Barrels.  
-**Visual Note:** 4 clean textured flat vector cards with soft organic grain and warm earthy colors.
+**Visual Note:** 4 rounded cream cards arranged in a neat grid with soft sage and mustard accents and clean readable typography.
 
 ---
 
@@ -100,9 +91,7 @@
 |---------|---------|---------|
 | **Rain Gardens:**<br>Shallow planted hollows absorb rushing storm rain slowly into clean soil. | **Streamside Trees:**<br>Deep willow and riverbank tree roots hold riverbanks steady during spring rains. | **Coastal Wetlands:**<br>Grassy marshes gently trap silt before crystal water meets the sea. |
 
-**Visual Style:** Flat Textured  
-**Visuals needed:** 3 warm grainy flat textured vector elements in olive green, mustard, and coral illustrating Rain Gardens, Streamside Trees, Coastal Wetlands.  
-**Visual Note:** 3 clean textured flat vector cards with soft organic grain and warm earthy colors.
+**Visual Note:** 3 rounded cream cards arranged in a neat grid with soft sage and mustard accents and clean readable typography.
 
 ---
 
@@ -116,9 +105,7 @@
 |---------|---------|
 | **Clear Autumn Leaves:**<br>Rake wet leaves off corner storm grates so rain flows cleanly. | **Mark Fish Plaques:**<br>Volunteer to paint cheerful "Drains To River" emblems on sidewalks. |
 
-**Visual Style:** Flat Textured  
-**Visuals needed:** 2 warm grainy flat textured vector elements in olive green, mustard, and coral illustrating Clear Autumn Leaves, Mark Fish Plaques.  
-**Visual Note:** 2 clean textured flat vector cards with soft organic grain and warm earthy colors.
+**Visual Note:** 2 rounded cream cards arranged in a neat grid with soft sage and mustard accents and clean readable typography.
 
 ---
 
@@ -132,9 +119,7 @@
 |---------|
 | Caring for the ocean truly starts right outside our front doors, beside garden beds and neighborhood storm drains. When inland communities keep creeks clean and clear, downstream rivers arrive sparkling at the coast, nurturing vibrant reefs and playful sea life. |
 
-**Visual Style:** Flat Textured  
-**Visuals needed:** warm wide grainy flat textured nature illustration framing the reflective paragraph.  
-**Visual Note:** Full-width warm grainy flat textured illustration scene behind a single centered paragraph.
+**Visual Note:** Full-width warm cream banner framing one centered paragraph with soft coral and olive corner shapes and wide margins.
 
 ---
 
@@ -148,20 +133,64 @@
 |---------|---------|
 | **Check Your Lawn Routine:**<br>Skip chemical sprays before rainy forecasts this season. | **Local River Map:**<br>Trace where your town's streams flow at `www.reallygreatsite.com`. |
 
-**Visual Style:** Flat Textured  
-**Visuals needed:** textured flat organic leaf, Earth, and community care icons beside practical next steps.  
-**Visual Note:** 2 balanced closing columns paired with warm grainy flat textured eco icons.
+**Visual Note:** 2 balanced cream closing columns with warm mustard dividers, simple contact footer, and generous open margins.
 
 ---
 
 ### PAGE 10 - BACK COVER
 **Layout:** Back cover page  
-**Visual Style:** Flat Textured  
-**Visuals needed:** simple warm grainy flat textured Earth-and-leaf emblem matching Page 1 cover.  
-**Visual Note:** Minimalist cream closing slide with grainy flat textured emblem matching Page 1 cover.  
+**Visual Note:** Minimalist warm cream closing slide matching Page 1 cover colors, soft corner accents, and centered closing text.
 
 **Text:**
 - Title: Thank You For Exploring
 - Subtitle: Clean Streams Nourish Healthy Oceans
 - Brand: Studio Shodwe
 - Website: www.reallygreatsite.com
+
+---
+
+### PAGE 11 - RESOURCE PAGE (ILLUSTRATION ELEMENTS)
+**Layout:** Resource page (Canva reusable illustration set)  
+**Visual Style:** Flat Textured  
+
+#### Elements (30)
+Each is a complete standalone illustration or scene matching this topic, not a fragment.
+
+1. **Clean river flowing into ocean bay** — winding blue river meeting sunny sea water beside green banks
+2. **Curbside rain garden soaking rainwater** — flower bed near a city street soaking up clean rain droplets
+3. **Clean ocean waves on sandy beach** — blue ocean waves rolling gently onto yellow sand
+4. **Folded linen shirt and soap bar** — clean folded shirt on shelf with natural soap
+5. **Fruit peels turning into compost** — apple cores and leaves turning into dark garden dirt
+6. **Sun, cloud, and soft raindrops** — yellow sun peeking behind a blue cloud with rain
+7. **Volunteers cleaning beach with buckets** — three friends picking up wrappers on sandy coast
+8. **Street drain net catching loose wrappers** — curb basket keeping trash out of city pipes
+9. **Humpback whale and baby gliding cleanly** — two blue whales swimming gracefully under sunny waves
+10. **Coastal tree roots sheltering baby fish** — tangled mangrove roots cradling tiny silver fish
+11. **Reef-safe lotion beside beach towel** — mineral sunscreen bottle next to mask and fins
+12. **Sea turtle nesting under bright moon** — gentle turtle crawling back toward calm silver waves
+13. **Mesh laundry pouch beside washing machine** — washable net bag catching tiny cloth threads
+14. **Pelicans resting on clean harbor pier** — happy seabirds perched peacefully above clear blue bay
+15. **Beach basket with steel picnic cups** — woven hamper holding reusable cups and fresh fruit
+16. **Clipboard counting clean beach finds** — volunteer checking off bottles collected on sand
+17. **Snorkeler floating safely over bright reef** — diver hovering gently above colorful coral garden
+18. **Scientist tending small coral nursery frame** — marine helper checking young corals on sea rack
+19. **Yellow harbor buoy floating gently** — bright mooring float keeping boats off fragile reefs
+20. **Small orange crab walking on clean sand** — smiling crab scuttling past seashells on spotless shore
+21. **Tall golden kelp swaying underwater** — underwater seaweed sheltering playful silver coastal fish
+22. **Park bottle machine for clean recycling** — smiling teen returning empty bottles at coastal kiosk
+23. **White sailboat skimming across calm bay** — canvas boat gliding smoothly over sparkling blue water
+24. **Oyster shells filtering clear bay water** — rocky coastal oyster cluster keeping tide water clean
+25. **Starfish resting in clear rocky tidepool** — bright orange starfish and shells in shallow water
+26. **Three dolphins leaping over sunny waves** — joyful gray dolphins arcing smoothly above blue sea
+27. **Natural green seagrass meadow underwater** — lush sea grass sheltering tiny swimming seahorses
+28. **Octopus hiding playfully behind ocean rock** — purple octopus peeking calmly out of sandy shell reef
+29. **Mesh bag collecting floating bottle caps** — cleanup net lifting bright plastic caps out of waves
+30. **Tiny yellow seahorse clinging to grass** — cute seahorse curling tail around green ocean blade
+
+#### Composition Notes
+- Full standalone character, object, and scene illustrations ready for any slide
+- Every item works on its own for slide cards, cover accents, stickers, or social posts
+- Good mix of single icons, characters, pairs, and simple outdoor scenes
+
+#### Reference Prompt
+Flat textured eco illustration of clean waterways for healthy living oceans — clean river flowing into ocean bay, curbside rain garden soaking rainwater, clean ocean waves on sandy beach, folded linen shirt and soap bar, fruit peels turning into compost, sun, cloud, and soft raindrops, volunteers cleaning beach with buckets, street drain net catching loose wrappers, and related nature scenes. Warm earthy color palette of olive green, sage, mustard yellow, soft coral, and aqua. Lineless flat shapes with light paper grain texture, soft rounded curves, no black outlines. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.

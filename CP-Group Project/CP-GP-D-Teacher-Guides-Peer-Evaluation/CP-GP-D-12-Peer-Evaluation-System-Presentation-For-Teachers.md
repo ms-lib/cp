@@ -3,17 +3,16 @@
 
 **Sub-Topic:** D - Teacher & Educator Guides  
 **Style:** Creative, Illustrated, Sketch, Playful  
+**Visual Style:** Hand-Drawn Brush Illustration  
 
-**Total Pages:** 10 halaman  
+**Total Pages:** 10 halaman + Page 11 Resource Page (30 Illustration Elements)  
 **Pattern Kolom:** 1→1→2→1→3→4→2→1→3→1  
 
 ---
 
 ### PAGE 1 - PROJECT PRESENTATION
 **Layout:** Cover page  
-**Visual Style:** Hand-Drawn Brush  
-**Visuals needed:** expressive brush-line team flowchart, smiling chalkboard or checklist sketch, and highlighter accents for Peer Evaluation System Presentation For Teachers.  
-**Visual Note:** Clean white cover with expressive hand-drawn brush flowchart, green chalkboard, and checklist accents.  
+**Visual Note:** Clean modern white cover layout with warm cream top strip, dark charcoal brush-style border frame, bright coral and sage accent shapes, bold title hierarchy for Peer Evaluation System Presentation For Teachers, and 40% white space. Use Title Case for the title.  
 
 **Text:**
 - Subtitle: Implementing Fair, Confidential, and Actionable Peer Ratings
@@ -30,9 +29,7 @@
 |---------|
 | **Aaron Loeb**  <br>**Claudia Alves**  <br>**Samira Hadid**  <br><br>Lorem ipsum dolor sit amet, consectetur adipiscing elit. |
 
-**Visual Style:** Hand-Drawn Brush  
-**Visuals needed:** hand-drawn brush team conductor-and-collaborators sketch beside member roles.  
-**Visual Note:** Clean 1-column team roster framed with hand-drawn brush character doodles.
+**Visual Note:** Clean 1-column white intro layout with soft beige frame box, subtle charcoal divider line, neat member roster spacing, and 40% open white space.
 
 ---
 
@@ -46,9 +43,7 @@
 |---------|---------|
 | **Project Research Scope:**<br>Lorem ipsum dolor sit amet, consectetur adipiscing elit. | **Team Task Allocation:**<br>Lorem ipsum dolor sit amet, consectetur adipiscing elit. |
 
-**Visual Style:** Hand-Drawn Brush  
-**Visuals needed:** 2 brush-ink spot illustrations (teammates discussing over coffee & books or mind-map notes) illustrating Project Research Scope, Team Task Allocation.  
-**Visual Note:** 2 clean cards accented with expressive hand-drawn brush illustrations and organic ink strokes.
+**Visual Note:** 2 balanced white grid cards framed by light charcoal borders, warm amber and sage top header bars, consistent body spacing, and wide outer margins.
 
 ---
 
@@ -62,9 +57,7 @@
 |---------|
 | Lorem ipsum dolor sit amet, consectetur adipiscing elit. |
 
-**Visual Style:** Hand-Drawn Brush  
-**Visuals needed:** smiling green chalkboard illustration and hand-drawn notebook frame around the background summary.  
-**Visual Note:** Wide 1-column narrative card accented with hand-drawn chalkboard and highlighter border.
+**Visual Note:** Wide 1-column narrative box with soft cream background tint, crisp dark charcoal border frame, clean body text alignment, and balanced side padding.
 
 ---
 
@@ -78,9 +71,7 @@
 |---------|---------|---------|
 | **Research & Literature:**<br>Lorem ipsum dolor sit amet, consectetur adipiscing elit. | **Data Collection Goals:**<br>Lorem ipsum dolor sit amet, consectetur adipiscing elit. | **Drafting & Synthesis:**<br>Lorem ipsum dolor sit amet, consectetur adipiscing elit. |
 
-**Visual Style:** Hand-Drawn Brush  
-**Visuals needed:** 3 brush-drawn icons (smiling highlighter marker, target note, checklist sheet) illustrating Research & Literature, Data Collection Goals, Drafting & Synthesis.  
-**Visual Note:** 3 clean cards accented with expressive hand-drawn brush illustrations and organic ink strokes.
+**Visual Note:** 3 balanced white grid cards framed by light charcoal borders, warm amber and sage top header bars, consistent body spacing, and wide outer margins.
 
 ---
 
@@ -94,9 +85,7 @@
 |---------|---------|---------|---------|
 | **Main Method:**<br>Lorem ipsum dolor sit amet, consectetur adipiscing elit. | **Execution Strategy:**<br>Lorem ipsum dolor sit amet, consectetur adipiscing elit. | **Quality Control:**<br>Lorem ipsum dolor sit amet, consectetur adipiscing elit. | **Final Review:**<br>Lorem ipsum dolor sit amet, consectetur adipiscing elit. |
 
-**Visual Style:** Hand-Drawn Brush  
-**Visuals needed:** 4 connected brush-drawn flowchart cards and hand-drawn arrows illustrating Main Method, Execution Strategy, Quality Control, Final Review.  
-**Visual Note:** 4 clean cards accented with expressive hand-drawn brush illustrations and organic ink strokes.
+**Visual Note:** 4 balanced white grid cards framed by light charcoal borders, warm amber and sage top header bars, consistent body spacing, and wide outer margins.
 
 ---
 
@@ -110,9 +99,7 @@
 |---------|---------|
 | **Evaluating Key Factors:**<br>Lorem ipsum dolor sit amet, consectetur adipiscing elit. | **Core Findings:**<br>Lorem ipsum dolor sit amet, consectetur adipiscing elit. |
 
-**Visual Style:** Hand-Drawn Brush  
-**Visuals needed:** 2 hand-drawn brush illustrations (team reviewing notes at table & checklist paper with red ticks) illustrating Evaluating Key Factors, Core Findings.  
-**Visual Note:** 2 clean cards accented with expressive hand-drawn brush illustrations and organic ink strokes.
+**Visual Note:** 2 balanced white grid cards framed by light charcoal borders, warm amber and sage top header bars, consistent body spacing, and wide outer margins.
 
 ---
 
@@ -126,9 +113,7 @@
 |---------|
 | Lorem ipsum dolor sit amet, consectetur adipiscing elit. |
 
-**Visual Style:** Hand-Drawn Brush  
-**Visuals needed:** proud team conductor or brush-ink checkmark badge highlighting the key result.  
-**Visual Note:** Centered 1-column highlight slide featuring bold brush-ink checkmark celebration badge.
+**Visual Note:** Centered 1-column highlight banner on soft cream card with crisp charcoal trim, warm yellow highlight bar, bold summary typography, and generous side margins.
 
 ---
 
@@ -142,19 +127,64 @@
 |---------|---------|---------|
 | **Key Takeaways:**<br>Lorem ipsum dolor sit amet, consectetur adipiscing elit. | **Future Opportunities:**<br>Lorem ipsum dolor sit amet, consectetur adipiscing elit. | **Final Recommendations:**<br>Lorem ipsum dolor sit amet, consectetur adipiscing elit. |
 
-**Visual Style:** Hand-Drawn Brush  
-**Visuals needed:** 3 brush-ink takeaway icons (red-tick checklist, smiling highlighter, idea bulb note) illustrating Key Takeaways, Future Opportunities, Final Recommendations.  
-**Visual Note:** 3 clean cards accented with expressive hand-drawn brush illustrations and organic ink strokes.
+**Visual Note:** 3 clean closing columns inside soft bordered boxes with warm sage accent bars, tidy heading hierarchy, and generous bottom whitespace.
 
 ---
 
 ### PAGE 10 - THANK YOU
 **Layout:** Back cover  
-**Visual Style:** Hand-Drawn Brush  
-**Visuals needed:** hand-drawn smiling chalkboard or waving team sketch badge matching Page 1 cover.  
-**Visual Note:** Minimalist closing slide with playful hand-drawn brush doodle matching Page 1 cover.  
+**Visual Note:** Minimalist white closing slide matching Page 1 cover typography, subtle border accent, centered contact footer block, and 45% open space.  
 
 **Text:**
 - Thank You
 - Peer Evaluation System Presentation For Teachers
 - www.reallygreatsite.com
+
+---
+
+### PAGE 11 - RESOURCE PAGE (ILLUSTRATION ELEMENTS)
+**Layout:** Resource page (Canva reusable illustration set)  
+**Visual Style:** Hand-Drawn Brush Illustration  
+**Illustration Theme:** Space & Antariksa  
+
+#### Elements (30)
+Each is a complete standalone illustration or scene matching this theme, not a fragment.
+
+1. **Astronaut floating happily in space** — smiling explorer in white spacesuit waving gently
+2. **Red and white rocket blasting off** — sleek upright rocket shooting bright orange flame stars
+3. **Glowing yellow crescent moon and stars** — smiling moon curve surrounded by sparkling gold stars
+4. **Golden ringed Saturn planet floating** — striped cream planet tilted cleanly inside wide rings
+5. **Bright shooting star with golden tail** — fast streaking star leaving sparkling dust ribbon
+6. **Blue tripod sky telescope pointing up** — classic brass-trimmed backyard telescope angled at night sky
+7. **Orbiting space satellite with solar wings** — silver communication satellite spreading two blue panels
+8. **Large modular space station gliding** — orbiting white research hub floating high above Earth
+9. **Icy blue comet streaking past stars** — bright glowing comet trailing crisp ice tail
+10. **Six-wheel Mars exploration rover** — small orange-and-white rover rolling over red crater
+11. **White astronaut space helmet visor** — round protective visor reflecting colorful planet stars
+12. **Solar system planets lined up neatly** — warm yellow sun flanked by colorful orbiting planets
+13. **Colorful purple and blue nebula cloud** — swirling starry space cloud glowing softly in night sky
+14. **Friendly green alien in round saucer** — cute three-eyed alien smiling inside silver UFO
+15. **Half-lit Earth globe seen from orbit** — blue and green planet glowing against dark starry sky
+16. **Cratered full moon surface sphere** — pale gray round moon marked with gentle round craters
+17. **Red planet Mars in dusty glow** — warm rust-red sphere floating calmly near tiny moons
+18. **Constellation Dipper stars connected** — seven bright stars linked cleanly by thin white lines
+19. **Astronaut planting tiny flag on moon** — space explorer standing proudly beside white lunar lander
+20. **White space shuttle flying upward** — winged reusable spacecraft gliding cleanly past clouds
+21. **Giant glowing orange sun with flares** — bright warm solar sphere radiating gentle golden loops
+22. **Tethered spacewalk astronaut waving** — floating explorer attached safely by white line to craft
+23. **Meteor rock tumbling past stars** — textured gray space asteroid floating gently in orbit
+24. **Observatory white dome with telescope** — hilltop astronomy dome opening calmly toward starry night
+25. **Rocket blueprint sketch on blueprint pad** — technical drawing showing neat fin and nose cone
+26. **Binoculars stargazing at night clouds** — black field binoculars pointed up toward Milky Way
+27. **Floating zero-gravity fruit snack** — playful apples and juice pouch drifting inside cabin
+28. **Space mission patch embroidered badge** — round blue cloth badge showing rocket orbiting golden stars
+29. **Ice blue distant planet Neptune** — cool deep-blue striped giant floating with tiny moon
+30. **Two kids looking through sky telescope** — boy and girl gazing excitedly at glowing full moon
+
+#### Composition Notes
+- Full standalone character, object, and scene illustrations ready for any slide
+- Every item works on its own for slide cards, cover accents, stickers, or social posts
+- Good mix of single items, friendly characters, tools, and simple scenes
+
+#### Reference Prompt
+Hand-drawn brush illustration set of space & antariksa — astronaut floating happily in space, red and white rocket blasting off, glowing yellow crescent moon and stars, golden ringed saturn planet floating, bright shooting star with golden tail, blue tripod sky telescope pointing up, orbiting space satellite with solar wings, large modular space station gliding, and related standalone elements. Warm organic color palette of dark charcoal ink, sage green, mustard yellow, warm coral, and soft cream. Expressive hand-drawn brush linework with playful casual shapes and light flat color fills. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.

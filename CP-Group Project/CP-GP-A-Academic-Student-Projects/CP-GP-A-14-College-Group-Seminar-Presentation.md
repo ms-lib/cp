@@ -3,17 +3,16 @@
 
 **Sub-Topic:** A - Academic & Student Group Projects  
 **Style:** Creative, Illustrated, Sketch, Playful  
+**Visual Style:** Hand-Drawn Brush Illustration  
 
-**Total Pages:** 10 halaman  
+**Total Pages:** 10 halaman + Page 11 Resource Page (30 Illustration Elements)  
 **Pattern Kolom:** 1→1→2→1→3→4→2→1→3→1  
 
 ---
 
 ### PAGE 1 - GROUP PROJECT
 **Layout:** Cover page  
-**Visual Style:** Hand-Drawn Brush  
-**Visuals needed:** expressive brush-line team flowchart, smiling chalkboard or checklist sketch, and highlighter accents for College Group Seminar Presentation.  
-**Visual Note:** Clean white cover with expressive hand-drawn brush flowchart, green chalkboard, and checklist accents.  
+**Visual Note:** Clean modern white cover layout with warm cream top strip, dark charcoal brush-style border frame, bright coral and sage accent shapes, bold title hierarchy for College Group Seminar Presentation, and 40% white space. Use Title Case for the title.  
 
 **Text:**
 - Subtitle: Interactive Discussion and Research Panel Slides
@@ -30,9 +29,7 @@
 |---------|
 | **Morgan Maxwell** – Student Lead  <br>**Estelle Darcy** – Researcher  <br>**Rowan Davis** – Editor  <br>**Taylor Brooks** – Speaker  <br><br>Lorem ipsum dolor sit amet, consectetur adipiscing elit. |
 
-**Visual Style:** Hand-Drawn Brush  
-**Visuals needed:** hand-drawn brush team conductor-and-collaborators sketch beside member roles.  
-**Visual Note:** Clean 1-column team roster framed with hand-drawn brush character doodles.
+**Visual Note:** Clean 1-column white intro layout with soft beige frame box, subtle charcoal divider line, neat member roster spacing, and 40% open white space.
 
 ---
 
@@ -46,9 +43,7 @@
 |---------|---------|
 | **Project Research Scope:**<br>Lorem ipsum dolor sit amet, consectetur adipiscing elit. | **Team Task Allocation:**<br>Lorem ipsum dolor sit amet, consectetur adipiscing elit. |
 
-**Visual Style:** Hand-Drawn Brush  
-**Visuals needed:** 2 brush-ink spot illustrations (teammates discussing over coffee & books or mind-map notes) illustrating Project Research Scope, Team Task Allocation.  
-**Visual Note:** 2 clean cards accented with expressive hand-drawn brush illustrations and organic ink strokes.
+**Visual Note:** 2 balanced white grid cards framed by light charcoal borders, warm amber and sage top header bars, consistent body spacing, and wide outer margins.
 
 ---
 
@@ -62,9 +57,7 @@
 |---------|
 | Lorem ipsum dolor sit amet, consectetur adipiscing elit. |
 
-**Visual Style:** Hand-Drawn Brush  
-**Visuals needed:** smiling green chalkboard illustration and hand-drawn notebook frame around the background summary.  
-**Visual Note:** Wide 1-column narrative card accented with hand-drawn chalkboard and highlighter border.
+**Visual Note:** Wide 1-column narrative box with soft cream background tint, crisp dark charcoal border frame, clean body text alignment, and balanced side padding.
 
 ---
 
@@ -78,9 +71,7 @@
 |---------|---------|---------|
 | **Research & Literature:**<br>Lorem ipsum dolor sit amet, consectetur adipiscing elit. | **Data Collection Goals:**<br>Lorem ipsum dolor sit amet, consectetur adipiscing elit. | **Drafting & Synthesis:**<br>Lorem ipsum dolor sit amet, consectetur adipiscing elit. |
 
-**Visual Style:** Hand-Drawn Brush  
-**Visuals needed:** 3 brush-drawn icons (smiling highlighter marker, target note, checklist sheet) illustrating Research & Literature, Data Collection Goals, Drafting & Synthesis.  
-**Visual Note:** 3 clean cards accented with expressive hand-drawn brush illustrations and organic ink strokes.
+**Visual Note:** 3 balanced white grid cards framed by light charcoal borders, warm amber and sage top header bars, consistent body spacing, and wide outer margins.
 
 ---
 
@@ -94,9 +85,7 @@
 |---------|---------|---------|---------|
 | **Main Method:**<br>Lorem ipsum dolor sit amet, consectetur adipiscing elit. | **Execution Strategy:**<br>Lorem ipsum dolor sit amet, consectetur adipiscing elit. | **Quality Control:**<br>Lorem ipsum dolor sit amet, consectetur adipiscing elit. | **Final Review:**<br>Lorem ipsum dolor sit amet, consectetur adipiscing elit. |
 
-**Visual Style:** Hand-Drawn Brush  
-**Visuals needed:** 4 connected brush-drawn flowchart cards and hand-drawn arrows illustrating Main Method, Execution Strategy, Quality Control, Final Review.  
-**Visual Note:** 4 clean cards accented with expressive hand-drawn brush illustrations and organic ink strokes.
+**Visual Note:** 4 balanced white grid cards framed by light charcoal borders, warm amber and sage top header bars, consistent body spacing, and wide outer margins.
 
 ---
 
@@ -110,9 +99,7 @@
 |---------|---------|
 | **Evaluating Key Factors:**<br>Lorem ipsum dolor sit amet, consectetur adipiscing elit. | **Core Findings:**<br>Lorem ipsum dolor sit amet, consectetur adipiscing elit. |
 
-**Visual Style:** Hand-Drawn Brush  
-**Visuals needed:** 2 hand-drawn brush illustrations (team reviewing notes at table & checklist paper with red ticks) illustrating Evaluating Key Factors, Core Findings.  
-**Visual Note:** 2 clean cards accented with expressive hand-drawn brush illustrations and organic ink strokes.
+**Visual Note:** 2 balanced white grid cards framed by light charcoal borders, warm amber and sage top header bars, consistent body spacing, and wide outer margins.
 
 ---
 
@@ -126,9 +113,7 @@
 |---------|
 | Lorem ipsum dolor sit amet, consectetur adipiscing elit. |
 
-**Visual Style:** Hand-Drawn Brush  
-**Visuals needed:** proud team conductor or brush-ink checkmark badge highlighting the key result.  
-**Visual Note:** Centered 1-column highlight slide featuring bold brush-ink checkmark celebration badge.
+**Visual Note:** Centered 1-column highlight banner on soft cream card with crisp charcoal trim, warm yellow highlight bar, bold summary typography, and generous side margins.
 
 ---
 
@@ -142,19 +127,64 @@
 |---------|---------|---------|
 | **Key Takeaways:**<br>Lorem ipsum dolor sit amet, consectetur adipiscing elit. | **Future Opportunities:**<br>Lorem ipsum dolor sit amet, consectetur adipiscing elit. | **Final Recommendations:**<br>Lorem ipsum dolor sit amet, consectetur adipiscing elit. |
 
-**Visual Style:** Hand-Drawn Brush  
-**Visuals needed:** 3 brush-ink takeaway icons (red-tick checklist, smiling highlighter, idea bulb note) illustrating Key Takeaways, Future Opportunities, Final Recommendations.  
-**Visual Note:** 3 clean cards accented with expressive hand-drawn brush illustrations and organic ink strokes.
+**Visual Note:** 3 clean closing columns inside soft bordered boxes with warm sage accent bars, tidy heading hierarchy, and generous bottom whitespace.
 
 ---
 
 ### PAGE 10 - THANK YOU
 **Layout:** Back cover  
-**Visual Style:** Hand-Drawn Brush  
-**Visuals needed:** hand-drawn smiling chalkboard or waving team sketch badge matching Page 1 cover.  
-**Visual Note:** Minimalist closing slide with playful hand-drawn brush doodle matching Page 1 cover.  
+**Visual Note:** Minimalist white closing slide matching Page 1 cover typography, subtle border accent, centered contact footer block, and 45% open space.  
 
 **Text:**
 - Thank You
 - College Group Seminar Presentation
 - www.reallygreatsite.com
+
+---
+
+### PAGE 11 - RESOURCE PAGE (ILLUSTRATION ELEMENTS)
+**Layout:** Resource page (Canva reusable illustration set)  
+**Visual Style:** Hand-Drawn Brush Illustration  
+**Illustration Theme:** Teacher & Classroom Tools  
+
+#### Elements (30)
+Each is a complete standalone illustration or scene matching this theme, not a fragment.
+
+1. **Smiling teacher pointing at chalkboard** — friendly educator holding wooden pointer beside green board
+2. **Teacher reading storybook aloud** — kind teacher sitting in chair holding open colorful book
+3. **Teacher greeting arriving students** — educator smiling warmly at classroom door with waving hand
+4. **Teacher checking homework notebook** — educator holding red grading pen over open notebook
+5. **Wide green classroom chalkboard** — wooden-framed board displaying simple white chalk stars
+6. **Colorful chalk sticks box** — open box showing white, yellow, and pink chalk sticks
+7. **Wooden teacher desk apple** — shiny red apple with green leaf sitting on stacked books
+8. **Spinning classroom world globe** — blue and green desk globe mounted on wooden stand
+9. **Stack of three colorful textbooks** — blue, yellow, and green hardcover books stacked neatly
+10. **Bright yellow school bell** — classic brass hand bell with smooth wooden grip
+11. **Clean white dry-erase board** — classroom whiteboard beside blue and orange markers
+12. **Round wooden wall clock** — clear classroom clock showing ten o'clock morning time
+13. **Glass fishbowl science corner** — round bowl with tiny orange goldfish by classroom window
+14. **Gold star sticker sheet** — bright yellow star stickers neatly arranged for student rewards
+15. **Wooden attendance clipboard** — classroom list clipped cleanly beside sharpened pencil
+16. **Desk organizer cup with pens** — ceramic cup filled with scissors, rulers, and markers
+17. **Student wooden desk and chair** — clean classroom study desk topped with closed notebook
+18. **Colorful alphabet wall banner** — triangle flags spelling simple cheerful classroom letters
+19. **Sand hourglass classroom timer** — three-minute clear timer filled with golden sand
+20. **School backpack beside locker** — navy canvas backpack resting next to clean book pile
+21. **Art project paper folder** — bright green pocket folder holding student drawings
+22. **Classroom calendar chart board** — simple monthly grid marked with colorful sunny days
+23. **Box of colored wax crayons** — bright yellow box showing twelve sharp crayon tips
+24. **Plastic triangle geometry set** — clear protractor and set square resting beside compass
+25. **Paper certificate with ribbon** — rolled achievement scroll tied neatly with red ribbon
+26. **Small potted desk fern** — green leafy classroom plant brightening teacher windowsill
+27. **Stack of graded quiz sheets** — neat paper pile stamped with happy smiley badge
+28. **Wooden bookcase with labeled bins** — tidy classroom shelf holding colorful reading baskets
+29. **Red whistle on blue lanyard** — teacher recess whistle hanging from woven neck strap
+30. **Welcome chalkboard door sign** — hanging wooden plaque greeting students to class
+
+#### Composition Notes
+- Full standalone character, object, and scene illustrations ready for any slide
+- Every item works on its own for slide cards, cover accents, stickers, or social posts
+- Good mix of single items, friendly characters, tools, and simple scenes
+
+#### Reference Prompt
+Hand-drawn brush illustration set of teacher & classroom tools — smiling teacher pointing at chalkboard, teacher reading storybook aloud, teacher greeting arriving students, teacher checking homework notebook, wide green classroom chalkboard, colorful chalk sticks box, wooden teacher desk apple, spinning classroom world globe, and related standalone elements. Warm organic color palette of dark charcoal ink, sage green, mustard yellow, warm coral, and soft cream. Expressive hand-drawn brush linework with playful casual shapes and light flat color fills. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.

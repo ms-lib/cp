@@ -5,18 +5,17 @@
 **Main Keywords:** global warming, climate balance, greenhouse gases, green technology, climate action, everyday habits  
 **Audience:** Students, General Public, Community Groups, Eco-Advocates  
 **Style:** Illustrated, Bold, Vibrant, Clean  
+**Visual Style:** Illustration with Outline  
 **Tone:** Clear, inspiring, positive  
 
-**Total Pages:** 10 halaman  
+**Total Pages:** 10 halaman + Page 11 Resource Page (30 Illustration Elements)  
 **Pattern Kolom:** 1→1→3→4→2→3→3→1→2→1  
 
 ---
 
 ### PAGE 1 - COVER
 **Layout:** Cover page  
-**Visual Style:** Outline with Icon  
-**Visuals needed:** crisp black-outline character and bold icon centerpiece in cobalt blue, orange, and yellow for Global Warming: Understanding The Heat & Action.  
-**Visual Note:** Clean white cover featuring crisp black-outline character and bold blue, orange, and yellow strategy icons.  
+**Visual Note:** Clean modern eco design. Crisp white background with cobalt blue, bright orange, and golden yellow accents, featuring bold black-outline character and eco icons for Global Warming Basics. Use Title Case for the title.  
 
 **Text:**
 - Title: Global Warming Basics
@@ -36,9 +35,7 @@
 |---------|
 | Global warming is the gradual rise in Earth's average surface temperature over time. Excess greenhouse gases trap warm heat inside the atmosphere and shift natural climate patterns. Understanding these changes helps families, schools, and communities take practical daily steps toward a cooler, balanced planet. |
 
-**Visual Style:** Outline with Icon  
-**Visuals needed:** bold black-outline presenter character beside a clean chart board or globe spot icon.  
-**Visual Note:** Clean 1-column intro box paired with an outline character and summary spot icon.
+**Visual Note:** White 1-column intro card with crisp black border, blue title header bar, spot illustration space, and 40% white space.
 
 ---
 
@@ -52,9 +49,7 @@
 |---------|---------|---------|
 | **01. Forest Clearing:**<br>Fewer trees mean less carbon dioxide gets absorbed naturally. | **02. Farming Practices:**<br>Certain livestock and crop methods release extra methane gas. | **03. Fossil Fuel Use:**<br>Burning coal, oil, and gas adds heat-trapping emissions. |
 
-**Visual Style:** Outline with Icon  
-**Visuals needed:** 3 bold black-outline icons in cobalt blue, orange, and yellow illustrating Forest Clearing, Farming Practices, Fossil Fuel Use.  
-**Visual Note:** 3 clean vector cards featuring crisp black-outline icons in blue, orange, and yellow.
+**Visual Note:** 3 equal white cards in a clean grid with bold black borders, bright orange and yellow top accents, and clear sans-serif text.
 
 ---
 
@@ -68,9 +63,7 @@
 |---------|---------|---------|---------|
 | **Rising Sea Levels:**<br>Warming oceans expand and gradually reach low coastal shores. | **Melting Ice Caps:**<br>Polar glaciers shrink faster during warmer summer months. | **Shifting Weather:**<br>Heatwaves and heavy rainstorms happen more frequently worldwide. | **Habitat Changes:**<br>Plants and wildlife adapt as local seasons shift earlier. |
 
-**Visual Style:** Outline with Icon  
-**Visuals needed:** 4 bold black-outline icons in cobalt blue, orange, and yellow illustrating Rising Sea Levels, Melting Ice Caps, Shifting Weather, Habitat Changes.  
-**Visual Note:** 4 clean vector cards featuring crisp black-outline icons in blue, orange, and yellow.
+**Visual Note:** 4 equal white cards in a clean grid with bold black borders, bright orange and yellow top accents, and clear sans-serif text.
 
 ---
 
@@ -84,9 +77,7 @@
 |---------|---------|
 | **Communities & Wellbeing:**<br>Warmer temperatures influence clean water access, crop harvests, and daily comfort. | **Jobs & Local Economies:**<br>Changing weather patterns shape farming, shipping, and outdoor work schedules. |
 
-**Visual Style:** Outline with Icon  
-**Visuals needed:** 2 bold black-outline icons in cobalt blue, orange, and yellow illustrating Communities & Wellbeing, Jobs & Local Economies.  
-**Visual Note:** 2 clean vector cards featuring crisp black-outline icons in blue, orange, and yellow.
+**Visual Note:** 2 equal white cards in a clean grid with bold black borders, bright orange and yellow top accents, and clear sans-serif text.
 
 ---
 
@@ -100,9 +91,7 @@
 |---------|---------|---------|
 | **Shared Climate Goals:**<br>Nations cooperate under agreements to keep global warming under 1.5 degrees. | **Clean Technology:**<br>Solar panels, wind turbines, and hydro power replace fossil fuels. | **Youth & Community Voices:**<br>Local groups encourage smart green policies and tree-planting drives. |
 
-**Visual Style:** Outline with Icon  
-**Visuals needed:** 3 bold black-outline icons in cobalt blue, orange, and yellow illustrating Shared Climate Goals, Clean Technology, Youth & Community Voices.  
-**Visual Note:** 3 clean vector cards featuring crisp black-outline icons in blue, orange, and yellow.
+**Visual Note:** 3 equal white cards in a clean grid with bold black borders, bright orange and yellow top accents, and clear sans-serif text.
 
 ---
 
@@ -116,9 +105,7 @@
 |---------|---------|---------|
 | **Ride Public Transit:**<br>Choosing buses, trains, or bikes lowers daily travel emissions. | **Enjoy More Plant Meals:**<br>Adding plant-based dishes each week trims food-related methane. | **Save Power At Home:**<br>Turn off unused lights and pick energy-efficient home appliances. |
 
-**Visual Style:** Outline with Icon  
-**Visuals needed:** 3 bold black-outline icons in cobalt blue, orange, and yellow illustrating Ride Public Transit, Enjoy More Plant Meals, Save Power At Home.  
-**Visual Note:** 3 clean vector cards featuring crisp black-outline icons in blue, orange, and yellow.
+**Visual Note:** 3 equal white cards in a clean grid with bold black borders, bright orange and yellow top accents, and clear sans-serif text.
 
 ---
 
@@ -132,9 +119,7 @@
 |---------|
 | Caring for Earth's climate today protects healthy harvests, fresh water, and thriving ecosystems for tomorrow. Every thoughtful habit—from saving electricity to supporting clean local transport—helps keep nature balanced and builds a brighter, steadier future for the next generation to enjoy. |
 
-**Visual Style:** Outline with Icon  
-**Visuals needed:** optimistic black-outline character with rising arrow and target icon framing the reflection.  
-**Visual Note:** Warm wide vector banner in bold black-outline blue, orange, and yellow centering one clean paragraph.
+**Visual Note:** Wide white banner box with bold black outline frame and cobalt blue accent bar centering one short paragraph.
 
 ---
 
@@ -148,20 +133,64 @@
 |---------|---------|
 | **Support Smart Innovation:**<br>Welcome clean energy upgrades and vote for climate-aware community plans. | **Build Daily Eco Habits:**<br>Share practical tips with neighbors and keep learning at `www.reallygreatsite.com`. |
 
-**Visual Style:** Outline with Icon  
-**Visuals needed:** black-outline character holding a megaphone beside checklist and website icons.  
-**Visual Note:** 2 balanced closing columns with bold black-outline checklist and contact icons.
+**Visual Note:** 2 balanced white closing columns in clean grid frames with bright orange contact icons and tidy footer bar.
 
 ---
 
 ### PAGE 10 - BACK COVER
 **Layout:** Back cover page  
-**Visual Style:** Outline with Icon  
-**Visuals needed:** clean bold black-outline closing emblem in blue, orange, and yellow matching Page 1 cover.  
-**Visual Note:** Minimalist white closing slide with bold black-outline emblem matching Page 1 cover.  
+**Visual Note:** Minimalist white closing slide matching Page 1 cover layout with centered typography and 45% open space.
 
 **Text:**
 - Title: Thank You For Caring
 - Subtitle: Together, We Can Protect Our Planet
 - Brand: Liceria & Co.
 - Website: www.reallygreatsite.com
+
+---
+
+### PAGE 11 - RESOURCE PAGE (ILLUSTRATION ELEMENTS)
+**Layout:** Resource page (Canva reusable illustration set)  
+**Visual Style:** Illustration with Outline  
+
+#### Elements (30)
+Each is a complete standalone illustration or scene matching this topic, not a fragment.
+
+1. **Person pointing at warm Earth chart** — smiling speaker standing beside a simple globe and temperature chart
+2. **Hands holding a cool green planet** — two hands holding Earth gently with soft breeze lines
+3. **Tall green forest trees scene** — leafy green trees shading mossy woodland ground
+4. **Clean wind replacing smokestack** — arrow pointing from factory chimney toward wind turbine
+5. **Polar bear on blue ice sheet** — white bear standing on bright ice beside calm water
+6. **Sun, cloud, and soft raindrops** — yellow sun peeking behind a blue cloud with rain
+7. **Deer and fox in sunny meadow** — forest animals sharing grassy field near a pond
+8. **Happy person stretching in sunny park** — smiling person enjoying warm sun and green trees
+9. **Tablet showing green solar chart** — hand holding tablet with simple sun and wind graphs
+10. **Three friends planting young trees** — smiling volunteers digging and watering a small tree
+11. **Clean electric city bus and train** — quiet public tram stopping beside a shady tree
+12. **Healthy veggie dinner bowl** — wooden bowl filled with beans, greens, and rice
+13. **Home battery and green power meter** — clean white battery box next to an energy dial
+14. **Sunburst thermometer in green zone** — round weather gauge resting in cool green zone
+15. **Row of sunny solar roof houses** — three cozy houses topped with blue solar panels
+16. **Youth speaker holding a megaphone** — young person shouting eco message with leaf signs
+17. **Hand flipping off wall power strip** — hand turning off an orange strip before bedtime
+18. **Two friends watering a park sapling** — boy and girl pouring water onto young tree
+19. **World map dotted with green pins** — flat world map marked with tiny green leaves
+20. **Fresh shirts drying on backyard line** — clean cotton shirts blowing gently in outdoor breeze
+21. **Ceramic coffee mug on sunny sill** — warm reusable cup sitting beside potted green fern
+22. **Washer dial set to cold wash** — front-load laundry machine set to cool blue leaf
+23. **Neighbors swapping books at park table** — friends trading books and tools under park shade
+24. **Students watering school herb beds** — kids tending raised vegetable boxes by sunny wall
+25. **Kitchen countertop compost scrap pail** — small lidded bin collecting vegetable peels cleanly
+26. **Wooden rain barrel beside garden shed** — sturdy barrel catching clean rainwater off shed roof
+27. **Cozy living room with sealed window** — warm indoor sofa lit by efficient floor lamp
+28. **Cloth tote filled with red apples** — reusable market bag loaded with crisp orchard apples
+29. **Wooden door with tight draft strip** — neat door seal keeping home air warm indoors
+30. **Family walking kids to school path** — parents and children walking down sunny sidewalk
+
+#### Composition Notes
+- Full standalone character, object, and scene illustrations ready for any slide
+- Every item works on its own for slide cards, cover accents, stickers, or social posts
+- Good mix of single icons, characters, pairs, and simple outdoor scenes
+
+#### Reference Prompt
+Outline with icon vector illustration of global warming: understanding the heat & action — person pointing at warm earth chart, hands holding a cool green planet, tall green forest trees scene, clean wind replacing smokestack, polar bear on blue ice sheet, sun, cloud, and soft raindrops, deer and fox in sunny meadow, happy person stretching in sunny park, and related eco scenes. Bright flat color palette of cobalt blue, orange, yellow, and white. Crisp black outlines, bold simple shapes, flat color fill, no gradients or heavy texture. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.

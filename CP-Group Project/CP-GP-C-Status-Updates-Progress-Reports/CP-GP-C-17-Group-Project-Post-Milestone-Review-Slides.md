@@ -3,17 +3,16 @@
 
 **Sub-Topic:** C - Progress & Status Updates  
 **Style:** Cartoon, Modern, Clean, Colorful  
+**Visual Style:** Flat Cartoon Illustration  
 
-**Total Pages:** 10 halaman  
+**Total Pages:** 10 halaman + Page 11 Resource Page (30 Illustration Elements)  
 **Pattern Kolom:** 1→1→2→1→3→4→2→1→3→1  
 
 ---
 
 ### PAGE 1 - PROJECT PRESENTATION
 **Layout:** Cover page  
-**Visual Style:** Flat Cartoon  
-**Visuals needed:** friendly colorful flat cartoon team characters (holding tablet, building model, or magnifying glass) with clean modern layout for Group Project Post-Milestone Review Slides.  
-**Visual Note:** Bright clean cover featuring friendly flat cartoon team characters in warm orange, navy, and soft pastel tones.  
+**Visual Note:** Bright modern white cover layout with deep navy and warm orange color blocks, clean geometric rounded framing, bold sans-serif title styling for Group Project Post-Milestone Review Slides, and 40% white space. Use Title Case for the title.  
 
 **Text:**
 - Subtitle: Reflecting on Achieved Goals and Optimizing Next Phase
@@ -30,9 +29,7 @@
 |---------|
 | **Drew Feig**  <br>**Adeline Palmerston**  <br>**Olivia Wilson**  <br><br>Lorem ipsum dolor sit amet, consectetur adipiscing elit. |
 
-**Visual Style:** Flat Cartoon  
-**Visuals needed:** colorful flat cartoon character avatars (student with backpack, manager in blazer, hard-hat specialist, cheerful yellow mascot) for each member.  
-**Visual Note:** Clean 1-column team lineup paired with colorful flat cartoon portrait avatars.
+**Visual Note:** Clean 1-column white roster layout with soft pastel card block, navy heading bar, structured line spacing, and 40% breathing space.
 
 ---
 
@@ -46,9 +43,7 @@
 |---------|---------|
 | Lorem ipsum dolor sit amet, consectetur adipiscing elit. | Lorem ipsum dolor sit amet, consectetur adipiscing elit.<br><br>Lorem ipsum dolor sit amet, consectetur adipiscing elit. |
 
-**Visual Style:** Flat Cartoon  
-**Visuals needed:** 2 flat cartoon illustrations (character holding presentation board & mascot pointing upward) illustrating Introduction.  
-**Visual Note:** 2 clean rounded cards paired with colorful flat cartoon characters and soft pastel icons.
+**Visual Note:** 2 rounded white content cards in an even grid with bright orange and navy accent headers, crisp borders, and clear visual hierarchy.
 
 ---
 
@@ -62,9 +57,7 @@
 |---------|
 | Lorem ipsum dolor sit amet, consectetur adipiscing elit. |
 
-**Visual Style:** Flat Cartoon  
-**Visuals needed:** cozy flat cartoon bookshelf or character reading in armchair framing the background story.  
-**Visual Note:** Wide 1-column background card framed by cozy flat cartoon bookshelf and reading character.
+**Visual Note:** Wide rounded 1-column narrative container with light warm tint background, navy left accent bar, clean sans-serif alignment, and open side margins.
 
 ---
 
@@ -78,9 +71,7 @@
 |---------|---------|---------|
 | **Research & Literature:**<br>Lorem ipsum dolor sit amet, consectetur adipiscing elit. | **Data Collection Goals:**<br>Lorem ipsum dolor sit amet, consectetur adipiscing elit. | **Drafting & Synthesis:**<br>Lorem ipsum dolor sit amet, consectetur adipiscing elit. |
 
-**Visual Style:** Flat Cartoon  
-**Visuals needed:** 3 flat cartoon icons (mascot with smartphone, character holding tablet, mascot carrying pencil) illustrating Research & Literature, Data Collection Goals, Drafting & Synthesis.  
-**Visual Note:** 3 clean rounded cards paired with colorful flat cartoon characters and soft pastel icons.
+**Visual Note:** 3 rounded white content cards in an even grid with bright orange and navy accent headers, crisp borders, and clear visual hierarchy.
 
 ---
 
@@ -94,9 +85,7 @@
 |---------|---------|---------|---------|
 | **Main Method:**<br>Lorem ipsum dolor sit amet, consectetur adipiscing elit. | **Execution Strategy:**<br>Lorem ipsum dolor sit amet, consectetur adipiscing elit. | **Quality Control:**<br>Lorem ipsum dolor sit amet, consectetur adipiscing elit. | **Final Review:**<br>Lorem ipsum dolor sit amet, consectetur adipiscing elit. |
 
-**Visual Style:** Flat Cartoon  
-**Visuals needed:** 4 clean flat cartoon workflow characters (mascot on laptop, specialist with magnifying glass, planner, bookshelf) illustrating Main Method, Execution Strategy, Quality Control, Final Review.  
-**Visual Note:** 4 clean rounded cards paired with colorful flat cartoon characters and soft pastel icons.
+**Visual Note:** 4 rounded white content cards in an even grid with bright orange and navy accent headers, crisp borders, and clear visual hierarchy.
 
 ---
 
@@ -110,9 +99,7 @@
 |---------|---------|
 | **Evaluating Key Factors:**<br>Lorem ipsum dolor sit amet, consectetur adipiscing elit. | **Core Findings:**<br>Lorem ipsum dolor sit amet, consectetur adipiscing elit. |
 
-**Visual Style:** Flat Cartoon  
-**Visuals needed:** 2 flat cartoon analytical scenes (hard-hat engineer inspecting model & mascot studying laptop) illustrating Evaluating Key Factors, Core Findings.  
-**Visual Note:** 2 clean rounded cards paired with colorful flat cartoon characters and soft pastel icons.
+**Visual Note:** 2 rounded white content cards in an even grid with bright orange and navy accent headers, crisp borders, and clear visual hierarchy.
 
 ---
 
@@ -126,9 +113,7 @@
 |---------|
 | Lorem ipsum dolor sit amet, consectetur adipiscing elit. |
 
-**Visual Style:** Flat Cartoon  
-**Visuals needed:** flat cartoon character holding city model or cute mascot cheering with sparkles around the final result.  
-**Visual Note:** Centered 1-column result spotlight featuring cheerful flat cartoon character celebration.
+**Visual Note:** Wide rounded highlight banner in soft navy tint with bold orange header stripe centering key summary text and wide outer margins.
 
 ---
 
@@ -142,19 +127,64 @@
 |---------|---------|---------|
 | **Key Takeaways:**<br>Lorem ipsum dolor sit amet, consectetur adipiscing elit. | **Future Opportunities:**<br>Lorem ipsum dolor sit amet, consectetur adipiscing elit. | **Final Recommendations:**<br>Lorem ipsum dolor sit amet, consectetur adipiscing elit. |
 
-**Visual Style:** Flat Cartoon  
-**Visuals needed:** 3 clean flat cartoon icons (mascot raising hand with idea, bookshelf resource, smiling pair) illustrating Key Takeaways, Future Opportunities, Final Recommendations.  
-**Visual Note:** 3 clean rounded cards paired with colorful flat cartoon characters and soft pastel icons.
+**Visual Note:** 3 balanced rounded closing columns with pastel background tints, clean navy headings, tidy spacing, and open bottom margins.
 
 ---
 
 ### PAGE 10 - THANK YOU
 **Layout:** Back cover  
-**Visual Style:** Flat Cartoon  
-**Visuals needed:** smiling flat cartoon character wave and cute yellow mascot badge matching Page 1 cover.  
-**Visual Note:** Clean closing slide with friendly flat cartoon mascot wave matching Page 1 cover.  
+**Visual Note:** Minimalist clean closing slide matching Page 1 cover palette, centered geometric accent bar, neat website footer, and 45% white space.  
 
 **Text:**
 - Thank You
 - Group Project Post-Milestone Review Slides
 - www.reallygreatsite.com
+
+---
+
+### PAGE 11 - RESOURCE PAGE (ILLUSTRATION ELEMENTS)
+**Layout:** Resource page (Canva reusable illustration set)  
+**Visual Style:** Flat Cartoon Illustration  
+**Illustration Theme:** Chef & Kitchen Tools  
+
+#### Elements (30)
+Each is a complete standalone illustration or scene matching this theme, not a fragment.
+
+1. **Smiling chef stirring big pot** — happy cook in tall white hat stirring warm soup pot
+2. **Female chef holding fresh tray** — chef carrying warm baked bread loaves on wooden board
+3. **Chef tossing veggies in pan** — cook smiling while flipping colorful chopped veggies in skillet
+4. **Chef seasoning a salad bowl** — friendly chef sprinkling herbs over bright green bowl
+5. **Tall white pleated chef hat** — classic puffy cotton cook toque standing upright
+6. **Sharp stainless chef knife** — clean kitchen blade with dark wooden handle on board
+7. **Wooden round cutting board** — warm wood chopping board with handy hanging hole
+8. **Deep red soup stockpot** — two-handled cooking pot with silver lid resting on top
+9. **Nonstick frying skillet pan** — wide black pan holding a sunny-side-up fried egg
+10. **Wire balloon kitchen whisk** — shiny steel whisk ready for mixing batter
+11. **Wooden cooking spoon and spatula** — crossed bamboo spoon and slotted turner set
+12. **Rolling pin with flour dust** — smooth wooden dough roller resting on dusted counter
+13. **Clean glass measuring cup** — clear jug marked with red cup lines for liquids
+14. **Colorful nesting mixing bowls** — stack of three bright ceramic bowls on kitchen shelf
+15. **Box metal cheese grater** — four-sided kitchen grater with sturdy top handle
+16. **Red fabric kitchen apron** — tied cotton cooking apron with handy front pocket
+17. **Padded oven mitt pair** — quilted heat gloves decorated with neat stripes
+18. **Silver soup serving ladle** — deep round metal ladle ready for stews
+19. **Digital kitchen timer dial** — round white timer set calmly for fifteen minutes
+20. **Glass olive oil pour bottle** — clear kitchen cruet bottle filled with golden oil
+21. **Salt and pepper wooden mills** — pair of classic turned wood spice grinders
+22. **Mesh wire kitchen strainer** — round fine sieve resting inside ceramic bowl
+23. **Electric stand cake mixer** — pastel kitchen mixer holding steel dough bowl
+24. **Striped cotton dish towel** — folded absorbent kitchen cloth hanging beside sink
+25. **Mortar and pestle herb grinder** — stone kitchen bowl used for crushing garlic and herbs
+26. **Metal vegetable peeler tool** — simple Y-shaped kitchen peeler beside fresh carrot
+27. **Pastry brush and muffin tin** — six-cup baking pan beside soft wooden butter brush
+28. **Wooden pepper spice rack** — small counter rack holding six labeled herb jars
+29. **Clean chef recipe notebook** — open kitchen notebook covered with neat ingredient notes
+30. **Warm steamed dumpling basket** — woven bamboo steamer stacked neatly on dining tray
+
+#### Composition Notes
+- Full standalone character, object, and scene illustrations ready for any slide
+- Every item works on its own for slide cards, cover accents, stickers, or social posts
+- Good mix of single items, friendly characters, tools, and simple scenes
+
+#### Reference Prompt
+Flat cartoon illustration set of chef & kitchen tools — smiling chef stirring big pot, female chef holding fresh tray, chef tossing veggies in pan, chef seasoning a salad bowl, tall white pleated chef hat, sharp stainless chef knife, wooden round cutting board, deep red soup stockpot, and related standalone elements. Bright modern color palette of warm orange, navy blue, sunny yellow, soft teal, and cream white. Rounded friendly cartoon shapes, clean simple shapes, smooth flat color fills without heavy texture. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.

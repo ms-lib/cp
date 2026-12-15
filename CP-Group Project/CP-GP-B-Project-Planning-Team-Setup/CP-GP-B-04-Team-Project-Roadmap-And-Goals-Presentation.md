@@ -3,17 +3,16 @@
 
 **Sub-Topic:** B - Project Planning & Team Setup  
 **Style:** Cartoon, Modern, Clean, Colorful  
+**Visual Style:** Flat Cartoon Illustration  
 
-**Total Pages:** 10 halaman  
+**Total Pages:** 10 halaman + Page 11 Resource Page (30 Illustration Elements)  
 **Pattern Kolom:** 1→1→2→1→3→4→2→1→3→1  
 
 ---
 
 ### PAGE 1 - PROJECT PRESENTATION
 **Layout:** Cover page  
-**Visual Style:** Flat Cartoon  
-**Visuals needed:** friendly colorful flat cartoon team characters (holding tablet, building model, or magnifying glass) with clean modern layout for Team Project Roadmap And Goals Presentation.  
-**Visual Note:** Bright clean cover featuring friendly flat cartoon team characters in warm orange, navy, and soft pastel tones.  
+**Visual Note:** Bright modern white cover layout with deep navy and warm orange color blocks, clean geometric rounded framing, bold sans-serif title styling for Team Project Roadmap And Goals Presentation, and 40% white space. Use Title Case for the title.  
 
 **Text:**
 - Subtitle: Mapping Strategic Milestones and Long-Term Deliverables
@@ -30,9 +29,7 @@
 |---------|
 | **Aaron Loeb** – Team Leader  <br>**Claudia Alves** – Operations Lead  <br>**Samira Hadid** – Resource Planner |
 
-**Visual Style:** Flat Cartoon  
-**Visuals needed:** colorful flat cartoon character avatars (student with backpack, manager in blazer, hard-hat specialist, cheerful yellow mascot) for each member.  
-**Visual Note:** Clean 1-column team lineup paired with colorful flat cartoon portrait avatars.
+**Visual Note:** Clean 1-column white roster layout with soft pastel card block, navy heading bar, structured line spacing, and 40% breathing space.
 
 ---
 
@@ -46,9 +43,7 @@
 |---------|---------|
 | Lorem ipsum dolor sit amet, consectetur adipiscing elit.<br><br>Lorem ipsum dolor sit amet, consectetur adipiscing elit. | Lorem ipsum dolor sit amet, consectetur adipiscing elit. |
 
-**Visual Style:** Flat Cartoon  
-**Visuals needed:** 2 flat cartoon illustrations (character holding presentation board & mascot pointing upward) illustrating Introduction.  
-**Visual Note:** 2 clean rounded cards paired with colorful flat cartoon characters and soft pastel icons.
+**Visual Note:** 2 rounded white content cards in an even grid with bright orange and navy accent headers, crisp borders, and clear visual hierarchy.
 
 ---
 
@@ -62,9 +57,7 @@
 |---------|
 | Lorem ipsum dolor sit amet, consectetur adipiscing elit. |
 
-**Visual Style:** Flat Cartoon  
-**Visuals needed:** cozy flat cartoon bookshelf or character reading in armchair framing the background story.  
-**Visual Note:** Wide 1-column background card framed by cozy flat cartoon bookshelf and reading character.
+**Visual Note:** Wide rounded 1-column narrative container with light warm tint background, navy left accent bar, clean sans-serif alignment, and open side margins.
 
 ---
 
@@ -78,9 +71,7 @@
 |---------|---------|---------|
 | **Research & Literature:**<br>Lorem ipsum dolor sit amet, consectetur adipiscing elit. | **Data Collection Goals:**<br>Lorem ipsum dolor sit amet, consectetur adipiscing elit. | **Drafting & Synthesis:**<br>Lorem ipsum dolor sit amet, consectetur adipiscing elit. |
 
-**Visual Style:** Flat Cartoon  
-**Visuals needed:** 3 flat cartoon icons (mascot with smartphone, character holding tablet, mascot carrying pencil) illustrating Research & Literature, Data Collection Goals, Drafting & Synthesis.  
-**Visual Note:** 3 clean rounded cards paired with colorful flat cartoon characters and soft pastel icons.
+**Visual Note:** 3 rounded white content cards in an even grid with bright orange and navy accent headers, crisp borders, and clear visual hierarchy.
 
 ---
 
@@ -94,9 +85,7 @@
 |---------|---------|---------|---------|
 | **Main Method:**<br>Lorem ipsum dolor sit amet, consectetur adipiscing elit. | **Execution Strategy:**<br>Lorem ipsum dolor sit amet, consectetur adipiscing elit. | **Quality Control:**<br>Lorem ipsum dolor sit amet, consectetur adipiscing elit. | **Final Review:**<br>Lorem ipsum dolor sit amet, consectetur adipiscing elit. |
 
-**Visual Style:** Flat Cartoon  
-**Visuals needed:** 4 clean flat cartoon workflow characters (mascot on laptop, specialist with magnifying glass, planner, bookshelf) illustrating Main Method, Execution Strategy, Quality Control, Final Review.  
-**Visual Note:** 4 clean rounded cards paired with colorful flat cartoon characters and soft pastel icons.
+**Visual Note:** 4 rounded white content cards in an even grid with bright orange and navy accent headers, crisp borders, and clear visual hierarchy.
 
 ---
 
@@ -110,9 +99,7 @@
 |---------|---------|
 | **Evaluating Key Factors:**<br>Lorem ipsum dolor sit amet, consectetur adipiscing elit. | **Core Findings:**<br>Lorem ipsum dolor sit amet, consectetur adipiscing elit. |
 
-**Visual Style:** Flat Cartoon  
-**Visuals needed:** 2 flat cartoon analytical scenes (hard-hat engineer inspecting model & mascot studying laptop) illustrating Evaluating Key Factors, Core Findings.  
-**Visual Note:** 2 clean rounded cards paired with colorful flat cartoon characters and soft pastel icons.
+**Visual Note:** 2 rounded white content cards in an even grid with bright orange and navy accent headers, crisp borders, and clear visual hierarchy.
 
 ---
 
@@ -126,9 +113,7 @@
 |---------|
 | Lorem ipsum dolor sit amet, consectetur adipiscing elit. |
 
-**Visual Style:** Flat Cartoon  
-**Visuals needed:** flat cartoon character holding city model or cute mascot cheering with sparkles around the final result.  
-**Visual Note:** Centered 1-column result spotlight featuring cheerful flat cartoon character celebration.
+**Visual Note:** Wide rounded highlight banner in soft navy tint with bold orange header stripe centering key summary text and wide outer margins.
 
 ---
 
@@ -142,19 +127,64 @@
 |---------|---------|---------|
 | **Key Takeaways:**<br>Lorem ipsum dolor sit amet, consectetur adipiscing elit. | **Future Opportunities:**<br>Lorem ipsum dolor sit amet, consectetur adipiscing elit. | **Final Recommendations:**<br>Lorem ipsum dolor sit amet, consectetur adipiscing elit. |
 
-**Visual Style:** Flat Cartoon  
-**Visuals needed:** 3 clean flat cartoon icons (mascot raising hand with idea, bookshelf resource, smiling pair) illustrating Key Takeaways, Future Opportunities, Final Recommendations.  
-**Visual Note:** 3 clean rounded cards paired with colorful flat cartoon characters and soft pastel icons.
+**Visual Note:** 3 balanced rounded closing columns with pastel background tints, clean navy headings, tidy spacing, and open bottom margins.
 
 ---
 
 ### PAGE 10 - THANK YOU
 **Layout:** Back cover  
-**Visual Style:** Flat Cartoon  
-**Visuals needed:** smiling flat cartoon character wave and cute yellow mascot badge matching Page 1 cover.  
-**Visual Note:** Clean closing slide with friendly flat cartoon mascot wave matching Page 1 cover.  
+**Visual Note:** Minimalist clean closing slide matching Page 1 cover palette, centered geometric accent bar, neat website footer, and 45% white space.  
 
 **Text:**
 - Thank You
 - Team Project Roadmap And Goals Presentation
 - www.reallygreatsite.com
+
+---
+
+### PAGE 11 - RESOURCE PAGE (ILLUSTRATION ELEMENTS)
+**Layout:** Resource page (Canva reusable illustration set)  
+**Visual Style:** Flat Cartoon Illustration  
+**Illustration Theme:** Flowers & Potted Blooms  
+
+#### Elements (30)
+Each is a complete standalone illustration or scene matching this theme, not a fragment.
+
+1. **Tall bright yellow sunflower bloom** — happy big sunflower with rich brown center and green leaves
+2. **Three pink tulips tied with ribbon** — fresh spring bouquet wrapped neatly in brown kraft paper
+3. **Classic red garden rose stem** — blooming crimson rose with neat green thorny leaves
+4. **Cheerful white daisies with yellow centers** — bunch of fresh wild daisies smiling in sunshine
+5. **Fragrant purple lavender sprig bundle** — three tied violet stems tied gently with hemp string
+6. **Pink cherry blossom blooming branch** — delicate five-petal pink blooms along curved brown twig
+7. **Cute prickly cactus in terracotta pot** — green desert cactus topped with tiny yellow flower
+8. **Floating pink lotus flower on leaf** — calm blooming water flower resting on wide green pad
+9. **Cream lily blossom with golden stamen** — graceful trumpet flower blooming on tall green stem
+10. **Soft blue hydrangea round cluster** — full fluffy ball of tiny blue garden flowers
+11. **Fluffy pink peony garden bloom** — layered soft petals opening brightly in morning sun
+12. **Bright orange marigold garden flower** — ruffled golden-orange bloom growing in tidy herb pot
+13. **White jasmine vine blossoms on sprig** — star-shaped tiny white flowers with deep green leaves
+14. **Purple orchid stem in white ceramic pot** — elegant indoor plant growing neatly along wood stake
+15. **Sunny yellow daffodil spring trumpet** — bright golden spring flower blooming beside green blades
+16. **Red wild poppy flower swaying** — delicate scarlet petals with dark center in meadow breeze
+17. **Fluffy white dandelion puff ball** — round seed head scattering tiny floating wishes in wind
+18. **Bluebell forest flower arch stem** — curved green stem hanging sweet blue bell blooms
+19. **Colorful pansy flower face trio** — purple, yellow, and white velvet garden pansies
+20. **Green watering can pouring on daisies** — yellow metal watering pot nourishing blooming garden bed
+21. **Glass mason jar bouquet of wildflowers** — clear glass jar packed with colorful meadow blooms
+22. **String of green succulent pearls** — hanging ceramic planter overflowing with round green leaves
+23. **Sunlit windowsill with three herb pots** — terracotta flower pots blooming happily on wood ledge
+24. **Pressed flower bookmark card** — clear paper bookmark decorated with flat dried daisies
+25. **Woven flower crown headband** — circle wreath braided with tiny pink buds and white blooms
+26. **Bright yellow buttercup wildflower patch** — glossy golden petals blooming cleanly in spring grass
+27. **Striped carnation flower in tiny vase** — ruffled pink bloom standing tall in glass bud vase
+28. **Green wooden flower shop cart** — two-wheel rustic cart displaying buckets of fresh blooms
+29. **Soft baby's breath white cloud sprig** — airy bunch of tiny white blossoms beside pink rose
+30. **Four-leaf clover lucky green patch** — fresh bright green clovers growing in mossy soil
+
+#### Composition Notes
+- Full standalone character, object, and scene illustrations ready for any slide
+- Every item works on its own for slide cards, cover accents, stickers, or social posts
+- Good mix of single items, friendly characters, tools, and simple scenes
+
+#### Reference Prompt
+Flat cartoon illustration set of flowers & potted blooms — tall bright yellow sunflower bloom, three pink tulips tied with ribbon, classic red garden rose stem, cheerful white daisies with yellow centers, fragrant purple lavender sprig bundle, pink cherry blossom blooming branch, cute prickly cactus in terracotta pot, floating pink lotus flower on leaf, and related standalone elements. Bright modern color palette of warm orange, navy blue, sunny yellow, soft teal, and cream white. Rounded friendly cartoon shapes, clean simple shapes, smooth flat color fills without heavy texture. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.

@@ -5,18 +5,17 @@
 **Main Keywords:** community wildlife care, local conservation, park volunteers, ethical shopping, eco groups, protect nature  
 **Audience:** Neighborhood Groups, Volunteers, Schools, Local Families  
 **Style:** Illustrated, Bold, Vibrant, Clean  
+**Visual Style:** Illustration with Outline  
 **Tone:** Warm, collaborative, friendly  
 
-**Total Pages:** 10 halaman  
+**Total Pages:** 10 halaman + Page 11 Resource Page (30 Illustration Elements)  
 **Pattern Kolom:** 1→1→2→4→3→2→3→1→2→1  
 
 ---
 
 ### PAGE 1 - COVER
 **Layout:** Cover page  
-**Visual Style:** Outline with Icon  
-**Visuals needed:** crisp black-outline character and bold icon centerpiece in cobalt blue, orange, and yellow for Community Care For Earth's Wild Animals.  
-**Visual Note:** Clean white cover featuring crisp black-outline character and bold blue, orange, and yellow strategy icons.  
+**Visual Note:** Clean modern eco design. Crisp white background with cobalt blue, bright orange, and golden yellow accents, featuring bold black-outline character and eco icons for Community Wildlife Care. Use Title Case for the title.  
 
 **Text:**
 - Title: Community Wildlife Care
@@ -36,9 +35,7 @@
 |---------|
 | Wild animals are not only found in faraway jungles—songbirds, garden bees, hedgehogs, and creek fish share our towns and parks too. When neighbors notice and welcome local wildlife with kindness, every community park and backyard becomes a healthier place for nature. |
 
-**Visual Style:** Outline with Icon  
-**Visuals needed:** bold black-outline presenter character beside a clean chart board or globe spot icon.  
-**Visual Note:** Clean 1-column intro box paired with an outline character and summary spot icon.
+**Visual Note:** White 1-column intro card with crisp black border, blue title header bar, spot illustration space, and 40% white space.
 
 ---
 
@@ -52,9 +49,7 @@
 |---------|---------|
 | **Respect Wild Spaces:**<br>Give nesting birds and park animals plenty of calm breathing room. | **Keep Bins Closed:**<br>Secure household lids so wild critters stay healthy on natural food. |
 
-**Visual Style:** Outline with Icon  
-**Visuals needed:** 2 bold black-outline icons in cobalt blue, orange, and yellow illustrating Respect Wild Spaces, Keep Bins Closed.  
-**Visual Note:** 2 clean vector cards featuring crisp black-outline icons in blue, orange, and yellow.
+**Visual Note:** 2 equal white cards in a clean grid with bold black borders, bright orange and yellow top accents, and clear sans-serif text.
 
 ---
 
@@ -68,9 +63,7 @@
 |---------|---------|---------|---------|
 | **Bee Hotels:**<br>Build wooden bee and butterfly houses along sunny park fences. | **Trail Cleanups:**<br>Gather litter monthly to keep park grass spotless. | **Tree Planting:**<br>Add fruit and nut trees for local squirrels and birds. | **Pond Care:**<br>Keep neighborhood ponds free of plastic wrappers and cups. |
 
-**Visual Style:** Outline with Icon  
-**Visuals needed:** 4 bold black-outline icons in cobalt blue, orange, and yellow illustrating Bee Hotels, Trail Cleanups, Tree Planting, Pond Care.  
-**Visual Note:** 4 clean vector cards featuring crisp black-outline icons in blue, orange, and yellow.
+**Visual Note:** 4 equal white cards in a clean grid with bold black borders, bright orange and yellow top accents, and clear sans-serif text.
 
 ---
 
@@ -84,9 +77,7 @@
 |---------|---------|---------|
 | **Dim Outdoor Lights:**<br>Warm downward porch lamps guide migrating birds calmly past towns. | **Slow Evening Drives:**<br>Watch carefully along wooded roads during dusk and dawn hours. | **Quiet Pet Walks:**<br>Keep dogs leashed near wetlands to let ground birds nest peacefully. |
 
-**Visual Style:** Outline with Icon  
-**Visuals needed:** 3 bold black-outline icons in cobalt blue, orange, and yellow illustrating Dim Outdoor Lights, Slow Evening Drives, Quiet Pet Walks.  
-**Visual Note:** 3 clean vector cards featuring crisp black-outline icons in blue, orange, and yellow.
+**Visual Note:** 3 equal white cards in a clean grid with bold black borders, bright orange and yellow top accents, and clear sans-serif text.
 
 ---
 
@@ -100,9 +91,7 @@
 |---------|---------|
 | **Nature Walk Scavenger Lists:**<br>Children love spotting butterflies, bird feathers, and tracks on park trails. | **Backyard Citizen Science:**<br>Families count seasonal garden birds and share notes with local parks. |
 
-**Visual Style:** Outline with Icon  
-**Visuals needed:** 2 bold black-outline icons in cobalt blue, orange, and yellow illustrating Nature Walk Scavenger Lists, Backyard Citizen Science.  
-**Visual Note:** 2 clean vector cards featuring crisp black-outline icons in blue, orange, and yellow.
+**Visual Note:** 2 equal white cards in a clean grid with bold black borders, bright orange and yellow top accents, and clear sans-serif text.
 
 ---
 
@@ -116,9 +105,7 @@
 |---------|---------|---------|
 | **Invite Local Experts:**<br>Ask park naturalists to lead a fun morning birdwatching walk. | **Seed Swap Table:**<br>Share packets of native clover and sunflower seeds with guests. | **Eco Crafts Corner:**<br>Make simple pinecone bird feeders using natural pantry seeds. |
 
-**Visual Style:** Outline with Icon  
-**Visuals needed:** 3 bold black-outline icons in cobalt blue, orange, and yellow illustrating Invite Local Experts, Seed Swap Table, Eco Crafts Corner.  
-**Visual Note:** 3 clean vector cards featuring crisp black-outline icons in blue, orange, and yellow.
+**Visual Note:** 3 equal white cards in a clean grid with bold black borders, bright orange and yellow top accents, and clear sans-serif text.
 
 ---
 
@@ -132,9 +119,7 @@
 |---------|
 | Caring for wild animals right outside our doors brings neighbors closer to nature and to each other. A town filled with blooming native gardens, clean creeks, and joyful birdsong feels healthier, calmer, and richer for every family living there. |
 
-**Visual Style:** Outline with Icon  
-**Visuals needed:** optimistic black-outline character with rising arrow and target icon framing the reflection.  
-**Visual Note:** Warm wide vector banner in bold black-outline blue, orange, and yellow centering one clean paragraph.
+**Visual Note:** Wide white banner box with bold black outline frame and cobalt blue accent bar centering one short paragraph.
 
 ---
 
@@ -148,20 +133,64 @@
 |---------|---------|
 | **Monthly Park Morning:**<br>First Saturday of every month, 08:30 AM at Meadow Trailhead. | **Contact Coordinators:**<br>Connect with park teams at `www.reallygreatsite.com` or `+123-456-7890`. |
 
-**Visual Style:** Outline with Icon  
-**Visuals needed:** black-outline character holding a megaphone beside checklist and website icons.  
-**Visual Note:** 2 balanced closing columns with bold black-outline checklist and contact icons.
+**Visual Note:** 2 balanced white closing columns in clean grid frames with bright orange contact icons and tidy footer bar.
 
 ---
 
 ### PAGE 10 - BACK COVER
 **Layout:** Back cover page  
-**Visual Style:** Outline with Icon  
-**Visuals needed:** clean bold black-outline closing emblem in blue, orange, and yellow matching Page 1 cover.  
-**Visual Note:** Minimalist white closing slide with bold black-outline emblem matching Page 1 cover.  
+**Visual Note:** Minimalist white closing slide matching Page 1 cover layout with centered typography and 45% open space.
 
 **Text:**
 - Title: Thank You For Caring
 - Subtitle: Local Kindness Protects Shared Wildlife
 - Brand: Hanover & Tyke
 - Website: www.reallygreatsite.com
+
+---
+
+### PAGE 11 - RESOURCE PAGE (ILLUSTRATION ELEMENTS)
+**Layout:** Resource page (Canva reusable illustration set)  
+**Visual Style:** Illustration with Outline  
+
+#### Elements (30)
+Each is a complete standalone illustration or scene matching this topic, not a fragment.
+
+1. **Kids drawing birds in park notebooks** — two children sitting on grass sketching songbirds in pads
+2. **Neighbors cleaning a forest trail** — friendly volunteers picking up stray wrappers along woodland path
+3. **Bee and butterfly on garden flowers** — orange butterfly and honeybee visiting sunny daisies
+4. **Tall green forest trees scene** — leafy green trees shading mossy woodland ground
+5. **Quiet hikers watching woodland deer** — two hikers standing calmly along marked forest trail
+6. **Protected green park hills scene** — rolling green hills filled with trees and wildflowers
+7. **Volunteers marking beach turtle nests** — two helpers placing wooden sticks around sand nest
+8. **Colorful birds splashing in garden bath** — songbirds playing in water dish beside yellow daisies
+9. **Orange butterflies on purple garden blooms** — monarch butterflies resting peacefully on native flowers
+10. **River otter floating beside jumping fish** — happy otter playing in clear river near trout
+11. **Small solar station near forest edge** — wooden wildlife post topped with small solar panel
+12. **Tiny bird sensor clipped on oak branch** — small green sound sensor resting on tree limb
+13. **Coastal mangrove roots cradling tiny crabs** — tangled shoreline roots sheltering baby crabs and fish
+14. **Warm porch lamp pointed downward at night** — soft outdoor light keeping night sky clear for birds
+15. **Leaf pile shelter by garden fence** — cozy autumn leaves sheltering a small hedgehog
+16. **Small drone dropping native tree seeds** — friendly green drone scattering seeds over bare hills
+17. **Green bamboo grove in morning light** — tall bamboo stalks shading quiet forest animals
+18. **Clean pond covered with lily pads** — calm green water dotted with frogs and dragonflies
+19. **Sunny clover patch buzzing with bees** — patch of purple clover visited by happy honeybees
+20. **Clear mountain creek with stepping stones** — clean stream running past green woodland ferns
+21. **Researcher checking young oak seedlings** — smiling gardener watering tiny trees inside greenhouse
+22. **Squirrel carrying acorn up oak trunk** — small squirrel climbing thick bark in sunny woods
+23. **Duck family swimming in calm lake** — mother duck leading ducklings across blue water
+24. **Fox peeking gently from meadow grass** — orange fox resting peacefully near tall daisies
+25. **Owl perched calmly on pine branch** — friendly brown owl sitting high in green tree
+26. **Seed packets arranged on wooden tray** — colorful wildflower seed envelopes ready for planting
+27. **Hedgehog walking safely under wood log** — tiny brown hedgehog sniffing leaves beside garden log
+28. **Woodpecker tapping high oak tree bark** — spotted bird perched vertically on sunlit forest trunk
+29. **Turtles basking on sunny river rock** — three water turtles resting warmly on flat river stones
+30. **Bees building neat honeycomb inside hive** — busy yellow bees hovering around wooden garden beehive
+
+#### Composition Notes
+- Full standalone character, object, and scene illustrations ready for any slide
+- Every item works on its own for slide cards, cover accents, stickers, or social posts
+- Good mix of single icons, characters, pairs, and simple outdoor scenes
+
+#### Reference Prompt
+Outline with icon vector illustration of community care for earth's wild animals — kids drawing birds in park notebooks, neighbors cleaning a forest trail, bee and butterfly on garden flowers, tall green forest trees scene, quiet hikers watching woodland deer, protected green park hills scene, volunteers marking beach turtle nests, colorful birds splashing in garden bath, and related eco scenes. Bright flat color palette of cobalt blue, orange, yellow, and white. Crisp black outlines, bold simple shapes, flat color fill, no gradients or heavy texture. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.

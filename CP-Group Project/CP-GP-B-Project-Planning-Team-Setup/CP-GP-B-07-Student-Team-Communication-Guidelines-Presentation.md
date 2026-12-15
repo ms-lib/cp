@@ -3,17 +3,16 @@
 
 **Sub-Topic:** B - Project Planning & Team Setup  
 **Style:** Creative, Illustrated, Sketch, Playful  
+**Visual Style:** Hand-Drawn Brush Illustration  
 
-**Total Pages:** 10 halaman  
+**Total Pages:** 10 halaman + Page 11 Resource Page (30 Illustration Elements)  
 **Pattern Kolom:** 1→1→2→1→3→4→2→1→3→1  
 
 ---
 
 ### PAGE 1 - GROUP PROJECT
 **Layout:** Cover page  
-**Visual Style:** Hand-Drawn Brush  
-**Visuals needed:** expressive brush-line team flowchart, smiling chalkboard or checklist sketch, and highlighter accents for Student Team Communication Guidelines Presentation.  
-**Visual Note:** Clean white cover with expressive hand-drawn brush flowchart, green chalkboard, and checklist accents.  
+**Visual Note:** Clean modern white cover layout with warm cream top strip, dark charcoal brush-style border frame, bright coral and sage accent shapes, bold title hierarchy for Student Team Communication Guidelines Presentation, and 40% white space. Use Title Case for the title.  
 
 **Text:**
 - Subtitle: Establishing Clear Communication Channels and Expectations
@@ -30,9 +29,7 @@
 |---------|
 | **Morgan Maxwell**  <br>**Estelle Darcy**  <br>**Rowan Davis**  <br>**Taylor Brooks**  <br><br>Lorem ipsum dolor sit amet, consectetur adipiscing elit. |
 
-**Visual Style:** Hand-Drawn Brush  
-**Visuals needed:** hand-drawn brush team conductor-and-collaborators sketch beside member roles.  
-**Visual Note:** Clean 1-column team roster framed with hand-drawn brush character doodles.
+**Visual Note:** Clean 1-column white intro layout with soft beige frame box, subtle charcoal divider line, neat member roster spacing, and 40% open white space.
 
 ---
 
@@ -46,9 +43,7 @@
 |---------|---------|
 | Lorem ipsum dolor sit amet, consectetur adipiscing elit. | Lorem ipsum dolor sit amet, consectetur adipiscing elit.<br><br>Lorem ipsum dolor sit amet, consectetur adipiscing elit. |
 
-**Visual Style:** Hand-Drawn Brush  
-**Visuals needed:** 2 brush-ink spot illustrations (teammates discussing over coffee & books or mind-map notes) illustrating Introduction.  
-**Visual Note:** 2 clean cards accented with expressive hand-drawn brush illustrations and organic ink strokes.
+**Visual Note:** 2 balanced white grid cards framed by light charcoal borders, warm amber and sage top header bars, consistent body spacing, and wide outer margins.
 
 ---
 
@@ -62,9 +57,7 @@
 |---------|
 | Lorem ipsum dolor sit amet, consectetur adipiscing elit. |
 
-**Visual Style:** Hand-Drawn Brush  
-**Visuals needed:** smiling green chalkboard illustration and hand-drawn notebook frame around the background summary.  
-**Visual Note:** Wide 1-column narrative card accented with hand-drawn chalkboard and highlighter border.
+**Visual Note:** Wide 1-column narrative box with soft cream background tint, crisp dark charcoal border frame, clean body text alignment, and balanced side padding.
 
 ---
 
@@ -78,9 +71,7 @@
 |---------|---------|---------|
 | **Research & Literature:**<br>Lorem ipsum dolor sit amet, consectetur adipiscing elit. | **Data Collection Goals:**<br>Lorem ipsum dolor sit amet, consectetur adipiscing elit. | **Drafting & Synthesis:**<br>Lorem ipsum dolor sit amet, consectetur adipiscing elit. |
 
-**Visual Style:** Hand-Drawn Brush  
-**Visuals needed:** 3 brush-drawn icons (smiling highlighter marker, target note, checklist sheet) illustrating Research & Literature, Data Collection Goals, Drafting & Synthesis.  
-**Visual Note:** 3 clean cards accented with expressive hand-drawn brush illustrations and organic ink strokes.
+**Visual Note:** 3 balanced white grid cards framed by light charcoal borders, warm amber and sage top header bars, consistent body spacing, and wide outer margins.
 
 ---
 
@@ -94,9 +85,7 @@
 |---------|---------|---------|---------|
 | **Main Method:**<br>Lorem ipsum dolor sit amet, consectetur adipiscing elit. | **Execution Strategy:**<br>Lorem ipsum dolor sit amet, consectetur adipiscing elit. | **Quality Control:**<br>Lorem ipsum dolor sit amet, consectetur adipiscing elit. | **Final Review:**<br>Lorem ipsum dolor sit amet, consectetur adipiscing elit. |
 
-**Visual Style:** Hand-Drawn Brush  
-**Visuals needed:** 4 connected brush-drawn flowchart cards and hand-drawn arrows illustrating Main Method, Execution Strategy, Quality Control, Final Review.  
-**Visual Note:** 4 clean cards accented with expressive hand-drawn brush illustrations and organic ink strokes.
+**Visual Note:** 4 balanced white grid cards framed by light charcoal borders, warm amber and sage top header bars, consistent body spacing, and wide outer margins.
 
 ---
 
@@ -110,9 +99,7 @@
 |---------|---------|
 | **Evaluating Key Factors:**<br>Lorem ipsum dolor sit amet, consectetur adipiscing elit. | **Core Findings:**<br>Lorem ipsum dolor sit amet, consectetur adipiscing elit. |
 
-**Visual Style:** Hand-Drawn Brush  
-**Visuals needed:** 2 hand-drawn brush illustrations (team reviewing notes at table & checklist paper with red ticks) illustrating Evaluating Key Factors, Core Findings.  
-**Visual Note:** 2 clean cards accented with expressive hand-drawn brush illustrations and organic ink strokes.
+**Visual Note:** 2 balanced white grid cards framed by light charcoal borders, warm amber and sage top header bars, consistent body spacing, and wide outer margins.
 
 ---
 
@@ -126,9 +113,7 @@
 |---------|
 | Lorem ipsum dolor sit amet, consectetur adipiscing elit. |
 
-**Visual Style:** Hand-Drawn Brush  
-**Visuals needed:** proud team conductor or brush-ink checkmark badge highlighting the key result.  
-**Visual Note:** Centered 1-column highlight slide featuring bold brush-ink checkmark celebration badge.
+**Visual Note:** Centered 1-column highlight banner on soft cream card with crisp charcoal trim, warm yellow highlight bar, bold summary typography, and generous side margins.
 
 ---
 
@@ -142,19 +127,64 @@
 |---------|---------|---------|
 | **Key Takeaways:**<br>Lorem ipsum dolor sit amet, consectetur adipiscing elit. | **Future Opportunities:**<br>Lorem ipsum dolor sit amet, consectetur adipiscing elit. | **Final Recommendations:**<br>Lorem ipsum dolor sit amet, consectetur adipiscing elit. |
 
-**Visual Style:** Hand-Drawn Brush  
-**Visuals needed:** 3 brush-ink takeaway icons (red-tick checklist, smiling highlighter, idea bulb note) illustrating Key Takeaways, Future Opportunities, Final Recommendations.  
-**Visual Note:** 3 clean cards accented with expressive hand-drawn brush illustrations and organic ink strokes.
+**Visual Note:** 3 clean closing columns inside soft bordered boxes with warm sage accent bars, tidy heading hierarchy, and generous bottom whitespace.
 
 ---
 
 ### PAGE 10 - THANK YOU
 **Layout:** Back cover  
-**Visual Style:** Hand-Drawn Brush  
-**Visuals needed:** hand-drawn smiling chalkboard or waving team sketch badge matching Page 1 cover.  
-**Visual Note:** Minimalist closing slide with playful hand-drawn brush doodle matching Page 1 cover.  
+**Visual Note:** Minimalist white closing slide matching Page 1 cover typography, subtle border accent, centered contact footer block, and 45% open space.  
 
 **Text:**
 - Thank You
 - Student Team Communication Guidelines Presentation
 - www.reallygreatsite.com
+
+---
+
+### PAGE 11 - RESOURCE PAGE (ILLUSTRATION ELEMENTS)
+**Layout:** Resource page (Canva reusable illustration set)  
+**Visual Style:** Hand-Drawn Brush Illustration  
+**Illustration Theme:** Girl Characters & Poses  
+
+#### Elements (30)
+Each is a complete standalone illustration or scene matching this theme, not a fragment.
+
+1. **Smiling girl waving cheerful hello** — girl in yellow sweater raising right hand warmly
+2. **Girl reading hardcover book calmly** — girl with glasses sitting comfortably holding open novel
+3. **Girl typing on silver desk laptop** — focused young woman smiling while working on laptop
+4. **Girl writing notes in spiral pad** — student holding pen thoughtfully over open study notebook
+5. **Girl drinking iced coffee with straw** — cheerful girl walking smoothly holding cold cafe drink
+6. **Girl riding mint green bicycle** — happy girl wearing sun hat pedaling down sunny lane
+7. **Girl painting flowers on wooden canvas** — creative girl holding palette and brush in studio
+8. **Girl celebrating victory with arms up** — excited girl jumping joyfully with bright smile
+9. **Girl listening to music on headphones** — relaxed girl swaying happily wearing pastel over-ear headphones
+10. **Girl carrying fresh flower bouquet** — smiling girl hugging bright paper-wrapped daisy bundle
+11. **Girl walking with backpack to school** — cheerful student carrying books and orange canvas bag
+12. **Girl pointing cleanly at chart board** — confident young presenter gesturing toward clean graph
+13. **Girl watering green potted plant** — caring girl holding yellow watering can over balcony herbs
+14. **Girl taking snapshot with retro camera** — happy traveler holding small camera up to eye
+15. **Girl stretching in morning yoga pose** — calm girl wearing gym outfit standing in tree balance
+16. **Girl baking warm muffins in apron** — smiling home baker holding tray of golden treats
+17. **Girl walking cute brown puppy outdoors** — cheerful girl holding blue leash beside trotting dog
+18. **Girl shopping with green cloth bag** — smiling shopper carrying fresh carrots and bread home
+19. **Girl chatting happily on smartphone** — friendly girl holding phone while smiling warmly
+20. **Girl sitting cross-legged with tablet** — relaxed student sketching ideas cleanly on tablet
+21. **Girl holding warm steaming tea mug** — cozy girl wearing knit cardigan sipping morning tea
+22. **Girl singing happily into microphone** — confident girl holding silver mic with musical notes
+23. **Girl jumping rope in sunny park** — active girl smiling brightly while skipping pink rope
+24. **Girl holding big red heart gift** — kind friend presenting wrapped gift box tied with bow
+25. **Girl sitting at sunlit cafe table** — smiling girl journaling quietly beside latte cup
+26. **Girl holding bright yellow umbrella** — cheerful girl walking happily beneath light spring rain
+27. **Girl checking magnifying lens outdoors** — curious girl inspecting green garden leaf closely
+28. **Girl giving encouraging thumbs up** — friendly girl smiling proudly in blue denim jacket
+29. **Girl sleeping peacefully on soft pillow** — cozy girl resting calmly under starry night blanket
+30. **Girl tossing graduation cap up high** — proud student smiling warmly in dark graduation gown
+
+#### Composition Notes
+- Full standalone character, object, and scene illustrations ready for any slide
+- Every item works on its own for slide cards, cover accents, stickers, or social posts
+- Good mix of single items, friendly characters, tools, and simple scenes
+
+#### Reference Prompt
+Hand-drawn brush illustration set of girl characters & poses — smiling girl waving cheerful hello, girl reading hardcover book calmly, girl typing on silver desk laptop, girl writing notes in spiral pad, girl drinking iced coffee with straw, girl riding mint green bicycle, girl painting flowers on wooden canvas, girl celebrating victory with arms up, and related standalone elements. Warm organic color palette of dark charcoal ink, sage green, mustard yellow, warm coral, and soft cream. Expressive hand-drawn brush linework with playful casual shapes and light flat color fills. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.

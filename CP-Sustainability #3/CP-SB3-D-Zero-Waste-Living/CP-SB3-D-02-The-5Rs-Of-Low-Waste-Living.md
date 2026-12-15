@@ -5,18 +5,17 @@
 **Main Keywords:** 5Rs waste, refuse reduce reuse, recycle rot, low waste living, sustainable habits, eco home  
 **Audience:** Students, Families, Office Teams, Eco-Clubs  
 **Style:** Illustrated, Bold, Vibrant, Clean  
+**Visual Style:** Illustration with Outline  
 **Tone:** Clear, encouraging, organized  
 
-**Total Pages:** 10 halaman  
+**Total Pages:** 10 halaman + Page 11 Resource Page (30 Illustration Elements)  
 **Pattern Kolom:** 1→1→2→5→3→3→2→1→2→1  
 
 ---
 
 ### PAGE 1 - COVER
 **Layout:** Cover page  
-**Visual Style:** Outline with Icon  
-**Visuals needed:** crisp black-outline character and bold icon centerpiece in cobalt blue, orange, and yellow for Living The 5Rs Of Low-Waste Habits.  
-**Visual Note:** Clean white cover featuring crisp black-outline character and bold blue, orange, and yellow strategy icons.  
+**Visual Note:** Clean modern eco design. Crisp white background with cobalt blue, bright orange, and golden yellow accents, featuring bold black-outline character and eco icons for Living The 5Rs. Use Title Case for the title.  
 
 **Text:**
 - Title: Living The 5Rs
@@ -36,9 +35,7 @@
 |---------|
 | Many people start sustainability by sorting recycling bins, yet recycling works best as step four rather than step one. Following the 5Rs in order—Refuse, Reduce, Reuse, Recycle, and Rot—simplifies home clutter and stops unnecessary trash before it even enters the door. |
 
-**Visual Style:** Outline with Icon  
-**Visuals needed:** bold black-outline presenter character beside a clean chart board or globe spot icon.  
-**Visual Note:** Clean 1-column intro box paired with an outline character and summary spot icon.
+**Visual Note:** White 1-column intro card with crisp black border, blue title header bar, spot illustration space, and 40% white space.
 
 ---
 
@@ -52,9 +49,7 @@
 |---------|---------|
 | **Old Throwaway Path:**<br>Make, use once, and discard—draining fresh wood, water, and energy fast. | **Circular 5R Path:**<br>Share, repair, refill, and compost—keeping useful resources circulating longer. |
 
-**Visual Style:** Outline with Icon  
-**Visuals needed:** 2 bold black-outline icons in cobalt blue, orange, and yellow illustrating Old Throwaway Path, Circular 5R Path.  
-**Visual Note:** 2 clean vector cards featuring crisp black-outline icons in blue, orange, and yellow.
+**Visual Note:** 2 equal white cards in a clean grid with bold black borders, bright orange and yellow top accents, and clear sans-serif text.
 
 ---
 
@@ -68,9 +63,7 @@
 |---------|---------|---------|---------|---------|
 | **01. Refuse:**<br>Say no politely to plastic cutlery and flyers. | **02. Reduce:**<br>Donate unused items and buy only true needs. | **03. Reuse:**<br>Pack lunch in sturdy washable bento boxes. | **04. Recycle:**<br>Rinse jars cleanly before placing in blue bins. | **05. Rot:**<br>Compost coffee grounds and crisp veggie peels. |
 
-**Visual Style:** Outline with Icon  
-**Visuals needed:** 5 bold black-outline icons in cobalt blue, orange, and yellow illustrating Refuse, Reduce, Reuse, Recycle, Rot.  
-**Visual Note:** 5 clean vector cards featuring crisp black-outline icons in blue, orange, and yellow.
+**Visual Note:** 5 equal white cards in a clean grid with bold black borders, bright orange and yellow top accents, and clear sans-serif text.
 
 ---
 
@@ -84,9 +77,7 @@
 |---------|---------|---------|
 | **Digital Notes First:**<br>Share meeting handouts on screens before printing extra paper copies. | **Desk Mug Station:**<br>Keep one ceramic coffee mug at work instead of paper cups. | **Supply Swap Box:**<br>Share leftover folders, pens, and binders across student study tables. |
 
-**Visual Style:** Outline with Icon  
-**Visuals needed:** 3 bold black-outline icons in cobalt blue, orange, and yellow illustrating Digital Notes First, Desk Mug Station, Supply Swap Box.  
-**Visual Note:** 3 clean vector cards featuring crisp black-outline icons in blue, orange, and yellow.
+**Visual Note:** 3 equal white cards in a clean grid with bold black borders, bright orange and yellow top accents, and clear sans-serif text.
 
 ---
 
@@ -100,9 +91,7 @@
 |---------|---------|---------|
 | **Keep Items Clean:**<br>Quickly rinse sauce jars so paper bins stay dry and recyclable. | **Check Local Numbers:**<br>Learn which bottle codes your neighborhood pickup center accepts. | **Skip Wish-Cycling:**<br>Keep greasy pizza boxes in compost instead of paper recycling bins. |
 
-**Visual Style:** Outline with Icon  
-**Visuals needed:** 3 bold black-outline icons in cobalt blue, orange, and yellow illustrating Keep Items Clean, Check Local Numbers, Skip Wish-Cycling.  
-**Visual Note:** 3 clean vector cards featuring crisp black-outline icons in blue, orange, and yellow.
+**Visual Note:** 3 equal white cards in a clean grid with bold black borders, bright orange and yellow top accents, and clear sans-serif text.
 
 ---
 
@@ -116,9 +105,7 @@
 |---------|---------|
 | **This Week's Focus:**<br>Practice refusing extra takeout napkins and plastic sauce packets calmly. | **Family Pantry Check:**<br>Cook meals from freezer staples before buying duplicate grocery items. |
 
-**Visual Style:** Outline with Icon  
-**Visuals needed:** 2 bold black-outline icons in cobalt blue, orange, and yellow illustrating This Week's Focus, Family Pantry Check.  
-**Visual Note:** 2 clean vector cards featuring crisp black-outline icons in blue, orange, and yellow.
+**Visual Note:** 2 equal white cards in a clean grid with bold black borders, bright orange and yellow top accents, and clear sans-serif text.
 
 ---
 
@@ -132,9 +119,7 @@
 |---------|
 | Practicing the 5Rs brings surprising peace into daily routines. Homes feel lighter without overflowing junk drawers, monthly budgets stretch further, and every thoughtful refusal or repair becomes a quiet celebration of caring for our shared natural world. |
 
-**Visual Style:** Outline with Icon  
-**Visuals needed:** optimistic black-outline character with rising arrow and target icon framing the reflection.  
-**Visual Note:** Warm wide vector banner in bold black-outline blue, orange, and yellow centering one clean paragraph.
+**Visual Note:** Wide white banner box with bold black outline frame and cobalt blue accent bar centering one short paragraph.
 
 ---
 
@@ -148,20 +133,64 @@
 |---------|---------|
 | **Share With Neighbors:**<br>Post your favorite zero-waste swap idea on community notice boards. | **Printable 5R Poster:**<br>Share simple kitchen sorting tips via `www.reallygreatsite.com`. |
 
-**Visual Style:** Outline with Icon  
-**Visuals needed:** black-outline character holding a megaphone beside checklist and website icons.  
-**Visual Note:** 2 balanced closing columns with bold black-outline checklist and contact icons.
+**Visual Note:** 2 balanced white closing columns in clean grid frames with bright orange contact icons and tidy footer bar.
 
 ---
 
 ### PAGE 10 - BACK COVER
 **Layout:** Back cover page  
-**Visual Style:** Outline with Icon  
-**Visuals needed:** clean bold black-outline closing emblem in blue, orange, and yellow matching Page 1 cover.  
-**Visual Note:** Minimalist white closing slide with bold black-outline emblem matching Page 1 cover.  
+**Visual Note:** Minimalist white closing slide matching Page 1 cover layout with centered typography and 45% open space.
 
 **Text:**
 - Title: Thank You For Exploring
 - Subtitle: Five Thoughtful Steps Keep Earth Clean
 - Brand: Studio Shodwe
 - Website: www.reallygreatsite.com
+
+---
+
+### PAGE 11 - RESOURCE PAGE (ILLUSTRATION ELEMENTS)
+**Layout:** Resource page (Canva reusable illustration set)  
+**Visual Style:** Illustration with Outline  
+
+#### Elements (30)
+Each is a complete standalone illustration or scene matching this topic, not a fragment.
+
+1. **Five green arrows in a circle** — five simple arrows forming a neat recycling circle around a leaf
+2. **Hand saying no to plastic straw** — person politely waving away a single-use plastic cup and straw
+3. **Small basket with few fresh goods** — woven market basket holding only simple daily food
+4. **Olive cloth bag and travel mug** — canvas shopping bag next to a ceramic mug
+5. **Three color-coded sorting bins** — green and blue bins holding glass bottles and paper
+6. **Fruit peels turning into compost** — apple cores and leaves turning into dark garden dirt
+7. **Happy person stretching in sunny park** — smiling person enjoying warm sun and green trees
+8. **Parents and kids tending garden** — family smiling outdoors while watering green plants
+9. **Open checklist notepad and megaphone** — paper checklist with green ticks next to orange megaphone
+10. **Clear pantry jars filled with grains** — three glass jars holding oats, lentils, and pasta
+11. **Washable bento lunchbox and wooden fork** — clean meal box next to bamboo fork and napkin
+12. **Kitchen counter compost scrap pail** — small lidded bin collecting fruit cores and grounds
+13. **Soap bar beside bamboo toothbrush** — oatmeal soap bar resting next to wooden brush
+14. **Beeswax wrap over melon glass bowl** — patterned cloth wrap covering fresh fruit bowl
+15. **Needle sewing button on jacket sleeve** — hand stitching wooden button onto denim cuff
+16. **Mesh cotton bags filled with veggies** — three breathable pouches holding tomatoes and lemons
+17. **No single-use plastic bottle circle badge** — red-and-green badge cheering refillable drink bottles
+18. **Homeowner lifting tiny light trash bag** — smiling person holding small almost-empty waste bag
+19. **Balcony worm compost box tower** — three-tier patio bin turning scraps into garden soil
+20. **Tablet and ceramic coffee cup on desk** — clean paperless study setup with warm mug
+21. **Soft cotton facial rounds in glass jar** — washable cloth pads stacked inside small bath jar
+22. **Refillable amber glass hand soap pump** — sleek glass bottle filled from bulk soap jug
+23. **Yellow watering can with green sprouts** — cheerful watering can holding three growing leafy shoots
+24. **Barista pouring latte into steel cup** — coffee shop worker filling customer reusable tumbler
+25. **Pile of torn paper and dry leaves** — autumn leaves beside shredded brown kraft paper
+26. **Pull-out drawer sorting cans and paper** — tidy kitchen drawer dividing aluminum cans and boxes
+27. **Cloth-wrapped gift tied with twine** — patterned cotton fabric wrapping a birthday present
+28. **Steel drinking straws with tiny brush** — three curved metal straws beside slim cleaning brush
+29. **Stack of library books tied with ribbon** — five shared community books ready to read
+30. **Reusable cloth napkin with wooden ring** — folded cotton dining napkin resting beside plate
+
+#### Composition Notes
+- Full standalone character, object, and scene illustrations ready for any slide
+- Every item works on its own for slide cards, cover accents, stickers, or social posts
+- Good mix of single icons, characters, pairs, and simple outdoor scenes
+
+#### Reference Prompt
+Outline with icon vector illustration of living the 5rs of low-waste habits — five green arrows in a circle, hand saying no to plastic straw, small basket with few fresh goods, olive cloth bag and travel mug, three color-coded sorting bins, fruit peels turning into compost, happy person stretching in sunny park, parents and kids tending garden, and related eco scenes. Bright flat color palette of cobalt blue, orange, yellow, and white. Crisp black outlines, bold simple shapes, flat color fill, no gradients or heavy texture. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.

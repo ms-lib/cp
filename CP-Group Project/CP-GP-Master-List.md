@@ -2,7 +2,7 @@
 
 **Theme:** Group Project & Team Collaboration  
 **Total Cluster:** 6 utama (A–F)  
-**Total Files:** 100 judul  
+**Total Files:** 100 judul (10 Halaman Inti + Page 11 Resource Page dengan 30 Illustration Elements)  
 **Audience Target:** Mahasiswa, siswa, guru/dosen, tim profesional  
 
 ---
@@ -11,8 +11,8 @@
 
 | No | Visual Style | Canva Style Tags | Jumlah | Kesesuaian Topik | Daftar File |
 | :---: | :--- | :--- | :---: | :--- | :--- |
-| **1** | **Hand-Drawn Brush** | `Creative, Illustrated, Sketch, Playful` | **50** | Tugas kelas, diskusi kelompok, *flowchart* alur kerja, panduan guru, rubrik, *peer review*, & *design thinking* | `A-01, A-03, A-05, A-07, A-08, A-10, A-12, A-14, A-16, A-17, B-01, B-02, B-05, B-07, B-10, B-11, B-13, B-15, B-17, C-04, C-07, C-08, C-10, C-13, C-14, D-01, D-02, D-03, D-04, D-06, D-07, D-08, D-09, D-10, D-11, D-12, D-13, D-14, D-15, E-01, E-03, E-05, E-08, E-09, E-11, E-14, E-16, F-04, F-05, F-16` |
-| **2** | **Flat Cartoon** | `Cartoon, Modern, Clean, Colorful` | **50** | Riset kampus/STEM, jadwal & *budget*, *dashboard* progres, *business/market pitch*, prototipe, & proyek lintas divisi korporat | `A-02, A-04, A-06, A-09, A-11, A-13, A-15, B-03, B-04, B-06, B-08, B-09, B-12, B-14, B-16, C-01, C-02, C-03, C-05, C-06, C-09, C-11, C-12, C-15, C-16, C-17, D-05, D-16, D-17, E-02, E-04, E-06, E-07, E-10, E-12, E-13, E-15, F-01, F-02, F-03, F-06, F-07, F-08, F-09, F-10, F-11, F-12, F-13, F-14, F-15` |
+| **1** | **Hand-Drawn Brush Illustration** | `Creative, Illustrated, Sketch, Playful` | **50** | Tugas kelas, diskusi kelompok, *flowchart* alur kerja, panduan guru, rubrik, *peer review*, & *design thinking* | `A-01, A-03, A-05, A-07, A-08, A-10, A-12, A-14, A-16, A-17, B-01, B-02, B-05, B-07, B-10, B-11, B-13, B-15, B-17, C-04, C-07, C-08, C-10, C-13, C-14, D-01, D-02, D-03, D-04, D-06, D-07, D-08, D-09, D-10, D-11, D-12, D-13, D-14, D-15, E-01, E-03, E-05, E-08, E-09, E-11, E-14, E-16, F-04, F-05, F-16` |
+| **2** | **Flat Cartoon Illustration** | `Cartoon, Modern, Clean, Colorful` | **50** | Riset kampus/STEM, jadwal & *budget*, *dashboard* progres, *business/market pitch*, prototipe, & proyek lintas divisi korporat | `A-02, A-04, A-06, A-09, A-11, A-13, A-15, B-03, B-04, B-06, B-08, B-09, B-12, B-14, B-16, C-01, C-02, C-03, C-05, C-06, C-09, C-11, C-12, C-15, C-16, C-17, D-05, D-16, D-17, E-02, E-04, E-06, E-07, E-10, E-12, E-13, E-15, F-01, F-02, F-03, F-06, F-07, F-08, F-09, F-10, F-11, F-12, F-13, F-14, F-15` |
 
 ---
 
