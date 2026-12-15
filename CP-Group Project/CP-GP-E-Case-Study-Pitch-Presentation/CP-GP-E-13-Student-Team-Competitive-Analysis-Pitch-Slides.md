@@ -145,46 +145,46 @@
 ### PAGE 11 - RESOURCE PAGE (ILLUSTRATION ELEMENTS)
 **Layout:** Resource page (Canva reusable illustration set)  
 **Visual Style:** Flat Cartoon Illustration  
-**Illustration Theme:** Girl Characters & Poses  
+**Illustration Theme:** Foods  
 
 #### Elements (30)
 Each is a complete standalone illustration or scene matching this theme, not a fragment.
 
-1. **Smiling girl waving cheerful hello** — girl in yellow sweater raising right hand warmly
-2. **Girl reading hardcover book calmly** — girl with glasses sitting comfortably holding open novel
-3. **Girl typing on silver desk laptop** — focused young woman smiling while working on laptop
-4. **Girl writing notes in spiral pad** — student holding pen thoughtfully over open study notebook
-5. **Girl drinking iced coffee with straw** — cheerful girl walking smoothly holding cold cafe drink
-6. **Girl riding mint green bicycle** — happy girl wearing sun hat pedaling down sunny lane
-7. **Girl painting flowers on wooden canvas** — creative girl holding palette and brush in studio
-8. **Girl celebrating victory with arms up** — excited girl jumping joyfully with bright smile
-9. **Girl listening to music on headphones** — relaxed girl swaying happily wearing pastel over-ear headphones
-10. **Girl carrying fresh flower bouquet** — smiling girl hugging bright paper-wrapped daisy bundle
-11. **Girl walking with backpack to school** — cheerful student carrying books and orange canvas bag
-12. **Girl pointing cleanly at chart board** — confident young presenter gesturing toward clean graph
-13. **Girl watering green potted plant** — caring girl holding yellow watering can over balcony herbs
-14. **Girl taking snapshot with retro camera** — happy traveler holding small camera up to eye
-15. **Girl stretching in morning yoga pose** — calm girl wearing gym outfit standing in tree balance
-16. **Girl baking warm muffins in apron** — smiling home baker holding tray of golden treats
-17. **Girl walking cute brown puppy outdoors** — cheerful girl holding blue leash beside trotting dog
-18. **Girl shopping with green cloth bag** — smiling shopper carrying fresh carrots and bread home
-19. **Girl chatting happily on smartphone** — friendly girl holding phone while smiling warmly
-20. **Girl sitting cross-legged with tablet** — relaxed student sketching ideas cleanly on tablet
-21. **Girl holding warm steaming tea mug** — cozy girl wearing knit cardigan sipping morning tea
-22. **Girl singing happily into microphone** — confident girl holding silver mic with musical notes
-23. **Girl jumping rope in sunny park** — active girl smiling brightly while skipping pink rope
-24. **Girl holding big red heart gift** — kind friend presenting wrapped gift box tied with bow
-25. **Girl sitting at sunlit cafe table** — smiling girl journaling quietly beside latte cup
-26. **Girl holding bright yellow umbrella** — cheerful girl walking happily beneath light spring rain
-27. **Girl checking magnifying lens outdoors** — curious girl inspecting green garden leaf closely
-28. **Girl giving encouraging thumbs up** — friendly girl smiling proudly in blue denim jacket
-29. **Girl sleeping peacefully on soft pillow** — cozy girl resting calmly under starry night blanket
-30. **Girl tossing graduation cap up high** — proud student smiling warmly in dark graduation gown
+1. **Cheesy pepperoni pizza slice** — golden melted slice topped with red pepperoni and basil
+2. **Stacked cheeseburger with fresh lettuce** — sesame bun filled with burger, cheese, and tomato
+3. **Steaming Japanese ramen noodle bowl** — rich warm broth topped with egg, nori, and chopsticks
+4. **Wooden plate of fresh sushi rolls** — salmon nigiri and cucumber rolls beside chopsticks
+5. **Three fluffy golden breakfast pancakes** — warm stack topped with melting butter and syrup
+6. **Crispy folded beef taco plate** — hard corn shell packed with greens, cheese, and salsa
+7. **Colorful wooden vegetable salad bowl** — fresh greens, tomatoes, cucumber, and avocado slices
+8. **Warm bowl of creamy tomato soup** — ceramic bowl garnished with swirl and toasted croutons
+9. **Red paper cup of French fries** — crisp golden potato strips stacked neatly upright
+10. **Plate of twirled spaghetti meatballs** — warm pasta topped with red sauce and basil leaf
+11. **Cute bento box with rice bear** — tidy lunch box holding rice ball, egg, and veggies
+12. **Cut toasted club sandwich halves** — three-layer sandwich stacked with egg, cheese, and greens
+13. **Warm white rice with fried egg** — steamed bowl topped with sunny egg and sesame
+14. **Plate of five crispy dumplings** — golden pan-fried gyoza beside tiny dipping sauce
+15. **Warm hot dog bun with mustard** — grilled sausage tucked cleanly inside soft golden bun
+16. **Bowl of green guacamole and chips** — crisp triangle corn chips circling fresh dip
+17. **Crispy golden fried chicken leg** — warm savory drumstick resting beside bright lemon wedge
+18. **Melted grilled cheese toast halves** — golden toasted sandwich pulled gently apart
+19. **Creamy yellow macaroni bowl** — comforting warm pasta served inside sky-blue dish
+20. **Waffle cone with two ice cream scoops** — pink berry and vanilla scoops on crisp cone
+21. **Slice of rich chocolate cake** — dark frosted cake slice topped with red berry
+22. **Warm plate of golden curry rice** — fluffy white rice beside thick vegetable curry
+23. **Striped cup of buttery popcorn** — red-and-white movie bag overflowing with fluffy kernels
+24. **Fresh rice paper spring rolls** — clear wraps stuffed neatly with shrimp and mint
+25. **Warm baked cheesy lasagna square** — layered pasta slice garnished with fresh parsley
+26. **Breakfast plate of eggs and toast** — sunny fried eggs beside crispy golden bread
+27. **Yogurt bowl with honey and granola** — crunchy oats topped with blueberries and sliced strawberries
+28. **Two skewers of grilled food satay** — wooden sticks holding colorful roasted bites
+29. **Soft warm pretzel with cheese dip** — baked salted knot beside small cup of melted dip
+30. **Tray of toasted herb garlic bread** — sliced crusty baguette brushed with butter and parsley
 
 #### Composition Notes
 - Full standalone character, object, and scene illustrations ready for any slide
 - Every item works on its own for slide cards, cover accents, stickers, or social posts
-- Good mix of single items, friendly characters, tools, and simple scenes
+- Good mix of single items, friendly characters, objects, and simple scenes
 
 #### Reference Prompt
-Flat cartoon illustration set of girl characters & poses — smiling girl waving cheerful hello, girl reading hardcover book calmly, girl typing on silver desk laptop, girl writing notes in spiral pad, girl drinking iced coffee with straw, girl riding mint green bicycle, girl painting flowers on wooden canvas, girl celebrating victory with arms up, and related standalone elements. Bright modern color palette of warm orange, navy blue, sunny yellow, soft teal, and cream white. Rounded friendly cartoon shapes, clean simple shapes, smooth flat color fills without heavy texture. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.
+Flat cartoon illustration set of foods — cheesy pepperoni pizza slice, stacked cheeseburger with fresh lettuce, steaming japanese ramen noodle bowl, wooden plate of fresh sushi rolls, three fluffy golden breakfast pancakes, crispy folded beef taco plate, colorful wooden vegetable salad bowl, warm bowl of creamy tomato soup, and related standalone elements. Bright modern color palette of warm orange, navy blue, sunny yellow, soft teal, and cream white. Rounded friendly cartoon shapes, clean simple shapes, smooth flat color fills without heavy texture. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.

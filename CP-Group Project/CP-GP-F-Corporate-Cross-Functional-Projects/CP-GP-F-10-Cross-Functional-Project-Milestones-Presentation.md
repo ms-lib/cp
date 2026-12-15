@@ -145,46 +145,46 @@
 ### PAGE 11 - RESOURCE PAGE (ILLUSTRATION ELEMENTS)
 **Layout:** Resource page (Canva reusable illustration set)  
 **Visual Style:** Flat Cartoon Illustration  
-**Illustration Theme:** Animals & Cute Pets  
+**Illustration Theme:** Coffee Shop  
 
 #### Elements (30)
 Each is a complete standalone illustration or scene matching this theme, not a fragment.
 
-1. **Playful orange tabby cat sitting** — cute striped kitten tilting head cheerfully with curled tail
-2. **Happy golden puppy wagging tail** — friendly brown dog sitting calmly with blue collar
-3. **Chubby giant panda eating bamboo** — black and white panda chewing fresh green stalks
-4. **Clever orange fox curled softly** — cute woodland fox with fluffy white-tipped tail
-5. **Fluffy white bunny holding carrot** — sweet long-eared rabbit nibbling bright orange carrot
-6. **Sleepy gray koala hugging branch** — cute round koala resting peacefully on eucalyptus limb
-7. **Friendly brown bear waving paw** — smiling forest bear standing calmly on green grass
-8. **Cute baby lion cub sitting** — playful yellow lion cub with fluffy orange mane
-9. **Chubby emperor penguin sliding** — cute black-and-white penguin waving tiny flippers
-10. **Wise brown owl perched on branch** — round big-eyed owl resting under crescent moon
-11. **Happy green frog on lily pad** — smiling pond frog sitting calmly beside pink lotus
-12. **Fluffy yellow duckling swimming** — tiny baby duck paddling gently through blue ripples
-13. **Tall spotted giraffe munching leaves** — friendly long-necked giraffe reaching green treetop
-14. **Cute gray baby elephant spraying water** — happy little elephant lifting trunk with water drops
-15. **Striped orange tiger cub playing** — cute playful tiger peeking happily from tall grass
-16. **White sheep standing on green hill** — fluffy woolly lamb smiling gently in meadow
-17. **Tiny brown hedgehog carrying apple** — cute prickly hedgehog walking with red orchard apple
-18. **Squirrel holding big brown acorn** — fluffy-tailed squirrel sitting upright on wooden log
-19. **Pink piglet smiling in clean mud** — happy curly-tailed piglet waving trotters cheerfully
-20. **Spotted dairy cow eating clover** — gentle black-and-white cow standing in sunny pasture
-21. **Colorful parrot perched on swing** — bright red and blue macaw smiling in tree
-22. **Playful sea otter floating on back** — happy brown otter balancing shell on tummy
-23. **Fast spotted cheetah running smoothly** — sleek spotted wild cat bounding across savanna
-24. **Gentle white swan gliding on pond** — graceful bird curving long neck over blue water
-25. **Tiny yellow canary bird singing** — cheerful songbird perched on blooming cherry twig
-26. **Playful gray dolphin jumping waves** — happy smiling dolphin arcing over sparkling sea
-27. **Cute striped zebra standing tall** — friendly black-and-white zebra flicking tail calmly
-28. **Brown horse galloping across field** — strong friendly horse running freely on grass
-29. **Red crab walking beside seashell** — cheerful beach crab waving tiny front claws
-30. **Turtle peeking head from green shell** — friendly slow box turtle smiling on garden stone
+1. **Steaming latte mug with foam heart** — warm porcelain cup sitting cleanly on matching saucer
+2. **Tall iced coffee glass with milk swirl** — clear cup showing espresso, cold milk, and ice
+3. **Kraft takeaway paper coffee cup** — clean sleeved hot cup topped with neat sip lid
+4. **Barista pouring milk art behind bar** — smiling cafe worker wearing green striped apron
+5. **Shiny chrome espresso machine with cups** — cafe coffee maker steaming cleanly beside stacked mugs
+6. **Green iced matcha latte in clear cup** — layered bright green tea over fresh milk and ice
+7. **Paper coffee bag of roasted beans** — warm brown coffee pouch stamped with bean badge
+8. **Glass pour-over dripper coffee carafe** — sleek glass server brewing warm black filter coffee
+9. **Cozy wooden bistro table for two** — round cafe table set with mugs and croissant
+10. **Chalkboard coffee menu stand outside** — wooden street sign showing steaming cup and prices
+11. **Two friends chatting over coffee cups** — happy customers laughing together at sunny cafe table
+12. **Girl typing on laptop at cafe corner** — freelancer working calmly beside iced latte glass
+13. **Glass display jar of choc cookies** — clear counter jar filled with crisp bakery cookies
+14. **Stainless gooseneck hot water kettle** — sleek pour-over kettle steaming softly over dripper
+15. **Coffee grinder filled with dark beans** — compact counter grinder crushing fresh roasted beans
+16. **Cozy window seat with cafe plants** — sunny wooden bench lined with green potted ferns
+17. **Warm mug of frothy spiced chai latte** — ceramic cup dusted softly with golden spice powder
+18. **Barista carrying wooden serving tray** — friendly server holding two lattes and muffin plate
+19. **Chrome portafilter packed with coffee** — espresso handle resting neatly beside wooden tamper
+20. **Tiny espresso shot cup on saucer** — classic white demitasse cup beside tiny silver spoon
+21. **Cafe pastry case displaying fresh tarts** — clear glass counter case showing croissants and scones
+22. **Cute awning storefront of cozy cafe** — striped green awning framing warm coffee shop window
+23. **Reusable travel tumbler filled at bar** — barista pouring warm coffee into customer steel mug
+24. **Golden coffee beans scattered cleanly** — handful of rich roasted brown beans with tiny leaf
+25. **Digital coffee scale weighing dripper** — clean black barista scale sitting under glass carafe
+26. **Cozy armchair with book and latte** — relaxed cafe reading nook beside warm floor lamp
+27. **Tray of four colorful takeaway drinks** — cardboard carrier holding iced coffee, matcha, and tea
+28. **Cold brew glass bottle with label** — amber glass cafe bottle chilled beside ice cubes
+29. **Wooden sugar jar and spoon on table** — neat cafe table caddy holding sugar and napkins
+30. **Warm string lights over cafe patio** — outdoor sidewalk tables glowing warmly at evening dusk
 
 #### Composition Notes
 - Full standalone character, object, and scene illustrations ready for any slide
 - Every item works on its own for slide cards, cover accents, stickers, or social posts
-- Good mix of single items, friendly characters, tools, and simple scenes
+- Good mix of single items, friendly characters, objects, and simple scenes
 
 #### Reference Prompt
-Flat cartoon illustration set of animals & cute pets — playful orange tabby cat sitting, happy golden puppy wagging tail, chubby giant panda eating bamboo, clever orange fox curled softly, fluffy white bunny holding carrot, sleepy gray koala hugging branch, friendly brown bear waving paw, cute baby lion cub sitting, and related standalone elements. Bright modern color palette of warm orange, navy blue, sunny yellow, soft teal, and cream white. Rounded friendly cartoon shapes, clean simple shapes, smooth flat color fills without heavy texture. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.
+Flat cartoon illustration set of coffee shop — steaming latte mug with foam heart, tall iced coffee glass with milk swirl, kraft takeaway paper coffee cup, barista pouring milk art behind bar, shiny chrome espresso machine with cups, green iced matcha latte in clear cup, paper coffee bag of roasted beans, glass pour-over dripper coffee carafe, and related standalone elements. Bright modern color palette of warm orange, navy blue, sunny yellow, soft teal, and cream white. Rounded friendly cartoon shapes, clean simple shapes, smooth flat color fills without heavy texture. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.

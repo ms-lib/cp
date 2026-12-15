@@ -145,46 +145,46 @@
 ### PAGE 11 - RESOURCE PAGE (ILLUSTRATION ELEMENTS)
 **Layout:** Resource page (Canva reusable illustration set)  
 **Visual Style:** Hand-Drawn Brush Illustration  
-**Illustration Theme:** Transport & Vehicles  
+**Illustration Theme:** Sea Life  
 
 #### Elements (30)
 Each is a complete standalone illustration or scene matching this theme, not a fragment.
 
-1. **Bright yellow school bus driving** — classic kids bus stopping cleanly with friendly headlights
-2. **Sleek blue city commuter train** — modern passenger train gliding smoothly along straight track
-3. **Red city double-decker bus** — cheerful two-story tour bus rolling down clean street
-4. **Classic mint green city bicycle** — step-through bike fitted with cute brown front basket
-5. **Bright red retro motor scooter** — tidy parked city scooter with round headlight mirror
-6. **Compact yellow neighborhood taxi** — friendly city cab topped with neat illuminated taxi sign
-7. **White passenger airplane taking off** — clean commercial jet climbing smoothly into sunny sky
-8. **Blue and white coastal sailboat** — tall canvas sailboat gliding calmly across gentle waves
-9. **Orange city subway metro car** — fast underground train car framed by clean platform sign
-10. **White clean delivery box van** — tidy neighborhood courier van rolling smoothly forward
-11. **Colorful striped hot air balloon** — bright rainbow balloon floating softly above tiny clouds
-12. **Red fire rescue ladder truck** — shiny emergency truck carrying white extendable side ladder
-13. **Fast modern high-speed bullet train** — aerodynamic white and blue train speeding cleanly
-14. **Large ocean cargo container ship** — red-and-blue freighter stacked neatly with colored boxes
-15. **Green city tram on street rails** — tidy electric streetcar rolling past sunny streetlamp
-16. **Small yellow fishing tugboat** — cute sturdy harbor boat puffing tiny white bubble
-17. **Green family electric hatchback car** — clean compact car parked beside green leaf charger
-18. **Red pickup truck with open bed** — sturdy farm truck carrying neat wooden produce crates
-19. **Sporty blue mountain bike** — sturdy trail bicycle resting on side kickstand
-20. **Orange helicopter flying cleanly** — tidy rescue chopper spinning wide top rotor blades
-21. **Blue folding city kick scooter** — lightweight two-wheel scooter parked near sidewalk
-22. **Warm yellow camper travel van** — cozy adventure van topped with tidy roof rack
-23. **Yellow tractor pulling farm cart** — friendly farm tractor rolling along grassy country path
-24. **White passenger ferry boat** — double-deck harbor ferry gliding peacefully over bay
-25. **Clean white ambulance van** — helpful medical transport marked with red cross stripe
-26. **Three-wheel cargo delivery trike** — pedal bike fitted with tidy wooden front delivery box
-27. **Green traffic signal light pole** — classic street intersection post glowing bright green
-28. **City bus stop shelter bench** — tidy glass transit stop sign beside clean timetable
-29. **Red cable car climbing green hill** — charming wooden street trolley riding uphill track
-30. **Small wooden rowboat with oars** — cozy lakeside boat resting calmly on clear water
+1. **Gentle olive sea turtle swimming** — graceful turtle gliding smoothly over sandy ocean floor
+2. **Two blue humpback whales gliding** — big mother whale and tiny calf swimming cleanly together
+3. **Orange clownfish peeking from coral** — bright striped fish hiding playfully in pink sea anemone
+4. **Three gray dolphins leaping waves** — joyful dolphins arcing cleanly above sparkling blue water
+5. **Purple friendly octopus waving arms** — cute spotted octopus floating calmly beside seashells
+6. **Bright orange five-arm starfish** — textured sea star resting peacefully on clean rock
+7. **Smiling red beach crab walking** — cute crab scuttling sideways past spiral shell
+8. **Translucent pink moon jellyfish floating** — graceful ocean jelly drifting smoothly with soft ribbons
+9. **Tiny yellow seahorse holding kelp** — cute sea horse curling tail around green seaweed
+10. **Colorful coral reef underwater garden** — branching corals sheltering tiny bright tropical fish
+11. **Playful brown harbor seal waving** — cute spotted seal balancing gently on coastal rock
+12. **Flat blue spotted manta ray gliding** — graceful wide sea ray flying through clear water
+13. **Pink spiral conch seashell and pearl** — smooth ocean shell sitting beside tiny shiny white pearl
+14. **Friendly blue hammerhead shark swimming** — sleek ocean shark gliding calmly across deep water
+15. **School of tiny silver fish swimming** — five little shiny fish moving together in wave
+16. **Green swaying underwater kelp forest** — tall golden-green sea fronds dancing in calm current
+17. **Spiky round yellow pufferfish inflated** — cute surprised ocean fish floating with tiny fins
+18. **White seagull perched on harbor post** — coastal seabird watching calm blue waves cheerfully
+19. **Green sea grass meadow underwater** — lush ocean floor grass sheltering tiny striped fish
+20. **Red spiky lobster walking ocean floor** — clean coastal lobster stepping past mossy seabed stone
+21. **Snorkeler floating gently above reef** — swimmer watching colorful fish through clear blue mask
+22. **Plump walrus resting on cool rock** — friendly whiskered sea animal sunning near waves
+23. **Glowing blue bioluminescent wave swirl** — sparkling night ocean ripples glowing softly
+24. **Tiny hermit crab inside striped shell** — cute little crab peeking cautiously from snail home
+25. **Bright yellow angel fish swimming** — flat striped reef fish gliding beside sea fan
+26. **Two sea otters holding paws afloat** — happy brown otters drifting together in kelp bed
+27. **Rocky tidal pool with shells** — clear shallow beach pool holding starfish and anemones
+28. **Blue swordfish leaping cleanly up** — sleek fast ocean fish arcing smoothly above water
+29. **Pelican gliding low over turquoise bay** — wide-winged coastal bird skimming peacefully over waves
+30. **Sunken wooden chest beside coral** — cute cartoon treasure box surrounded by curious fish
 
 #### Composition Notes
 - Full standalone character, object, and scene illustrations ready for any slide
 - Every item works on its own for slide cards, cover accents, stickers, or social posts
-- Good mix of single items, friendly characters, tools, and simple scenes
+- Good mix of single items, friendly characters, objects, and simple scenes
 
 #### Reference Prompt
-Hand-drawn brush illustration set of transport & vehicles — bright yellow school bus driving, sleek blue city commuter train, red city double-decker bus, classic mint green city bicycle, bright red retro motor scooter, compact yellow neighborhood taxi, white passenger airplane taking off, blue and white coastal sailboat, and related standalone elements. Warm organic color palette of dark charcoal ink, sage green, mustard yellow, warm coral, and soft cream. Expressive hand-drawn brush linework with playful casual shapes and light flat color fills. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.
+Hand-drawn brush illustration set of sea life — gentle olive sea turtle swimming, two blue humpback whales gliding, orange clownfish peeking from coral, three gray dolphins leaping waves, purple friendly octopus waving arms, bright orange five-arm starfish, smiling red beach crab walking, translucent pink moon jellyfish floating, and related standalone elements. Warm organic color palette of dark charcoal ink, sage green, mustard yellow, warm coral, and soft cream. Expressive hand-drawn brush linework with playful casual shapes and light flat color fills. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.

@@ -145,46 +145,46 @@
 ### PAGE 11 - RESOURCE PAGE (ILLUSTRATION ELEMENTS)
 **Layout:** Resource page (Canva reusable illustration set)  
 **Visual Style:** Hand-Drawn Brush Illustration  
-**Illustration Theme:** Cartoon & Cute Mascots  
+**Illustration Theme:** Birthday Party  
 
 #### Elements (30)
 Each is a complete standalone illustration or scene matching this theme, not a fragment.
 
-1. **Smiling yellow star giving thumbs up** — cute cartoon star character winking happily
-2. **Cheerful white fluffy cloud buddy** — happy cartoon cloud smiling under tiny sunbeam
-3. **Waving yellow pencil mascot** — cute sharpened pencil character with tiny shoes smiling
-4. **Happy open book mascot cheering** — friendly cartoon book raising tiny arms in excitement
-5. **Cute blue water drop character** — smiling droplet mascot wearing bright little boots
-6. **Bouncing green leaf buddy waving** — happy leafy mascot waving cheerily with big eyes
-7. **Glowing idea lightbulb character** — smiling yellow bulb mascot snapping tiny fingers
-8. **Cheerful red apple mascot reading** — cute fruit buddy wearing glasses holding tiny book
-9. **Smiling Earth globe buddy hugging** — happy blue-green planet character opening arms warmly
-10. **Cute boxy robot waving hello** — friendly pastel robot with glowing heart screen smiling
-11. **Rainbow arch with happy cloud ends** — bright five-color rainbow smiling gently over hills
-12. **Cheerful yellow banana character dancing** — playful cartoon banana jumping happily in sneakers
-13. **Sleepy crescent moon wearing cap** — cozy yellow moon smiling softly beside tiny stars
-14. **Busy orange carrot character jogging** — healthy veggie mascot wearing sweatband and running
-15. **Smiling pink donut buddy winking** — cute frosted donut character giving peace sign
-16. **Happy coffee cup mascot waving** — warm takeaway cup character steaming gently with smile
-17. **Cheerful square sticky note buddy** — yellow memo pad character holding tiny red pencil
-18. **Cute magnifying glass detective buddy** — happy lens mascot wearing tiny detective hat
-19. **Bouncing basketball character cheering** — smiling orange ball mascot wearing white headband
-20. **Playful paper airplane soaring** — cute folded plane leaving dotted loop trail behind
-21. **Smiling green backpack buddy walking** — cheerful school bag mascot strolling forward happily
-22. **Happy camera mascot snapping flash** — retro teal camera character winking while taking photo
-23. **Tiny smiling cactus in clay pot** — cute potted green cactus wearing tiny pink flower
-24. **Cheering trophy mascot lifting arms** — proud golden cup character smiling brightly
-25. **Smiling alarm clock buddy ringing** — cute retro clock character jumping eagerly at dawn
-26. **Happy speech bubble holding heart** — clean white comic bubble with bright red heart inside
-27. **Cute yellow sun wearing sunglasses** — cool sunny character smiling broadly with rays
-28. **Playful rocket mascot zooming up** — happy red-and-white rocket blasting colorful stars
-29. **Friendly milk carton buddy waving** — smiling blue carton character holding tiny straw
-30. **Cute paint brush buddy splashing color** — happy artist brush character drawing rainbow swirl
+1. **Three-tier birthday cake with candles** — frosted pink cream cake glowing with lit colorful candles
+2. **Bunch of floating colorful helium balloons** — five shiny red, blue, yellow, and pink balloons tied
+3. **Wrapped square gift box with bow** — striped pastel present topped with big curly ribbon
+4. **Colorful cone party hat with pom** — polka-dot birthday hat topped with fluffy yellow pom-pom
+5. **Cupcake topped with swirl and cherry** — sweet frosted muffin glowing with single striped candle
+6. **Triangle bunting party banner flags** — cheerful festive flags hanging cleanly across top arc
+7. **Bright confetti popper bursting stars** — golden party cannon shooting colorful ribbons and stars
+8. **Colorful rainbow pinata hanging on string** — cute star-shaped festive pinata beside wooden stick
+9. **Two kids wearing party hats cheering** — boy and girl smiling brightly beside birthday cake
+10. **Glass punch bowl with ladle and cups** — clear party bowl filled with bright orange fruit punch
+11. **Open birthday greeting card with heart** — pastel folded card decorated with balloon sketch
+12. **Plate of sliced frosted birthday cake** — triangle cake wedge resting neatly beside dessert fork
+13. **Tabletop tower of pastel donuts** — stacked pink and chocolate donuts topped with sprinkles
+14. **Box of colorful party favor bags** — striped goodie bags tied cleanly with curly ribbons
+15. **Camera snapping smiling group selfie** — happy friends posing together wearing funny glasses
+16. **Ice cream sundae bowl with wafer** — three colorful scoops topped with whipped cream and cherry
+17. **Stack of wrapped birthday gifts** — three colorful boxes stacked neatly under ribbon bow
+18. **Glowing yellow star sparkler wand** — bright hand sparkler shooting golden party stars
+19. **Festive paper noisemaker party blower** — rolled colorful horn uncurling cleanly with confetti
+20. **Tray of frosted star sugar cookies** — sweet decorated cookies arranged cleanly on pink plate
+21. **Funny oversized heart party sunglasses** — bright pink novelty glasses lying beside confetti
+22. **Warm glowing string fairy lights** — curved strand of cozy golden bulbs brightening room
+23. **Boy blowing out cake candles happily** — smiling birthday kid leaning forward with eyes shining
+24. **Girl opening giant red gift box** — excited birthday girl lifting lid with joyful surprise
+25. **Wooden table set with party plates** — colorful paper plates, striped napkins, and cups ready
+26. **Big shiny number one gold balloon** — metallic foil balloon floating cheerfully on ribbon
+27. **Pizza box opened for party friends** — cheesy party pizza cut into neat slices for guests
+28. **Balloon dog twisted cleanly in pink** — cute playful party balloon animal standing upright
+29. **Bowl of salty pretzels and popcorn** — snack party bowl overflowing for movie celebration
+30. **Banner sign saying happy party day** — cheerful arched ribbon sign surrounded by tiny stars
 
 #### Composition Notes
 - Full standalone character, object, and scene illustrations ready for any slide
 - Every item works on its own for slide cards, cover accents, stickers, or social posts
-- Good mix of single items, friendly characters, tools, and simple scenes
+- Good mix of single items, friendly characters, objects, and simple scenes
 
 #### Reference Prompt
-Hand-drawn brush illustration set of cartoon & cute mascots — smiling yellow star giving thumbs up, cheerful white fluffy cloud buddy, waving yellow pencil mascot, happy open book mascot cheering, cute blue water drop character, bouncing green leaf buddy waving, glowing idea lightbulb character, cheerful red apple mascot reading, and related standalone elements. Warm organic color palette of dark charcoal ink, sage green, mustard yellow, warm coral, and soft cream. Expressive hand-drawn brush linework with playful casual shapes and light flat color fills. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.
+Hand-drawn brush illustration set of birthday party — three-tier birthday cake with candles, bunch of floating colorful helium balloons, wrapped square gift box with bow, colorful cone party hat with pom, cupcake topped with swirl and cherry, triangle bunting party banner flags, bright confetti popper bursting stars, colorful rainbow pinata hanging on string, and related standalone elements. Warm organic color palette of dark charcoal ink, sage green, mustard yellow, warm coral, and soft cream. Expressive hand-drawn brush linework with playful casual shapes and light flat color fills. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.

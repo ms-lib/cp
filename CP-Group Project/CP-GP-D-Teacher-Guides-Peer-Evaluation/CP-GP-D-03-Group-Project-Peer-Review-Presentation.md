@@ -145,46 +145,46 @@
 ### PAGE 11 - RESOURCE PAGE (ILLUSTRATION ELEMENTS)
 **Layout:** Resource page (Canva reusable illustration set)  
 **Visual Style:** Hand-Drawn Brush Illustration  
-**Illustration Theme:** Baker & Cafe Barista  
+**Illustration Theme:** Vegetables  
 
 #### Elements (30)
 Each is a complete standalone illustration or scene matching this theme, not a fragment.
 
-1. **Baker pulling warm bread tray** — smiling baker holding baking sheet of golden loaves
-2. **Barista pouring milk heart latte** — friendly cafe worker pouring steamed milk into coffee cup
-3. **Pastry chef piping pink frosting** — happy baker decorating bright cupcake with icing bag
-4. **Barista wiping clean espresso bar** — cheerful cafe helper wearing striped green apron
-5. **Flaky golden butter croissant** — curved layered French pastry resting on small plate
-6. **Frosted pink donut with sprinkles** — round glazed ring donut topped with colorful candy bits
-7. **Latte mug with cream leaf art** — warm ceramic coffee cup sitting on matching saucer
-8. **Tall iced coffee glass with straw** — layered milk and espresso drink with cold ice cubes
-9. **Warm round sourdough bread loaf** — crusty scored bakery bread dusted lightly with flour
-10. **Box of colorful French macarons** — four pastel pink, mint, yellow, and lavender cookies
-11. **Three-tier birthday cake with cherry** — festive white cream cake topped with bright red fruit
-12. **Blueberry muffin in paper cup** — golden dome muffin bursting with juicy blue berries
-13. **Hot tea kettle pouring steam** — sleek gooseneck copper kettle beside ceramic dripper
-14. **Chrome espresso portafilter handle** — cafe coffee group handle packed with dark roast grounds
-15. **Wooden rolling pin and cookie cutter** — star and heart metal cutters beside rolled dough
-16. **Glass display jar of choc cookies** — clear counter cookie jar packed with crisp chocolate treats
-17. **Warm cinnamon roll with glaze** — swirled sweet bun drizzled neatly with white icing
-18. **Canvas cafe bakery takeout bag** — neat kraft paper bag stamped with tiny wheat badge
-19. **Digital espresso kitchen timer scale** — black barista scale weighing coffee beans cleanly
-20. **Whisking bowl of creamy batter** — glass mixing bowl beside wooden whisk and eggs
-21. **Sliced strawberry cream shortcake** — triangle cake piece layered with fresh red berries
-22. **Bag of roasted whole coffee beans** — kraft coffee pouch decorated with warm bean emblem
-23. **Soft twisted golden pretzel** — baked salted pretzel dusted lightly with white crystals
-24. **Chalkboard cafe pastry menu sign** — wooden A-frame street sign showing steaming cup sketch
-25. **Iced matcha green tea cup** — clear plastic-free glass showing green and white layers
-26. **Stack of warm golden waffles** — two crisp square waffles topped with maple syrup pat
-27. **Clean electric milk frother pitcher** — stainless steaming jug beside tiny cocoa shaker
-28. **Box of warm glazed scones** — open pink bakery box tied neatly with white twine
-29. **Slice of lattice cherry pie** — baked golden crust slice resting on dessert fork
-30. **Cozy wooden bistro cafe table** — round cafe table set with coffee mug and croissant
+1. **Crisp orange carrots with green tops** — three fresh crunchy garden carrots tied together
+2. **Bright green tree-like broccoli head** — fluffy green florets sitting atop thick crisp stalk
+3. **Shiny purple plump garden eggplant** — smooth glossy aubergine topped with green stem cap
+4. **Round juicy red vine tomato** — bright red tomato resting beside tiny green stem
+5. **Golden yellow corn cob with husks** — sweet yellow kernels peeking cleanly out of green leaves
+6. **Crisp red and yellow bell peppers** — two shiny sweet peppers sitting side by side
+7. **Leafy green fresh romaine lettuce** — crisp layered salad greens tied gently at base
+8. **Earthy brown potatoes and sweet yam** — three smooth hearty tubers resting on linen cloth
+9. **Warm orange autumn round pumpkin** — ribbed orange squash topped with curly green vine
+10. **Layers of purple red garden onion** — round glossy purple onion beside sliced crisp ring
+11. **Fresh white head of garlic cloves** — plump garlic bulb resting beside two peeled cloves
+12. **Green bumpy crisp garden cucumber** — long dark-green cucumber beside two fresh round slices
+13. **Bunch of crisp green celery stalks** — tall crunchy stalks topped with bright leafy tips
+14. **Smooth purple-and-white round radish** — two bright crisp garden radishes with green leaves
+15. **Green snap peas in open pod** — split bright pea pod showing five tidy round peas
+16. **Creamy white head of cauliflower** — fluffy white florets cradled by soft green leaves
+17. **Bright red fiery chili pepper pair** — two glossy curved red peppers with slender green stems
+18. **Earthy round brown garden mushrooms** — three cute button mushrooms dusted lightly with soil
+19. **Deep red earthy beetroot with leaves** — plump round beet topped with tall red-veined stems
+20. **Bundle of crisp green asparagus spears** — six slender green stalks tied neatly with hemp string
+21. **Fresh green spinach leaf bunch** — tender dark-green leaves gathered cleanly in bundle
+22. **Long green courgette zucchini squash** — smooth dark-green squash resting beside yellow bloom
+23. **Pale green tall leek stalks** — two crisp layered leeks freshly washed from garden
+24. **Green curly kale cabbage leaf** — crisp ruffled superfood leaves bursting from thick stem
+25. **Bright red striped rhubarb stalks** — tall ruby stalks topped with neat green fan leaves
+26. **Orange slices of sweet butternut squash** — halved golden squash showing neat curved seed hollow
+27. **Crisp green bok choy cabbage** — tidy Chinese cabbage head with bright white stems
+28. **Woven harvest basket of fresh veggies** — garden basket packed with carrots, peppers, and greens
+29. **Fresh artichoke bud with layered leaves** — round green garden artichoke standing upright cleanly
+30. **Wooden cutting board with chopped greens** — clean board holding sliced cucumber, tomatoes, and herbs
 
 #### Composition Notes
 - Full standalone character, object, and scene illustrations ready for any slide
 - Every item works on its own for slide cards, cover accents, stickers, or social posts
-- Good mix of single items, friendly characters, tools, and simple scenes
+- Good mix of single items, friendly characters, objects, and simple scenes
 
 #### Reference Prompt
-Hand-drawn brush illustration set of baker & cafe barista — baker pulling warm bread tray, barista pouring milk heart latte, pastry chef piping pink frosting, barista wiping clean espresso bar, flaky golden butter croissant, frosted pink donut with sprinkles, latte mug with cream leaf art, tall iced coffee glass with straw, and related standalone elements. Warm organic color palette of dark charcoal ink, sage green, mustard yellow, warm coral, and soft cream. Expressive hand-drawn brush linework with playful casual shapes and light flat color fills. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.
+Hand-drawn brush illustration set of vegetables — crisp orange carrots with green tops, bright green tree-like broccoli head, shiny purple plump garden eggplant, round juicy red vine tomato, golden yellow corn cob with husks, crisp red and yellow bell peppers, leafy green fresh romaine lettuce, earthy brown potatoes and sweet yam, and related standalone elements. Warm organic color palette of dark charcoal ink, sage green, mustard yellow, warm coral, and soft cream. Expressive hand-drawn brush linework with playful casual shapes and light flat color fills. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.

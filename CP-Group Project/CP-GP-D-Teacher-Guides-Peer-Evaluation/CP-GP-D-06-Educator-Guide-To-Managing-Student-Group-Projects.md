@@ -145,46 +145,46 @@
 ### PAGE 11 - RESOURCE PAGE (ILLUSTRATION ELEMENTS)
 **Layout:** Resource page (Canva reusable illustration set)  
 **Visual Style:** Hand-Drawn Brush Illustration  
-**Illustration Theme:** Teacher & Classroom Tools  
+**Illustration Theme:** Travel  
 
 #### Elements (30)
 Each is a complete standalone illustration or scene matching this theme, not a fragment.
 
-1. **Smiling teacher pointing at chalkboard** — friendly educator holding wooden pointer beside green board
-2. **Teacher reading storybook aloud** — kind teacher sitting in chair holding open colorful book
-3. **Teacher greeting arriving students** — educator smiling warmly at classroom door with waving hand
-4. **Teacher checking homework notebook** — educator holding red grading pen over open notebook
-5. **Wide green classroom chalkboard** — wooden-framed board displaying simple white chalk stars
-6. **Colorful chalk sticks box** — open box showing white, yellow, and pink chalk sticks
-7. **Wooden teacher desk apple** — shiny red apple with green leaf sitting on stacked books
-8. **Spinning classroom world globe** — blue and green desk globe mounted on wooden stand
-9. **Stack of three colorful textbooks** — blue, yellow, and green hardcover books stacked neatly
-10. **Bright yellow school bell** — classic brass hand bell with smooth wooden grip
-11. **Clean white dry-erase board** — classroom whiteboard beside blue and orange markers
-12. **Round wooden wall clock** — clear classroom clock showing ten o'clock morning time
-13. **Glass fishbowl science corner** — round bowl with tiny orange goldfish by classroom window
-14. **Gold star sticker sheet** — bright yellow star stickers neatly arranged for student rewards
-15. **Wooden attendance clipboard** — classroom list clipped cleanly beside sharpened pencil
-16. **Desk organizer cup with pens** — ceramic cup filled with scissors, rulers, and markers
-17. **Student wooden desk and chair** — clean classroom study desk topped with closed notebook
-18. **Colorful alphabet wall banner** — triangle flags spelling simple cheerful classroom letters
-19. **Sand hourglass classroom timer** — three-minute clear timer filled with golden sand
-20. **School backpack beside locker** — navy canvas backpack resting next to clean book pile
-21. **Art project paper folder** — bright green pocket folder holding student drawings
-22. **Classroom calendar chart board** — simple monthly grid marked with colorful sunny days
-23. **Box of colored wax crayons** — bright yellow box showing twelve sharp crayon tips
-24. **Plastic triangle geometry set** — clear protractor and set square resting beside compass
-25. **Paper certificate with ribbon** — rolled achievement scroll tied neatly with red ribbon
-26. **Small potted desk fern** — green leafy classroom plant brightening teacher windowsill
-27. **Stack of graded quiz sheets** — neat paper pile stamped with happy smiley badge
-28. **Wooden bookcase with labeled bins** — tidy classroom shelf holding colorful reading baskets
-29. **Red whistle on blue lanyard** — teacher recess whistle hanging from woven neck strap
-30. **Welcome chalkboard door sign** — hanging wooden plaque greeting students to class
+1. **Rolling pastel hard-shell travel suitcase** — tidy wheeled luggage topped with colorful destination stickers
+2. **White passenger plane circling Earth globe** — clean jet flying smoothly around blue-and-green planet
+3. **Blue passport book with boarding pass** — open passport beside stamped ticket ready at gate
+4. **Retro black travel film camera** — handy camera dangling from colorful woven neck strap
+5. **Opened paper city tourist map** — folded street map marked cleanly with red location pin
+6. **Sunny beach palm tree and lounge chair** — striped umbrella shading cozy seaside chair beside waves
+7. **Classic yellow London or city landmark tower** — cute travel postcard showing famous clock and clouds
+8. **Woven wide straw beach sun hat** — summer travel hat resting beside dark sunglasses
+9. **Colorful adventure travel stickers collage** — heart, compass, mountain, and stamp badges grouped cleanly
+10. **Red double-decker city tour bus** — open-top sightseeing bus cruising past sunny buildings
+11. **Snowy mountain peaks with hiking flag** — tall alpine ridge shining clearly under crisp blue sky
+12. **Blue ocean cruise ship gliding calmly** — sunny white vacation liner sailing smoothly over waves
+13. **Yellow adventure camper road-trip van** — cozy van parked beside pine woods and mountain road
+14. **Hanging leather luggage tag with name** — neat brown suitcase tag fastened cleanly with buckle
+15. **Pair of bright red flip-flops and towel** — beach sandals resting neatly on striped summer towel
+16. **Silver insulated travel coffee flask** — sturdy flask packed beside snacks for train trip
+17. **Directional wooden signpost pointing cities** — four colorful arrows pointing north, south, east, west
+18. **Couple snapping selfie on vacation bridge** — happy travelers smiling warmly with mountain view behind
+19. **Boy rolling blue carry-on suitcase** — smiling traveler walking briskly carrying passport ticket
+20. **Girl looking at scenic city postcard** — cheerful tourist holding colorful mountain postcard happily
+21. **Yellow hot air balloon over valley** — bright balloon drifting gently above colorful sunrise hills
+22. **Cozy hotel keycard and bell desk** — shiny brass hotel service bell beside room key fob
+23. **Train ticket stub and pocket compass** — paper rail pass resting neatly beside brass compass
+24. **Canvas adventure backpack with sleeping roll** — packed explorer bag ready for weekend city train
+25. **Eiffel-inspired iron tower landmark sketch** — charming tall Paris tower framed by soft white clouds
+26. **Venetian wooden gondola on calm canal** — striped oar boat gliding smoothly past pastel houses
+27. **Red cable tram climbing coastal street** — cute vintage streetcar moving down sunny hill track
+28. **Clear glass snow globe travel souvenir** — tiny miniature mountain town glowing inside glass dome
+29. **Passport stamp ink badges collection** — round blue and red arrival stamps arranged cleanly
+30. **Sunset window view from airplane seat** — rounded plane window showing warm orange clouds below
 
 #### Composition Notes
 - Full standalone character, object, and scene illustrations ready for any slide
 - Every item works on its own for slide cards, cover accents, stickers, or social posts
-- Good mix of single items, friendly characters, tools, and simple scenes
+- Good mix of single items, friendly characters, objects, and simple scenes
 
 #### Reference Prompt
-Hand-drawn brush illustration set of teacher & classroom tools — smiling teacher pointing at chalkboard, teacher reading storybook aloud, teacher greeting arriving students, teacher checking homework notebook, wide green classroom chalkboard, colorful chalk sticks box, wooden teacher desk apple, spinning classroom world globe, and related standalone elements. Warm organic color palette of dark charcoal ink, sage green, mustard yellow, warm coral, and soft cream. Expressive hand-drawn brush linework with playful casual shapes and light flat color fills. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.
+Hand-drawn brush illustration set of travel — rolling pastel hard-shell travel suitcase, white passenger plane circling earth globe, blue passport book with boarding pass, retro black travel film camera, opened paper city tourist map, sunny beach palm tree and lounge chair, classic yellow london or city landmark tower, woven wide straw beach sun hat, and related standalone elements. Warm organic color palette of dark charcoal ink, sage green, mustard yellow, warm coral, and soft cream. Expressive hand-drawn brush linework with playful casual shapes and light flat color fills. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.

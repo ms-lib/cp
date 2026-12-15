@@ -145,46 +145,46 @@
 ### PAGE 11 - RESOURCE PAGE (ILLUSTRATION ELEMENTS)
 **Layout:** Resource page (Canva reusable illustration set)  
 **Visual Style:** Flat Cartoon Illustration  
-**Illustration Theme:** Food & Tasty Meals  
+**Illustration Theme:** Fashion  
 
 #### Elements (30)
 Each is a complete standalone illustration or scene matching this theme, not a fragment.
 
-1. **Cheesy pepperoni pizza slice** — golden melted slice topped with red pepperoni and basil
-2. **Double cheeseburger with lettuce** — sesame bun stacked with patty, cheese, and tomato
-3. **Steaming Japanese ramen noodle bowl** — rich broth bowl topped with egg, nori, and chopsticks
-4. **Plate of colorful sushi rolls** — salmon nigiri and cucumber maki served with chopsticks
-5. **Fluffy pancake stack with butter** — three golden pancakes drizzled with warm maple syrup
-6. **Crispy folded beef taco plate** — hard corn shell packed with lettuce, cheese, and salsa
-7. **Healthy wooden salad bowl** — crisp greens, cherry tomatoes, cucumber, and avocado slices
-8. **Bowl of hot tomato cream soup** — ceramic bowl garnished with cream swirl and croutons
-9. **Golden French fries red box** — crisp salted potato strips packed upright in red cup
-10. **Plate of spaghetti with meatballs** — twirled pasta topped with red sauce and basil leaf
-11. **Cute bento box with rice bear** — tidy lunch box holding rice ball, egg, and broccoli
-12. **Toasted club sandwich halves** — three-layer bread stacked with cheese, egg, and greens
-13. **Steamed white rice bowl and egg** — warm rice dish topped with sunny fried egg and sesame
-14. **Plate of pan-fried crispy dumplings** — five golden gyoza beside small soy dipping dish
-15. **Hot dog bun with yellow mustard** — grilled sausage tucked cleanly inside soft warm bun
-16. **Wooden bowl of guacamole and chips** — crisp triangle tortilla chips circling fresh green dip
-17. **Golden crispy fried chicken drumstick** — warm savory chicken leg resting beside lemon wedge
-18. **Grilled cheese toast triangle cut** — melted golden sandwich stretching warm cheese pull
-19. **Bowl of creamy pasta macaroni** — comforting warm yellow pasta dish in blue bowl
-20. **Waffle cone with double ice cream** — pink strawberry and vanilla scoops on crisp cone
-21. **Slice of rich chocolate layer cake** — dark frosted cake slice topped with shiny berry
-22. **Warm bowl of golden curry rice** — white rice beside savory vegetable curry sauce
-23. **Paper bag of buttery movie popcorn** — striped red-and-white cup overflowing with fluffy popcorn
-24. **Plate of fresh spring summer rolls** — clear rice wraps stuffed with shrimp, mint, and carrots
-25. **Baked cheesy lasagna square slice** — warm layered pasta slice garnished with parsley
-26. **Breakfast plate with bacon and eggs** — sunny fried eggs beside toast and crispy strips
-27. **Bowl of fresh breakfast granola** — oat clusters topped with yogurt, honey, and berries
-28. **Skewered grilled veggie and meat satay** — two wooden sticks holding colorful charred skewers
-29. **Fluffy soft pretzel with cheese dip** — warm baked pretzel beside small cup of melted dip
-30. **Tray of warm baked garlic bread** — sliced crusty baguette brushed with herbs and butter
+1. **Classic blue denim jacket on hanger** — tailored indigo jacket with neat metal button pockets
+2. **Flowing yellow floral summer dress** — breezy sleeveless dress decorated with tiny white daisies
+3. **Pair of crisp white canvas sneakers** — clean everyday lace-up shoes angled neatly forward
+4. **Stylish leather crossbody shoulder bag** — tan structured handbag featuring shiny gold buckle
+5. **Cozy oversized cream knit sweater** — soft ribbed wool pullover folded neatly on shelf
+6. **Dark tortoiseshell cat-eye sunglasses** — stylish retro frames gleaming gently in daylight
+7. **Classic pleated plaid school skirt** — neat navy-and-red tartan skirt hanging cleanly
+8. **Warm striped woven winter scarf** — cozy fringed knit scarf draped softly beside mittens
+9. **Wide-brimmed tan felt sun hat** — chic rounded hat trimmed cleanly with black ribbon
+10. **Tailored beige double-breasted trench coat** — classic belted coat hanging upright on wood hanger
+11. **High-waisted straight-leg blue jeans** — clean folded everyday denim pants on shelf
+12. **Pair of shiny black ankle boots** — sleek leather boots with sturdy low wooden heels
+13. **Silk patterned neck scarf square** — colorful paisley scarf knotted cleanly for handbag
+14. **Crisp white button-down cotton shirt** — pressed collared shirt hanging cleanly beside tie
+15. **Leather waist belt with gold buckle** — coiled brown belt punched cleanly with neat holes
+16. **Pair of dangling pearl gold earrings** — delicate round white pearls on simple gold hooks
+17. **Classic wristwatch with tan strap** — clean round gold watch face showing tidy hands
+18. **Soft pastel pink canvas tote bag** — roomy everyday shoulder bag holding magazine and scarf
+19. **Cozy patterned wool winter socks** — two warm striped socks tucked neatly together
+20. **Boy wearing cool layered hoodie outfit** — stylish young model standing casually in sneakers
+21. **Girl posing in striped blazer set** — confident young woman carrying neat tan handbag
+22. **Wooden boutique clothing display rack** — tidy garment rail holding colorful hanging outfits
+23. **Tailor tape measure and sewing mannequin** — studio dress form wrapped neatly with yellow tape
+24. **Pair of cozy fuzzy home slippers** — soft cream slip-on house shoes resting side by side
+25. **Baseball cap in crisp forest green** — clean curved cotton cap ready for sunny walk
+26. **Sleek black leather backpack purse** — compact everyday commuter bag with gold zippers
+27. **Soft pleated coral evening maxi dress** — graceful long dress hanging neatly on brass hanger
+28. **Striped nautical long-sleeve Breton top** — classic navy-and-white cotton shirt folded flat
+29. **Pair of sporty retro high-top sneakers** — bold red-and-white canvas shoes with crisp laces
+30. **Jewelry stand holding rings and necklace** — wooden vanity tree displaying delicate gold chains
 
 #### Composition Notes
 - Full standalone character, object, and scene illustrations ready for any slide
 - Every item works on its own for slide cards, cover accents, stickers, or social posts
-- Good mix of single items, friendly characters, tools, and simple scenes
+- Good mix of single items, friendly characters, objects, and simple scenes
 
 #### Reference Prompt
-Flat cartoon illustration set of food & tasty meals — cheesy pepperoni pizza slice, double cheeseburger with lettuce, steaming japanese ramen noodle bowl, plate of colorful sushi rolls, fluffy pancake stack with butter, crispy folded beef taco plate, healthy wooden salad bowl, bowl of hot tomato cream soup, and related standalone elements. Bright modern color palette of warm orange, navy blue, sunny yellow, soft teal, and cream white. Rounded friendly cartoon shapes, clean simple shapes, smooth flat color fills without heavy texture. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.
+Flat cartoon illustration set of fashion — classic blue denim jacket on hanger, flowing yellow floral summer dress, pair of crisp white canvas sneakers, stylish leather crossbody shoulder bag, cozy oversized cream knit sweater, dark tortoiseshell cat-eye sunglasses, classic pleated plaid school skirt, warm striped woven winter scarf, and related standalone elements. Bright modern color palette of warm orange, navy blue, sunny yellow, soft teal, and cream white. Rounded friendly cartoon shapes, clean simple shapes, smooth flat color fills without heavy texture. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.

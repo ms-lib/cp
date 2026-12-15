@@ -145,46 +145,46 @@
 ### PAGE 11 - RESOURCE PAGE (ILLUSTRATION ELEMENTS)
 **Layout:** Resource page (Canva reusable illustration set)  
 **Visual Style:** Hand-Drawn Brush Illustration  
-**Illustration Theme:** Engineer & Builder Tools  
+**Illustration Theme:** Beverages  
 
 #### Elements (30)
 Each is a complete standalone illustration or scene matching this theme, not a fragment.
 
-1. **Smiling engineer in yellow hard hat** — builder holding rolled blue floorplan under one arm
-2. **Female architect pointing at model** — planner smiling beside tiny white building block model
-3. **Engineer inspecting beam with magnifier** — worker in orange vest checking green rooftop design
-4. **Two builders reviewing blueprint table** — engineers leaning over open floorplan with ruler
-5. **Bright yellow safety hard hat** — sturdy protective helmet sitting neatly upright
-6. **Rolled blue architectural blueprints** — three paper construction rolls tied with black band
-7. **Steel claw carpenter hammer** — classic metal hammer with smooth wooden grip
-8. **Open silver adjustable wrench** — strong mechanic wrench resting beside shiny steel bolt
-9. **Yellow retractable tape measure** — pocket measuring tape pulled slightly open
-10. **Bubble spirit level ruler** — bright yellow straight level showing centered green bubble
-11. **Orange cross-head screwdriver** — handy screwdriver resting next to three brass screws
-12. **Red metal tool carry box** — sturdy hinged toolbox overflowing neatly with hand tools
-13. **Orange and white traffic cone** — clean safety marker cone standing upright
-14. **Hand carpenter wood saw** — sharp tooth saw with bright orange plastic handle
-15. **Silver drafting compass tool** — precision metal divider drawing neat circle arc
-16. **Protective ear muffs and goggles** — safety gear set keeping builders comfortable on site
-17. **Cordless electric power drill** — compact yellow battery drill with tidy bit tip
-18. **Stacked red clay building bricks** — three neat construction bricks resting with trowel
-19. **Green surveyor tripod transit** — bright yellow surveying scope standing on three legs
-20. **Stainless L-shaped framing square** — silver right-angle ruler marked with clear inches
-21. **Pair of heavy leather work gloves** — sturdy tan builder gloves lying flat together
-22. **Bright orange reflective safety vest** — zipped sleeveless work vest with silver stripes
-23. **Wooden folding carpenter ruler** — zig-zag yellow wood ruler partially unfolded
-24. **Wheelbarrow filled with clean sand** — green garden and site cart with sturdy black wheel
-25. **Metal clamp holding wood block** — red C-clamp tightening cleanly onto wooden board
-26. **Portable site floodlight lamp** — yellow work lantern mounted on short carry frame
-27. **Tiny wind turbine scale model** — white desk prototype showing clean green engineering
-28. **Solar roof mini house model** — wooden model cottage topped with blue panel tiles
-29. **Calculator and engineering notepad** — desk pad covered with neat triangle math notes
-30. **Stepladder folded cleanly upright** — lightweight aluminum four-step ladder
+1. **Tall brown sugar boba milk tea** — clear cup holding chewy pearls, milk, and wide straw
+2. **Swirled iced caramel coffee glass** — espresso and cold milk layered over sparkling ice cubes
+3. **Bright green iced matcha latte** — clear glass showing green tea layered over fresh milk
+4. **Warm white cappuccino mug on saucer** — hot coffee cup topped with soft milk foam heart
+5. **Fresh glass of sunny orange juice** — tall chilled glass topped with orange wheel and mint
+6. **Pink strawberry berry smoothie cup** — creamy fruit blend topped with fresh red berry
+7. **Sparkling cold yellow lemonade glass** — refreshing drink filled with lemon slices and ice
+8. **Warm mug of cocoa with marshmallows** — cozy brown cup overflowing with fluffy white puffs
+9. **Retro glass striped soda bottle** — classic fizzy bottle covered with cool water droplets
+10. **Young green coconut with bamboo straw** — fresh cut tropical coconut ready for cool sipping
+11. **Blue carton of fresh cold milk** — clean grocery milk box beside full white glass
+12. **Clear teapot pouring warm herbal tea** — round glass pot filling tiny ceramic cup cleanly
+13. **Tall banana blueberry shake glass** — chilled smoothie topped with cream swirl and berries
+14. **Sparkling lime mint cooler drink** — tall glass packed with crushed ice and green mint
+15. **Kraft takeaway hot coffee cup** — clean sleeved paper cup with neat white sip lid
+16. **Glass bottle of cold apple cider** — amber orchard bottle beside clear glass with apple
+17. **Pink frozen watermelon slushie cup** — chilled summer drink topped with tiny paper umbrella
+18. **Tall crystal pitcher of cucumber water** — clear glass jug filled with green cucumber wheels
+19. **Warm ginger honey lemon tea mug** — steaming yellow ceramic mug beside wooden honey spoon
+20. **Pastel canned peach sparkling water** — chilled aluminum drink can beaded with cool droplets
+21. **Golden mango yogurt lassi glass** — creamy fruit drink topped with tiny crushed green nuts
+22. **Tall diner root beer ice float** — dark fizzy soda topped with cold vanilla scoop
+23. **Purple blueberry lavender iced fizz** — chilled glass garnished with berry sprig and ice
+24. **Mini white yogurt drink bottle** — cute small probiotic bottle with shiny red foil top
+25. **Orange apple juice box with straw** — colorful kids drink carton ready for lunchbox
+26. **Silver camping thermos pouring tea** — insulated flask filling warm steel cup outdoors
+27. **Tall chocolate milkshake with cherry** — creamy diner glass topped with whipped swirl
+28. **Clear bottle of green veggie juice** — fresh green apple and kale drink bottle
+29. **Tiny ceramic espresso coffee cup** — bold dark coffee shot resting beside silver spoon
+30. **Wooden tray carrying four fruit drinks** — colorful smoothie quartet ready for happy friends
 
 #### Composition Notes
 - Full standalone character, object, and scene illustrations ready for any slide
 - Every item works on its own for slide cards, cover accents, stickers, or social posts
-- Good mix of single items, friendly characters, tools, and simple scenes
+- Good mix of single items, friendly characters, objects, and simple scenes
 
 #### Reference Prompt
-Hand-drawn brush illustration set of engineer & builder tools — smiling engineer in yellow hard hat, female architect pointing at model, engineer inspecting beam with magnifier, two builders reviewing blueprint table, bright yellow safety hard hat, rolled blue architectural blueprints, steel claw carpenter hammer, open silver adjustable wrench, and related standalone elements. Warm organic color palette of dark charcoal ink, sage green, mustard yellow, warm coral, and soft cream. Expressive hand-drawn brush linework with playful casual shapes and light flat color fills. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.
+Hand-drawn brush illustration set of beverages — tall brown sugar boba milk tea, swirled iced caramel coffee glass, bright green iced matcha latte, warm white cappuccino mug on saucer, fresh glass of sunny orange juice, pink strawberry berry smoothie cup, sparkling cold yellow lemonade glass, warm mug of cocoa with marshmallows, and related standalone elements. Warm organic color palette of dark charcoal ink, sage green, mustard yellow, warm coral, and soft cream. Expressive hand-drawn brush linework with playful casual shapes and light flat color fills. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.

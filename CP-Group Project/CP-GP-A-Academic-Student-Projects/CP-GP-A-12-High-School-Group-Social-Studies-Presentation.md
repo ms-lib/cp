@@ -145,46 +145,46 @@
 ### PAGE 11 - RESOURCE PAGE (ILLUSTRATION ELEMENTS)
 **Layout:** Resource page (Canva reusable illustration set)  
 **Visual Style:** Hand-Drawn Brush Illustration  
-**Illustration Theme:** Flowers & Potted Blooms  
+**Illustration Theme:** School Activity  
 
 #### Elements (30)
 Each is a complete standalone illustration or scene matching this theme, not a fragment.
 
-1. **Tall bright yellow sunflower bloom** — happy big sunflower with rich brown center and green leaves
-2. **Three pink tulips tied with ribbon** — fresh spring bouquet wrapped neatly in brown kraft paper
-3. **Classic red garden rose stem** — blooming crimson rose with neat green thorny leaves
-4. **Cheerful white daisies with yellow centers** — bunch of fresh wild daisies smiling in sunshine
-5. **Fragrant purple lavender sprig bundle** — three tied violet stems tied gently with hemp string
-6. **Pink cherry blossom blooming branch** — delicate five-petal pink blooms along curved brown twig
-7. **Cute prickly cactus in terracotta pot** — green desert cactus topped with tiny yellow flower
-8. **Floating pink lotus flower on leaf** — calm blooming water flower resting on wide green pad
-9. **Cream lily blossom with golden stamen** — graceful trumpet flower blooming on tall green stem
-10. **Soft blue hydrangea round cluster** — full fluffy ball of tiny blue garden flowers
-11. **Fluffy pink peony garden bloom** — layered soft petals opening brightly in morning sun
-12. **Bright orange marigold garden flower** — ruffled golden-orange bloom growing in tidy herb pot
-13. **White jasmine vine blossoms on sprig** — star-shaped tiny white flowers with deep green leaves
-14. **Purple orchid stem in white ceramic pot** — elegant indoor plant growing neatly along wood stake
-15. **Sunny yellow daffodil spring trumpet** — bright golden spring flower blooming beside green blades
-16. **Red wild poppy flower swaying** — delicate scarlet petals with dark center in meadow breeze
-17. **Fluffy white dandelion puff ball** — round seed head scattering tiny floating wishes in wind
-18. **Bluebell forest flower arch stem** — curved green stem hanging sweet blue bell blooms
-19. **Colorful pansy flower face trio** — purple, yellow, and white velvet garden pansies
-20. **Green watering can pouring on daisies** — yellow metal watering pot nourishing blooming garden bed
-21. **Glass mason jar bouquet of wildflowers** — clear glass jar packed with colorful meadow blooms
-22. **String of green succulent pearls** — hanging ceramic planter overflowing with round green leaves
-23. **Sunlit windowsill with three herb pots** — terracotta flower pots blooming happily on wood ledge
-24. **Pressed flower bookmark card** — clear paper bookmark decorated with flat dried daisies
-25. **Woven flower crown headband** — circle wreath braided with tiny pink buds and white blooms
-26. **Bright yellow buttercup wildflower patch** — glossy golden petals blooming cleanly in spring grass
-27. **Striped carnation flower in tiny vase** — ruffled pink bloom standing tall in glass bud vase
-28. **Green wooden flower shop cart** — two-wheel rustic cart displaying buckets of fresh blooms
-29. **Soft baby's breath white cloud sprig** — airy bunch of tiny white blossoms beside pink rose
-30. **Four-leaf clover lucky green patch** — fresh bright green clovers growing in mossy soil
+1. **Kids raising hands in bright class** — two smiling students eager to answer teacher question
+2. **Group of students reading together** — three classmates sharing books around sunny library table
+3. **Boy giving presentation with chart board** — confident student pointing cleanly at project poster
+4. **Girl writing neatly on green chalkboard** — smiling student holding white chalk writing math sum
+5. **Two kids building volcano science model** — partners carefully adding baking soda in lab apron
+6. **Students painting colorful class mural** — three friends holding brushes painting bright wall canvas
+7. **Kids eating lunch together at cafeteria** — smiling classmates opening colorful bento boxes at table
+8. **Students lining up beside yellow bus** — happy kids wearing backpacks boarding morning school bus
+9. **Girl checking books at school library** — student holding stacked novels by tidy wooden shelves
+10. **Kids planting garden seeds in yard** — classmates pouring water over raised school flower boxes
+11. **Students playing soccer during recess** — energetic kids passing ball on grassy school field
+12. **Two friends studying at laptop desk** — partners taking notes together beside open textbooks
+13. **Kids marching in school music band** — students playing drum, trumpet, and flute cheerfully
+14. **Teacher helping kid with science lens** — kind educator guiding student inspecting leaf sample
+15. **Students putting recycling in green bins** — two classmates sorting paper and bottles cleanly
+16. **Kids sitting on rug for storytime** — young students listening happily while teacher reads
+17. **Girl practicing spelling on tablet** — focused student tapping clean letters on classroom desk
+18. **Two boys sharing art glue and scissors** — helpful friends crafting paper rockets at art table
+19. **Students winning science fair blue ribbon** — proud team smiling beside colorful poster display
+20. **Kids singing together in school choir** — happy children holding music folders singing joyfully
+21. **Boy storing books in hall locker** — tidy student organizing notebooks inside blue school locker
+22. **Girl painting clay bowl in art class** — creative student smiling warmly in splattered apron
+23. **Students stretching in morning gym class** — kids in gym outfits doing cheerful jumping jacks
+24. **Two friends sharing umbrella walking home** — smiling classmates strolling happily under rain clouds
+25. **Kids taking notes during field trip** — students holding clipboards looking at museum exhibit
+26. **Girl checking microscope in biology lab** — curious student wearing goggles studying tiny slide
+27. **Students decorating classroom door banner** — friends taping colorful stars around welcome board
+28. **Boy handing teacher graded paper** — polite student smiling near tidy classroom desk
+29. **Classmates high-fiving after group talk** — team celebrating completed project presentation happily
+30. **Kids waving goodbye at school gate** — happy students walking home at afternoon bell
 
 #### Composition Notes
 - Full standalone character, object, and scene illustrations ready for any slide
 - Every item works on its own for slide cards, cover accents, stickers, or social posts
-- Good mix of single items, friendly characters, tools, and simple scenes
+- Good mix of single items, friendly characters, objects, and simple scenes
 
 #### Reference Prompt
-Hand-drawn brush illustration set of flowers & potted blooms — tall bright yellow sunflower bloom, three pink tulips tied with ribbon, classic red garden rose stem, cheerful white daisies with yellow centers, fragrant purple lavender sprig bundle, pink cherry blossom blooming branch, cute prickly cactus in terracotta pot, floating pink lotus flower on leaf, and related standalone elements. Warm organic color palette of dark charcoal ink, sage green, mustard yellow, warm coral, and soft cream. Expressive hand-drawn brush linework with playful casual shapes and light flat color fills. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.
+Hand-drawn brush illustration set of school activity — kids raising hands in bright class, group of students reading together, boy giving presentation with chart board, girl writing neatly on green chalkboard, two kids building volcano science model, students painting colorful class mural, kids eating lunch together at cafeteria, students lining up beside yellow bus, and related standalone elements. Warm organic color palette of dark charcoal ink, sage green, mustard yellow, warm coral, and soft cream. Expressive hand-drawn brush linework with playful casual shapes and light flat color fills. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.

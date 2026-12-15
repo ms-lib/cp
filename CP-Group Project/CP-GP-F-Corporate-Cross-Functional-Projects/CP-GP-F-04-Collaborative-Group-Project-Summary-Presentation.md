@@ -145,46 +145,46 @@
 ### PAGE 11 - RESOURCE PAGE (ILLUSTRATION ELEMENTS)
 **Layout:** Resource page (Canva reusable illustration set)  
 **Visual Style:** Hand-Drawn Brush Illustration  
-**Illustration Theme:** Baker & Cafe Barista  
+**Illustration Theme:** Beauty & Skincare  
 
 #### Elements (30)
 Each is a complete standalone illustration or scene matching this theme, not a fragment.
 
-1. **Baker pulling warm bread tray** — smiling baker holding baking sheet of golden loaves
-2. **Barista pouring milk heart latte** — friendly cafe worker pouring steamed milk into coffee cup
-3. **Pastry chef piping pink frosting** — happy baker decorating bright cupcake with icing bag
-4. **Barista wiping clean espresso bar** — cheerful cafe helper wearing striped green apron
-5. **Flaky golden butter croissant** — curved layered French pastry resting on small plate
-6. **Frosted pink donut with sprinkles** — round glazed ring donut topped with colorful candy bits
-7. **Latte mug with cream leaf art** — warm ceramic coffee cup sitting on matching saucer
-8. **Tall iced coffee glass with straw** — layered milk and espresso drink with cold ice cubes
-9. **Warm round sourdough bread loaf** — crusty scored bakery bread dusted lightly with flour
-10. **Box of colorful French macarons** — four pastel pink, mint, yellow, and lavender cookies
-11. **Three-tier birthday cake with cherry** — festive white cream cake topped with bright red fruit
-12. **Blueberry muffin in paper cup** — golden dome muffin bursting with juicy blue berries
-13. **Hot tea kettle pouring steam** — sleek gooseneck copper kettle beside ceramic dripper
-14. **Chrome espresso portafilter handle** — cafe coffee group handle packed with dark roast grounds
-15. **Wooden rolling pin and cookie cutter** — star and heart metal cutters beside rolled dough
-16. **Glass display jar of choc cookies** — clear counter cookie jar packed with crisp chocolate treats
-17. **Warm cinnamon roll with glaze** — swirled sweet bun drizzled neatly with white icing
-18. **Canvas cafe bakery takeout bag** — neat kraft paper bag stamped with tiny wheat badge
-19. **Digital espresso kitchen timer scale** — black barista scale weighing coffee beans cleanly
-20. **Whisking bowl of creamy batter** — glass mixing bowl beside wooden whisk and eggs
-21. **Sliced strawberry cream shortcake** — triangle cake piece layered with fresh red berries
-22. **Bag of roasted whole coffee beans** — kraft coffee pouch decorated with warm bean emblem
-23. **Soft twisted golden pretzel** — baked salted pretzel dusted lightly with white crystals
-24. **Chalkboard cafe pastry menu sign** — wooden A-frame street sign showing steaming cup sketch
-25. **Iced matcha green tea cup** — clear plastic-free glass showing green and white layers
-26. **Stack of warm golden waffles** — two crisp square waffles topped with maple syrup pat
-27. **Clean electric milk frother pitcher** — stainless steaming jug beside tiny cocoa shaker
-28. **Box of warm glazed scones** — open pink bakery box tied neatly with white twine
-29. **Slice of lattice cherry pie** — baked golden crust slice resting on dessert fork
-30. **Cozy wooden bistro cafe table** — round cafe table set with coffee mug and croissant
+1. **Classic red velvet lipstick tube** — shiny gold case twisted open showing bright crimson tip
+2. **Soft pink powder blush brush** — fluffy wooden makeup brush dusted gently with rose
+3. **Open rose-gold pocket mirror compact** — round vanity mirror showing smooth pressed face powder
+4. **Twelve-shade pastel eyeshadow palette** — open beauty case displaying warm coral and neutral squares
+5. **Crystal glass bow perfume bottle** — pretty pink fragrance bottle topped with shiny gold cap
+6. **Black mascara tube with spiral wand** — sleek lash bottle standing beside neat applicator wand
+7. **Glossy coral nail polish bottle** — square glass bottle resting beside tiny polish drop
+8. **Frosted glass face cream jar** — uncapped skincare moisturizer jar showing smooth white cream
+9. **Shiny pink lip gloss applicator tube** — clear tube showing rosy shimmer gloss inside
+10. **Peach teardrop makeup blending sponge** — soft bouncy beauty sponge sitting upright in holder
+11. **Golden dropper bottle of face serum** — clean glass bottle releasing single glowing serum drop
+12. **Pastel pink heart handheld mirror** — cute vanity mirror resting smoothly on wooden tray
+13. **Rosewater facial hydrating mist spray** — translucent spray bottle emitting cool fine water mist
+14. **Glass jar filled with cotton rounds** — tidy vanity canister holding fluffy white pads
+15. **Set of five matching eye brushes** — neat row of soft cream brushes fanned cleanly
+16. **Silver eyelash curler with pink pad** — curved metal lash press tool lying neatly flat
+17. **Green jade stone facial massage roller** — smooth double-head stone roller for calm morning care
+18. **Tinted yellow morning sunscreen tube** — handy skincare squeeze tube beside tiny sun badge
+19. **Pink silk spa sleep eye mask** — soft fluffy spa headband resting neatly beside mask
+20. **Foil packet hydrating sheet mask** — pastel skincare pouch decorated with soothing green aloe
+21. **Clear bottle of gentle micellar cleanser** — tall clean bottle resting beside fresh damp pad
+22. **Wooden wide-tooth hair detangling comb** — smooth wood comb resting beside satin hair scrunchie
+23. **Cute berry tinted lip balm stick** — pastel fruit lip care tube twisted slightly open
+24. **Quilted lavender travel makeup pouch** — zippered beauty bag holding lipstick and pocket mirror
+25. **Round plush white powder puff** — soft velvet puff resting inside mint beauty box
+26. **Champagne glow highlighter powder pan** — shiny round compact catching bright soft shimmer
+27. **Slanted rose-gold eyebrow tweezers** — precision beauty tweezers lying neatly side by side
+28. **Cream cheek tint pot opened cleanly** — round coral jar showing smooth creamy rose blush
+29. **Hair dryer blowing warm gentle air** — pastel pink salon dryer resting beside round brush
+30. **Clear acrylic tray with skincare set** — organized vanity tray displaying bottle, cream, and perfume
 
 #### Composition Notes
 - Full standalone character, object, and scene illustrations ready for any slide
 - Every item works on its own for slide cards, cover accents, stickers, or social posts
-- Good mix of single items, friendly characters, tools, and simple scenes
+- Good mix of single items, friendly characters, objects, and simple scenes
 
 #### Reference Prompt
-Hand-drawn brush illustration set of baker & cafe barista — baker pulling warm bread tray, barista pouring milk heart latte, pastry chef piping pink frosting, barista wiping clean espresso bar, flaky golden butter croissant, frosted pink donut with sprinkles, latte mug with cream leaf art, tall iced coffee glass with straw, and related standalone elements. Warm organic color palette of dark charcoal ink, sage green, mustard yellow, warm coral, and soft cream. Expressive hand-drawn brush linework with playful casual shapes and light flat color fills. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.
+Hand-drawn brush illustration set of beauty & skincare — classic red velvet lipstick tube, soft pink powder blush brush, open rose-gold pocket mirror compact, twelve-shade pastel eyeshadow palette, crystal glass bow perfume bottle, black mascara tube with spiral wand, glossy coral nail polish bottle, frosted glass face cream jar, and related standalone elements. Warm organic color palette of dark charcoal ink, sage green, mustard yellow, warm coral, and soft cream. Expressive hand-drawn brush linework with playful casual shapes and light flat color fills. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.

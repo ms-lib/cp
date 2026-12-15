@@ -145,46 +145,46 @@
 ### PAGE 11 - RESOURCE PAGE (ILLUSTRATION ELEMENTS)
 **Layout:** Resource page (Canva reusable illustration set)  
 **Visual Style:** Flat Cartoon Illustration  
-**Illustration Theme:** Chef & Kitchen Tools  
+**Illustration Theme:** Foods  
 
 #### Elements (30)
 Each is a complete standalone illustration or scene matching this theme, not a fragment.
 
-1. **Smiling chef stirring big pot** — happy cook in tall white hat stirring warm soup pot
-2. **Female chef holding fresh tray** — chef carrying warm baked bread loaves on wooden board
-3. **Chef tossing veggies in pan** — cook smiling while flipping colorful chopped veggies in skillet
-4. **Chef seasoning a salad bowl** — friendly chef sprinkling herbs over bright green bowl
-5. **Tall white pleated chef hat** — classic puffy cotton cook toque standing upright
-6. **Sharp stainless chef knife** — clean kitchen blade with dark wooden handle on board
-7. **Wooden round cutting board** — warm wood chopping board with handy hanging hole
-8. **Deep red soup stockpot** — two-handled cooking pot with silver lid resting on top
-9. **Nonstick frying skillet pan** — wide black pan holding a sunny-side-up fried egg
-10. **Wire balloon kitchen whisk** — shiny steel whisk ready for mixing batter
-11. **Wooden cooking spoon and spatula** — crossed bamboo spoon and slotted turner set
-12. **Rolling pin with flour dust** — smooth wooden dough roller resting on dusted counter
-13. **Clean glass measuring cup** — clear jug marked with red cup lines for liquids
-14. **Colorful nesting mixing bowls** — stack of three bright ceramic bowls on kitchen shelf
-15. **Box metal cheese grater** — four-sided kitchen grater with sturdy top handle
-16. **Red fabric kitchen apron** — tied cotton cooking apron with handy front pocket
-17. **Padded oven mitt pair** — quilted heat gloves decorated with neat stripes
-18. **Silver soup serving ladle** — deep round metal ladle ready for stews
-19. **Digital kitchen timer dial** — round white timer set calmly for fifteen minutes
-20. **Glass olive oil pour bottle** — clear kitchen cruet bottle filled with golden oil
-21. **Salt and pepper wooden mills** — pair of classic turned wood spice grinders
-22. **Mesh wire kitchen strainer** — round fine sieve resting inside ceramic bowl
-23. **Electric stand cake mixer** — pastel kitchen mixer holding steel dough bowl
-24. **Striped cotton dish towel** — folded absorbent kitchen cloth hanging beside sink
-25. **Mortar and pestle herb grinder** — stone kitchen bowl used for crushing garlic and herbs
-26. **Metal vegetable peeler tool** — simple Y-shaped kitchen peeler beside fresh carrot
-27. **Pastry brush and muffin tin** — six-cup baking pan beside soft wooden butter brush
-28. **Wooden pepper spice rack** — small counter rack holding six labeled herb jars
-29. **Clean chef recipe notebook** — open kitchen notebook covered with neat ingredient notes
-30. **Warm steamed dumpling basket** — woven bamboo steamer stacked neatly on dining tray
+1. **Cheesy pepperoni pizza slice** — golden melted slice topped with red pepperoni and basil
+2. **Stacked cheeseburger with fresh lettuce** — sesame bun filled with burger, cheese, and tomato
+3. **Steaming Japanese ramen noodle bowl** — rich warm broth topped with egg, nori, and chopsticks
+4. **Wooden plate of fresh sushi rolls** — salmon nigiri and cucumber rolls beside chopsticks
+5. **Three fluffy golden breakfast pancakes** — warm stack topped with melting butter and syrup
+6. **Crispy folded beef taco plate** — hard corn shell packed with greens, cheese, and salsa
+7. **Colorful wooden vegetable salad bowl** — fresh greens, tomatoes, cucumber, and avocado slices
+8. **Warm bowl of creamy tomato soup** — ceramic bowl garnished with swirl and toasted croutons
+9. **Red paper cup of French fries** — crisp golden potato strips stacked neatly upright
+10. **Plate of twirled spaghetti meatballs** — warm pasta topped with red sauce and basil leaf
+11. **Cute bento box with rice bear** — tidy lunch box holding rice ball, egg, and veggies
+12. **Cut toasted club sandwich halves** — three-layer sandwich stacked with egg, cheese, and greens
+13. **Warm white rice with fried egg** — steamed bowl topped with sunny egg and sesame
+14. **Plate of five crispy dumplings** — golden pan-fried gyoza beside tiny dipping sauce
+15. **Warm hot dog bun with mustard** — grilled sausage tucked cleanly inside soft golden bun
+16. **Bowl of green guacamole and chips** — crisp triangle corn chips circling fresh dip
+17. **Crispy golden fried chicken leg** — warm savory drumstick resting beside bright lemon wedge
+18. **Melted grilled cheese toast halves** — golden toasted sandwich pulled gently apart
+19. **Creamy yellow macaroni bowl** — comforting warm pasta served inside sky-blue dish
+20. **Waffle cone with two ice cream scoops** — pink berry and vanilla scoops on crisp cone
+21. **Slice of rich chocolate cake** — dark frosted cake slice topped with red berry
+22. **Warm plate of golden curry rice** — fluffy white rice beside thick vegetable curry
+23. **Striped cup of buttery popcorn** — red-and-white movie bag overflowing with fluffy kernels
+24. **Fresh rice paper spring rolls** — clear wraps stuffed neatly with shrimp and mint
+25. **Warm baked cheesy lasagna square** — layered pasta slice garnished with fresh parsley
+26. **Breakfast plate of eggs and toast** — sunny fried eggs beside crispy golden bread
+27. **Yogurt bowl with honey and granola** — crunchy oats topped with blueberries and sliced strawberries
+28. **Two skewers of grilled food satay** — wooden sticks holding colorful roasted bites
+29. **Soft warm pretzel with cheese dip** — baked salted knot beside small cup of melted dip
+30. **Tray of toasted herb garlic bread** — sliced crusty baguette brushed with butter and parsley
 
 #### Composition Notes
 - Full standalone character, object, and scene illustrations ready for any slide
 - Every item works on its own for slide cards, cover accents, stickers, or social posts
-- Good mix of single items, friendly characters, tools, and simple scenes
+- Good mix of single items, friendly characters, objects, and simple scenes
 
 #### Reference Prompt
-Flat cartoon illustration set of chef & kitchen tools — smiling chef stirring big pot, female chef holding fresh tray, chef tossing veggies in pan, chef seasoning a salad bowl, tall white pleated chef hat, sharp stainless chef knife, wooden round cutting board, deep red soup stockpot, and related standalone elements. Bright modern color palette of warm orange, navy blue, sunny yellow, soft teal, and cream white. Rounded friendly cartoon shapes, clean simple shapes, smooth flat color fills without heavy texture. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.
+Flat cartoon illustration set of foods — cheesy pepperoni pizza slice, stacked cheeseburger with fresh lettuce, steaming japanese ramen noodle bowl, wooden plate of fresh sushi rolls, three fluffy golden breakfast pancakes, crispy folded beef taco plate, colorful wooden vegetable salad bowl, warm bowl of creamy tomato soup, and related standalone elements. Bright modern color palette of warm orange, navy blue, sunny yellow, soft teal, and cream white. Rounded friendly cartoon shapes, clean simple shapes, smooth flat color fills without heavy texture. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.

@@ -145,46 +145,46 @@
 ### PAGE 11 - RESOURCE PAGE (ILLUSTRATION ELEMENTS)
 **Layout:** Resource page (Canva reusable illustration set)  
 **Visual Style:** Flat Cartoon Illustration  
-**Illustration Theme:** Chef & Kitchen Tools  
+**Illustration Theme:** Students  
 
 #### Elements (30)
 Each is a complete standalone illustration or scene matching this theme, not a fragment.
 
-1. **Smiling chef stirring big pot** — happy cook in tall white hat stirring warm soup pot
-2. **Female chef holding fresh tray** — chef carrying warm baked bread loaves on wooden board
-3. **Chef tossing veggies in pan** — cook smiling while flipping colorful chopped veggies in skillet
-4. **Chef seasoning a salad bowl** — friendly chef sprinkling herbs over bright green bowl
-5. **Tall white pleated chef hat** — classic puffy cotton cook toque standing upright
-6. **Sharp stainless chef knife** — clean kitchen blade with dark wooden handle on board
-7. **Wooden round cutting board** — warm wood chopping board with handy hanging hole
-8. **Deep red soup stockpot** — two-handled cooking pot with silver lid resting on top
-9. **Nonstick frying skillet pan** — wide black pan holding a sunny-side-up fried egg
-10. **Wire balloon kitchen whisk** — shiny steel whisk ready for mixing batter
-11. **Wooden cooking spoon and spatula** — crossed bamboo spoon and slotted turner set
-12. **Rolling pin with flour dust** — smooth wooden dough roller resting on dusted counter
-13. **Clean glass measuring cup** — clear jug marked with red cup lines for liquids
-14. **Colorful nesting mixing bowls** — stack of three bright ceramic bowls on kitchen shelf
-15. **Box metal cheese grater** — four-sided kitchen grater with sturdy top handle
-16. **Red fabric kitchen apron** — tied cotton cooking apron with handy front pocket
-17. **Padded oven mitt pair** — quilted heat gloves decorated with neat stripes
-18. **Silver soup serving ladle** — deep round metal ladle ready for stews
-19. **Digital kitchen timer dial** — round white timer set calmly for fifteen minutes
-20. **Glass olive oil pour bottle** — clear kitchen cruet bottle filled with golden oil
-21. **Salt and pepper wooden mills** — pair of classic turned wood spice grinders
-22. **Mesh wire kitchen strainer** — round fine sieve resting inside ceramic bowl
-23. **Electric stand cake mixer** — pastel kitchen mixer holding steel dough bowl
-24. **Striped cotton dish towel** — folded absorbent kitchen cloth hanging beside sink
-25. **Mortar and pestle herb grinder** — stone kitchen bowl used for crushing garlic and herbs
-26. **Metal vegetable peeler tool** — simple Y-shaped kitchen peeler beside fresh carrot
-27. **Pastry brush and muffin tin** — six-cup baking pan beside soft wooden butter brush
-28. **Wooden pepper spice rack** — small counter rack holding six labeled herb jars
-29. **Clean chef recipe notebook** — open kitchen notebook covered with neat ingredient notes
-30. **Warm steamed dumpling basket** — woven bamboo steamer stacked neatly on dining tray
+1. **Smiling girl student holding textbooks** — cheerful student carrying colorful notebooks and backpack
+2. **Boy student typing on study laptop** — focused student working cleanly on library table
+3. **Two students discussing group project** — partners pointing together at bright notebook mind map
+4. **Girl student raising hand in class** — eager student smiling warmly from wooden classroom desk
+5. **Boy student reading thick library book** — curious student sitting calmly on cozy floor cushion
+6. **Three students celebrating project win** — happy classmates high-fiving beside poster display
+7. **Girl student writing notes with highlighter** — organized student marking yellow lines in spiral pad
+8. **Boy student riding bike to campus** — smiling student carrying backpack along sunny bike path
+9. **Students studying together over coffee** — four friends gathered cleanly around library desk
+10. **Girl student presenting with chart board** — confident speaker pointing cleanly at growth bar graph
+11. **Boy student checking microscope slide** — curious science student wearing protective lab goggles
+12. **Girl student organizing locker notebooks** — tidy student placing books cleanly inside blue locker
+13. **Two students sharing music headphones** — smiling classmates sitting on campus bench listening
+14. **Boy student packing canvas school bag** — organized student zipping backpack with pencil case
+15. **Girl student painting poster in studio** — creative student holding bright brush beside project board
+16. **Students eating healthy lunch at table** — friends opening bento boxes and reusable bottles together
+17. **Boy student solving equation on board** — happy student holding chalk standing at green board
+18. **Girl student searching library bookshelves** — reader reaching cleanly toward colorful stacked novels
+19. **Two students walking with umbrellas** — friends chatting happily walking across rainy campus
+20. **Graduate student tossing cap upward** — proud student smiling brightly in black gown
+21. **Boy student taking notes on tablet** — focused learner sketching cleanly with digital stylus
+22. **Girl student watering school garden bed** — caring student holding yellow can outdoors after class
+23. **Students playing guitar on campus lawn** — friends sitting under shady oak tree singing songs
+24. **Boy student carrying stack of folders** — helpful classmate delivering neat papers to teacher
+25. **Girl student tying running track shoes** — active student preparing cleanly for afternoon gym
+26. **Two students smiling holding science globe** — partners inspecting colorful world map together
+27. **Boy student resting tired chin on desk** — thoughtful student pondering clever math puzzle calmly
+28. **Girl student waving goodbye at gate** — cheerful student heading home carrying cloth tote
+29. **Students taking group photo in yard** — four smiling friends posing happily with backpacks
+30. **Boy and girl holding gold trophy** — proud team smiling broadly after school contest
 
 #### Composition Notes
 - Full standalone character, object, and scene illustrations ready for any slide
 - Every item works on its own for slide cards, cover accents, stickers, or social posts
-- Good mix of single items, friendly characters, tools, and simple scenes
+- Good mix of single items, friendly characters, objects, and simple scenes
 
 #### Reference Prompt
-Flat cartoon illustration set of chef & kitchen tools — smiling chef stirring big pot, female chef holding fresh tray, chef tossing veggies in pan, chef seasoning a salad bowl, tall white pleated chef hat, sharp stainless chef knife, wooden round cutting board, deep red soup stockpot, and related standalone elements. Bright modern color palette of warm orange, navy blue, sunny yellow, soft teal, and cream white. Rounded friendly cartoon shapes, clean simple shapes, smooth flat color fills without heavy texture. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.
+Flat cartoon illustration set of students — smiling girl student holding textbooks, boy student typing on study laptop, two students discussing group project, girl student raising hand in class, boy student reading thick library book, three students celebrating project win, girl student writing notes with highlighter, boy student riding bike to campus, and related standalone elements. Bright modern color palette of warm orange, navy blue, sunny yellow, soft teal, and cream white. Rounded friendly cartoon shapes, clean simple shapes, smooth flat color fills without heavy texture. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.

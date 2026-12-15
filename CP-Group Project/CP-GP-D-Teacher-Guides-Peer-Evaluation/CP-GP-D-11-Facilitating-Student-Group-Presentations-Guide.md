@@ -145,46 +145,46 @@
 ### PAGE 11 - RESOURCE PAGE (ILLUSTRATION ELEMENTS)
 **Layout:** Resource page (Canva reusable illustration set)  
 **Visual Style:** Hand-Drawn Brush Illustration  
-**Illustration Theme:** Animals & Cute Pets  
+**Illustration Theme:** Picnic  
 
 #### Elements (30)
 Each is a complete standalone illustration or scene matching this theme, not a fragment.
 
-1. **Playful orange tabby cat sitting** — cute striped kitten tilting head cheerfully with curled tail
-2. **Happy golden puppy wagging tail** — friendly brown dog sitting calmly with blue collar
-3. **Chubby giant panda eating bamboo** — black and white panda chewing fresh green stalks
-4. **Clever orange fox curled softly** — cute woodland fox with fluffy white-tipped tail
-5. **Fluffy white bunny holding carrot** — sweet long-eared rabbit nibbling bright orange carrot
-6. **Sleepy gray koala hugging branch** — cute round koala resting peacefully on eucalyptus limb
-7. **Friendly brown bear waving paw** — smiling forest bear standing calmly on green grass
-8. **Cute baby lion cub sitting** — playful yellow lion cub with fluffy orange mane
-9. **Chubby emperor penguin sliding** — cute black-and-white penguin waving tiny flippers
-10. **Wise brown owl perched on branch** — round big-eyed owl resting under crescent moon
-11. **Happy green frog on lily pad** — smiling pond frog sitting calmly beside pink lotus
-12. **Fluffy yellow duckling swimming** — tiny baby duck paddling gently through blue ripples
-13. **Tall spotted giraffe munching leaves** — friendly long-necked giraffe reaching green treetop
-14. **Cute gray baby elephant spraying water** — happy little elephant lifting trunk with water drops
-15. **Striped orange tiger cub playing** — cute playful tiger peeking happily from tall grass
-16. **White sheep standing on green hill** — fluffy woolly lamb smiling gently in meadow
-17. **Tiny brown hedgehog carrying apple** — cute prickly hedgehog walking with red orchard apple
-18. **Squirrel holding big brown acorn** — fluffy-tailed squirrel sitting upright on wooden log
-19. **Pink piglet smiling in clean mud** — happy curly-tailed piglet waving trotters cheerfully
-20. **Spotted dairy cow eating clover** — gentle black-and-white cow standing in sunny pasture
-21. **Colorful parrot perched on swing** — bright red and blue macaw smiling in tree
-22. **Playful sea otter floating on back** — happy brown otter balancing shell on tummy
-23. **Fast spotted cheetah running smoothly** — sleek spotted wild cat bounding across savanna
-24. **Gentle white swan gliding on pond** — graceful bird curving long neck over blue water
-25. **Tiny yellow canary bird singing** — cheerful songbird perched on blooming cherry twig
-26. **Playful gray dolphin jumping waves** — happy smiling dolphin arcing over sparkling sea
-27. **Cute striped zebra standing tall** — friendly black-and-white zebra flicking tail calmly
-28. **Brown horse galloping across field** — strong friendly horse running freely on grass
-29. **Red crab walking beside seashell** — cheerful beach crab waving tiny front claws
-30. **Turtle peeking head from green shell** — friendly slow box turtle smiling on garden stone
+1. **Red-and-white checkered picnic blanket** — folded woven cloth spread neatly across sunny green grass
+2. **Classic brown wicker hamper basket** — opened picnic basket showing baguette, apples, and napkins
+3. **Plate of cut triangle club sandwiches** — fresh bread sandwiches packed neatly for outdoor lunch
+4. **Two friends sitting happily on blanket** — boy and girl sharing snacks under sunny park tree
+5. **Juicy red watermelon slices on plate** — cool summer melon wedges resting beside paper napkins
+6. **Glass jar of chilled yellow lemonade** — mason jar pitcher pouring cold drink into cup
+7. **Wooden bowl of fresh red strawberries** — sweet summer berries beside tiny ceramic cream bowl
+8. **Green bottle and cheese wedge board** — wooden serving tray holding crackers, grapes, and cheese
+9. **Portable red outdoor ice cooler** — sturdy beverage chest chilling cans beside picnic mat
+10. **Family laughing together at park picnic** — parents and kids sharing lunch on sunny lawn
+11. **Warm golden baguette loaves in cloth** — crusty bakery bread wrapped neatly in linen towel
+12. **Paper plates stacked with cupcakes** — pastel dessert cupcakes topped with sweet frosting
+13. **Acoustic wooden guitar leaning by tree** — friendly guitar resting gently on checkered corner
+14. **Striped fabric sun umbrella on grass** — wide colorful parasol shading picnic snacks from sun
+15. **Pair of cute mason jar salads** — layered colorful veggie jars packed cleanly for lunch
+16. **Woven wide sun hat beside sunglasses** — summer straw hat resting calmly on picnic edge
+17. **Smiling puppy sitting beside picnic mat** — happy dog looking eagerly at wooden snack tray
+18. **Red kite flying high above park** — diamond kite dancing cheerfully in clear sunny breeze
+19. **Bowl of crispy potato chips and dip** — crunchy snacks set out cleanly for park friends
+20. **Plastic-free reusable bamboo dinner plates** — stack of neat pastel plates with wooden forks
+21. **Silver thermos flask beside tea cups** — insulated bottle pouring warm drink onto tiny saucers
+22. **Fresh bunch of purple grapes in bowl** — sweet washed grapes ready beside crisp green apples
+23. **Cute squirrel peeking near park tree** — curious little squirrel watching picnic from oak trunk
+24. **Folded blue canvas picnic camp chair** — comfortable outdoor folding seat resting beside basket
+25. **Open hardcover novel and reading glasses** — cozy afternoon book resting quietly on warm quilt
+26. **Paper lantern string hung between trees** — cheerful festive lights stretching gently above meadow
+27. **Tray of homemade chocolate chip cookies** — warm golden cookies piled neatly on tin plate
+28. **Two cyclists resting at park picnic** — bikers sipping cool water beside parked bicycles
+29. **Basket of crunchy carrots and hummus** — fresh veggie dip snacks packed cleanly for sharing
+30. **Warm sunset picnic basket packed cleanly** — closed wicker hamper beside lantern as dusk settles
 
 #### Composition Notes
 - Full standalone character, object, and scene illustrations ready for any slide
 - Every item works on its own for slide cards, cover accents, stickers, or social posts
-- Good mix of single items, friendly characters, tools, and simple scenes
+- Good mix of single items, friendly characters, objects, and simple scenes
 
 #### Reference Prompt
-Hand-drawn brush illustration set of animals & cute pets — playful orange tabby cat sitting, happy golden puppy wagging tail, chubby giant panda eating bamboo, clever orange fox curled softly, fluffy white bunny holding carrot, sleepy gray koala hugging branch, friendly brown bear waving paw, cute baby lion cub sitting, and related standalone elements. Warm organic color palette of dark charcoal ink, sage green, mustard yellow, warm coral, and soft cream. Expressive hand-drawn brush linework with playful casual shapes and light flat color fills. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.
+Hand-drawn brush illustration set of picnic — red-and-white checkered picnic blanket, classic brown wicker hamper basket, plate of cut triangle club sandwiches, two friends sitting happily on blanket, juicy red watermelon slices on plate, glass jar of chilled yellow lemonade, wooden bowl of fresh red strawberries, green bottle and cheese wedge board, and related standalone elements. Warm organic color palette of dark charcoal ink, sage green, mustard yellow, warm coral, and soft cream. Expressive hand-drawn brush linework with playful casual shapes and light flat color fills. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.

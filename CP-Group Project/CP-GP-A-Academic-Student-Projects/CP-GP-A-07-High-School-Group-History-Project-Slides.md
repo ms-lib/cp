@@ -145,46 +145,46 @@
 ### PAGE 11 - RESOURCE PAGE (ILLUSTRATION ELEMENTS)
 **Layout:** Resource page (Canva reusable illustration set)  
 **Visual Style:** Hand-Drawn Brush Illustration  
-**Illustration Theme:** Engineer & Builder Tools  
+**Illustration Theme:** School Activity  
 
 #### Elements (30)
 Each is a complete standalone illustration or scene matching this theme, not a fragment.
 
-1. **Smiling engineer in yellow hard hat** — builder holding rolled blue floorplan under one arm
-2. **Female architect pointing at model** — planner smiling beside tiny white building block model
-3. **Engineer inspecting beam with magnifier** — worker in orange vest checking green rooftop design
-4. **Two builders reviewing blueprint table** — engineers leaning over open floorplan with ruler
-5. **Bright yellow safety hard hat** — sturdy protective helmet sitting neatly upright
-6. **Rolled blue architectural blueprints** — three paper construction rolls tied with black band
-7. **Steel claw carpenter hammer** — classic metal hammer with smooth wooden grip
-8. **Open silver adjustable wrench** — strong mechanic wrench resting beside shiny steel bolt
-9. **Yellow retractable tape measure** — pocket measuring tape pulled slightly open
-10. **Bubble spirit level ruler** — bright yellow straight level showing centered green bubble
-11. **Orange cross-head screwdriver** — handy screwdriver resting next to three brass screws
-12. **Red metal tool carry box** — sturdy hinged toolbox overflowing neatly with hand tools
-13. **Orange and white traffic cone** — clean safety marker cone standing upright
-14. **Hand carpenter wood saw** — sharp tooth saw with bright orange plastic handle
-15. **Silver drafting compass tool** — precision metal divider drawing neat circle arc
-16. **Protective ear muffs and goggles** — safety gear set keeping builders comfortable on site
-17. **Cordless electric power drill** — compact yellow battery drill with tidy bit tip
-18. **Stacked red clay building bricks** — three neat construction bricks resting with trowel
-19. **Green surveyor tripod transit** — bright yellow surveying scope standing on three legs
-20. **Stainless L-shaped framing square** — silver right-angle ruler marked with clear inches
-21. **Pair of heavy leather work gloves** — sturdy tan builder gloves lying flat together
-22. **Bright orange reflective safety vest** — zipped sleeveless work vest with silver stripes
-23. **Wooden folding carpenter ruler** — zig-zag yellow wood ruler partially unfolded
-24. **Wheelbarrow filled with clean sand** — green garden and site cart with sturdy black wheel
-25. **Metal clamp holding wood block** — red C-clamp tightening cleanly onto wooden board
-26. **Portable site floodlight lamp** — yellow work lantern mounted on short carry frame
-27. **Tiny wind turbine scale model** — white desk prototype showing clean green engineering
-28. **Solar roof mini house model** — wooden model cottage topped with blue panel tiles
-29. **Calculator and engineering notepad** — desk pad covered with neat triangle math notes
-30. **Stepladder folded cleanly upright** — lightweight aluminum four-step ladder
+1. **Kids raising hands in bright class** — two smiling students eager to answer teacher question
+2. **Group of students reading together** — three classmates sharing books around sunny library table
+3. **Boy giving presentation with chart board** — confident student pointing cleanly at project poster
+4. **Girl writing neatly on green chalkboard** — smiling student holding white chalk writing math sum
+5. **Two kids building volcano science model** — partners carefully adding baking soda in lab apron
+6. **Students painting colorful class mural** — three friends holding brushes painting bright wall canvas
+7. **Kids eating lunch together at cafeteria** — smiling classmates opening colorful bento boxes at table
+8. **Students lining up beside yellow bus** — happy kids wearing backpacks boarding morning school bus
+9. **Girl checking books at school library** — student holding stacked novels by tidy wooden shelves
+10. **Kids planting garden seeds in yard** — classmates pouring water over raised school flower boxes
+11. **Students playing soccer during recess** — energetic kids passing ball on grassy school field
+12. **Two friends studying at laptop desk** — partners taking notes together beside open textbooks
+13. **Kids marching in school music band** — students playing drum, trumpet, and flute cheerfully
+14. **Teacher helping kid with science lens** — kind educator guiding student inspecting leaf sample
+15. **Students putting recycling in green bins** — two classmates sorting paper and bottles cleanly
+16. **Kids sitting on rug for storytime** — young students listening happily while teacher reads
+17. **Girl practicing spelling on tablet** — focused student tapping clean letters on classroom desk
+18. **Two boys sharing art glue and scissors** — helpful friends crafting paper rockets at art table
+19. **Students winning science fair blue ribbon** — proud team smiling beside colorful poster display
+20. **Kids singing together in school choir** — happy children holding music folders singing joyfully
+21. **Boy storing books in hall locker** — tidy student organizing notebooks inside blue school locker
+22. **Girl painting clay bowl in art class** — creative student smiling warmly in splattered apron
+23. **Students stretching in morning gym class** — kids in gym outfits doing cheerful jumping jacks
+24. **Two friends sharing umbrella walking home** — smiling classmates strolling happily under rain clouds
+25. **Kids taking notes during field trip** — students holding clipboards looking at museum exhibit
+26. **Girl checking microscope in biology lab** — curious student wearing goggles studying tiny slide
+27. **Students decorating classroom door banner** — friends taping colorful stars around welcome board
+28. **Boy handing teacher graded paper** — polite student smiling near tidy classroom desk
+29. **Classmates high-fiving after group talk** — team celebrating completed project presentation happily
+30. **Kids waving goodbye at school gate** — happy students walking home at afternoon bell
 
 #### Composition Notes
 - Full standalone character, object, and scene illustrations ready for any slide
 - Every item works on its own for slide cards, cover accents, stickers, or social posts
-- Good mix of single items, friendly characters, tools, and simple scenes
+- Good mix of single items, friendly characters, objects, and simple scenes
 
 #### Reference Prompt
-Hand-drawn brush illustration set of engineer & builder tools — smiling engineer in yellow hard hat, female architect pointing at model, engineer inspecting beam with magnifier, two builders reviewing blueprint table, bright yellow safety hard hat, rolled blue architectural blueprints, steel claw carpenter hammer, open silver adjustable wrench, and related standalone elements. Warm organic color palette of dark charcoal ink, sage green, mustard yellow, warm coral, and soft cream. Expressive hand-drawn brush linework with playful casual shapes and light flat color fills. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.
+Hand-drawn brush illustration set of school activity — kids raising hands in bright class, group of students reading together, boy giving presentation with chart board, girl writing neatly on green chalkboard, two kids building volcano science model, students painting colorful class mural, kids eating lunch together at cafeteria, students lining up beside yellow bus, and related standalone elements. Warm organic color palette of dark charcoal ink, sage green, mustard yellow, warm coral, and soft cream. Expressive hand-drawn brush linework with playful casual shapes and light flat color fills. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.

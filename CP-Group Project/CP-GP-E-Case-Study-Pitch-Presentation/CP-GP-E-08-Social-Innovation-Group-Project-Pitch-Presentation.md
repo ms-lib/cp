@@ -145,46 +145,46 @@
 ### PAGE 11 - RESOURCE PAGE (ILLUSTRATION ELEMENTS)
 **Layout:** Resource page (Canva reusable illustration set)  
 **Visual Style:** Hand-Drawn Brush Illustration  
-**Illustration Theme:** Animals & Cute Pets  
+**Illustration Theme:** Star Character With Many Poses  
 
 #### Elements (30)
 Each is a complete standalone illustration or scene matching this theme, not a fragment.
 
-1. **Playful orange tabby cat sitting** — cute striped kitten tilting head cheerfully with curled tail
-2. **Happy golden puppy wagging tail** — friendly brown dog sitting calmly with blue collar
-3. **Chubby giant panda eating bamboo** — black and white panda chewing fresh green stalks
-4. **Clever orange fox curled softly** — cute woodland fox with fluffy white-tipped tail
-5. **Fluffy white bunny holding carrot** — sweet long-eared rabbit nibbling bright orange carrot
-6. **Sleepy gray koala hugging branch** — cute round koala resting peacefully on eucalyptus limb
-7. **Friendly brown bear waving paw** — smiling forest bear standing calmly on green grass
-8. **Cute baby lion cub sitting** — playful yellow lion cub with fluffy orange mane
-9. **Chubby emperor penguin sliding** — cute black-and-white penguin waving tiny flippers
-10. **Wise brown owl perched on branch** — round big-eyed owl resting under crescent moon
-11. **Happy green frog on lily pad** — smiling pond frog sitting calmly beside pink lotus
-12. **Fluffy yellow duckling swimming** — tiny baby duck paddling gently through blue ripples
-13. **Tall spotted giraffe munching leaves** — friendly long-necked giraffe reaching green treetop
-14. **Cute gray baby elephant spraying water** — happy little elephant lifting trunk with water drops
-15. **Striped orange tiger cub playing** — cute playful tiger peeking happily from tall grass
-16. **White sheep standing on green hill** — fluffy woolly lamb smiling gently in meadow
-17. **Tiny brown hedgehog carrying apple** — cute prickly hedgehog walking with red orchard apple
-18. **Squirrel holding big brown acorn** — fluffy-tailed squirrel sitting upright on wooden log
-19. **Pink piglet smiling in clean mud** — happy curly-tailed piglet waving trotters cheerfully
-20. **Spotted dairy cow eating clover** — gentle black-and-white cow standing in sunny pasture
-21. **Colorful parrot perched on swing** — bright red and blue macaw smiling in tree
-22. **Playful sea otter floating on back** — happy brown otter balancing shell on tummy
-23. **Fast spotted cheetah running smoothly** — sleek spotted wild cat bounding across savanna
-24. **Gentle white swan gliding on pond** — graceful bird curving long neck over blue water
-25. **Tiny yellow canary bird singing** — cheerful songbird perched on blooming cherry twig
-26. **Playful gray dolphin jumping waves** — happy smiling dolphin arcing over sparkling sea
-27. **Cute striped zebra standing tall** — friendly black-and-white zebra flicking tail calmly
-28. **Brown horse galloping across field** — strong friendly horse running freely on grass
-29. **Red crab walking beside seashell** — cheerful beach crab waving tiny front claws
-30. **Turtle peeking head from green shell** — friendly slow box turtle smiling on garden stone
+1. **Smiling star waving hello** — cute yellow star character raising one hand warmly
+2. **Star character giving double thumbs up** — happy golden star cheering with bright grin
+3. **Star buddy jumping joyfully in air** — excited star character leaping with sparkles around
+4. **Star character reading open book** — cute star wearing glasses holding colorful storybook
+5. **Star buddy typing on silver laptop** — focused star character working calmly at desk
+6. **Star character holding winner trophy** — proud smiling star lifting shiny gold cup
+7. **Sleepy star wearing cozy nightcap** — gentle yellow star yawning on fluffy white cloud
+8. **Star character holding idea lightbulb** — clever star snapping fingers beside glowing yellow bulb
+9. **Star buddy waving tiny green flag** — cheerful star character marching forward happily
+10. **Star character hugging red heart** — sweet golden star holding big bright heart
+11. **Star buddy wearing cool sunglasses** — confident star character posing calmly with arms crossed
+12. **Star character holding wooden pencil** — creative star sketching notes on tall paper pad
+13. **Star buddy riding small red scooter** — playful star wearing safety helmet zipping forward
+14. **Star character sipping warm coffee mug** — relaxed star smiling calmly beside steaming cup
+15. **Star buddy listening on headphones** — happy star swaying smoothly to favorite music
+16. **Star character watering green sprout** — caring star pouring water onto tiny potted plant
+17. **Star buddy pointing at presentation chart** — teacher star gesturing cleanly toward rising graph
+18. **Star character cheering with megaphone** — energetic star calling out happy team message
+19. **Star buddy snapping photo with camera** — traveler star holding black retro camera smiling
+20. **Star character carrying school backpack** — ready star student walking cheerfully toward class
+21. **Star buddy balancing on one foot** — playful star stretching cheerfully in morning exercise
+22. **Star character peeking behind checklist** — cute star holding giant paper list with green ticks
+23. **Star buddy painting on canvas easel** — artist star holding brush and colorful palette
+24. **Star character wearing graduation cap** — proud graduate star holding rolled ribbon diploma
+25. **Star buddy juggling three colorful balls** — talented star entertaining friends with big smile
+26. **Star character winking with peace sign** — friendly star tilting gently in playful greeting pose
+27. **Star buddy holding umbrella in rain** — dry smiling star standing beneath yellow umbrella
+28. **Star character baking tray of cookies** — chef star wearing tiny white hat holding treats
+29. **Star buddy floating with colorful balloons** — happy star drifting up holding three party balloons
+30. **Two star buddies high-fiving together** — pair of cheerful stars clapping hands in celebration
 
 #### Composition Notes
 - Full standalone character, object, and scene illustrations ready for any slide
 - Every item works on its own for slide cards, cover accents, stickers, or social posts
-- Good mix of single items, friendly characters, tools, and simple scenes
+- Good mix of single items, friendly characters, objects, and simple scenes
 
 #### Reference Prompt
-Hand-drawn brush illustration set of animals & cute pets — playful orange tabby cat sitting, happy golden puppy wagging tail, chubby giant panda eating bamboo, clever orange fox curled softly, fluffy white bunny holding carrot, sleepy gray koala hugging branch, friendly brown bear waving paw, cute baby lion cub sitting, and related standalone elements. Warm organic color palette of dark charcoal ink, sage green, mustard yellow, warm coral, and soft cream. Expressive hand-drawn brush linework with playful casual shapes and light flat color fills. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.
+Hand-drawn brush illustration set of star character with many poses — smiling star waving hello, star character giving double thumbs up, star buddy jumping joyfully in air, star character reading open book, star buddy typing on silver laptop, star character holding winner trophy, sleepy star wearing cozy nightcap, star character holding idea lightbulb, and related standalone elements. Warm organic color palette of dark charcoal ink, sage green, mustard yellow, warm coral, and soft cream. Expressive hand-drawn brush linework with playful casual shapes and light flat color fills. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.

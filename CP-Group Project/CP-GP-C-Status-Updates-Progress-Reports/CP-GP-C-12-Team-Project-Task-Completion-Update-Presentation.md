@@ -145,46 +145,46 @@
 ### PAGE 11 - RESOURCE PAGE (ILLUSTRATION ELEMENTS)
 **Layout:** Resource page (Canva reusable illustration set)  
 **Visual Style:** Flat Cartoon Illustration  
-**Illustration Theme:** Boy Characters & Poses  
+**Illustration Theme:** Fruit  
 
 #### Elements (30)
 Each is a complete standalone illustration or scene matching this theme, not a fragment.
 
-1. **Smiling boy waving warm greeting** — friendly boy in orange jacket raising hand cheerfully
-2. **Boy working happily on laptop** — young man smiling while typing on clean desk laptop
-3. **Boy holding blue school notebook** — student carrying books and sharpened pencil under arm
-4. **Boy playing acoustic wooden guitar** — happy boy strumming chords calmly while sitting on stool
-5. **Boy riding bright red skateboard** — cool kid wearing helmet balancing smoothly down sidewalk
-6. **Boy kicking black-and-white soccer ball** — active boy running cheerfully across green park grass
-7. **Boy reading thick adventure book** — curious boy smiling deeply inside cozy armchair
-8. **Boy drinking fresh juice through straw** — cheerful boy holding chilled orange cup after play
-9. **Boy giving friendly double thumbs up** — confident boy smiling brightly in clean green tee
-10. **Boy wearing blue studio headphones** — relaxed boy nodding along happily to favorite music
-11. **Boy snapping photo with black camera** — smiling boy holding camera ready on sunny day trip
-12. **Boy watering young park sapling** — helpful boy pouring water gently onto baby tree
-13. **Boy pointing proudly at presentation board** — young speaker standing beside neat growth bar chart
-14. **Boy walking fluffy white dog on leash** — happy boy strolling through neighborhood park with pet
-15. **Boy lifting light blue gym dumbbells** — smiling boy exercising energetically in sporty outfit
-16. **Boy baking pizza dough in apron** — cheerful young cook tossing flour on kitchen counter
-17. **Boy carrying cloth bag of groceries** — helpful boy holding reusable market bag full of apples
-18. **Boy riding blue mountain bicycle** — smiling boy pedaling steadily along tree-lined path
-19. **Boy drawing rocket sketch on tablet** — creative kid smiling while holding white stylus pen
-20. **Boy catching football with big smile** — active boy leaping happily to grab brown ball
-21. **Boy holding tall telescope outdoors** — curious boy adjusting tripod scope toward evening moon
-22. **Boy resting peacefully in hammock** — relaxed boy napping gently beneath green backyard trees
-23. **Boy checking smartphone text message** — smiling boy standing casually holding black phone
-24. **Boy painting blue house birdhouse** — crafty boy brushing neat paint onto wooden birdhouse
-25. **Boy holding big golden trophy cup** — proud champion smiling broadly after school contest
-26. **Boy carrying stacked cardboard boxes** — helpful friend moving neat boxes during group setup
-27. **Boy sitting thoughtfully with chin hand** — curious student pondering clever idea beside lightbulb
-28. **Boy jumping happily in autumn leaves** — cheerful kid wearing warm scarf tossing orange leaves
-29. **Boy pouring tea into ceramic mug** — calm boy preparing warm drink at tidy wooden table
-30. **Boy waving farewell beside yellow bus** — smiling student carrying backpack before boarding school bus
+1. **Crisp shiny red apple** — round red apple topped with a fresh green leaf
+2. **Curved yellow banana bunch** — three ripe yellow bananas joined neatly at top stem
+3. **Plump red strawberry with cap** — sweet red berry dotted cleanly with tiny yellow seeds
+4. **Juicy red watermelon triangle slice** — fresh melon wedge showing green rind and dark seeds
+5. **Golden tropical mango fruit** — smooth orange-yellow mango resting beside a green leaf
+6. **Spiky-crowned golden pineapple** — sweet patterned yellow pineapple with green leafy top
+7. **Bunch of purple sweet grapes** — round plump grapes hanging cleanly from curly green vine
+8. **Bright orange with sliced half** — round juicy orange beside a bright citrus wedge
+9. **Pair of shiny red cherries** — two glossy red cherries joined on curved green stems
+10. **Halved creamy green avocado** — fresh split green avocado showing smooth brown pit
+11. **Soft fuzzy pink-orange peach** — sweet summer peach decorated with small green leaf
+12. **Cluster of plump blueberries** — handful of round dark-blue berries with tiny green leaves
+13. **Fuzzy brown kiwi cut open** — halved kiwi revealing bright green fruit and tiny seeds
+14. **Tall golden orchard pear** — classic bell-shaped yellow pear standing upright with leaf
+15. **Bright yellow lemon and wheel** — tart yellow lemon resting beside a juicy sliced wheel
+16. **Orange papaya halved lengthwise** — halved tropical fruit showing neat dark round seeds
+17. **Pink scaled dragon fruit half** — bright pink fruit cut open showing white speckled center
+18. **Open ruby red pomegranate** — cracked crimson fruit showing shiny red seed jewels
+19. **Split coconut with white meat** — brown tropical coconut opened to show fresh white inside
+20. **Smooth purple orchard plum** — round deep-purple plum with tiny curved stem
+21. **Pair of sweet orange apricots** — two small fuzzy apricots resting beside green leaf
+22. **Cool green honeydew melon slice** — fresh pale green melon wedge ready for summer snack
+23. **Cluster of bumpy red raspberries** — three bright crimson raspberries grouped with tiny leaf
+24. **Zesty green lime quarters** — fresh cut green limes arranged neatly on small plate
+25. **Spiky red rambutan and lychee** — fuzzy red fruit beside peeled sweet white fruit
+26. **Golden starfruit five-point slices** — yellow tropical fruit sliced cleanly into star shapes
+27. **Halved purple garden fig** — tear-shaped fig showing sweet soft pink inside
+28. **Small wooden box of blackberries** — dark shiny berries heaped cleanly in tiny punnet
+29. **Sweet orange cantaloupe slice** — juicy orange melon wedge resting on clean dish
+30. **Woven basket of mixed fruits** — sunny harvest basket filled with apples, pears, and grapes
 
 #### Composition Notes
 - Full standalone character, object, and scene illustrations ready for any slide
 - Every item works on its own for slide cards, cover accents, stickers, or social posts
-- Good mix of single items, friendly characters, tools, and simple scenes
+- Good mix of single items, friendly characters, objects, and simple scenes
 
 #### Reference Prompt
-Flat cartoon illustration set of boy characters & poses — smiling boy waving warm greeting, boy working happily on laptop, boy holding blue school notebook, boy playing acoustic wooden guitar, boy riding bright red skateboard, boy kicking black-and-white soccer ball, boy reading thick adventure book, boy drinking fresh juice through straw, and related standalone elements. Bright modern color palette of warm orange, navy blue, sunny yellow, soft teal, and cream white. Rounded friendly cartoon shapes, clean simple shapes, smooth flat color fills without heavy texture. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.
+Flat cartoon illustration set of fruit — crisp shiny red apple, curved yellow banana bunch, plump red strawberry with cap, juicy red watermelon triangle slice, golden tropical mango fruit, spiky-crowned golden pineapple, bunch of purple sweet grapes, bright orange with sliced half, and related standalone elements. Bright modern color palette of warm orange, navy blue, sunny yellow, soft teal, and cream white. Rounded friendly cartoon shapes, clean simple shapes, smooth flat color fills without heavy texture. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.

@@ -145,46 +145,46 @@
 ### PAGE 11 - RESOURCE PAGE (ILLUSTRATION ELEMENTS)
 **Layout:** Resource page (Canva reusable illustration set)  
 **Visual Style:** Hand-Drawn Brush Illustration  
-**Illustration Theme:** Drinks & Refreshments  
+**Illustration Theme:** Foods  
 
 #### Elements (30)
 Each is a complete standalone illustration or scene matching this theme, not a fragment.
 
-1. **Tall brown sugar boba milk tea** — clear cup filled with tapioca pearls, milk, and wide straw
-2. **Chilled iced caramel latte glass** — swirled espresso and milk over sparkling ice cubes
-3. **Creamy green iced matcha latte** — clear glass showing bright green matcha over fresh milk
-4. **Warm cappuccino cup with foam heart** — white porcelain mug resting calmly on matching saucer
-5. **Fresh glass of sunny orange juice** — tall glass topped with orange wheel and green mint leaf
-6. **Pink strawberry smoothie with berry** — thick fruit blend cup topped with fresh red strawberry
-7. **Sparkling yellow lemonade glass** — cold pitcher drink with floating lemon slices and ice
-8. **Cozy mug of hot cocoa marshmallows** — warm brown mug overflowing with fluffy white mini marshmallows
-9. **Retro striped soda bottle with cap** — classic glass fizzy drink bottle sweating cool droplets
-10. **Young green coconut with bamboo straw** — fresh cut tropical coconut ready for cool sipping
-11. **Blue carton of fresh whole milk** — clean grocery milk carton beside full white glass
-12. **Glass teapot steeping warm herbal tea** — clear round teapot pouring golden tea into tiny cup
-13. **Tall banana berry protein shake** — chilled glass topped with whipped cream and blueberries
-14. **Minty lime sparkling cooler drink** — tall glass packed with crushed ice, lime, and mint
-15. **Takeaway kraft paper coffee cup** — clean sleeved hot cup topped with neat white sip lid
-16. **Glass bottle of cold apple cider** — amber orchard bottle beside clear glass with apple slice
-17. **Pink watermelon slushie cup** — frozen bright fruit drink topped with tiny paper umbrella
-18. **Clear pitcher of cucumber spa water** — tall crystal carafe loaded with crisp green slices
-19. **Warm ginger lemon honey tea mug** — ceramic cup steaming gently beside honey dipper
-20. **Canned peach sparkling water** — colorful pastel aluminum beverage can with cool droplets
-21. **Chilled mango lassi yogurt drink** — bright golden mango glass dusted with tiny green pistachio
-22. **Root beer float in tall glass** — dark fizzy soda topped with cold vanilla ice cream scoop
-23. **Blueberry lavender iced fizz glass** — purple-tinted cold drink garnished with sprig and ice
-24. **Small bottle of probiotic yogurt drink** — cute white mini drink bottle with red foil lid
-25. **Paper juice box with bendy straw** — colorful orange apple juice box ready for lunchbox
-26. **Thermos flask pouring hot black tea** — silver travel thermos filling small camping lid cup
-27. **Creamy chocolate milkshake glass** — tall diner glass topped with whipped swirl and cherry
-28. **Chilled green kale detox juice** — clear bottle of bright green apple and veggie juice
-29. **Espresso shot in tiny ceramic cup** — bold dark coffee shot resting on tiny silver spoon
-30. **Wooden drink tray with four smoothies** — colorful fruit smoothie quartet carried for friends
+1. **Cheesy pepperoni pizza slice** — golden melted slice topped with red pepperoni and basil
+2. **Stacked cheeseburger with fresh lettuce** — sesame bun filled with burger, cheese, and tomato
+3. **Steaming Japanese ramen noodle bowl** — rich warm broth topped with egg, nori, and chopsticks
+4. **Wooden plate of fresh sushi rolls** — salmon nigiri and cucumber rolls beside chopsticks
+5. **Three fluffy golden breakfast pancakes** — warm stack topped with melting butter and syrup
+6. **Crispy folded beef taco plate** — hard corn shell packed with greens, cheese, and salsa
+7. **Colorful wooden vegetable salad bowl** — fresh greens, tomatoes, cucumber, and avocado slices
+8. **Warm bowl of creamy tomato soup** — ceramic bowl garnished with swirl and toasted croutons
+9. **Red paper cup of French fries** — crisp golden potato strips stacked neatly upright
+10. **Plate of twirled spaghetti meatballs** — warm pasta topped with red sauce and basil leaf
+11. **Cute bento box with rice bear** — tidy lunch box holding rice ball, egg, and veggies
+12. **Cut toasted club sandwich halves** — three-layer sandwich stacked with egg, cheese, and greens
+13. **Warm white rice with fried egg** — steamed bowl topped with sunny egg and sesame
+14. **Plate of five crispy dumplings** — golden pan-fried gyoza beside tiny dipping sauce
+15. **Warm hot dog bun with mustard** — grilled sausage tucked cleanly inside soft golden bun
+16. **Bowl of green guacamole and chips** — crisp triangle corn chips circling fresh dip
+17. **Crispy golden fried chicken leg** — warm savory drumstick resting beside bright lemon wedge
+18. **Melted grilled cheese toast halves** — golden toasted sandwich pulled gently apart
+19. **Creamy yellow macaroni bowl** — comforting warm pasta served inside sky-blue dish
+20. **Waffle cone with two ice cream scoops** — pink berry and vanilla scoops on crisp cone
+21. **Slice of rich chocolate cake** — dark frosted cake slice topped with red berry
+22. **Warm plate of golden curry rice** — fluffy white rice beside thick vegetable curry
+23. **Striped cup of buttery popcorn** — red-and-white movie bag overflowing with fluffy kernels
+24. **Fresh rice paper spring rolls** — clear wraps stuffed neatly with shrimp and mint
+25. **Warm baked cheesy lasagna square** — layered pasta slice garnished with fresh parsley
+26. **Breakfast plate of eggs and toast** — sunny fried eggs beside crispy golden bread
+27. **Yogurt bowl with honey and granola** — crunchy oats topped with blueberries and sliced strawberries
+28. **Two skewers of grilled food satay** — wooden sticks holding colorful roasted bites
+29. **Soft warm pretzel with cheese dip** — baked salted knot beside small cup of melted dip
+30. **Tray of toasted herb garlic bread** — sliced crusty baguette brushed with butter and parsley
 
 #### Composition Notes
 - Full standalone character, object, and scene illustrations ready for any slide
 - Every item works on its own for slide cards, cover accents, stickers, or social posts
-- Good mix of single items, friendly characters, tools, and simple scenes
+- Good mix of single items, friendly characters, objects, and simple scenes
 
 #### Reference Prompt
-Hand-drawn brush illustration set of drinks & refreshments — tall brown sugar boba milk tea, chilled iced caramel latte glass, creamy green iced matcha latte, warm cappuccino cup with foam heart, fresh glass of sunny orange juice, pink strawberry smoothie with berry, sparkling yellow lemonade glass, cozy mug of hot cocoa marshmallows, and related standalone elements. Warm organic color palette of dark charcoal ink, sage green, mustard yellow, warm coral, and soft cream. Expressive hand-drawn brush linework with playful casual shapes and light flat color fills. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.
+Hand-drawn brush illustration set of foods — cheesy pepperoni pizza slice, stacked cheeseburger with fresh lettuce, steaming japanese ramen noodle bowl, wooden plate of fresh sushi rolls, three fluffy golden breakfast pancakes, crispy folded beef taco plate, colorful wooden vegetable salad bowl, warm bowl of creamy tomato soup, and related standalone elements. Warm organic color palette of dark charcoal ink, sage green, mustard yellow, warm coral, and soft cream. Expressive hand-drawn brush linework with playful casual shapes and light flat color fills. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.

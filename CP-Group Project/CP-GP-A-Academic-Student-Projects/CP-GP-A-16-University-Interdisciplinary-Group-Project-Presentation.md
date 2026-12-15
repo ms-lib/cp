@@ -145,46 +145,46 @@
 ### PAGE 11 - RESOURCE PAGE (ILLUSTRATION ELEMENTS)
 **Layout:** Resource page (Canva reusable illustration set)  
 **Visual Style:** Hand-Drawn Brush Illustration  
-**Illustration Theme:** Food & Tasty Meals  
+**Illustration Theme:** Doctor & Medical Equipment  
 
 #### Elements (30)
 Each is a complete standalone illustration or scene matching this theme, not a fragment.
 
-1. **Cheesy pepperoni pizza slice** — golden melted slice topped with red pepperoni and basil
-2. **Double cheeseburger with lettuce** — sesame bun stacked with patty, cheese, and tomato
-3. **Steaming Japanese ramen noodle bowl** — rich broth bowl topped with egg, nori, and chopsticks
-4. **Plate of colorful sushi rolls** — salmon nigiri and cucumber maki served with chopsticks
-5. **Fluffy pancake stack with butter** — three golden pancakes drizzled with warm maple syrup
-6. **Crispy folded beef taco plate** — hard corn shell packed with lettuce, cheese, and salsa
-7. **Healthy wooden salad bowl** — crisp greens, cherry tomatoes, cucumber, and avocado slices
-8. **Bowl of hot tomato cream soup** — ceramic bowl garnished with cream swirl and croutons
-9. **Golden French fries red box** — crisp salted potato strips packed upright in red cup
-10. **Plate of spaghetti with meatballs** — twirled pasta topped with red sauce and basil leaf
-11. **Cute bento box with rice bear** — tidy lunch box holding rice ball, egg, and broccoli
-12. **Toasted club sandwich halves** — three-layer bread stacked with cheese, egg, and greens
-13. **Steamed white rice bowl and egg** — warm rice dish topped with sunny fried egg and sesame
-14. **Plate of pan-fried crispy dumplings** — five golden gyoza beside small soy dipping dish
-15. **Hot dog bun with yellow mustard** — grilled sausage tucked cleanly inside soft warm bun
-16. **Wooden bowl of guacamole and chips** — crisp triangle tortilla chips circling fresh green dip
-17. **Golden crispy fried chicken drumstick** — warm savory chicken leg resting beside lemon wedge
-18. **Grilled cheese toast triangle cut** — melted golden sandwich stretching warm cheese pull
-19. **Bowl of creamy pasta macaroni** — comforting warm yellow pasta dish in blue bowl
-20. **Waffle cone with double ice cream** — pink strawberry and vanilla scoops on crisp cone
-21. **Slice of rich chocolate layer cake** — dark frosted cake slice topped with shiny berry
-22. **Warm bowl of golden curry rice** — white rice beside savory vegetable curry sauce
-23. **Paper bag of buttery movie popcorn** — striped red-and-white cup overflowing with fluffy popcorn
-24. **Plate of fresh spring summer rolls** — clear rice wraps stuffed with shrimp, mint, and carrots
-25. **Baked cheesy lasagna square slice** — warm layered pasta slice garnished with parsley
-26. **Breakfast plate with bacon and eggs** — sunny fried eggs beside toast and crispy strips
-27. **Bowl of fresh breakfast granola** — oat clusters topped with yogurt, honey, and berries
-28. **Skewered grilled veggie and meat satay** — two wooden sticks holding colorful charred skewers
-29. **Fluffy soft pretzel with cheese dip** — warm baked pretzel beside small cup of melted dip
-30. **Tray of warm baked garlic bread** — sliced crusty baguette brushed with herbs and butter
+1. **Smiling female doctor waving hello** — friendly doctor in white coat with stethoscope
+2. **Male doctor holding health clipboard** — smiling physician pointing at clean medical checklist
+3. **Doctor checking teddy bear patient** — caring doctor listening kindly with stethoscope
+4. **Doctor holding digital health tablet** — physician smiling beside heart icon on tablet
+5. **Silver medical chest stethoscope** — classic curved stethoscope with round chest piece
+6. **Digital white clinical thermometer** — clean thermometer displaying safe green check reading
+7. **White first-aid carry box with cross** — sturdy medical kit marked with bright red cross
+8. **Pair of crossed adhesive bandages** — two clean peach bandage strips crossed neatly
+9. **Bottle of sunny yellow vitamins** — clear jar filled with cheerful round health tablets
+10. **Glass dropper bottle beside spoon** — small amber liquid medicine jar with rubber dropper
+11. **Folded blue ear-loop face mask** — clean protective clinic mask with soft pleats
+12. **Blood pressure cuff and dial gauge** — arm wrap connected smoothly to round pressure meter
+13. **Wooden medical clipboard and pen** — tidy patient chart clipped neatly beside blue pen
+14. **Clean optical table microscope** — white medical microscope standing on flat lab base
+15. **Wooden rack of three test tubes** — clear sample tubes resting upright in stand
+16. **Bright white ambulance rescue van** — helpful medical van marked with clean red stripe
+17. **Cozy clinic checkup examination bed** — tidy white hospital bed with folded blue blanket
+18. **Wall eye-vision letter test chart** — simple white chart showing large E letter lines
+19. **Small bedside heart monitor screen** — digital clinic screen displaying steady green wave
+20. **Capped checkup syringe and cotton** — clean plastic syringe resting beside soft cotton pad
+21. **Doctor triangular reflex hammer** — classic rubber checkup hammer with shiny silver handle
+22. **Handheld clinic ear otoscope light** — compact diagnostic tool with bright yellow tip
+23. **Light blue rolling clinic wheelchair** — foldable medical chair with clean black wheels
+24. **Measuring cup and syrup spoon** — clear liquid medicine cup resting beside plastic spoon
+25. **Pair of light blue clinic gloves** — two protective medical gloves lying flat side by side
+26. **Pressed white doctor coat on hanger** — clean medical lab coat with pocket clip pen
+27. **Pair of silver walking crutches** — lightweight adjustable support crutches with soft pads
+28. **Shiny red apple inside stethoscope** — healthy orchard apple framed gently by doctor tube
+29. **Blue reusable cooling ice bag** — soft fabric clinic compress tied neatly at top
+30. **Medical file folder with heart tab** — tidy blue health folder labeled with red heart
 
 #### Composition Notes
 - Full standalone character, object, and scene illustrations ready for any slide
 - Every item works on its own for slide cards, cover accents, stickers, or social posts
-- Good mix of single items, friendly characters, tools, and simple scenes
+- Good mix of single items, friendly characters, objects, and simple scenes
 
 #### Reference Prompt
-Hand-drawn brush illustration set of food & tasty meals — cheesy pepperoni pizza slice, double cheeseburger with lettuce, steaming japanese ramen noodle bowl, plate of colorful sushi rolls, fluffy pancake stack with butter, crispy folded beef taco plate, healthy wooden salad bowl, bowl of hot tomato cream soup, and related standalone elements. Warm organic color palette of dark charcoal ink, sage green, mustard yellow, warm coral, and soft cream. Expressive hand-drawn brush linework with playful casual shapes and light flat color fills. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.
+Hand-drawn brush illustration set of doctor & medical equipment — smiling female doctor waving hello, male doctor holding health clipboard, doctor checking teddy bear patient, doctor holding digital health tablet, silver medical chest stethoscope, digital white clinical thermometer, white first-aid carry box with cross, pair of crossed adhesive bandages, and related standalone elements. Warm organic color palette of dark charcoal ink, sage green, mustard yellow, warm coral, and soft cream. Expressive hand-drawn brush linework with playful casual shapes and light flat color fills. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.

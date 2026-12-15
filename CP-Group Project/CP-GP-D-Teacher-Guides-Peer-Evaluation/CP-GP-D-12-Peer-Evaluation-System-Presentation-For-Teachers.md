@@ -145,46 +145,46 @@
 ### PAGE 11 - RESOURCE PAGE (ILLUSTRATION ELEMENTS)
 **Layout:** Resource page (Canva reusable illustration set)  
 **Visual Style:** Hand-Drawn Brush Illustration  
-**Illustration Theme:** Space & Antariksa  
+**Illustration Theme:** Bakery & Pastry  
 
 #### Elements (30)
 Each is a complete standalone illustration or scene matching this theme, not a fragment.
 
-1. **Astronaut floating happily in space** — smiling explorer in white spacesuit waving gently
-2. **Red and white rocket blasting off** — sleek upright rocket shooting bright orange flame stars
-3. **Glowing yellow crescent moon and stars** — smiling moon curve surrounded by sparkling gold stars
-4. **Golden ringed Saturn planet floating** — striped cream planet tilted cleanly inside wide rings
-5. **Bright shooting star with golden tail** — fast streaking star leaving sparkling dust ribbon
-6. **Blue tripod sky telescope pointing up** — classic brass-trimmed backyard telescope angled at night sky
-7. **Orbiting space satellite with solar wings** — silver communication satellite spreading two blue panels
-8. **Large modular space station gliding** — orbiting white research hub floating high above Earth
-9. **Icy blue comet streaking past stars** — bright glowing comet trailing crisp ice tail
-10. **Six-wheel Mars exploration rover** — small orange-and-white rover rolling over red crater
-11. **White astronaut space helmet visor** — round protective visor reflecting colorful planet stars
-12. **Solar system planets lined up neatly** — warm yellow sun flanked by colorful orbiting planets
-13. **Colorful purple and blue nebula cloud** — swirling starry space cloud glowing softly in night sky
-14. **Friendly green alien in round saucer** — cute three-eyed alien smiling inside silver UFO
-15. **Half-lit Earth globe seen from orbit** — blue and green planet glowing against dark starry sky
-16. **Cratered full moon surface sphere** — pale gray round moon marked with gentle round craters
-17. **Red planet Mars in dusty glow** — warm rust-red sphere floating calmly near tiny moons
-18. **Constellation Dipper stars connected** — seven bright stars linked cleanly by thin white lines
-19. **Astronaut planting tiny flag on moon** — space explorer standing proudly beside white lunar lander
-20. **White space shuttle flying upward** — winged reusable spacecraft gliding cleanly past clouds
-21. **Giant glowing orange sun with flares** — bright warm solar sphere radiating gentle golden loops
-22. **Tethered spacewalk astronaut waving** — floating explorer attached safely by white line to craft
-23. **Meteor rock tumbling past stars** — textured gray space asteroid floating gently in orbit
-24. **Observatory white dome with telescope** — hilltop astronomy dome opening calmly toward starry night
-25. **Rocket blueprint sketch on blueprint pad** — technical drawing showing neat fin and nose cone
-26. **Binoculars stargazing at night clouds** — black field binoculars pointed up toward Milky Way
-27. **Floating zero-gravity fruit snack** — playful apples and juice pouch drifting inside cabin
-28. **Space mission patch embroidered badge** — round blue cloth badge showing rocket orbiting golden stars
-29. **Ice blue distant planet Neptune** — cool deep-blue striped giant floating with tiny moon
-30. **Two kids looking through sky telescope** — boy and girl gazing excitedly at glowing full moon
+1. **Flaky golden crescent butter croissant** — layered baked French pastry resting on small dish
+2. **Frosted pink donut with rainbow sprinkles** — round sweet ring donut glazed brightly on top
+3. **Warm crusty round sourdough loaf** — scored artisan bread dusted lightly with white flour
+4. **Box of four pastel French macarons** — pink, mint, yellow, and lavender cookies lined neatly
+5. **Blueberry muffin in pleated paper cup** — golden dome muffin bursting with juicy blue berries
+6. **Warm swirled cinnamon bun with glaze** — soft sweet roll drizzled neatly with white icing
+7. **Soft golden salted baked pretzel** — twisted bakery knot sprinkled lightly with white salt
+8. **Slice of strawberry cream shortcake** — triangle cake piece layered with fresh red berries
+9. **Warm lattice-crust cherry fruit pie** — golden baked pie dish resting beside dessert server
+10. **Bag of crusty French bread baguettes** — three golden loaves tucked cleanly in paper bag
+11. **Chocolate eclair topped with shiny glaze** — long cream puff bar drizzled cleanly with dark icing
+12. **Stack of crisp chocolate chip cookies** — five warm baked cookies piled neatly on plate
+13. **Baker pulling warm tray from oven** — smiling chef holding baking sheet of fresh rolls
+14. **Pastry chef piping pink cupcake frosting** — friendly baker decorating sweet treat with icing bag
+15. **Strawberry fruit tart with custard glaze** — golden pastry shell filled neatly with bright berries
+16. **Plate of warm golden Belgian waffles** — two crisp square waffles dusted with powdered sugar
+17. **Tall layered rainbow celebration cake** — bright frosted cake topped cleanly with berry crown
+18. **Wooden rolling pin and star cutters** — smooth dough roller beside metal star cookie shapes
+19. **Glass dome cake stand with treats** — clear counter stand protecting freshly frosted cupcakes
+20. **Open pink bakery box tied with string** — sweet pastry box filled neatly with glazed scones
+21. **Tray of warm baked cheese brioche** — fluffy golden pull-apart buns cooling on wire rack
+22. **Lemon meringue tartlet with swirl** — tiny golden pie topped with toasted white peaks
+23. **Crisp sugar-dusted palmier pastry heart** — flaky folded puff cookies resting on doily plate
+24. **Chalkboard bakery menu A-frame sign** — wooden street board sketching warm bread and croissant
+25. **Bowl of whipped vanilla batter and whisk** — mixing bowl beside wire whisk and golden eggs
+26. **Cream-filled cannoli with chocolate chips** — crisp rolled pastry shell dusted with white sugar
+27. **Display rack of colorful glazed donuts** — bakery wall pegs holding six bright ring treats
+28. **Bag of white baking flour and scoop** — kraft paper flour sack beside tidy wooden scoop
+29. **Warm apple strudel slice on plate** — flaky rolled fruit pastry dusted lightly with spice
+30. **Cozy bakery shelf with bread baskets** — wooden counter shelves stacked warmly with loaves
 
 #### Composition Notes
 - Full standalone character, object, and scene illustrations ready for any slide
 - Every item works on its own for slide cards, cover accents, stickers, or social posts
-- Good mix of single items, friendly characters, tools, and simple scenes
+- Good mix of single items, friendly characters, objects, and simple scenes
 
 #### Reference Prompt
-Hand-drawn brush illustration set of space & antariksa — astronaut floating happily in space, red and white rocket blasting off, glowing yellow crescent moon and stars, golden ringed saturn planet floating, bright shooting star with golden tail, blue tripod sky telescope pointing up, orbiting space satellite with solar wings, large modular space station gliding, and related standalone elements. Warm organic color palette of dark charcoal ink, sage green, mustard yellow, warm coral, and soft cream. Expressive hand-drawn brush linework with playful casual shapes and light flat color fills. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.
+Hand-drawn brush illustration set of bakery & pastry — flaky golden crescent butter croissant, frosted pink donut with rainbow sprinkles, warm crusty round sourdough loaf, box of four pastel french macarons, blueberry muffin in pleated paper cup, warm swirled cinnamon bun with glaze, soft golden salted baked pretzel, slice of strawberry cream shortcake, and related standalone elements. Warm organic color palette of dark charcoal ink, sage green, mustard yellow, warm coral, and soft cream. Expressive hand-drawn brush linework with playful casual shapes and light flat color fills. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.

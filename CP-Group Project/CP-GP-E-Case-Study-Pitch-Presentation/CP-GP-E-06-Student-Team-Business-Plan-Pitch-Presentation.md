@@ -145,46 +145,46 @@
 ### PAGE 11 - RESOURCE PAGE (ILLUSTRATION ELEMENTS)
 **Layout:** Resource page (Canva reusable illustration set)  
 **Visual Style:** Flat Cartoon Illustration  
-**Illustration Theme:** Transport & Vehicles  
+**Illustration Theme:** Fruit  
 
 #### Elements (30)
 Each is a complete standalone illustration or scene matching this theme, not a fragment.
 
-1. **Bright yellow school bus driving** — classic kids bus stopping cleanly with friendly headlights
-2. **Sleek blue city commuter train** — modern passenger train gliding smoothly along straight track
-3. **Red city double-decker bus** — cheerful two-story tour bus rolling down clean street
-4. **Classic mint green city bicycle** — step-through bike fitted with cute brown front basket
-5. **Bright red retro motor scooter** — tidy parked city scooter with round headlight mirror
-6. **Compact yellow neighborhood taxi** — friendly city cab topped with neat illuminated taxi sign
-7. **White passenger airplane taking off** — clean commercial jet climbing smoothly into sunny sky
-8. **Blue and white coastal sailboat** — tall canvas sailboat gliding calmly across gentle waves
-9. **Orange city subway metro car** — fast underground train car framed by clean platform sign
-10. **White clean delivery box van** — tidy neighborhood courier van rolling smoothly forward
-11. **Colorful striped hot air balloon** — bright rainbow balloon floating softly above tiny clouds
-12. **Red fire rescue ladder truck** — shiny emergency truck carrying white extendable side ladder
-13. **Fast modern high-speed bullet train** — aerodynamic white and blue train speeding cleanly
-14. **Large ocean cargo container ship** — red-and-blue freighter stacked neatly with colored boxes
-15. **Green city tram on street rails** — tidy electric streetcar rolling past sunny streetlamp
-16. **Small yellow fishing tugboat** — cute sturdy harbor boat puffing tiny white bubble
-17. **Green family electric hatchback car** — clean compact car parked beside green leaf charger
-18. **Red pickup truck with open bed** — sturdy farm truck carrying neat wooden produce crates
-19. **Sporty blue mountain bike** — sturdy trail bicycle resting on side kickstand
-20. **Orange helicopter flying cleanly** — tidy rescue chopper spinning wide top rotor blades
-21. **Blue folding city kick scooter** — lightweight two-wheel scooter parked near sidewalk
-22. **Warm yellow camper travel van** — cozy adventure van topped with tidy roof rack
-23. **Yellow tractor pulling farm cart** — friendly farm tractor rolling along grassy country path
-24. **White passenger ferry boat** — double-deck harbor ferry gliding peacefully over bay
-25. **Clean white ambulance van** — helpful medical transport marked with red cross stripe
-26. **Three-wheel cargo delivery trike** — pedal bike fitted with tidy wooden front delivery box
-27. **Green traffic signal light pole** — classic street intersection post glowing bright green
-28. **City bus stop shelter bench** — tidy glass transit stop sign beside clean timetable
-29. **Red cable car climbing green hill** — charming wooden street trolley riding uphill track
-30. **Small wooden rowboat with oars** — cozy lakeside boat resting calmly on clear water
+1. **Crisp shiny red apple** — round red apple topped with a fresh green leaf
+2. **Curved yellow banana bunch** — three ripe yellow bananas joined neatly at top stem
+3. **Plump red strawberry with cap** — sweet red berry dotted cleanly with tiny yellow seeds
+4. **Juicy red watermelon triangle slice** — fresh melon wedge showing green rind and dark seeds
+5. **Golden tropical mango fruit** — smooth orange-yellow mango resting beside a green leaf
+6. **Spiky-crowned golden pineapple** — sweet patterned yellow pineapple with green leafy top
+7. **Bunch of purple sweet grapes** — round plump grapes hanging cleanly from curly green vine
+8. **Bright orange with sliced half** — round juicy orange beside a bright citrus wedge
+9. **Pair of shiny red cherries** — two glossy red cherries joined on curved green stems
+10. **Halved creamy green avocado** — fresh split green avocado showing smooth brown pit
+11. **Soft fuzzy pink-orange peach** — sweet summer peach decorated with small green leaf
+12. **Cluster of plump blueberries** — handful of round dark-blue berries with tiny green leaves
+13. **Fuzzy brown kiwi cut open** — halved kiwi revealing bright green fruit and tiny seeds
+14. **Tall golden orchard pear** — classic bell-shaped yellow pear standing upright with leaf
+15. **Bright yellow lemon and wheel** — tart yellow lemon resting beside a juicy sliced wheel
+16. **Orange papaya halved lengthwise** — halved tropical fruit showing neat dark round seeds
+17. **Pink scaled dragon fruit half** — bright pink fruit cut open showing white speckled center
+18. **Open ruby red pomegranate** — cracked crimson fruit showing shiny red seed jewels
+19. **Split coconut with white meat** — brown tropical coconut opened to show fresh white inside
+20. **Smooth purple orchard plum** — round deep-purple plum with tiny curved stem
+21. **Pair of sweet orange apricots** — two small fuzzy apricots resting beside green leaf
+22. **Cool green honeydew melon slice** — fresh pale green melon wedge ready for summer snack
+23. **Cluster of bumpy red raspberries** — three bright crimson raspberries grouped with tiny leaf
+24. **Zesty green lime quarters** — fresh cut green limes arranged neatly on small plate
+25. **Spiky red rambutan and lychee** — fuzzy red fruit beside peeled sweet white fruit
+26. **Golden starfruit five-point slices** — yellow tropical fruit sliced cleanly into star shapes
+27. **Halved purple garden fig** — tear-shaped fig showing sweet soft pink inside
+28. **Small wooden box of blackberries** — dark shiny berries heaped cleanly in tiny punnet
+29. **Sweet orange cantaloupe slice** — juicy orange melon wedge resting on clean dish
+30. **Woven basket of mixed fruits** — sunny harvest basket filled with apples, pears, and grapes
 
 #### Composition Notes
 - Full standalone character, object, and scene illustrations ready for any slide
 - Every item works on its own for slide cards, cover accents, stickers, or social posts
-- Good mix of single items, friendly characters, tools, and simple scenes
+- Good mix of single items, friendly characters, objects, and simple scenes
 
 #### Reference Prompt
-Flat cartoon illustration set of transport & vehicles — bright yellow school bus driving, sleek blue city commuter train, red city double-decker bus, classic mint green city bicycle, bright red retro motor scooter, compact yellow neighborhood taxi, white passenger airplane taking off, blue and white coastal sailboat, and related standalone elements. Bright modern color palette of warm orange, navy blue, sunny yellow, soft teal, and cream white. Rounded friendly cartoon shapes, clean simple shapes, smooth flat color fills without heavy texture. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.
+Flat cartoon illustration set of fruit — crisp shiny red apple, curved yellow banana bunch, plump red strawberry with cap, juicy red watermelon triangle slice, golden tropical mango fruit, spiky-crowned golden pineapple, bunch of purple sweet grapes, bright orange with sliced half, and related standalone elements. Bright modern color palette of warm orange, navy blue, sunny yellow, soft teal, and cream white. Rounded friendly cartoon shapes, clean simple shapes, smooth flat color fills without heavy texture. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.

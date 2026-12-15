@@ -145,46 +145,46 @@
 ### PAGE 11 - RESOURCE PAGE (ILLUSTRATION ELEMENTS)
 **Layout:** Resource page (Canva reusable illustration set)  
 **Visual Style:** Flat Cartoon Illustration  
-**Illustration Theme:** Makeup & Beauty Care  
+**Illustration Theme:** Office Activities  
 
 #### Elements (30)
 Each is a complete standalone illustration or scene matching this theme, not a fragment.
 
-1. **Classic red velvet lipstick tube** — shiny gold case twisted open showing bright crimson tip
-2. **Fluffy pink powder blush brush** — soft wooden handle makeup brush dusted gently with rose
-3. **Round rose-gold compact mirror** — open pocket mirror showing pressed powder puff inside
-4. **Twelve-shade eyeshadow palette** — open pastel beauty case showing warm neutral and coral squares
-5. **Clear crystal glass perfume bottle** — elegant pink fragrance flacon topped with gold bow cap
-6. **Black mascara wand and tube** — sleek lash bottle beside neat spiral applicator brush
-7. **Glossy coral nail polish bottle** — square glass bottle with black cap beside tiny polish drop
-8. **Cream skincare moisturizer jar** — frosted glass jar uncapped showing silky white cream
-9. **Shiny pink lip gloss wand tube** — clear tube showing glittery rose gloss and soft tip
-10. **Teardrop peach makeup blending sponge** — soft bouncy beauty sponge sitting upright in holder
-11. **Dual-ended eyebrow brush pencil** — slim brown brow pencil featuring neat spoolie brush
-12. **Dropper bottle of golden face serum** — clean glass skincare bottle releasing single glowing drop
-13. **Pastel handheld vanity heart mirror** — cute pink mirror held upright by smooth handle
-14. **Refreshing rosewater facial mist spray** — sleek translucent spray bottle emitting fine cool mist
-15. **Glass jar of soft cotton rounds** — tidy vanity canister holding fluffy white cotton pads
-16. **Set of five slim eye brushes** — neat row of matching cream makeup brushes fanned out
-17. **Curling eyelash metal press tool** — silver lash curler with soft pink rubber cushion pad
-18. **Round jar of tinted cheek cream** — cute coral compact pot showing smooth creamy blush
-19. **Wooden wide-tooth hair detangling comb** — smooth peach wood comb resting beside silk hair tie
-20. **Tinted moisturizing sunscreen tube** — sunny yellow skincare squeeze tube ready for morning
-21. **Pink silk sleep eye mask and band** — soft fluffy spa headband resting neatly beside silk mask
-22. **Sheet facial hydration mask packet** — clean pastel foil skincare pouch decorated with aloe leaf
-23. **Slanted metal eyebrow tweezers** — precision rose-gold beauty tweezers lying cleanly flat
-24. **Chubby tinted berry lip balm stick** — cute pastel fruit lip care tube twisted slightly up
-25. **Mini travel beauty makeup zip bag** — quilted lavender pouch holding brushes and small mirror
-26. **Jade stone facial roller tool** — smooth green double-head roller used for calm skincare
-27. **Clear bottle of gentle micellar water** — tall clean cleanser bottle next to soft cotton pad
-28. **Dusting powder puff in velvet box** — round plush white puff resting inside mint beauty box
-29. **Glittery highlighter shimmer pan** — glowing champagne compact case catching bright light
-30. **Clean organized acrylic vanity tray** — neat clear tray arranging perfume, cream, and lipstick
+1. **Woman typing calmly on desk laptop** — smiling office worker sitting cleanly at wooden desk
+2. **Two colleagues reviewing paper report** — coworkers pointing happily at rising bar chart
+3. **Team brainstorming around glass whiteboard** — three coworkers sticking bright yellow notes on board
+4. **Man presenting growth slides on screen** — confident speaker standing beside projector bar graph
+5. **Online laptop video call meeting** — open laptop showing four smiling remote teammates on screen
+6. **Tidy wooden desk with plant and coffee** — organized office workspace with notebook, mug, and lamp
+7. **Employee pouring morning break coffee** — smiling coworker filling ceramic mug at office pot
+8. **Stacked neat office document folders** — colorful labeled ring binders arranged on steel shelf
+9. **Sticky notes clustered on office wall** — pink, yellow, and mint idea cards pinned in grid
+10. **Two coworkers shaking hands warmly** — friendly partners smiling after completing team goal
+11. **Office worker carrying box of files** — helpful teammate moving tidy paper box down hall
+12. **Printer tray printing clean color charts** — compact white office printer feeding fresh summary pages
+13. **Person writing schedule in desk planner** — hand holding pen marking clean weekly meeting slots
+14. **Coworkers chatting over lunch break** — two friends sharing sandwiches and tea in lounge
+15. **Tidy desk tray of pens and stapler** — clean wire organizer holding scissors, clips, and pens
+16. **Clock showing nine o'clock work start** — clean minimalist office wall clock above filing cabinet
+17. **Employee watering desk lucky bamboo** — caring coworker misting small potted plant by monitor
+18. **Tablet displaying clean project timeline** — hand holding sleek tablet showing green task bars
+19. **Stack of envelopes in office inbox** — neat wire mail tray holding stamped business letters
+20. **Worker walking happily with briefcase** — smiling commuter carrying coffee cup and leather bag
+21. **Round conference table with four chairs** — bright clean meeting room set with notebooks and water
+22. **Two teammates high-fiving by desk** — excited coworkers celebrating big finished project launch
+23. **Paper shredder standing neatly beside bin** — tidy gray office unit recycling old scratch paper
+24. **Desk calendar showing clean deadline circle** — open stand calendar marked neatly with green star
+25. **Employee wearing headphones focusing calmly** — young worker listening to quiet music while coding
+26. **Cardboard package box taped for mail** — tidy parcel box addressed cleanly for courier pickup
+27. **Checklist clipboard with bright green ticks** — neat task list confirming completed weekly milestones
+28. **Comfortable mesh rolling office chair** — clean ergonomic black desk chair resting beside drawer
+29. **Office microwave warming quick lunch** — tidy breakroom counter beside coffee maker and bowls
+30. **Team waving cheerfully from doorway** — group of four coworkers smiling warmly at end of day
 
 #### Composition Notes
 - Full standalone character, object, and scene illustrations ready for any slide
 - Every item works on its own for slide cards, cover accents, stickers, or social posts
-- Good mix of single items, friendly characters, tools, and simple scenes
+- Good mix of single items, friendly characters, objects, and simple scenes
 
 #### Reference Prompt
-Flat cartoon illustration set of makeup & beauty care — classic red velvet lipstick tube, fluffy pink powder blush brush, round rose-gold compact mirror, twelve-shade eyeshadow palette, clear crystal glass perfume bottle, black mascara wand and tube, glossy coral nail polish bottle, cream skincare moisturizer jar, and related standalone elements. Bright modern color palette of warm orange, navy blue, sunny yellow, soft teal, and cream white. Rounded friendly cartoon shapes, clean simple shapes, smooth flat color fills without heavy texture. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.
+Flat cartoon illustration set of office activities — woman typing calmly on desk laptop, two colleagues reviewing paper report, team brainstorming around glass whiteboard, man presenting growth slides on screen, online laptop video call meeting, tidy wooden desk with plant and coffee, employee pouring morning break coffee, stacked neat office document folders, and related standalone elements. Bright modern color palette of warm orange, navy blue, sunny yellow, soft teal, and cream white. Rounded friendly cartoon shapes, clean simple shapes, smooth flat color fills without heavy texture. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.

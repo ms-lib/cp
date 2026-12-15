@@ -145,46 +145,46 @@
 ### PAGE 11 - RESOURCE PAGE (ILLUSTRATION ELEMENTS)
 **Layout:** Resource page (Canva reusable illustration set)  
 **Visual Style:** Flat Cartoon Illustration  
-**Illustration Theme:** Cartoon & Cute Mascots  
+**Illustration Theme:** Dinosaurs  
 
 #### Elements (30)
 Each is a complete standalone illustration or scene matching this theme, not a fragment.
 
-1. **Smiling yellow star giving thumbs up** — cute cartoon star character winking happily
-2. **Cheerful white fluffy cloud buddy** — happy cartoon cloud smiling under tiny sunbeam
-3. **Waving yellow pencil mascot** — cute sharpened pencil character with tiny shoes smiling
-4. **Happy open book mascot cheering** — friendly cartoon book raising tiny arms in excitement
-5. **Cute blue water drop character** — smiling droplet mascot wearing bright little boots
-6. **Bouncing green leaf buddy waving** — happy leafy mascot waving cheerily with big eyes
-7. **Glowing idea lightbulb character** — smiling yellow bulb mascot snapping tiny fingers
-8. **Cheerful red apple mascot reading** — cute fruit buddy wearing glasses holding tiny book
-9. **Smiling Earth globe buddy hugging** — happy blue-green planet character opening arms warmly
-10. **Cute boxy robot waving hello** — friendly pastel robot with glowing heart screen smiling
-11. **Rainbow arch with happy cloud ends** — bright five-color rainbow smiling gently over hills
-12. **Cheerful yellow banana character dancing** — playful cartoon banana jumping happily in sneakers
-13. **Sleepy crescent moon wearing cap** — cozy yellow moon smiling softly beside tiny stars
-14. **Busy orange carrot character jogging** — healthy veggie mascot wearing sweatband and running
-15. **Smiling pink donut buddy winking** — cute frosted donut character giving peace sign
-16. **Happy coffee cup mascot waving** — warm takeaway cup character steaming gently with smile
-17. **Cheerful square sticky note buddy** — yellow memo pad character holding tiny red pencil
-18. **Cute magnifying glass detective buddy** — happy lens mascot wearing tiny detective hat
-19. **Bouncing basketball character cheering** — smiling orange ball mascot wearing white headband
-20. **Playful paper airplane soaring** — cute folded plane leaving dotted loop trail behind
-21. **Smiling green backpack buddy walking** — cheerful school bag mascot strolling forward happily
-22. **Happy camera mascot snapping flash** — retro teal camera character winking while taking photo
-23. **Tiny smiling cactus in clay pot** — cute potted green cactus wearing tiny pink flower
-24. **Cheering trophy mascot lifting arms** — proud golden cup character smiling brightly
-25. **Smiling alarm clock buddy ringing** — cute retro clock character jumping eagerly at dawn
-26. **Happy speech bubble holding heart** — clean white comic bubble with bright red heart inside
-27. **Cute yellow sun wearing sunglasses** — cool sunny character smiling broadly with rays
-28. **Playful rocket mascot zooming up** — happy red-and-white rocket blasting colorful stars
-29. **Friendly milk carton buddy waving** — smiling blue carton character holding tiny straw
-30. **Cute paint brush buddy splashing color** — happy artist brush character drawing rainbow swirl
+1. **Friendly green long-neck Brontosaurus** — smiling herbivore dinosaur standing calmly beside tall fern
+2. **Cute orange baby T-Rex waving** — happy little dinosaur smiling cheerfully with tiny arms
+3. **Three-horned Triceratops eating leaves** — gentle blue-green dinosaur munching fresh prehistoric plants
+4. **Plated Stegosaurus walking calmly** — purple-and-teal dinosaur showing bright back plates
+5. **Flying green Pterodactyl soaring sky** — wide-winged reptile gliding smoothly past soft clouds
+6. **Spotted baby dinosaur hatching egg** — cute little dino peeking happily from cracked shell
+7. **Armored Ankylosaurus with club tail** — friendly tan dinosaur walking steadily over mossy rocks
+8. **Crested orange Parasaurolophus standing** — gentle duck-billed dino calling out beside river
+9. **Swimming blue Plesiosaur in ocean** — friendly long-necked water dinosaur gliding over waves
+10. **Nest of three speckled dino eggs** — warm mossy nest holding safe unhatched dinosaur eggs
+11. **Smiling cartoon dinosaur reading book** — cute green dino wearing glasses holding big book
+12. **Baby dino wearing birthday party hat** — cheerful little dinosaur celebrating beside frosted cake
+13. **Prehistoric smoking volcano mountain** — tall rocky volcano puffing gentle warm gray smoke
+14. **Giant tropical prehistoric fern leaves** — lush ancient palm fronds framing green jungle ground
+15. **Clean fossil dinosaur bone skeleton** — museum white fossil bones resting on sandy rock
+16. **Spiral shell fossil embedded in stone** — neat ancient ammonite swirl preserved cleanly on rock
+17. **Large dinosaur three-toed footprint** — clear muddy track printed deeply in soft earth
+18. **Playful baby Velociraptor running happily** — cute striped small dino chasing fluttering dragonfly
+19. **Two baby dinosaurs playing together** — green and yellow dinos rolling gently in grass
+20. **Dinosaur holding tiny red balloon** — sweet pastel dino smiling brightly at floating balloon
+21. **Sail-backed orange Spinosaurus by river** — colorful finned dinosaur wading gently in shallow water
+22. **Museum glass display of dino skull** — clean exhibit hall frame showing friendly fossil skull
+23. **Cute dino watering small green sprout** — helpful blue dinosaur holding yellow watering can
+24. **Sleepy dinosaur napping on grassy hill** — tired green long-neck resting peacefully under moon
+25. **Dino riding tiny colorful skateboard** — cool cartoon T-Rex balancing happily on park board
+26. **Explorer kid holding magnifier by fossil** — curious child inspecting spiral rock track outdoors
+27. **Prehistoric palm tree with coconuts** — tall curved ancient tree shading sunny jungle trail
+28. **Dino peeking curiously behind big rock** — shy little yellow dinosaur smiling playfully out
+29. **Smiling dino holding warm coffee cup** — cozy cartoon dinosaur waking up happily at dawn
+30. **Three dinosaurs marching in single line** — happy dino friends walking together across green valley
 
 #### Composition Notes
 - Full standalone character, object, and scene illustrations ready for any slide
 - Every item works on its own for slide cards, cover accents, stickers, or social posts
-- Good mix of single items, friendly characters, tools, and simple scenes
+- Good mix of single items, friendly characters, objects, and simple scenes
 
 #### Reference Prompt
-Flat cartoon illustration set of cartoon & cute mascots — smiling yellow star giving thumbs up, cheerful white fluffy cloud buddy, waving yellow pencil mascot, happy open book mascot cheering, cute blue water drop character, bouncing green leaf buddy waving, glowing idea lightbulb character, cheerful red apple mascot reading, and related standalone elements. Bright modern color palette of warm orange, navy blue, sunny yellow, soft teal, and cream white. Rounded friendly cartoon shapes, clean simple shapes, smooth flat color fills without heavy texture. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.
+Flat cartoon illustration set of dinosaurs — friendly green long-neck brontosaurus, cute orange baby t-rex waving, three-horned triceratops eating leaves, plated stegosaurus walking calmly, flying green pterodactyl soaring sky, spotted baby dinosaur hatching egg, armored ankylosaurus with club tail, crested orange parasaurolophus standing, and related standalone elements. Bright modern color palette of warm orange, navy blue, sunny yellow, soft teal, and cream white. Rounded friendly cartoon shapes, clean simple shapes, smooth flat color fills without heavy texture. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.

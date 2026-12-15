@@ -145,46 +145,46 @@
 ### PAGE 11 - RESOURCE PAGE (ILLUSTRATION ELEMENTS)
 **Layout:** Resource page (Canva reusable illustration set)  
 **Visual Style:** Flat Cartoon Illustration  
-**Illustration Theme:** Stationery & School Supplies  
+**Illustration Theme:** Gaming  
 
 #### Elements (30)
 Each is a complete standalone illustration or scene matching this theme, not a fragment.
 
-1. **Sharpened yellow wooden pencil** — classic hexagonal pencil with pink eraser and silver ferrule
-2. **Open spiral notebook with lined pages** — clean white notebook resting flat next to gel pen
-3. **Yellow square sticky note pad** — stacked bright post-it notes with slightly curled corner
-4. **Sharp orange-handle craft scissors** — clean stainless blades open slightly ready for paper
-5. **Natural wooden twelve-inch ruler** — straight wood ruler marked cleanly with crisp black ticks
-6. **Trio of pastel highlighter markers** — pink, yellow, and mint chisel highlighters uncapped neatly
-7. **Black metal binder paper clips** — three sturdy spring clips holding crisp white paper stack
-8. **Two-tone pink and blue school eraser** — clean rectangular rubber eraser resting beside pencil shavings
-9. **Blue desktop spring paper stapler** — compact shiny metal stapler beside tiny silver staple strip
-10. **Purple twist-up school glue stick** — clean glue tube uncapped beside colorful paper shapes
-11. **Canvas school backpack with front pocket** — tidy teal student backpack zipped cleanly for morning
-12. **Ceramic cup overflowing with pens** — pastel pencil holder packed with rulers, brushes, and pens
-13. **Colorful plastic paperclip chain** — red, yellow, green, and blue clips linked neatly together
-14. **Set of bright tabbed index dividers** — colorful manila folder sheets organized cleanly in binder
-15. **Classic silver fountain ink pen** — sleek writing pen resting gracefully on open diary
-16. **White tape correction mouse dispenser** — tidy clear plastic roller tape fixing ink lines
-17. **Sturdy three-ring hardbound binder** — clean blue study binder standing upright on shelf
-18. **Handheld metal pencil sharpener** — classic silver wedge sharpener next to curled wood ribbon
-19. **Black fine-tip drawing markers pair** — two sleek drafting pens ready for neat outlining
-20. **Washi tape dispenser on desk** — mint green desktop tape holder with crisp serrated edge
-21. **Box of colorful push thumbtacks** — clear desk box filled with bright bulletin board pins
-22. **Cork bulletin board with pinned notes** — framed brown cork board holding tidy reminder cards
-23. **White envelope sealed with heart sticker** — clean folded paper letter tucked inside pastel envelope
-24. **Metal compass and clear protractor** — neat geometry drawing set resting on graph paper
-25. **Small pocket spiral memo pad** — handy shirt-pocket notebook tied with elastic strap
-26. **Red ink rubber approval stamp** — wooden handle stamp hovering above crisp checklist sheet
-27. **Zippered fabric pencil pouch case** — neat striped stationery case holding pens and eraser
-28. **Stack of crisp pastel origami paper** — square craft sheets fanned in soft rainbow stack
-29. **Desk calendar flip stand for Monday** — wooden desktop date stand showing bright clean page
-30. **Mechanical click pencil with lead tube** — sleek blue mechanical pencil beside spare lead case
+1. **Modern black wireless game controller** — ergonomic console gamepad showing bright colored buttons
+2. **Retro handheld pixel pocket console** — cute pastel portable game boy displaying smiling star
+3. **Glowing RGB gaming over-ear headset** — sleek mic headset glowing neatly with teal accents
+4. **Classic arcade cabinet machine glowing** — colorful coin-op arcade unit showing joystick and screen
+5. **Gaming desktop monitor and keyboard** — clean desk setup with glowing mechanical keyboard and mouse
+6. **Sleek white modern home game console** — tall curved console standing neatly beside matching controller
+7. **Cozy ergonomic gaming desk chair** — sporty black-and-orange padded chair ready for long play
+8. **Shiny white virtual reality headset** — sleek VR goggles resting neatly beside motion controllers
+9. **Set of colorful polyhedral tabletop dice** — bright red and purple gaming dice scattered cleanly
+10. **Classic wooden chess king and pawn** — carved white and dark game pieces on checkered square
+11. **Pixelated red video game heart icon** — retro square-block heart glowing brightly for extra life
+12. **Shiny gold pixelated game coin** — floating retro arcade coin spinning brightly in air
+13. **Boy wearing headset playing controller** — happy gamer leaning forward smiling warmly at screen
+14. **Girl playing cozy handheld console** — smiling player relaxing on beanbag holding portable game
+15. **Blue racing steering wheel controller** — sim racing wheel and pedals set cleanly on stand
+16. **Tabletop board game card and tokens** — colorful game path board with wooden player pieces
+17. **Retro green monochrome arcade joystick** — classic single-stick controller with bright red top ball
+18. **Golden pixelated winner trophy cup** — shiny digital achievement cup sparkling cleanly
+19. **Handheld Nintendo-style dual-joypad console** — wide screen console framed with red and blue grips
+20. **Snack bowl and soda beside controller** — bowl of salty popcorn ready next to game pad
+21. **Pixel treasure chest opening coins** — cute wooden game chest overflowing cleanly with gems
+22. **Glowing neon speech bubble saying GG** — bright game chat icon floating playfully with stars
+23. **Portable external SSD game drive** — sleek black pocket storage unit beside USB cable
+24. **Colorful stacked game cartridge set** — three retro plastic game carts resting neatly upright
+25. **Two friends sitting on couch gaming** — happy duo holding wireless controllers cheering together
+26. **Blue mana potion game flask icon** — cute round glass bottle glowing softly with blue elixir
+27. **Pixel shield and wooden board badge** — clean retro game crest icon decorated with gold star
+28. **Glowing neon play button controller badge** — round gaming emblem combining joystick and star
+29. **Cat sleeping peacefully on game desk** — cozy orange kitten curled beside mechanical keyboard
+30. **Stopwatch speedrun timer icon glowing** — sleek digital timer counting fast personal record
 
 #### Composition Notes
 - Full standalone character, object, and scene illustrations ready for any slide
 - Every item works on its own for slide cards, cover accents, stickers, or social posts
-- Good mix of single items, friendly characters, tools, and simple scenes
+- Good mix of single items, friendly characters, objects, and simple scenes
 
 #### Reference Prompt
-Flat cartoon illustration set of stationery & school supplies — sharpened yellow wooden pencil, open spiral notebook with lined pages, yellow square sticky note pad, sharp orange-handle craft scissors, natural wooden twelve-inch ruler, trio of pastel highlighter markers, black metal binder paper clips, two-tone pink and blue school eraser, and related standalone elements. Bright modern color palette of warm orange, navy blue, sunny yellow, soft teal, and cream white. Rounded friendly cartoon shapes, clean simple shapes, smooth flat color fills without heavy texture. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.
+Flat cartoon illustration set of gaming — modern black wireless game controller, retro handheld pixel pocket console, glowing rgb gaming over-ear headset, classic arcade cabinet machine glowing, gaming desktop monitor and keyboard, sleek white modern home game console, cozy ergonomic gaming desk chair, shiny white virtual reality headset, and related standalone elements. Bright modern color palette of warm orange, navy blue, sunny yellow, soft teal, and cream white. Rounded friendly cartoon shapes, clean simple shapes, smooth flat color fills without heavy texture. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.

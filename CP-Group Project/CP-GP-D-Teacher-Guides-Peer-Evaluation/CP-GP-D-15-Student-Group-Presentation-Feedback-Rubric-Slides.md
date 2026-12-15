@@ -145,46 +145,46 @@
 ### PAGE 11 - RESOURCE PAGE (ILLUSTRATION ELEMENTS)
 **Layout:** Resource page (Canva reusable illustration set)  
 **Visual Style:** Hand-Drawn Brush Illustration  
-**Illustration Theme:** Boy Characters & Poses  
+**Illustration Theme:** Gaming  
 
 #### Elements (30)
 Each is a complete standalone illustration or scene matching this theme, not a fragment.
 
-1. **Smiling boy waving warm greeting** — friendly boy in orange jacket raising hand cheerfully
-2. **Boy working happily on laptop** — young man smiling while typing on clean desk laptop
-3. **Boy holding blue school notebook** — student carrying books and sharpened pencil under arm
-4. **Boy playing acoustic wooden guitar** — happy boy strumming chords calmly while sitting on stool
-5. **Boy riding bright red skateboard** — cool kid wearing helmet balancing smoothly down sidewalk
-6. **Boy kicking black-and-white soccer ball** — active boy running cheerfully across green park grass
-7. **Boy reading thick adventure book** — curious boy smiling deeply inside cozy armchair
-8. **Boy drinking fresh juice through straw** — cheerful boy holding chilled orange cup after play
-9. **Boy giving friendly double thumbs up** — confident boy smiling brightly in clean green tee
-10. **Boy wearing blue studio headphones** — relaxed boy nodding along happily to favorite music
-11. **Boy snapping photo with black camera** — smiling boy holding camera ready on sunny day trip
-12. **Boy watering young park sapling** — helpful boy pouring water gently onto baby tree
-13. **Boy pointing proudly at presentation board** — young speaker standing beside neat growth bar chart
-14. **Boy walking fluffy white dog on leash** — happy boy strolling through neighborhood park with pet
-15. **Boy lifting light blue gym dumbbells** — smiling boy exercising energetically in sporty outfit
-16. **Boy baking pizza dough in apron** — cheerful young cook tossing flour on kitchen counter
-17. **Boy carrying cloth bag of groceries** — helpful boy holding reusable market bag full of apples
-18. **Boy riding blue mountain bicycle** — smiling boy pedaling steadily along tree-lined path
-19. **Boy drawing rocket sketch on tablet** — creative kid smiling while holding white stylus pen
-20. **Boy catching football with big smile** — active boy leaping happily to grab brown ball
-21. **Boy holding tall telescope outdoors** — curious boy adjusting tripod scope toward evening moon
-22. **Boy resting peacefully in hammock** — relaxed boy napping gently beneath green backyard trees
-23. **Boy checking smartphone text message** — smiling boy standing casually holding black phone
-24. **Boy painting blue house birdhouse** — crafty boy brushing neat paint onto wooden birdhouse
-25. **Boy holding big golden trophy cup** — proud champion smiling broadly after school contest
-26. **Boy carrying stacked cardboard boxes** — helpful friend moving neat boxes during group setup
-27. **Boy sitting thoughtfully with chin hand** — curious student pondering clever idea beside lightbulb
-28. **Boy jumping happily in autumn leaves** — cheerful kid wearing warm scarf tossing orange leaves
-29. **Boy pouring tea into ceramic mug** — calm boy preparing warm drink at tidy wooden table
-30. **Boy waving farewell beside yellow bus** — smiling student carrying backpack before boarding school bus
+1. **Modern black wireless game controller** — ergonomic console gamepad showing bright colored buttons
+2. **Retro handheld pixel pocket console** — cute pastel portable game boy displaying smiling star
+3. **Glowing RGB gaming over-ear headset** — sleek mic headset glowing neatly with teal accents
+4. **Classic arcade cabinet machine glowing** — colorful coin-op arcade unit showing joystick and screen
+5. **Gaming desktop monitor and keyboard** — clean desk setup with glowing mechanical keyboard and mouse
+6. **Sleek white modern home game console** — tall curved console standing neatly beside matching controller
+7. **Cozy ergonomic gaming desk chair** — sporty black-and-orange padded chair ready for long play
+8. **Shiny white virtual reality headset** — sleek VR goggles resting neatly beside motion controllers
+9. **Set of colorful polyhedral tabletop dice** — bright red and purple gaming dice scattered cleanly
+10. **Classic wooden chess king and pawn** — carved white and dark game pieces on checkered square
+11. **Pixelated red video game heart icon** — retro square-block heart glowing brightly for extra life
+12. **Shiny gold pixelated game coin** — floating retro arcade coin spinning brightly in air
+13. **Boy wearing headset playing controller** — happy gamer leaning forward smiling warmly at screen
+14. **Girl playing cozy handheld console** — smiling player relaxing on beanbag holding portable game
+15. **Blue racing steering wheel controller** — sim racing wheel and pedals set cleanly on stand
+16. **Tabletop board game card and tokens** — colorful game path board with wooden player pieces
+17. **Retro green monochrome arcade joystick** — classic single-stick controller with bright red top ball
+18. **Golden pixelated winner trophy cup** — shiny digital achievement cup sparkling cleanly
+19. **Handheld Nintendo-style dual-joypad console** — wide screen console framed with red and blue grips
+20. **Snack bowl and soda beside controller** — bowl of salty popcorn ready next to game pad
+21. **Pixel treasure chest opening coins** — cute wooden game chest overflowing cleanly with gems
+22. **Glowing neon speech bubble saying GG** — bright game chat icon floating playfully with stars
+23. **Portable external SSD game drive** — sleek black pocket storage unit beside USB cable
+24. **Colorful stacked game cartridge set** — three retro plastic game carts resting neatly upright
+25. **Two friends sitting on couch gaming** — happy duo holding wireless controllers cheering together
+26. **Blue mana potion game flask icon** — cute round glass bottle glowing softly with blue elixir
+27. **Pixel shield and wooden board badge** — clean retro game crest icon decorated with gold star
+28. **Glowing neon play button controller badge** — round gaming emblem combining joystick and star
+29. **Cat sleeping peacefully on game desk** — cozy orange kitten curled beside mechanical keyboard
+30. **Stopwatch speedrun timer icon glowing** — sleek digital timer counting fast personal record
 
 #### Composition Notes
 - Full standalone character, object, and scene illustrations ready for any slide
 - Every item works on its own for slide cards, cover accents, stickers, or social posts
-- Good mix of single items, friendly characters, tools, and simple scenes
+- Good mix of single items, friendly characters, objects, and simple scenes
 
 #### Reference Prompt
-Hand-drawn brush illustration set of boy characters & poses — smiling boy waving warm greeting, boy working happily on laptop, boy holding blue school notebook, boy playing acoustic wooden guitar, boy riding bright red skateboard, boy kicking black-and-white soccer ball, boy reading thick adventure book, boy drinking fresh juice through straw, and related standalone elements. Warm organic color palette of dark charcoal ink, sage green, mustard yellow, warm coral, and soft cream. Expressive hand-drawn brush linework with playful casual shapes and light flat color fills. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.
+Hand-drawn brush illustration set of gaming — modern black wireless game controller, retro handheld pixel pocket console, glowing rgb gaming over-ear headset, classic arcade cabinet machine glowing, gaming desktop monitor and keyboard, sleek white modern home game console, cozy ergonomic gaming desk chair, shiny white virtual reality headset, and related standalone elements. Warm organic color palette of dark charcoal ink, sage green, mustard yellow, warm coral, and soft cream. Expressive hand-drawn brush linework with playful casual shapes and light flat color fills. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.

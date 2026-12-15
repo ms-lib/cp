@@ -145,46 +145,46 @@
 ### PAGE 11 - RESOURCE PAGE (ILLUSTRATION ELEMENTS)
 **Layout:** Resource page (Canva reusable illustration set)  
 **Visual Style:** Flat Cartoon Illustration  
-**Illustration Theme:** Makeup & Beauty Care  
+**Illustration Theme:** Camping  
 
 #### Elements (30)
 Each is a complete standalone illustration or scene matching this theme, not a fragment.
 
-1. **Classic red velvet lipstick tube** — shiny gold case twisted open showing bright crimson tip
-2. **Fluffy pink powder blush brush** — soft wooden handle makeup brush dusted gently with rose
-3. **Round rose-gold compact mirror** — open pocket mirror showing pressed powder puff inside
-4. **Twelve-shade eyeshadow palette** — open pastel beauty case showing warm neutral and coral squares
-5. **Clear crystal glass perfume bottle** — elegant pink fragrance flacon topped with gold bow cap
-6. **Black mascara wand and tube** — sleek lash bottle beside neat spiral applicator brush
-7. **Glossy coral nail polish bottle** — square glass bottle with black cap beside tiny polish drop
-8. **Cream skincare moisturizer jar** — frosted glass jar uncapped showing silky white cream
-9. **Shiny pink lip gloss wand tube** — clear tube showing glittery rose gloss and soft tip
-10. **Teardrop peach makeup blending sponge** — soft bouncy beauty sponge sitting upright in holder
-11. **Dual-ended eyebrow brush pencil** — slim brown brow pencil featuring neat spoolie brush
-12. **Dropper bottle of golden face serum** — clean glass skincare bottle releasing single glowing drop
-13. **Pastel handheld vanity heart mirror** — cute pink mirror held upright by smooth handle
-14. **Refreshing rosewater facial mist spray** — sleek translucent spray bottle emitting fine cool mist
-15. **Glass jar of soft cotton rounds** — tidy vanity canister holding fluffy white cotton pads
-16. **Set of five slim eye brushes** — neat row of matching cream makeup brushes fanned out
-17. **Curling eyelash metal press tool** — silver lash curler with soft pink rubber cushion pad
-18. **Round jar of tinted cheek cream** — cute coral compact pot showing smooth creamy blush
-19. **Wooden wide-tooth hair detangling comb** — smooth peach wood comb resting beside silk hair tie
-20. **Tinted moisturizing sunscreen tube** — sunny yellow skincare squeeze tube ready for morning
-21. **Pink silk sleep eye mask and band** — soft fluffy spa headband resting neatly beside silk mask
-22. **Sheet facial hydration mask packet** — clean pastel foil skincare pouch decorated with aloe leaf
-23. **Slanted metal eyebrow tweezers** — precision rose-gold beauty tweezers lying cleanly flat
-24. **Chubby tinted berry lip balm stick** — cute pastel fruit lip care tube twisted slightly up
-25. **Mini travel beauty makeup zip bag** — quilted lavender pouch holding brushes and small mirror
-26. **Jade stone facial roller tool** — smooth green double-head roller used for calm skincare
-27. **Clear bottle of gentle micellar water** — tall clean cleanser bottle next to soft cotton pad
-28. **Dusting powder puff in velvet box** — round plush white puff resting inside mint beauty box
-29. **Glittery highlighter shimmer pan** — glowing champagne compact case catching bright light
-30. **Clean organized acrylic vanity tray** — neat clear tray arranging perfume, cream, and lipstick
+1. **Cozy orange triangular camping tent** — pitched dome tent glowing warmly beneath starry sky
+2. **Crackling campfire on ring of stones** — warm yellow logs burning calmly with tiny sparks
+3. **Roasting marshmallows on wooden sticks** — two sweet white marshmallows toasting gently over fire
+4. **Tall pine forest under crescent moon** — deep green evergreen trees framing peaceful night hills
+5. **Cozy rolled sleeping bag and pillow** — bright blue plaid camping roll tied with leather straps
+6. **Sturdy green hiking travel backpack** — packed outdoor rucksack strapped cleanly with rolled mat
+7. **Glowing yellow hanging camp lantern** — classic metal oil lantern casting warm golden light
+8. **Blue enamel tin camp coffee mug** — speckled metal mug steaming gently beside log
+9. **Brass pocket hiking compass tool** — open gold-trimmed directional compass pointing clearly north
+10. **Wooden hiking signpost on mountain trail** — rustic trail arrow guiding walkers toward scenic lake
+11. **Black field binoculars on leather strap** — handy birdwatching glasses resting on tree stump
+12. **Folded blue canvas camping chair** — lightweight outdoor chair sitting cleanly beside cooler
+13. **Silver camping cooking pot over tripod** — camp kettle hanging cleanly above warm glowing embers
+14. **Wooden kayak paddle beside red canoe** — clean river canoe resting gently on pebbled shore
+15. **Pair of sturdy brown hiking boots** — laced outdoor trail boots beside coiled climbing rope
+16. **Insulated red outdoor picnic cooler** — sturdy ice chest keeping fresh snacks cold at camp
+17. **Warm cozy flannel plaid camp shirt** — red-and-black folded wool shirt beside knit beanie
+18. **Swiss multi-tool pocket camper gadget** — handy folded red camp tool showing corkscrew and saw
+19. **Open paper forest trail map** — folded green park map marked with red dotted route
+20. **Two hikers walking along sunny ridge** — friends carrying backpacks waving happily on mountain trail
+21. **Cozy tree-strung striped camp hammock** — colorful fabric hammock hanging calmly between two pines
+22. **Retro yellow camper van by lake** — parked adventure van beside awning and camp table
+23. **Friendly acoustic guitar by campfire** — wooden guitar leaning gently against mossy forest log
+24. **Stainless insulated travel water canteen** — sturdy green hiker flask clipped cleanly with carabiner
+25. **Owl sitting calmly above camp tent** — round woodland owl watching quietly from pine branch
+26. **Clear starry Milky Way night sky** — bright stars twinkling peacefully over quiet mountain peaks
+27. **Wooden picnic table under tall trees** — park bench set with metal plates and thermos
+28. **Small red first-aid pouch for trail** — zipped outdoor kit clipped neatly to backpack strap
+29. **Pair of wooden trekking hiking poles** — adjustable walking sticks planted cleanly beside trail stone
+30. **Cozy mug of hot soup by fire** — warm camp dinner held gratefully in wool mittens
 
 #### Composition Notes
 - Full standalone character, object, and scene illustrations ready for any slide
 - Every item works on its own for slide cards, cover accents, stickers, or social posts
-- Good mix of single items, friendly characters, tools, and simple scenes
+- Good mix of single items, friendly characters, objects, and simple scenes
 
 #### Reference Prompt
-Flat cartoon illustration set of makeup & beauty care — classic red velvet lipstick tube, fluffy pink powder blush brush, round rose-gold compact mirror, twelve-shade eyeshadow palette, clear crystal glass perfume bottle, black mascara wand and tube, glossy coral nail polish bottle, cream skincare moisturizer jar, and related standalone elements. Bright modern color palette of warm orange, navy blue, sunny yellow, soft teal, and cream white. Rounded friendly cartoon shapes, clean simple shapes, smooth flat color fills without heavy texture. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.
+Flat cartoon illustration set of camping — cozy orange triangular camping tent, crackling campfire on ring of stones, roasting marshmallows on wooden sticks, tall pine forest under crescent moon, cozy rolled sleeping bag and pillow, sturdy green hiking travel backpack, glowing yellow hanging camp lantern, blue enamel tin camp coffee mug, and related standalone elements. Bright modern color palette of warm orange, navy blue, sunny yellow, soft teal, and cream white. Rounded friendly cartoon shapes, clean simple shapes, smooth flat color fills without heavy texture. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.

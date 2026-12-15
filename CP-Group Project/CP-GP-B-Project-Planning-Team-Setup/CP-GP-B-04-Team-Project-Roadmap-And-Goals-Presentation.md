@@ -145,46 +145,46 @@
 ### PAGE 11 - RESOURCE PAGE (ILLUSTRATION ELEMENTS)
 **Layout:** Resource page (Canva reusable illustration set)  
 **Visual Style:** Flat Cartoon Illustration  
-**Illustration Theme:** Flowers & Potted Blooms  
+**Illustration Theme:** Vegetables  
 
 #### Elements (30)
 Each is a complete standalone illustration or scene matching this theme, not a fragment.
 
-1. **Tall bright yellow sunflower bloom** — happy big sunflower with rich brown center and green leaves
-2. **Three pink tulips tied with ribbon** — fresh spring bouquet wrapped neatly in brown kraft paper
-3. **Classic red garden rose stem** — blooming crimson rose with neat green thorny leaves
-4. **Cheerful white daisies with yellow centers** — bunch of fresh wild daisies smiling in sunshine
-5. **Fragrant purple lavender sprig bundle** — three tied violet stems tied gently with hemp string
-6. **Pink cherry blossom blooming branch** — delicate five-petal pink blooms along curved brown twig
-7. **Cute prickly cactus in terracotta pot** — green desert cactus topped with tiny yellow flower
-8. **Floating pink lotus flower on leaf** — calm blooming water flower resting on wide green pad
-9. **Cream lily blossom with golden stamen** — graceful trumpet flower blooming on tall green stem
-10. **Soft blue hydrangea round cluster** — full fluffy ball of tiny blue garden flowers
-11. **Fluffy pink peony garden bloom** — layered soft petals opening brightly in morning sun
-12. **Bright orange marigold garden flower** — ruffled golden-orange bloom growing in tidy herb pot
-13. **White jasmine vine blossoms on sprig** — star-shaped tiny white flowers with deep green leaves
-14. **Purple orchid stem in white ceramic pot** — elegant indoor plant growing neatly along wood stake
-15. **Sunny yellow daffodil spring trumpet** — bright golden spring flower blooming beside green blades
-16. **Red wild poppy flower swaying** — delicate scarlet petals with dark center in meadow breeze
-17. **Fluffy white dandelion puff ball** — round seed head scattering tiny floating wishes in wind
-18. **Bluebell forest flower arch stem** — curved green stem hanging sweet blue bell blooms
-19. **Colorful pansy flower face trio** — purple, yellow, and white velvet garden pansies
-20. **Green watering can pouring on daisies** — yellow metal watering pot nourishing blooming garden bed
-21. **Glass mason jar bouquet of wildflowers** — clear glass jar packed with colorful meadow blooms
-22. **String of green succulent pearls** — hanging ceramic planter overflowing with round green leaves
-23. **Sunlit windowsill with three herb pots** — terracotta flower pots blooming happily on wood ledge
-24. **Pressed flower bookmark card** — clear paper bookmark decorated with flat dried daisies
-25. **Woven flower crown headband** — circle wreath braided with tiny pink buds and white blooms
-26. **Bright yellow buttercup wildflower patch** — glossy golden petals blooming cleanly in spring grass
-27. **Striped carnation flower in tiny vase** — ruffled pink bloom standing tall in glass bud vase
-28. **Green wooden flower shop cart** — two-wheel rustic cart displaying buckets of fresh blooms
-29. **Soft baby's breath white cloud sprig** — airy bunch of tiny white blossoms beside pink rose
-30. **Four-leaf clover lucky green patch** — fresh bright green clovers growing in mossy soil
+1. **Crisp orange carrots with green tops** — three fresh crunchy garden carrots tied together
+2. **Bright green tree-like broccoli head** — fluffy green florets sitting atop thick crisp stalk
+3. **Shiny purple plump garden eggplant** — smooth glossy aubergine topped with green stem cap
+4. **Round juicy red vine tomato** — bright red tomato resting beside tiny green stem
+5. **Golden yellow corn cob with husks** — sweet yellow kernels peeking cleanly out of green leaves
+6. **Crisp red and yellow bell peppers** — two shiny sweet peppers sitting side by side
+7. **Leafy green fresh romaine lettuce** — crisp layered salad greens tied gently at base
+8. **Earthy brown potatoes and sweet yam** — three smooth hearty tubers resting on linen cloth
+9. **Warm orange autumn round pumpkin** — ribbed orange squash topped with curly green vine
+10. **Layers of purple red garden onion** — round glossy purple onion beside sliced crisp ring
+11. **Fresh white head of garlic cloves** — plump garlic bulb resting beside two peeled cloves
+12. **Green bumpy crisp garden cucumber** — long dark-green cucumber beside two fresh round slices
+13. **Bunch of crisp green celery stalks** — tall crunchy stalks topped with bright leafy tips
+14. **Smooth purple-and-white round radish** — two bright crisp garden radishes with green leaves
+15. **Green snap peas in open pod** — split bright pea pod showing five tidy round peas
+16. **Creamy white head of cauliflower** — fluffy white florets cradled by soft green leaves
+17. **Bright red fiery chili pepper pair** — two glossy curved red peppers with slender green stems
+18. **Earthy round brown garden mushrooms** — three cute button mushrooms dusted lightly with soil
+19. **Deep red earthy beetroot with leaves** — plump round beet topped with tall red-veined stems
+20. **Bundle of crisp green asparagus spears** — six slender green stalks tied neatly with hemp string
+21. **Fresh green spinach leaf bunch** — tender dark-green leaves gathered cleanly in bundle
+22. **Long green courgette zucchini squash** — smooth dark-green squash resting beside yellow bloom
+23. **Pale green tall leek stalks** — two crisp layered leeks freshly washed from garden
+24. **Green curly kale cabbage leaf** — crisp ruffled superfood leaves bursting from thick stem
+25. **Bright red striped rhubarb stalks** — tall ruby stalks topped with neat green fan leaves
+26. **Orange slices of sweet butternut squash** — halved golden squash showing neat curved seed hollow
+27. **Crisp green bok choy cabbage** — tidy Chinese cabbage head with bright white stems
+28. **Woven harvest basket of fresh veggies** — garden basket packed with carrots, peppers, and greens
+29. **Fresh artichoke bud with layered leaves** — round green garden artichoke standing upright cleanly
+30. **Wooden cutting board with chopped greens** — clean board holding sliced cucumber, tomatoes, and herbs
 
 #### Composition Notes
 - Full standalone character, object, and scene illustrations ready for any slide
 - Every item works on its own for slide cards, cover accents, stickers, or social posts
-- Good mix of single items, friendly characters, tools, and simple scenes
+- Good mix of single items, friendly characters, objects, and simple scenes
 
 #### Reference Prompt
-Flat cartoon illustration set of flowers & potted blooms — tall bright yellow sunflower bloom, three pink tulips tied with ribbon, classic red garden rose stem, cheerful white daisies with yellow centers, fragrant purple lavender sprig bundle, pink cherry blossom blooming branch, cute prickly cactus in terracotta pot, floating pink lotus flower on leaf, and related standalone elements. Bright modern color palette of warm orange, navy blue, sunny yellow, soft teal, and cream white. Rounded friendly cartoon shapes, clean simple shapes, smooth flat color fills without heavy texture. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.
+Flat cartoon illustration set of vegetables — crisp orange carrots with green tops, bright green tree-like broccoli head, shiny purple plump garden eggplant, round juicy red vine tomato, golden yellow corn cob with husks, crisp red and yellow bell peppers, leafy green fresh romaine lettuce, earthy brown potatoes and sweet yam, and related standalone elements. Bright modern color palette of warm orange, navy blue, sunny yellow, soft teal, and cream white. Rounded friendly cartoon shapes, clean simple shapes, smooth flat color fills without heavy texture. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.

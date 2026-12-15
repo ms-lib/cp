@@ -145,46 +145,46 @@
 ### PAGE 11 - RESOURCE PAGE (ILLUSTRATION ELEMENTS)
 **Layout:** Resource page (Canva reusable illustration set)  
 **Visual Style:** Flat Cartoon Illustration  
-**Illustration Theme:** Fruits & Fresh Harvest  
+**Illustration Theme:** Office Activities  
 
 #### Elements (30)
 Each is a complete standalone illustration or scene matching this theme, not a fragment.
 
-1. **Crisp shiny red orchard apple** — round bright red apple topped with crisp green leaf
-2. **Curved ripe yellow banana bunch** — three sweet golden bananas joined cleanly at top stem
-3. **Sweet red strawberry with green cap** — plump berry dotted neatly with tiny yellow seeds
-4. **Juicy red watermelon wedge slice** — triangle slice showing green rind and tiny black seeds
-5. **Golden ripe tropical mango fruit** — smooth orange-yellow mango resting beside green leaf
-6. **Crown-topped golden sweet pineapple** — patterned yellow pineapple with spiky green crown leaves
-7. **Bunch of deep purple sweet grapes** — plump round grapes hanging cleanly from curly green vine
-8. **Bright juicy orange with sliced half** — round citrus orange beside vibrant wedge half
-9. **Pair of shiny red twin cherries** — two glossy sweet cherries joined on curved green stem
-10. **Halved creamy green avocado fruit** — fresh split green avocado showing smooth round brown seed
-11. **Soft fuzzy pink-orange ripe peach** — sweet summer peach decorated with small green leaf
-12. **Cluster of plump blue blueberries** — handful of round dark-blue berries with tiny leaves
-13. **Green fuzzy kiwi cut cleanly open** — halved brown kiwi revealing bright green seeded center
-14. **Tall golden pear with green leaf** — classic bell-shaped orchard pear resting calmly upright
-15. **Sunny yellow lemon and half wedge** — bright tart lemon sitting beside juicy sliced wheel
-16. **Sweet orange papaya cut lengthwise** — halved tropical fruit showing neat dark round seeds
-17. **Bright pink scaled dragon fruit** — vivid magenta fruit halved cleanly with speckled white flesh
-18. **Ruby red open pomegranate fruit** — cracked crimson fruit revealing sparkling red seed jewels
-19. **Brown hairy coconut split with milk** — halved tropical coconut showing pure white fresh meat
-20. **Deep purple ripe orchard plum** — smooth round purple plum dusted softly with dew
-21. **Sweet fuzzy golden apricot pair** — two small orange apricots resting beside green sprig
-22. **Slice of bright green honeydew melon** — cool pale green melon wedge ready for summer snack
-23. **Crisp red pomegranate and orange bowl** — colorful woven basket overflowing with fresh mixed fruit
-24. **Fresh red raspberry berry trio** — three bumpy crimson raspberries clustered with tiny leaf
-25. **Tangy green lime wedges on plate** — bright zesty green limes cut cleanly into quarters
-26. **Exotic spiky red rambutan fruit** — cute hairy crimson fruit beside peeled white lychee
-27. **Yellow starfruit cut into star slices** — golden tropical carambola showing neat five-point slices
-28. **Deep purple fig halved softly** — tear-shaped fig revealing sweet rosy pink center
-29. **Basket of freshly picked blackberries** — dark shiny berries heaped cleanly in small wood punnet
-30. **Cantaloupe melon slice with sweet flesh** — orange juicy melon wedge resting on clean plate
+1. **Woman typing calmly on desk laptop** — smiling office worker sitting cleanly at wooden desk
+2. **Two colleagues reviewing paper report** — coworkers pointing happily at rising bar chart
+3. **Team brainstorming around glass whiteboard** — three coworkers sticking bright yellow notes on board
+4. **Man presenting growth slides on screen** — confident speaker standing beside projector bar graph
+5. **Online laptop video call meeting** — open laptop showing four smiling remote teammates on screen
+6. **Tidy wooden desk with plant and coffee** — organized office workspace with notebook, mug, and lamp
+7. **Employee pouring morning break coffee** — smiling coworker filling ceramic mug at office pot
+8. **Stacked neat office document folders** — colorful labeled ring binders arranged on steel shelf
+9. **Sticky notes clustered on office wall** — pink, yellow, and mint idea cards pinned in grid
+10. **Two coworkers shaking hands warmly** — friendly partners smiling after completing team goal
+11. **Office worker carrying box of files** — helpful teammate moving tidy paper box down hall
+12. **Printer tray printing clean color charts** — compact white office printer feeding fresh summary pages
+13. **Person writing schedule in desk planner** — hand holding pen marking clean weekly meeting slots
+14. **Coworkers chatting over lunch break** — two friends sharing sandwiches and tea in lounge
+15. **Tidy desk tray of pens and stapler** — clean wire organizer holding scissors, clips, and pens
+16. **Clock showing nine o'clock work start** — clean minimalist office wall clock above filing cabinet
+17. **Employee watering desk lucky bamboo** — caring coworker misting small potted plant by monitor
+18. **Tablet displaying clean project timeline** — hand holding sleek tablet showing green task bars
+19. **Stack of envelopes in office inbox** — neat wire mail tray holding stamped business letters
+20. **Worker walking happily with briefcase** — smiling commuter carrying coffee cup and leather bag
+21. **Round conference table with four chairs** — bright clean meeting room set with notebooks and water
+22. **Two teammates high-fiving by desk** — excited coworkers celebrating big finished project launch
+23. **Paper shredder standing neatly beside bin** — tidy gray office unit recycling old scratch paper
+24. **Desk calendar showing clean deadline circle** — open stand calendar marked neatly with green star
+25. **Employee wearing headphones focusing calmly** — young worker listening to quiet music while coding
+26. **Cardboard package box taped for mail** — tidy parcel box addressed cleanly for courier pickup
+27. **Checklist clipboard with bright green ticks** — neat task list confirming completed weekly milestones
+28. **Comfortable mesh rolling office chair** — clean ergonomic black desk chair resting beside drawer
+29. **Office microwave warming quick lunch** — tidy breakroom counter beside coffee maker and bowls
+30. **Team waving cheerfully from doorway** — group of four coworkers smiling warmly at end of day
 
 #### Composition Notes
 - Full standalone character, object, and scene illustrations ready for any slide
 - Every item works on its own for slide cards, cover accents, stickers, or social posts
-- Good mix of single items, friendly characters, tools, and simple scenes
+- Good mix of single items, friendly characters, objects, and simple scenes
 
 #### Reference Prompt
-Flat cartoon illustration set of fruits & fresh harvest — crisp shiny red orchard apple, curved ripe yellow banana bunch, sweet red strawberry with green cap, juicy red watermelon wedge slice, golden ripe tropical mango fruit, crown-topped golden sweet pineapple, bunch of deep purple sweet grapes, bright juicy orange with sliced half, and related standalone elements. Bright modern color palette of warm orange, navy blue, sunny yellow, soft teal, and cream white. Rounded friendly cartoon shapes, clean simple shapes, smooth flat color fills without heavy texture. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.
+Flat cartoon illustration set of office activities — woman typing calmly on desk laptop, two colleagues reviewing paper report, team brainstorming around glass whiteboard, man presenting growth slides on screen, online laptop video call meeting, tidy wooden desk with plant and coffee, employee pouring morning break coffee, stacked neat office document folders, and related standalone elements. Bright modern color palette of warm orange, navy blue, sunny yellow, soft teal, and cream white. Rounded friendly cartoon shapes, clean simple shapes, smooth flat color fills without heavy texture. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.

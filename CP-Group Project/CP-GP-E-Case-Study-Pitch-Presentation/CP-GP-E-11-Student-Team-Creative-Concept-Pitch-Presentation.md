@@ -145,46 +145,46 @@
 ### PAGE 11 - RESOURCE PAGE (ILLUSTRATION ELEMENTS)
 **Layout:** Resource page (Canva reusable illustration set)  
 **Visual Style:** Hand-Drawn Brush Illustration  
-**Illustration Theme:** Artist & Studio Tools  
+**Illustration Theme:** Art & Painting  
 
 #### Elements (30)
 Each is a complete standalone illustration or scene matching this theme, not a fragment.
 
-1. **Artist painting on wooden easel** — smiling painter holding brush beside colorful sunset canvas
-2. **Designer sketching on digital tablet** — creative illustrator drawing smoothly with white stylus
-3. **Girl mixing paint on palette** — artist testing bright orange and teal paint dots
-4. **Boy holding tall rolled posters** — young designer carrying colorful rolled prints happily
-5. **Wooden painter thumb palette** — oval board holding six bright blobs of acrylic paint
-6. **Jar of assorted paintbrushes** — mason jar packed with flat, round, and fan brushes
-7. **Standing wooden A-frame easel** — classic wood studio stand holding blank white canvas
-8. **Box of bright watercolor pans** — open metal tin showing twelve colorful paint squares
-9. **Squeezed red and blue paint tubes** — two rolled metal oil paint tubes beside palette knife
-10. **Crisp artist sketchbook open flat** — heavy paper pad showing neat flower pencil sketch
-11. **Rainbow stack of colored pencils** — twelve wooden sharpened pencils fanned out neatly
-12. **Set of bright alcohol art markers** — six thick chisel-tip markers standing in tray
-13. **Stainless steel painting knife** — angled diamond trowel beside thick dab of yellow paint
-14. **White ceramic rinse water cup** — clean paint water tumbler stained lightly with teal swirls
-15. **Wooden poseable studio mannequin** — small jointed wooden figure standing on desk
-16. **Pair of sharp craft scissors** — bright orange handle scissors resting beside colored paper
-17. **Bottle of craft paper glue** — clean white glue bottle beside colorful cut-out stars
-18. **Colorful origami paper cranes** — three folded red, yellow, and blue paper birds
-19. **Roll of patterned washi tape** — three cute pastel masking tapes stacked neatly
-20. **Clay pottery bowl on spinning wheel** — wet terracotta clay pot shaped gently on wheel
-21. **Clean white art apron with pockets** — canvas apron holding extra pencils and small rag
-22. **Color wheel swatch fan deck** — fanned rainbow paint chip cards showing bright shades
-23. **Desk clip lamp shining warmly** — adjustable orange metal lamp lighting drawing corner
-24. **Pencil sharpener and pink eraser** — tidy two-hole metal sharpener next to soft eraser
-25. **Linoleum carving block and roller** — green craft print pad beside rubber ink brayer
-26. **Framed leaf art wall print** — simple oak frame holding clean botanical painting
-27. **Spray fixative bottle and charcoal** — black vine charcoal sticks next to blending stump
-28. **Woven studio basket of yarn** — colorful knitting yarn balls in cozy wicker basket
-29. **Glass jar of shiny gold glitter** — craft shelf jar holding colorful paper confetti
-30. **Sturdy black portfolio carry case** — zipped art folder protecting finished poster boards
+1. **Artist painting on wooden studio easel** — smiling painter holding brush beside colorful sunset canvas
+2. **Oval wooden thumb paint palette** — classic board holding six bright acrylic paint blobs
+3. **Glass jar filled with paintbrushes** — mason jar packed cleanly with flat and round brushes
+4. **Open tin box of watercolor pans** — bright metal paint box showing twelve colorful squares
+5. **Squeezed red and yellow paint tubes** — two rolled metal oil paint tubes beside palette knife
+6. **Crisp open sketchbook showing leaf sketch** — heavy white drawing pad lying flat beside pencil
+7. **Fanned rainbow stack of colored pencils** — twelve sharpened wooden pencils arranged neatly
+8. **Set of bright chisel art markers** — six colorful illustration markers standing in tray
+9. **Angled stainless steel palette knife** — metal trowel resting beside thick dab of teal paint
+10. **Ceramic rinse water cup with brushes** — white water jar swirled lightly with colorful paint
+11. **Jointed wooden studio art mannequin** — poseable little wooden figure standing upright on desk
+12. **Clay vase spinning on pottery wheel** — wet terracotta pot shaped gently by potter hands
+13. **Colorful rolled craft paper sheets** — bright construction papers resting neatly inside basket
+14. **Splattered canvas apron hanging on hook** — cotton painter apron holding pocket pencils and rag
+15. **Fanned rainbow paint color swatch deck** — bright pastel and bold color cards arranged cleanly
+16. **Adjustable orange studio desk lamp** — warm metal lamp shining cleanly onto drawing board
+17. **Girl mixing blue and yellow paint** — artist testing fresh green shades on clean paper
+18. **Boy drawing digital art on tablet** — creative illustrator sketching cleanly with white stylus
+19. **Carved linoleum block and ink roller** — green craft print stamp resting beside rubber brayer
+20. **Framed botanical wall art poster** — simple wooden frame displaying painted green monstera
+21. **Black vine charcoal and blending stump** — sketching charcoal sticks resting on textured paper
+22. **Origami colorful folded paper cranes** — three red, yellow, and blue birds standing neatly
+23. **Three pastel patterned washi tapes** — stacked decorative craft tapes next to orange scissors
+24. **Bottle of craft glue and paper stars** — white glue tube resting beside colorful cut shapes
+25. **Two-hole metal sharpener and pink eraser** — tidy sketching tools resting beside curled shavings
+26. **Gallery wall hanging three colorful frames** — bright modern paintings displayed neatly over sofa
+27. **Craft glass jar of shiny confetti** — sparkling paper dots stored neatly on studio shelf
+28. **Sturdy black artist portfolio case** — zipped carry folder protecting large poster drawings
+29. **Painter stepping back to admire mural** — happy artist smiling brightly with roller in hand
+30. **Wooden table packed with craft supplies** — organized creative studio corner bathed in daylight
 
 #### Composition Notes
 - Full standalone character, object, and scene illustrations ready for any slide
 - Every item works on its own for slide cards, cover accents, stickers, or social posts
-- Good mix of single items, friendly characters, tools, and simple scenes
+- Good mix of single items, friendly characters, objects, and simple scenes
 
 #### Reference Prompt
-Hand-drawn brush illustration set of artist & studio tools — artist painting on wooden easel, designer sketching on digital tablet, girl mixing paint on palette, boy holding tall rolled posters, wooden painter thumb palette, jar of assorted paintbrushes, standing wooden a-frame easel, box of bright watercolor pans, and related standalone elements. Warm organic color palette of dark charcoal ink, sage green, mustard yellow, warm coral, and soft cream. Expressive hand-drawn brush linework with playful casual shapes and light flat color fills. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.
+Hand-drawn brush illustration set of art & painting — artist painting on wooden studio easel, oval wooden thumb paint palette, glass jar filled with paintbrushes, open tin box of watercolor pans, squeezed red and yellow paint tubes, crisp open sketchbook showing leaf sketch, fanned rainbow stack of colored pencils, set of bright chisel art markers, and related standalone elements. Warm organic color palette of dark charcoal ink, sage green, mustard yellow, warm coral, and soft cream. Expressive hand-drawn brush linework with playful casual shapes and light flat color fills. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.

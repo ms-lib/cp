@@ -145,46 +145,46 @@
 ### PAGE 11 - RESOURCE PAGE (ILLUSTRATION ELEMENTS)
 **Layout:** Resource page (Canva reusable illustration set)  
 **Visual Style:** Hand-Drawn Brush Illustration  
-**Illustration Theme:** Makeup & Beauty Care  
+**Illustration Theme:** Coffee Shop  
 
 #### Elements (30)
 Each is a complete standalone illustration or scene matching this theme, not a fragment.
 
-1. **Classic red velvet lipstick tube** — shiny gold case twisted open showing bright crimson tip
-2. **Fluffy pink powder blush brush** — soft wooden handle makeup brush dusted gently with rose
-3. **Round rose-gold compact mirror** — open pocket mirror showing pressed powder puff inside
-4. **Twelve-shade eyeshadow palette** — open pastel beauty case showing warm neutral and coral squares
-5. **Clear crystal glass perfume bottle** — elegant pink fragrance flacon topped with gold bow cap
-6. **Black mascara wand and tube** — sleek lash bottle beside neat spiral applicator brush
-7. **Glossy coral nail polish bottle** — square glass bottle with black cap beside tiny polish drop
-8. **Cream skincare moisturizer jar** — frosted glass jar uncapped showing silky white cream
-9. **Shiny pink lip gloss wand tube** — clear tube showing glittery rose gloss and soft tip
-10. **Teardrop peach makeup blending sponge** — soft bouncy beauty sponge sitting upright in holder
-11. **Dual-ended eyebrow brush pencil** — slim brown brow pencil featuring neat spoolie brush
-12. **Dropper bottle of golden face serum** — clean glass skincare bottle releasing single glowing drop
-13. **Pastel handheld vanity heart mirror** — cute pink mirror held upright by smooth handle
-14. **Refreshing rosewater facial mist spray** — sleek translucent spray bottle emitting fine cool mist
-15. **Glass jar of soft cotton rounds** — tidy vanity canister holding fluffy white cotton pads
-16. **Set of five slim eye brushes** — neat row of matching cream makeup brushes fanned out
-17. **Curling eyelash metal press tool** — silver lash curler with soft pink rubber cushion pad
-18. **Round jar of tinted cheek cream** — cute coral compact pot showing smooth creamy blush
-19. **Wooden wide-tooth hair detangling comb** — smooth peach wood comb resting beside silk hair tie
-20. **Tinted moisturizing sunscreen tube** — sunny yellow skincare squeeze tube ready for morning
-21. **Pink silk sleep eye mask and band** — soft fluffy spa headband resting neatly beside silk mask
-22. **Sheet facial hydration mask packet** — clean pastel foil skincare pouch decorated with aloe leaf
-23. **Slanted metal eyebrow tweezers** — precision rose-gold beauty tweezers lying cleanly flat
-24. **Chubby tinted berry lip balm stick** — cute pastel fruit lip care tube twisted slightly up
-25. **Mini travel beauty makeup zip bag** — quilted lavender pouch holding brushes and small mirror
-26. **Jade stone facial roller tool** — smooth green double-head roller used for calm skincare
-27. **Clear bottle of gentle micellar water** — tall clean cleanser bottle next to soft cotton pad
-28. **Dusting powder puff in velvet box** — round plush white puff resting inside mint beauty box
-29. **Glittery highlighter shimmer pan** — glowing champagne compact case catching bright light
-30. **Clean organized acrylic vanity tray** — neat clear tray arranging perfume, cream, and lipstick
+1. **Steaming latte mug with foam heart** — warm porcelain cup sitting cleanly on matching saucer
+2. **Tall iced coffee glass with milk swirl** — clear cup showing espresso, cold milk, and ice
+3. **Kraft takeaway paper coffee cup** — clean sleeved hot cup topped with neat sip lid
+4. **Barista pouring milk art behind bar** — smiling cafe worker wearing green striped apron
+5. **Shiny chrome espresso machine with cups** — cafe coffee maker steaming cleanly beside stacked mugs
+6. **Green iced matcha latte in clear cup** — layered bright green tea over fresh milk and ice
+7. **Paper coffee bag of roasted beans** — warm brown coffee pouch stamped with bean badge
+8. **Glass pour-over dripper coffee carafe** — sleek glass server brewing warm black filter coffee
+9. **Cozy wooden bistro table for two** — round cafe table set with mugs and croissant
+10. **Chalkboard coffee menu stand outside** — wooden street sign showing steaming cup and prices
+11. **Two friends chatting over coffee cups** — happy customers laughing together at sunny cafe table
+12. **Girl typing on laptop at cafe corner** — freelancer working calmly beside iced latte glass
+13. **Glass display jar of choc cookies** — clear counter jar filled with crisp bakery cookies
+14. **Stainless gooseneck hot water kettle** — sleek pour-over kettle steaming softly over dripper
+15. **Coffee grinder filled with dark beans** — compact counter grinder crushing fresh roasted beans
+16. **Cozy window seat with cafe plants** — sunny wooden bench lined with green potted ferns
+17. **Warm mug of frothy spiced chai latte** — ceramic cup dusted softly with golden spice powder
+18. **Barista carrying wooden serving tray** — friendly server holding two lattes and muffin plate
+19. **Chrome portafilter packed with coffee** — espresso handle resting neatly beside wooden tamper
+20. **Tiny espresso shot cup on saucer** — classic white demitasse cup beside tiny silver spoon
+21. **Cafe pastry case displaying fresh tarts** — clear glass counter case showing croissants and scones
+22. **Cute awning storefront of cozy cafe** — striped green awning framing warm coffee shop window
+23. **Reusable travel tumbler filled at bar** — barista pouring warm coffee into customer steel mug
+24. **Golden coffee beans scattered cleanly** — handful of rich roasted brown beans with tiny leaf
+25. **Digital coffee scale weighing dripper** — clean black barista scale sitting under glass carafe
+26. **Cozy armchair with book and latte** — relaxed cafe reading nook beside warm floor lamp
+27. **Tray of four colorful takeaway drinks** — cardboard carrier holding iced coffee, matcha, and tea
+28. **Cold brew glass bottle with label** — amber glass cafe bottle chilled beside ice cubes
+29. **Wooden sugar jar and spoon on table** — neat cafe table caddy holding sugar and napkins
+30. **Warm string lights over cafe patio** — outdoor sidewalk tables glowing warmly at evening dusk
 
 #### Composition Notes
 - Full standalone character, object, and scene illustrations ready for any slide
 - Every item works on its own for slide cards, cover accents, stickers, or social posts
-- Good mix of single items, friendly characters, tools, and simple scenes
+- Good mix of single items, friendly characters, objects, and simple scenes
 
 #### Reference Prompt
-Hand-drawn brush illustration set of makeup & beauty care — classic red velvet lipstick tube, fluffy pink powder blush brush, round rose-gold compact mirror, twelve-shade eyeshadow palette, clear crystal glass perfume bottle, black mascara wand and tube, glossy coral nail polish bottle, cream skincare moisturizer jar, and related standalone elements. Warm organic color palette of dark charcoal ink, sage green, mustard yellow, warm coral, and soft cream. Expressive hand-drawn brush linework with playful casual shapes and light flat color fills. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.
+Hand-drawn brush illustration set of coffee shop — steaming latte mug with foam heart, tall iced coffee glass with milk swirl, kraft takeaway paper coffee cup, barista pouring milk art behind bar, shiny chrome espresso machine with cups, green iced matcha latte in clear cup, paper coffee bag of roasted beans, glass pour-over dripper coffee carafe, and related standalone elements. Warm organic color palette of dark charcoal ink, sage green, mustard yellow, warm coral, and soft cream. Expressive hand-drawn brush linework with playful casual shapes and light flat color fills. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.

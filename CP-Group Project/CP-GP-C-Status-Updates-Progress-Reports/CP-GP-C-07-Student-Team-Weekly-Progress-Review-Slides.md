@@ -145,46 +145,46 @@
 ### PAGE 11 - RESOURCE PAGE (ILLUSTRATION ELEMENTS)
 **Layout:** Resource page (Canva reusable illustration set)  
 **Visual Style:** Hand-Drawn Brush Illustration  
-**Illustration Theme:** Animals & Cute Pets  
+**Illustration Theme:** Gym  
 
 #### Elements (30)
 Each is a complete standalone illustration or scene matching this theme, not a fragment.
 
-1. **Playful orange tabby cat sitting** — cute striped kitten tilting head cheerfully with curled tail
-2. **Happy golden puppy wagging tail** — friendly brown dog sitting calmly with blue collar
-3. **Chubby giant panda eating bamboo** — black and white panda chewing fresh green stalks
-4. **Clever orange fox curled softly** — cute woodland fox with fluffy white-tipped tail
-5. **Fluffy white bunny holding carrot** — sweet long-eared rabbit nibbling bright orange carrot
-6. **Sleepy gray koala hugging branch** — cute round koala resting peacefully on eucalyptus limb
-7. **Friendly brown bear waving paw** — smiling forest bear standing calmly on green grass
-8. **Cute baby lion cub sitting** — playful yellow lion cub with fluffy orange mane
-9. **Chubby emperor penguin sliding** — cute black-and-white penguin waving tiny flippers
-10. **Wise brown owl perched on branch** — round big-eyed owl resting under crescent moon
-11. **Happy green frog on lily pad** — smiling pond frog sitting calmly beside pink lotus
-12. **Fluffy yellow duckling swimming** — tiny baby duck paddling gently through blue ripples
-13. **Tall spotted giraffe munching leaves** — friendly long-necked giraffe reaching green treetop
-14. **Cute gray baby elephant spraying water** — happy little elephant lifting trunk with water drops
-15. **Striped orange tiger cub playing** — cute playful tiger peeking happily from tall grass
-16. **White sheep standing on green hill** — fluffy woolly lamb smiling gently in meadow
-17. **Tiny brown hedgehog carrying apple** — cute prickly hedgehog walking with red orchard apple
-18. **Squirrel holding big brown acorn** — fluffy-tailed squirrel sitting upright on wooden log
-19. **Pink piglet smiling in clean mud** — happy curly-tailed piglet waving trotters cheerfully
-20. **Spotted dairy cow eating clover** — gentle black-and-white cow standing in sunny pasture
-21. **Colorful parrot perched on swing** — bright red and blue macaw smiling in tree
-22. **Playful sea otter floating on back** — happy brown otter balancing shell on tummy
-23. **Fast spotted cheetah running smoothly** — sleek spotted wild cat bounding across savanna
-24. **Gentle white swan gliding on pond** — graceful bird curving long neck over blue water
-25. **Tiny yellow canary bird singing** — cheerful songbird perched on blooming cherry twig
-26. **Playful gray dolphin jumping waves** — happy smiling dolphin arcing over sparkling sea
-27. **Cute striped zebra standing tall** — friendly black-and-white zebra flicking tail calmly
-28. **Brown horse galloping across field** — strong friendly horse running freely on grass
-29. **Red crab walking beside seashell** — cheerful beach crab waving tiny front claws
-30. **Turtle peeking head from green shell** — friendly slow box turtle smiling on garden stone
+1. **Girl lifting colorful bar weights** — happy athlete pressing light barbell overhead smoothly
+2. **Boy doing bicep curl with dumbbell** — smiling gym member lifting blue metal hand weight
+3. **Modern indoor treadmill running machine** — sleek black cardio treadmill ready beside water flask
+4. **Heavy iron gym kettlebell weight** — matte black round kettlebell with sturdy wide handle
+5. **Row of chrome dumbbells on rack** — neat three-tier weight rack lined cleanly by size
+6. **Rolled foam yoga mat and towel** — teal fitness mat resting beside clean cotton sweat towel
+7. **Indoor stationary exercise spin bike** — sleek black cycling bike fitted with front display
+8. **Large blue inflatable stability gym ball** — bouncy workout ball resting calmly on studio floor
+9. **Wooden plyometric jump exercise box** — sturdy gym step box marked neatly with height numbers
+10. **Pair of padded weightlifting gym gloves** — black fingerless training grips lying flat side by side
+11. **Heavy braided black gym battle ropes** — thick coiled fitness ropes ready along studio turf
+12. **Shaker bottle filled with protein shake** — sleek black gym mixer flask beside orange scoop
+13. **Pull-up steel doorway fitness bar** — sturdy black workout bar mounted neatly with foam grips
+14. **Girl stretching happily in yoga plank** — calm fitness trainer holding strong steady plank pose
+15. **Boy skipping fast with jump rope** — energetic athlete jumping smoothly in athletic sneakers
+16. **Canvas navy gym duffle locker bag** — packed workout bag holding water bottle and towel
+17. **Wall-mounted digital gym timer clock** — bright red LED round timer counting workout intervals
+18. **Pair of colorful squat weight plates** — red and blue round rubber bumper plates leaning neatly
+19. **Soft blue foam muscle roller cylinder** — textured recovery roller resting on wooden gym floor
+20. **Colorful stretchy fabric resistance bands** — three pastel exercise loop bands stacked cleanly
+21. **Digital body scale showing green check** — clean glass bathroom fitness scale on tiled floor
+22. **Rowing machine set cleanly on floor** — sleek indoor rower ready for full-body cardio
+23. **Boy wiping brow with clean towel** — smiling athlete holding water bottle after workout
+24. **Healthy grilled chicken salad meal box** — tidy gym prep container packed with greens and grains
+25. **Locker room bench with padlock key** — clean wooden bench beside numbered metal gym lockers
+26. **Wireless sport earbuds in charge case** — sleek sweat-proof workout earphones resting cleanly open
+27. **Punching heavy gym bag hanging straight** — sturdy black boxing bag suspended from ceiling hook
+28. **Step aerobics bench riser platform** — pastel teal step deck resting solidly on rubber feet
+29. **Wooden gymnastic rings hanging down** — pair of smooth hanging gym rings on nylon straps
+30. **Girl cheering high-five after workout** — happy friends smiling together holding gym bottles
 
 #### Composition Notes
 - Full standalone character, object, and scene illustrations ready for any slide
 - Every item works on its own for slide cards, cover accents, stickers, or social posts
-- Good mix of single items, friendly characters, tools, and simple scenes
+- Good mix of single items, friendly characters, objects, and simple scenes
 
 #### Reference Prompt
-Hand-drawn brush illustration set of animals & cute pets — playful orange tabby cat sitting, happy golden puppy wagging tail, chubby giant panda eating bamboo, clever orange fox curled softly, fluffy white bunny holding carrot, sleepy gray koala hugging branch, friendly brown bear waving paw, cute baby lion cub sitting, and related standalone elements. Warm organic color palette of dark charcoal ink, sage green, mustard yellow, warm coral, and soft cream. Expressive hand-drawn brush linework with playful casual shapes and light flat color fills. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.
+Hand-drawn brush illustration set of gym — girl lifting colorful bar weights, boy doing bicep curl with dumbbell, modern indoor treadmill running machine, heavy iron gym kettlebell weight, row of chrome dumbbells on rack, rolled foam yoga mat and towel, indoor stationary exercise spin bike, large blue inflatable stability gym ball, and related standalone elements. Warm organic color palette of dark charcoal ink, sage green, mustard yellow, warm coral, and soft cream. Expressive hand-drawn brush linework with playful casual shapes and light flat color fills. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.

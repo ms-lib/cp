@@ -145,46 +145,46 @@
 ### PAGE 11 - RESOURCE PAGE (ILLUSTRATION ELEMENTS)
 **Layout:** Resource page (Canva reusable illustration set)  
 **Visual Style:** Flat Cartoon Illustration  
-**Illustration Theme:** Doctor & Medical Equipment  
+**Illustration Theme:** Birthday Party  
 
 #### Elements (30)
 Each is a complete standalone illustration or scene matching this theme, not a fragment.
 
-1. **Smiling female doctor waving hello** — friendly doctor in white coat with stethoscope around neck
-2. **Male doctor holding patient clipboard** — smiling doctor pointing at a simple health checklist
-3. **Doctor listening with stethoscope** — caring doctor checking a friendly teddy bear patient
-4. **Doctor checking bright tablet chart** — physician holding a clean medical tablet with heart icon
-5. **Silver medical stethoscope** — classic curved doctor stethoscope with round chest piece
-6. **Digital clinical thermometer** — clean white thermometer showing normal green check screen
-7. **Red cross first-aid carry case** — white medical box with bright red cross and sturdy handle
-8. **Sticky bandage strip pair** — two clean peach adhesive bandages crossed neatly
-9. **Orange vitamin pill bottle** — clear medicine jar filled with cheerful yellow round tablets
-10. **Glass medicine dropper bottle** — tiny amber bottle with rubber squeeze dropper beside spoon
-11. **Blue medical face mask** — folded protective ear-loop mask with neat soft pleats
-12. **Blood pressure arm cuff** — wrap cuff attached by tube to simple round gauge
-13. **Clean medical clipboard and pen** — wooden clipboard holding blank chart and blue click pen
-14. **Laboratory table microscope** — neat medical microscope resting on flat clean base
-15. **Test tube rack with samples** — three clear glass tubes sitting upright in wooden stand
-16. **Bright white ambulance van** — friendly medical van marked with clean red cross badge
-17. **Cozy hospital checkup bed** — clean clinic bed with neatly folded pillow and blanket
-18. **Vision eye chart poster** — simple wall chart displaying big clean E letter lines
-19. **Heart monitor screen wave** — small bedside monitor displaying steady green heartbeat line
-20. **Medical syringe with cap** — clean plastic checkup syringe resting beside cotton ball
-21. **Doctor reflex knee hammer** — classic triangular rubber checkup hammer with silver handle
-22. **Compact ear otoscope tool** — handheld clinic ear light with bright yellow lens tip
-23. **Foldable medical wheelchair** — light blue rolling clinic chair with clean rubber wheels
-24. **Liquid cough syrup spoon** — clear measuring spoon resting beside neat medicine cup
-25. **Pair of clean clinic gloves** — two light blue protective gloves lying flat side by side
-26. **White doctor coat on hanger** — pressed medical lab coat with pocket pen hanging neatly
-27. **Crutches leaning against wall** — pair of lightweight silver walking crutches with soft pads
-28. **Healthy apple and stethoscope** — bright red apple sitting inside curved doctor stethoscope
-29. **Small ice pack pouch** — blue reusable cooling compress bag tied cleanly at top
-30. **Medical health file folder** — clean blue folder labeled with bright red heart tab
+1. **Three-tier birthday cake with candles** — frosted pink cream cake glowing with lit colorful candles
+2. **Bunch of floating colorful helium balloons** — five shiny red, blue, yellow, and pink balloons tied
+3. **Wrapped square gift box with bow** — striped pastel present topped with big curly ribbon
+4. **Colorful cone party hat with pom** — polka-dot birthday hat topped with fluffy yellow pom-pom
+5. **Cupcake topped with swirl and cherry** — sweet frosted muffin glowing with single striped candle
+6. **Triangle bunting party banner flags** — cheerful festive flags hanging cleanly across top arc
+7. **Bright confetti popper bursting stars** — golden party cannon shooting colorful ribbons and stars
+8. **Colorful rainbow pinata hanging on string** — cute star-shaped festive pinata beside wooden stick
+9. **Two kids wearing party hats cheering** — boy and girl smiling brightly beside birthday cake
+10. **Glass punch bowl with ladle and cups** — clear party bowl filled with bright orange fruit punch
+11. **Open birthday greeting card with heart** — pastel folded card decorated with balloon sketch
+12. **Plate of sliced frosted birthday cake** — triangle cake wedge resting neatly beside dessert fork
+13. **Tabletop tower of pastel donuts** — stacked pink and chocolate donuts topped with sprinkles
+14. **Box of colorful party favor bags** — striped goodie bags tied cleanly with curly ribbons
+15. **Camera snapping smiling group selfie** — happy friends posing together wearing funny glasses
+16. **Ice cream sundae bowl with wafer** — three colorful scoops topped with whipped cream and cherry
+17. **Stack of wrapped birthday gifts** — three colorful boxes stacked neatly under ribbon bow
+18. **Glowing yellow star sparkler wand** — bright hand sparkler shooting golden party stars
+19. **Festive paper noisemaker party blower** — rolled colorful horn uncurling cleanly with confetti
+20. **Tray of frosted star sugar cookies** — sweet decorated cookies arranged cleanly on pink plate
+21. **Funny oversized heart party sunglasses** — bright pink novelty glasses lying beside confetti
+22. **Warm glowing string fairy lights** — curved strand of cozy golden bulbs brightening room
+23. **Boy blowing out cake candles happily** — smiling birthday kid leaning forward with eyes shining
+24. **Girl opening giant red gift box** — excited birthday girl lifting lid with joyful surprise
+25. **Wooden table set with party plates** — colorful paper plates, striped napkins, and cups ready
+26. **Big shiny number one gold balloon** — metallic foil balloon floating cheerfully on ribbon
+27. **Pizza box opened for party friends** — cheesy party pizza cut into neat slices for guests
+28. **Balloon dog twisted cleanly in pink** — cute playful party balloon animal standing upright
+29. **Bowl of salty pretzels and popcorn** — snack party bowl overflowing for movie celebration
+30. **Banner sign saying happy party day** — cheerful arched ribbon sign surrounded by tiny stars
 
 #### Composition Notes
 - Full standalone character, object, and scene illustrations ready for any slide
 - Every item works on its own for slide cards, cover accents, stickers, or social posts
-- Good mix of single items, friendly characters, tools, and simple scenes
+- Good mix of single items, friendly characters, objects, and simple scenes
 
 #### Reference Prompt
-Flat cartoon illustration set of doctor & medical equipment — smiling female doctor waving hello, male doctor holding patient clipboard, doctor listening with stethoscope, doctor checking bright tablet chart, silver medical stethoscope, digital clinical thermometer, red cross first-aid carry case, sticky bandage strip pair, and related standalone elements. Bright modern color palette of warm orange, navy blue, sunny yellow, soft teal, and cream white. Rounded friendly cartoon shapes, clean simple shapes, smooth flat color fills without heavy texture. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.
+Flat cartoon illustration set of birthday party — three-tier birthday cake with candles, bunch of floating colorful helium balloons, wrapped square gift box with bow, colorful cone party hat with pom, cupcake topped with swirl and cherry, triangle bunting party banner flags, bright confetti popper bursting stars, colorful rainbow pinata hanging on string, and related standalone elements. Bright modern color palette of warm orange, navy blue, sunny yellow, soft teal, and cream white. Rounded friendly cartoon shapes, clean simple shapes, smooth flat color fills without heavy texture. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.

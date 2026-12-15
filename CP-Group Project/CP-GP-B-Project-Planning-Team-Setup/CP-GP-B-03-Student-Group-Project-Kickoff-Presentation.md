@@ -145,46 +145,46 @@
 ### PAGE 11 - RESOURCE PAGE (ILLUSTRATION ELEMENTS)
 **Layout:** Resource page (Canva reusable illustration set)  
 **Visual Style:** Flat Cartoon Illustration  
-**Illustration Theme:** Animals & Cute Pets  
+**Illustration Theme:** Beverages  
 
 #### Elements (30)
 Each is a complete standalone illustration or scene matching this theme, not a fragment.
 
-1. **Playful orange tabby cat sitting** — cute striped kitten tilting head cheerfully with curled tail
-2. **Happy golden puppy wagging tail** — friendly brown dog sitting calmly with blue collar
-3. **Chubby giant panda eating bamboo** — black and white panda chewing fresh green stalks
-4. **Clever orange fox curled softly** — cute woodland fox with fluffy white-tipped tail
-5. **Fluffy white bunny holding carrot** — sweet long-eared rabbit nibbling bright orange carrot
-6. **Sleepy gray koala hugging branch** — cute round koala resting peacefully on eucalyptus limb
-7. **Friendly brown bear waving paw** — smiling forest bear standing calmly on green grass
-8. **Cute baby lion cub sitting** — playful yellow lion cub with fluffy orange mane
-9. **Chubby emperor penguin sliding** — cute black-and-white penguin waving tiny flippers
-10. **Wise brown owl perched on branch** — round big-eyed owl resting under crescent moon
-11. **Happy green frog on lily pad** — smiling pond frog sitting calmly beside pink lotus
-12. **Fluffy yellow duckling swimming** — tiny baby duck paddling gently through blue ripples
-13. **Tall spotted giraffe munching leaves** — friendly long-necked giraffe reaching green treetop
-14. **Cute gray baby elephant spraying water** — happy little elephant lifting trunk with water drops
-15. **Striped orange tiger cub playing** — cute playful tiger peeking happily from tall grass
-16. **White sheep standing on green hill** — fluffy woolly lamb smiling gently in meadow
-17. **Tiny brown hedgehog carrying apple** — cute prickly hedgehog walking with red orchard apple
-18. **Squirrel holding big brown acorn** — fluffy-tailed squirrel sitting upright on wooden log
-19. **Pink piglet smiling in clean mud** — happy curly-tailed piglet waving trotters cheerfully
-20. **Spotted dairy cow eating clover** — gentle black-and-white cow standing in sunny pasture
-21. **Colorful parrot perched on swing** — bright red and blue macaw smiling in tree
-22. **Playful sea otter floating on back** — happy brown otter balancing shell on tummy
-23. **Fast spotted cheetah running smoothly** — sleek spotted wild cat bounding across savanna
-24. **Gentle white swan gliding on pond** — graceful bird curving long neck over blue water
-25. **Tiny yellow canary bird singing** — cheerful songbird perched on blooming cherry twig
-26. **Playful gray dolphin jumping waves** — happy smiling dolphin arcing over sparkling sea
-27. **Cute striped zebra standing tall** — friendly black-and-white zebra flicking tail calmly
-28. **Brown horse galloping across field** — strong friendly horse running freely on grass
-29. **Red crab walking beside seashell** — cheerful beach crab waving tiny front claws
-30. **Turtle peeking head from green shell** — friendly slow box turtle smiling on garden stone
+1. **Tall brown sugar boba milk tea** — clear cup holding chewy pearls, milk, and wide straw
+2. **Swirled iced caramel coffee glass** — espresso and cold milk layered over sparkling ice cubes
+3. **Bright green iced matcha latte** — clear glass showing green tea layered over fresh milk
+4. **Warm white cappuccino mug on saucer** — hot coffee cup topped with soft milk foam heart
+5. **Fresh glass of sunny orange juice** — tall chilled glass topped with orange wheel and mint
+6. **Pink strawberry berry smoothie cup** — creamy fruit blend topped with fresh red berry
+7. **Sparkling cold yellow lemonade glass** — refreshing drink filled with lemon slices and ice
+8. **Warm mug of cocoa with marshmallows** — cozy brown cup overflowing with fluffy white puffs
+9. **Retro glass striped soda bottle** — classic fizzy bottle covered with cool water droplets
+10. **Young green coconut with bamboo straw** — fresh cut tropical coconut ready for cool sipping
+11. **Blue carton of fresh cold milk** — clean grocery milk box beside full white glass
+12. **Clear teapot pouring warm herbal tea** — round glass pot filling tiny ceramic cup cleanly
+13. **Tall banana blueberry shake glass** — chilled smoothie topped with cream swirl and berries
+14. **Sparkling lime mint cooler drink** — tall glass packed with crushed ice and green mint
+15. **Kraft takeaway hot coffee cup** — clean sleeved paper cup with neat white sip lid
+16. **Glass bottle of cold apple cider** — amber orchard bottle beside clear glass with apple
+17. **Pink frozen watermelon slushie cup** — chilled summer drink topped with tiny paper umbrella
+18. **Tall crystal pitcher of cucumber water** — clear glass jug filled with green cucumber wheels
+19. **Warm ginger honey lemon tea mug** — steaming yellow ceramic mug beside wooden honey spoon
+20. **Pastel canned peach sparkling water** — chilled aluminum drink can beaded with cool droplets
+21. **Golden mango yogurt lassi glass** — creamy fruit drink topped with tiny crushed green nuts
+22. **Tall diner root beer ice float** — dark fizzy soda topped with cold vanilla scoop
+23. **Purple blueberry lavender iced fizz** — chilled glass garnished with berry sprig and ice
+24. **Mini white yogurt drink bottle** — cute small probiotic bottle with shiny red foil top
+25. **Orange apple juice box with straw** — colorful kids drink carton ready for lunchbox
+26. **Silver camping thermos pouring tea** — insulated flask filling warm steel cup outdoors
+27. **Tall chocolate milkshake with cherry** — creamy diner glass topped with whipped swirl
+28. **Clear bottle of green veggie juice** — fresh green apple and kale drink bottle
+29. **Tiny ceramic espresso coffee cup** — bold dark coffee shot resting beside silver spoon
+30. **Wooden tray carrying four fruit drinks** — colorful smoothie quartet ready for happy friends
 
 #### Composition Notes
 - Full standalone character, object, and scene illustrations ready for any slide
 - Every item works on its own for slide cards, cover accents, stickers, or social posts
-- Good mix of single items, friendly characters, tools, and simple scenes
+- Good mix of single items, friendly characters, objects, and simple scenes
 
 #### Reference Prompt
-Flat cartoon illustration set of animals & cute pets — playful orange tabby cat sitting, happy golden puppy wagging tail, chubby giant panda eating bamboo, clever orange fox curled softly, fluffy white bunny holding carrot, sleepy gray koala hugging branch, friendly brown bear waving paw, cute baby lion cub sitting, and related standalone elements. Bright modern color palette of warm orange, navy blue, sunny yellow, soft teal, and cream white. Rounded friendly cartoon shapes, clean simple shapes, smooth flat color fills without heavy texture. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.
+Flat cartoon illustration set of beverages — tall brown sugar boba milk tea, swirled iced caramel coffee glass, bright green iced matcha latte, warm white cappuccino mug on saucer, fresh glass of sunny orange juice, pink strawberry berry smoothie cup, sparkling cold yellow lemonade glass, warm mug of cocoa with marshmallows, and related standalone elements. Bright modern color palette of warm orange, navy blue, sunny yellow, soft teal, and cream white. Rounded friendly cartoon shapes, clean simple shapes, smooth flat color fills without heavy texture. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.

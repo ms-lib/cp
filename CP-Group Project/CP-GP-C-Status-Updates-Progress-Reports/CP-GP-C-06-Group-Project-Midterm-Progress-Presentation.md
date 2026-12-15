@@ -145,46 +145,46 @@
 ### PAGE 11 - RESOURCE PAGE (ILLUSTRATION ELEMENTS)
 **Layout:** Resource page (Canva reusable illustration set)  
 **Visual Style:** Flat Cartoon Illustration  
-**Illustration Theme:** Transport & Vehicles  
+**Illustration Theme:** Magical Fantasy  
 
 #### Elements (30)
 Each is a complete standalone illustration or scene matching this theme, not a fragment.
 
-1. **Bright yellow school bus driving** — classic kids bus stopping cleanly with friendly headlights
-2. **Sleek blue city commuter train** — modern passenger train gliding smoothly along straight track
-3. **Red city double-decker bus** — cheerful two-story tour bus rolling down clean street
-4. **Classic mint green city bicycle** — step-through bike fitted with cute brown front basket
-5. **Bright red retro motor scooter** — tidy parked city scooter with round headlight mirror
-6. **Compact yellow neighborhood taxi** — friendly city cab topped with neat illuminated taxi sign
-7. **White passenger airplane taking off** — clean commercial jet climbing smoothly into sunny sky
-8. **Blue and white coastal sailboat** — tall canvas sailboat gliding calmly across gentle waves
-9. **Orange city subway metro car** — fast underground train car framed by clean platform sign
-10. **White clean delivery box van** — tidy neighborhood courier van rolling smoothly forward
-11. **Colorful striped hot air balloon** — bright rainbow balloon floating softly above tiny clouds
-12. **Red fire rescue ladder truck** — shiny emergency truck carrying white extendable side ladder
-13. **Fast modern high-speed bullet train** — aerodynamic white and blue train speeding cleanly
-14. **Large ocean cargo container ship** — red-and-blue freighter stacked neatly with colored boxes
-15. **Green city tram on street rails** — tidy electric streetcar rolling past sunny streetlamp
-16. **Small yellow fishing tugboat** — cute sturdy harbor boat puffing tiny white bubble
-17. **Green family electric hatchback car** — clean compact car parked beside green leaf charger
-18. **Red pickup truck with open bed** — sturdy farm truck carrying neat wooden produce crates
-19. **Sporty blue mountain bike** — sturdy trail bicycle resting on side kickstand
-20. **Orange helicopter flying cleanly** — tidy rescue chopper spinning wide top rotor blades
-21. **Blue folding city kick scooter** — lightweight two-wheel scooter parked near sidewalk
-22. **Warm yellow camper travel van** — cozy adventure van topped with tidy roof rack
-23. **Yellow tractor pulling farm cart** — friendly farm tractor rolling along grassy country path
-24. **White passenger ferry boat** — double-deck harbor ferry gliding peacefully over bay
-25. **Clean white ambulance van** — helpful medical transport marked with red cross stripe
-26. **Three-wheel cargo delivery trike** — pedal bike fitted with tidy wooden front delivery box
-27. **Green traffic signal light pole** — classic street intersection post glowing bright green
-28. **City bus stop shelter bench** — tidy glass transit stop sign beside clean timetable
-29. **Red cable car climbing green hill** — charming wooden street trolley riding uphill track
-30. **Small wooden rowboat with oars** — cozy lakeside boat resting calmly on clear water
+1. **Pointed blue wizard hat with stars** — tall curved velvet hat decorated with golden moon and stars
+2. **Sparkling wooden fairy magic wand** — slender wand tipped cleanly with glowing golden star
+3. **Cute friendly baby green dragon** — smiling little winged dragon puffing tiny warm sparks
+4. **White unicorn with rainbow flowing mane** — graceful magical horse standing beneath bright stars
+5. **Tall fairytale castle with pink flags** — dreamy stone tower castle framed by fluffy clouds
+6. **Swirling crystal ball on brass stand** — glowing lavender fortune sphere shining with tiny stars
+7. **Glowing pink heart potion bottle** — round glass flask tied with cork and golden sparkles
+8. **Old leather-bound magic spell book** — open glowing book floating golden rune sparkles upward
+9. **Delicate butterfly fairy wings pair** — shimmering pastel translucent wings catching soft light
+10. **Cute smiling witch cat wearing hat** — black kitten sitting calmly wearing tiny pointed hat
+11. **Wooden flying broomstick with ribbon** — classic swept twig broom floating gently above grass
+12. **Glowing golden fairy lantern jar** — clear mason jar filled softly with tiny sparkling lights
+13. **Enchanted glowing forest mushroom house** — cute red-capped toadstool cottage with tiny wood door
+14. **Bright rainbow bridge over puffy clouds** — colorful arc glowing softly across dreamy pastel sky
+15. **Silver magic key with winged handle** — ornate antique key sprouting tiny delicate feather wings
+16. **Cute wizard owl carrying sealed scroll** — wise snowy owl holding rolled parchment in beak
+17. **Ancient gnarled glowing wishing tree** — wide fantasy oak tree hanging glowing paper lanterns
+18. **Golden crown studded with pastel gems** — shiny royal tiara sparkling brightly on velvet cushion
+19. **Shining silver crescent moon staff** — long wizard staff cradling glowing floating crystal
+20. **Friendly little blue goblin waving** — cute cheerful forest creature holding glowing lantern
+21. **Dreamy flying Pegasus winged horse** — white winged steed soaring gracefully above clouds
+22. **Golden hourglass with swirling star sand** — ornate magic timer holding sparkling purple dust
+23. **Magical floating tea cup pouring glow** — delicate floral porcelain cup levitating over saucer
+24. **Treasure chest glowing with bright gems** — wooden fantasy chest filled with rubies and sapphires
+25. **Cute mermaid sitting on moonlit rock** — smiling sea maiden waving gently beside singing fish
+26. **Compass pointing toward golden star** — ornate magical pocket compass glowing warmly
+27. **Potted singing magical flower sprout** — cheerful glowing pink blossom smiling in clay pot
+28. **Warm glowing Phoenix feather quill** — bright orange-gold feather pen dipping in star ink
+29. **Elf archer holding wooden leaf bow** — smiling woodland sprite standing gently beside deer
+30. **Starry night cape billowing with moons** — flowing midnight cloak patterned cleanly with gold stars
 
 #### Composition Notes
 - Full standalone character, object, and scene illustrations ready for any slide
 - Every item works on its own for slide cards, cover accents, stickers, or social posts
-- Good mix of single items, friendly characters, tools, and simple scenes
+- Good mix of single items, friendly characters, objects, and simple scenes
 
 #### Reference Prompt
-Flat cartoon illustration set of transport & vehicles — bright yellow school bus driving, sleek blue city commuter train, red city double-decker bus, classic mint green city bicycle, bright red retro motor scooter, compact yellow neighborhood taxi, white passenger airplane taking off, blue and white coastal sailboat, and related standalone elements. Bright modern color palette of warm orange, navy blue, sunny yellow, soft teal, and cream white. Rounded friendly cartoon shapes, clean simple shapes, smooth flat color fills without heavy texture. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.
+Flat cartoon illustration set of magical fantasy — pointed blue wizard hat with stars, sparkling wooden fairy magic wand, cute friendly baby green dragon, white unicorn with rainbow flowing mane, tall fairytale castle with pink flags, swirling crystal ball on brass stand, glowing pink heart potion bottle, old leather-bound magic spell book, and related standalone elements. Bright modern color palette of warm orange, navy blue, sunny yellow, soft teal, and cream white. Rounded friendly cartoon shapes, clean simple shapes, smooth flat color fills without heavy texture. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.

@@ -145,46 +145,46 @@
 ### PAGE 11 - RESOURCE PAGE (ILLUSTRATION ELEMENTS)
 **Layout:** Resource page (Canva reusable illustration set)  
 **Visual Style:** Flat Cartoon Illustration  
-**Illustration Theme:** Stationery & School Supplies  
+**Illustration Theme:** Picnic  
 
 #### Elements (30)
 Each is a complete standalone illustration or scene matching this theme, not a fragment.
 
-1. **Sharpened yellow wooden pencil** — classic hexagonal pencil with pink eraser and silver ferrule
-2. **Open spiral notebook with lined pages** — clean white notebook resting flat next to gel pen
-3. **Yellow square sticky note pad** — stacked bright post-it notes with slightly curled corner
-4. **Sharp orange-handle craft scissors** — clean stainless blades open slightly ready for paper
-5. **Natural wooden twelve-inch ruler** — straight wood ruler marked cleanly with crisp black ticks
-6. **Trio of pastel highlighter markers** — pink, yellow, and mint chisel highlighters uncapped neatly
-7. **Black metal binder paper clips** — three sturdy spring clips holding crisp white paper stack
-8. **Two-tone pink and blue school eraser** — clean rectangular rubber eraser resting beside pencil shavings
-9. **Blue desktop spring paper stapler** — compact shiny metal stapler beside tiny silver staple strip
-10. **Purple twist-up school glue stick** — clean glue tube uncapped beside colorful paper shapes
-11. **Canvas school backpack with front pocket** — tidy teal student backpack zipped cleanly for morning
-12. **Ceramic cup overflowing with pens** — pastel pencil holder packed with rulers, brushes, and pens
-13. **Colorful plastic paperclip chain** — red, yellow, green, and blue clips linked neatly together
-14. **Set of bright tabbed index dividers** — colorful manila folder sheets organized cleanly in binder
-15. **Classic silver fountain ink pen** — sleek writing pen resting gracefully on open diary
-16. **White tape correction mouse dispenser** — tidy clear plastic roller tape fixing ink lines
-17. **Sturdy three-ring hardbound binder** — clean blue study binder standing upright on shelf
-18. **Handheld metal pencil sharpener** — classic silver wedge sharpener next to curled wood ribbon
-19. **Black fine-tip drawing markers pair** — two sleek drafting pens ready for neat outlining
-20. **Washi tape dispenser on desk** — mint green desktop tape holder with crisp serrated edge
-21. **Box of colorful push thumbtacks** — clear desk box filled with bright bulletin board pins
-22. **Cork bulletin board with pinned notes** — framed brown cork board holding tidy reminder cards
-23. **White envelope sealed with heart sticker** — clean folded paper letter tucked inside pastel envelope
-24. **Metal compass and clear protractor** — neat geometry drawing set resting on graph paper
-25. **Small pocket spiral memo pad** — handy shirt-pocket notebook tied with elastic strap
-26. **Red ink rubber approval stamp** — wooden handle stamp hovering above crisp checklist sheet
-27. **Zippered fabric pencil pouch case** — neat striped stationery case holding pens and eraser
-28. **Stack of crisp pastel origami paper** — square craft sheets fanned in soft rainbow stack
-29. **Desk calendar flip stand for Monday** — wooden desktop date stand showing bright clean page
-30. **Mechanical click pencil with lead tube** — sleek blue mechanical pencil beside spare lead case
+1. **Red-and-white checkered picnic blanket** — folded woven cloth spread neatly across sunny green grass
+2. **Classic brown wicker hamper basket** — opened picnic basket showing baguette, apples, and napkins
+3. **Plate of cut triangle club sandwiches** — fresh bread sandwiches packed neatly for outdoor lunch
+4. **Two friends sitting happily on blanket** — boy and girl sharing snacks under sunny park tree
+5. **Juicy red watermelon slices on plate** — cool summer melon wedges resting beside paper napkins
+6. **Glass jar of chilled yellow lemonade** — mason jar pitcher pouring cold drink into cup
+7. **Wooden bowl of fresh red strawberries** — sweet summer berries beside tiny ceramic cream bowl
+8. **Green bottle and cheese wedge board** — wooden serving tray holding crackers, grapes, and cheese
+9. **Portable red outdoor ice cooler** — sturdy beverage chest chilling cans beside picnic mat
+10. **Family laughing together at park picnic** — parents and kids sharing lunch on sunny lawn
+11. **Warm golden baguette loaves in cloth** — crusty bakery bread wrapped neatly in linen towel
+12. **Paper plates stacked with cupcakes** — pastel dessert cupcakes topped with sweet frosting
+13. **Acoustic wooden guitar leaning by tree** — friendly guitar resting gently on checkered corner
+14. **Striped fabric sun umbrella on grass** — wide colorful parasol shading picnic snacks from sun
+15. **Pair of cute mason jar salads** — layered colorful veggie jars packed cleanly for lunch
+16. **Woven wide sun hat beside sunglasses** — summer straw hat resting calmly on picnic edge
+17. **Smiling puppy sitting beside picnic mat** — happy dog looking eagerly at wooden snack tray
+18. **Red kite flying high above park** — diamond kite dancing cheerfully in clear sunny breeze
+19. **Bowl of crispy potato chips and dip** — crunchy snacks set out cleanly for park friends
+20. **Plastic-free reusable bamboo dinner plates** — stack of neat pastel plates with wooden forks
+21. **Silver thermos flask beside tea cups** — insulated bottle pouring warm drink onto tiny saucers
+22. **Fresh bunch of purple grapes in bowl** — sweet washed grapes ready beside crisp green apples
+23. **Cute squirrel peeking near park tree** — curious little squirrel watching picnic from oak trunk
+24. **Folded blue canvas picnic camp chair** — comfortable outdoor folding seat resting beside basket
+25. **Open hardcover novel and reading glasses** — cozy afternoon book resting quietly on warm quilt
+26. **Paper lantern string hung between trees** — cheerful festive lights stretching gently above meadow
+27. **Tray of homemade chocolate chip cookies** — warm golden cookies piled neatly on tin plate
+28. **Two cyclists resting at park picnic** — bikers sipping cool water beside parked bicycles
+29. **Basket of crunchy carrots and hummus** — fresh veggie dip snacks packed cleanly for sharing
+30. **Warm sunset picnic basket packed cleanly** — closed wicker hamper beside lantern as dusk settles
 
 #### Composition Notes
 - Full standalone character, object, and scene illustrations ready for any slide
 - Every item works on its own for slide cards, cover accents, stickers, or social posts
-- Good mix of single items, friendly characters, tools, and simple scenes
+- Good mix of single items, friendly characters, objects, and simple scenes
 
 #### Reference Prompt
-Flat cartoon illustration set of stationery & school supplies — sharpened yellow wooden pencil, open spiral notebook with lined pages, yellow square sticky note pad, sharp orange-handle craft scissors, natural wooden twelve-inch ruler, trio of pastel highlighter markers, black metal binder paper clips, two-tone pink and blue school eraser, and related standalone elements. Bright modern color palette of warm orange, navy blue, sunny yellow, soft teal, and cream white. Rounded friendly cartoon shapes, clean simple shapes, smooth flat color fills without heavy texture. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.
+Flat cartoon illustration set of picnic — red-and-white checkered picnic blanket, classic brown wicker hamper basket, plate of cut triangle club sandwiches, two friends sitting happily on blanket, juicy red watermelon slices on plate, glass jar of chilled yellow lemonade, wooden bowl of fresh red strawberries, green bottle and cheese wedge board, and related standalone elements. Bright modern color palette of warm orange, navy blue, sunny yellow, soft teal, and cream white. Rounded friendly cartoon shapes, clean simple shapes, smooth flat color fills without heavy texture. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.

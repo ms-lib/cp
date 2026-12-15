@@ -145,46 +145,46 @@
 ### PAGE 11 - RESOURCE PAGE (ILLUSTRATION ELEMENTS)
 **Layout:** Resource page (Canva reusable illustration set)  
 **Visual Style:** Hand-Drawn Brush Illustration  
-**Illustration Theme:** Girl Characters & Poses  
+**Illustration Theme:** Music  
 
 #### Elements (30)
 Each is a complete standalone illustration or scene matching this theme, not a fragment.
 
-1. **Smiling girl waving cheerful hello** — girl in yellow sweater raising right hand warmly
-2. **Girl reading hardcover book calmly** — girl with glasses sitting comfortably holding open novel
-3. **Girl typing on silver desk laptop** — focused young woman smiling while working on laptop
-4. **Girl writing notes in spiral pad** — student holding pen thoughtfully over open study notebook
-5. **Girl drinking iced coffee with straw** — cheerful girl walking smoothly holding cold cafe drink
-6. **Girl riding mint green bicycle** — happy girl wearing sun hat pedaling down sunny lane
-7. **Girl painting flowers on wooden canvas** — creative girl holding palette and brush in studio
-8. **Girl celebrating victory with arms up** — excited girl jumping joyfully with bright smile
-9. **Girl listening to music on headphones** — relaxed girl swaying happily wearing pastel over-ear headphones
-10. **Girl carrying fresh flower bouquet** — smiling girl hugging bright paper-wrapped daisy bundle
-11. **Girl walking with backpack to school** — cheerful student carrying books and orange canvas bag
-12. **Girl pointing cleanly at chart board** — confident young presenter gesturing toward clean graph
-13. **Girl watering green potted plant** — caring girl holding yellow watering can over balcony herbs
-14. **Girl taking snapshot with retro camera** — happy traveler holding small camera up to eye
-15. **Girl stretching in morning yoga pose** — calm girl wearing gym outfit standing in tree balance
-16. **Girl baking warm muffins in apron** — smiling home baker holding tray of golden treats
-17. **Girl walking cute brown puppy outdoors** — cheerful girl holding blue leash beside trotting dog
-18. **Girl shopping with green cloth bag** — smiling shopper carrying fresh carrots and bread home
-19. **Girl chatting happily on smartphone** — friendly girl holding phone while smiling warmly
-20. **Girl sitting cross-legged with tablet** — relaxed student sketching ideas cleanly on tablet
-21. **Girl holding warm steaming tea mug** — cozy girl wearing knit cardigan sipping morning tea
-22. **Girl singing happily into microphone** — confident girl holding silver mic with musical notes
-23. **Girl jumping rope in sunny park** — active girl smiling brightly while skipping pink rope
-24. **Girl holding big red heart gift** — kind friend presenting wrapped gift box tied with bow
-25. **Girl sitting at sunlit cafe table** — smiling girl journaling quietly beside latte cup
-26. **Girl holding bright yellow umbrella** — cheerful girl walking happily beneath light spring rain
-27. **Girl checking magnifying lens outdoors** — curious girl inspecting green garden leaf closely
-28. **Girl giving encouraging thumbs up** — friendly girl smiling proudly in blue denim jacket
-29. **Girl sleeping peacefully on soft pillow** — cozy girl resting calmly under starry night blanket
-30. **Girl tossing graduation cap up high** — proud student smiling warmly in dark graduation gown
+1. **Classic wooden acoustic folk guitar** — warm brown six-string guitar resting upright cleanly
+2. **Bright yellow and black grand piano** — opened concert piano showing crisp black-and-white keys
+3. **Pair of pastel wireless headphones** — over-ear music headphones bouncing gently with notes
+4. **Shiny silver stage singing microphone** — classic handheld mic trailing cheerful floating music notes
+5. **Red and white rock electric guitar** — sleek double-cut guitar beside small practice amp
+6. **Full acoustic drum kit with cymbals** — snare, bass drum, and shiny brass cymbals arranged neatly
+7. **Golden brass concert jazz saxophone** — curved shiny sax gleaming smoothly with pearl keys
+8. **Warm brown violin with wooden bow** — classic orchestral fiddle resting diagonally across bow
+9. **Spinning black vinyl record turntable** — retro wooden player spinning classic LP disc cleanly
+10. **Bright brass marching band trumpet** — shiny three-valve horn gleaming with crisp music notes
+11. **Portable blue wireless Bluetooth speaker** — compact rounded speaker pulsing cleanly with rhythm waves
+12. **Wooden ukulele with bright floral stripe** — small four-string island guitar ready for sunny strumming
+13. **Sheet music book on metal stand** — open songbook displaying crisp treble clef and notes
+14. **Cheerful girl singing into microphone** — smiling singer wearing headphones holding silver mic
+15. **Boy strumming wooden acoustic guitar** — happy young musician sitting on stool playing chords
+16. **Colorful cassette tape with ribbon** — retro plastic music tape labeled neatly with marker
+17. **Wooden xylophone with pair of mallets** — rainbow rainbow-bar percussion toy resting beside sticks
+18. **Classic wooden tambourine with jingles** — round hand drum edged neatly with shiny silver discs
+19. **Long shiny silver concert flute** — slender woodwind instrument resting horizontally on velvet
+20. **Wooden triangle metronome ticking steady** — classic brass-pendulum tempo keeper on piano top
+21. **Bright red accordion squeeze box** — playful pleated folk instrument with ivory piano keys
+22. **Pair of wooden percussion maracas** — striped colorful shaker gourds dancing with music notes
+23. **Two-tone black studio mixer console** — neat soundboard showing tidy sliding fader knobs
+24. **Golden concert harp with taut strings** — tall carved wooden frame glowing cleanly with strings
+25. **Smartphone playing green music playlist** — clean phone screen showing play button and notes
+26. **Bright brass French horn coil** — smooth circular orchestral horn gleaming brightly
+27. **Pair of crisp wooden drumsticks** — crossed hickory sticks resting over small snare drum
+28. **Floating eighth and quarter music notes** — playful black and colored notes dancing in curve
+29. **Street busker playing lively cello** — smiling cellist sitting outdoors beside open instrument case
+30. **Cozy vinyl record stack in sleeve** — three colorful album jackets peeking out neatly
 
 #### Composition Notes
 - Full standalone character, object, and scene illustrations ready for any slide
 - Every item works on its own for slide cards, cover accents, stickers, or social posts
-- Good mix of single items, friendly characters, tools, and simple scenes
+- Good mix of single items, friendly characters, objects, and simple scenes
 
 #### Reference Prompt
-Hand-drawn brush illustration set of girl characters & poses — smiling girl waving cheerful hello, girl reading hardcover book calmly, girl typing on silver desk laptop, girl writing notes in spiral pad, girl drinking iced coffee with straw, girl riding mint green bicycle, girl painting flowers on wooden canvas, girl celebrating victory with arms up, and related standalone elements. Warm organic color palette of dark charcoal ink, sage green, mustard yellow, warm coral, and soft cream. Expressive hand-drawn brush linework with playful casual shapes and light flat color fills. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.
+Hand-drawn brush illustration set of music — classic wooden acoustic folk guitar, bright yellow and black grand piano, pair of pastel wireless headphones, shiny silver stage singing microphone, red and white rock electric guitar, full acoustic drum kit with cymbals, golden brass concert jazz saxophone, warm brown violin with wooden bow, and related standalone elements. Warm organic color palette of dark charcoal ink, sage green, mustard yellow, warm coral, and soft cream. Expressive hand-drawn brush linework with playful casual shapes and light flat color fills. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.

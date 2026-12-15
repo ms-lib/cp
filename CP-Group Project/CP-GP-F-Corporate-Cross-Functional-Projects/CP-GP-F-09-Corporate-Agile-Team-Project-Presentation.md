@@ -145,46 +145,46 @@
 ### PAGE 11 - RESOURCE PAGE (ILLUSTRATION ELEMENTS)
 **Layout:** Resource page (Canva reusable illustration set)  
 **Visual Style:** Flat Cartoon Illustration  
-**Illustration Theme:** Engineer & Builder Tools  
+**Illustration Theme:** Bakery & Pastry  
 
 #### Elements (30)
 Each is a complete standalone illustration or scene matching this theme, not a fragment.
 
-1. **Smiling engineer in yellow hard hat** — builder holding rolled blue floorplan under one arm
-2. **Female architect pointing at model** — planner smiling beside tiny white building block model
-3. **Engineer inspecting beam with magnifier** — worker in orange vest checking green rooftop design
-4. **Two builders reviewing blueprint table** — engineers leaning over open floorplan with ruler
-5. **Bright yellow safety hard hat** — sturdy protective helmet sitting neatly upright
-6. **Rolled blue architectural blueprints** — three paper construction rolls tied with black band
-7. **Steel claw carpenter hammer** — classic metal hammer with smooth wooden grip
-8. **Open silver adjustable wrench** — strong mechanic wrench resting beside shiny steel bolt
-9. **Yellow retractable tape measure** — pocket measuring tape pulled slightly open
-10. **Bubble spirit level ruler** — bright yellow straight level showing centered green bubble
-11. **Orange cross-head screwdriver** — handy screwdriver resting next to three brass screws
-12. **Red metal tool carry box** — sturdy hinged toolbox overflowing neatly with hand tools
-13. **Orange and white traffic cone** — clean safety marker cone standing upright
-14. **Hand carpenter wood saw** — sharp tooth saw with bright orange plastic handle
-15. **Silver drafting compass tool** — precision metal divider drawing neat circle arc
-16. **Protective ear muffs and goggles** — safety gear set keeping builders comfortable on site
-17. **Cordless electric power drill** — compact yellow battery drill with tidy bit tip
-18. **Stacked red clay building bricks** — three neat construction bricks resting with trowel
-19. **Green surveyor tripod transit** — bright yellow surveying scope standing on three legs
-20. **Stainless L-shaped framing square** — silver right-angle ruler marked with clear inches
-21. **Pair of heavy leather work gloves** — sturdy tan builder gloves lying flat together
-22. **Bright orange reflective safety vest** — zipped sleeveless work vest with silver stripes
-23. **Wooden folding carpenter ruler** — zig-zag yellow wood ruler partially unfolded
-24. **Wheelbarrow filled with clean sand** — green garden and site cart with sturdy black wheel
-25. **Metal clamp holding wood block** — red C-clamp tightening cleanly onto wooden board
-26. **Portable site floodlight lamp** — yellow work lantern mounted on short carry frame
-27. **Tiny wind turbine scale model** — white desk prototype showing clean green engineering
-28. **Solar roof mini house model** — wooden model cottage topped with blue panel tiles
-29. **Calculator and engineering notepad** — desk pad covered with neat triangle math notes
-30. **Stepladder folded cleanly upright** — lightweight aluminum four-step ladder
+1. **Flaky golden crescent butter croissant** — layered baked French pastry resting on small dish
+2. **Frosted pink donut with rainbow sprinkles** — round sweet ring donut glazed brightly on top
+3. **Warm crusty round sourdough loaf** — scored artisan bread dusted lightly with white flour
+4. **Box of four pastel French macarons** — pink, mint, yellow, and lavender cookies lined neatly
+5. **Blueberry muffin in pleated paper cup** — golden dome muffin bursting with juicy blue berries
+6. **Warm swirled cinnamon bun with glaze** — soft sweet roll drizzled neatly with white icing
+7. **Soft golden salted baked pretzel** — twisted bakery knot sprinkled lightly with white salt
+8. **Slice of strawberry cream shortcake** — triangle cake piece layered with fresh red berries
+9. **Warm lattice-crust cherry fruit pie** — golden baked pie dish resting beside dessert server
+10. **Bag of crusty French bread baguettes** — three golden loaves tucked cleanly in paper bag
+11. **Chocolate eclair topped with shiny glaze** — long cream puff bar drizzled cleanly with dark icing
+12. **Stack of crisp chocolate chip cookies** — five warm baked cookies piled neatly on plate
+13. **Baker pulling warm tray from oven** — smiling chef holding baking sheet of fresh rolls
+14. **Pastry chef piping pink cupcake frosting** — friendly baker decorating sweet treat with icing bag
+15. **Strawberry fruit tart with custard glaze** — golden pastry shell filled neatly with bright berries
+16. **Plate of warm golden Belgian waffles** — two crisp square waffles dusted with powdered sugar
+17. **Tall layered rainbow celebration cake** — bright frosted cake topped cleanly with berry crown
+18. **Wooden rolling pin and star cutters** — smooth dough roller beside metal star cookie shapes
+19. **Glass dome cake stand with treats** — clear counter stand protecting freshly frosted cupcakes
+20. **Open pink bakery box tied with string** — sweet pastry box filled neatly with glazed scones
+21. **Tray of warm baked cheese brioche** — fluffy golden pull-apart buns cooling on wire rack
+22. **Lemon meringue tartlet with swirl** — tiny golden pie topped with toasted white peaks
+23. **Crisp sugar-dusted palmier pastry heart** — flaky folded puff cookies resting on doily plate
+24. **Chalkboard bakery menu A-frame sign** — wooden street board sketching warm bread and croissant
+25. **Bowl of whipped vanilla batter and whisk** — mixing bowl beside wire whisk and golden eggs
+26. **Cream-filled cannoli with chocolate chips** — crisp rolled pastry shell dusted with white sugar
+27. **Display rack of colorful glazed donuts** — bakery wall pegs holding six bright ring treats
+28. **Bag of white baking flour and scoop** — kraft paper flour sack beside tidy wooden scoop
+29. **Warm apple strudel slice on plate** — flaky rolled fruit pastry dusted lightly with spice
+30. **Cozy bakery shelf with bread baskets** — wooden counter shelves stacked warmly with loaves
 
 #### Composition Notes
 - Full standalone character, object, and scene illustrations ready for any slide
 - Every item works on its own for slide cards, cover accents, stickers, or social posts
-- Good mix of single items, friendly characters, tools, and simple scenes
+- Good mix of single items, friendly characters, objects, and simple scenes
 
 #### Reference Prompt
-Flat cartoon illustration set of engineer & builder tools — smiling engineer in yellow hard hat, female architect pointing at model, engineer inspecting beam with magnifier, two builders reviewing blueprint table, bright yellow safety hard hat, rolled blue architectural blueprints, steel claw carpenter hammer, open silver adjustable wrench, and related standalone elements. Bright modern color palette of warm orange, navy blue, sunny yellow, soft teal, and cream white. Rounded friendly cartoon shapes, clean simple shapes, smooth flat color fills without heavy texture. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.
+Flat cartoon illustration set of bakery & pastry — flaky golden crescent butter croissant, frosted pink donut with rainbow sprinkles, warm crusty round sourdough loaf, box of four pastel french macarons, blueberry muffin in pleated paper cup, warm swirled cinnamon bun with glaze, soft golden salted baked pretzel, slice of strawberry cream shortcake, and related standalone elements. Bright modern color palette of warm orange, navy blue, sunny yellow, soft teal, and cream white. Rounded friendly cartoon shapes, clean simple shapes, smooth flat color fills without heavy texture. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.

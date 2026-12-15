@@ -145,46 +145,46 @@
 ### PAGE 11 - RESOURCE PAGE (ILLUSTRATION ELEMENTS)
 **Layout:** Resource page (Canva reusable illustration set)  
 **Visual Style:** Hand-Drawn Brush Illustration  
-**Illustration Theme:** Drinks & Refreshments  
+**Illustration Theme:** Office Activities  
 
 #### Elements (30)
 Each is a complete standalone illustration or scene matching this theme, not a fragment.
 
-1. **Tall brown sugar boba milk tea** — clear cup filled with tapioca pearls, milk, and wide straw
-2. **Chilled iced caramel latte glass** — swirled espresso and milk over sparkling ice cubes
-3. **Creamy green iced matcha latte** — clear glass showing bright green matcha over fresh milk
-4. **Warm cappuccino cup with foam heart** — white porcelain mug resting calmly on matching saucer
-5. **Fresh glass of sunny orange juice** — tall glass topped with orange wheel and green mint leaf
-6. **Pink strawberry smoothie with berry** — thick fruit blend cup topped with fresh red strawberry
-7. **Sparkling yellow lemonade glass** — cold pitcher drink with floating lemon slices and ice
-8. **Cozy mug of hot cocoa marshmallows** — warm brown mug overflowing with fluffy white mini marshmallows
-9. **Retro striped soda bottle with cap** — classic glass fizzy drink bottle sweating cool droplets
-10. **Young green coconut with bamboo straw** — fresh cut tropical coconut ready for cool sipping
-11. **Blue carton of fresh whole milk** — clean grocery milk carton beside full white glass
-12. **Glass teapot steeping warm herbal tea** — clear round teapot pouring golden tea into tiny cup
-13. **Tall banana berry protein shake** — chilled glass topped with whipped cream and blueberries
-14. **Minty lime sparkling cooler drink** — tall glass packed with crushed ice, lime, and mint
-15. **Takeaway kraft paper coffee cup** — clean sleeved hot cup topped with neat white sip lid
-16. **Glass bottle of cold apple cider** — amber orchard bottle beside clear glass with apple slice
-17. **Pink watermelon slushie cup** — frozen bright fruit drink topped with tiny paper umbrella
-18. **Clear pitcher of cucumber spa water** — tall crystal carafe loaded with crisp green slices
-19. **Warm ginger lemon honey tea mug** — ceramic cup steaming gently beside honey dipper
-20. **Canned peach sparkling water** — colorful pastel aluminum beverage can with cool droplets
-21. **Chilled mango lassi yogurt drink** — bright golden mango glass dusted with tiny green pistachio
-22. **Root beer float in tall glass** — dark fizzy soda topped with cold vanilla ice cream scoop
-23. **Blueberry lavender iced fizz glass** — purple-tinted cold drink garnished with sprig and ice
-24. **Small bottle of probiotic yogurt drink** — cute white mini drink bottle with red foil lid
-25. **Paper juice box with bendy straw** — colorful orange apple juice box ready for lunchbox
-26. **Thermos flask pouring hot black tea** — silver travel thermos filling small camping lid cup
-27. **Creamy chocolate milkshake glass** — tall diner glass topped with whipped swirl and cherry
-28. **Chilled green kale detox juice** — clear bottle of bright green apple and veggie juice
-29. **Espresso shot in tiny ceramic cup** — bold dark coffee shot resting on tiny silver spoon
-30. **Wooden drink tray with four smoothies** — colorful fruit smoothie quartet carried for friends
+1. **Woman typing calmly on desk laptop** — smiling office worker sitting cleanly at wooden desk
+2. **Two colleagues reviewing paper report** — coworkers pointing happily at rising bar chart
+3. **Team brainstorming around glass whiteboard** — three coworkers sticking bright yellow notes on board
+4. **Man presenting growth slides on screen** — confident speaker standing beside projector bar graph
+5. **Online laptop video call meeting** — open laptop showing four smiling remote teammates on screen
+6. **Tidy wooden desk with plant and coffee** — organized office workspace with notebook, mug, and lamp
+7. **Employee pouring morning break coffee** — smiling coworker filling ceramic mug at office pot
+8. **Stacked neat office document folders** — colorful labeled ring binders arranged on steel shelf
+9. **Sticky notes clustered on office wall** — pink, yellow, and mint idea cards pinned in grid
+10. **Two coworkers shaking hands warmly** — friendly partners smiling after completing team goal
+11. **Office worker carrying box of files** — helpful teammate moving tidy paper box down hall
+12. **Printer tray printing clean color charts** — compact white office printer feeding fresh summary pages
+13. **Person writing schedule in desk planner** — hand holding pen marking clean weekly meeting slots
+14. **Coworkers chatting over lunch break** — two friends sharing sandwiches and tea in lounge
+15. **Tidy desk tray of pens and stapler** — clean wire organizer holding scissors, clips, and pens
+16. **Clock showing nine o'clock work start** — clean minimalist office wall clock above filing cabinet
+17. **Employee watering desk lucky bamboo** — caring coworker misting small potted plant by monitor
+18. **Tablet displaying clean project timeline** — hand holding sleek tablet showing green task bars
+19. **Stack of envelopes in office inbox** — neat wire mail tray holding stamped business letters
+20. **Worker walking happily with briefcase** — smiling commuter carrying coffee cup and leather bag
+21. **Round conference table with four chairs** — bright clean meeting room set with notebooks and water
+22. **Two teammates high-fiving by desk** — excited coworkers celebrating big finished project launch
+23. **Paper shredder standing neatly beside bin** — tidy gray office unit recycling old scratch paper
+24. **Desk calendar showing clean deadline circle** — open stand calendar marked neatly with green star
+25. **Employee wearing headphones focusing calmly** — young worker listening to quiet music while coding
+26. **Cardboard package box taped for mail** — tidy parcel box addressed cleanly for courier pickup
+27. **Checklist clipboard with bright green ticks** — neat task list confirming completed weekly milestones
+28. **Comfortable mesh rolling office chair** — clean ergonomic black desk chair resting beside drawer
+29. **Office microwave warming quick lunch** — tidy breakroom counter beside coffee maker and bowls
+30. **Team waving cheerfully from doorway** — group of four coworkers smiling warmly at end of day
 
 #### Composition Notes
 - Full standalone character, object, and scene illustrations ready for any slide
 - Every item works on its own for slide cards, cover accents, stickers, or social posts
-- Good mix of single items, friendly characters, tools, and simple scenes
+- Good mix of single items, friendly characters, objects, and simple scenes
 
 #### Reference Prompt
-Hand-drawn brush illustration set of drinks & refreshments — tall brown sugar boba milk tea, chilled iced caramel latte glass, creamy green iced matcha latte, warm cappuccino cup with foam heart, fresh glass of sunny orange juice, pink strawberry smoothie with berry, sparkling yellow lemonade glass, cozy mug of hot cocoa marshmallows, and related standalone elements. Warm organic color palette of dark charcoal ink, sage green, mustard yellow, warm coral, and soft cream. Expressive hand-drawn brush linework with playful casual shapes and light flat color fills. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.
+Hand-drawn brush illustration set of office activities — woman typing calmly on desk laptop, two colleagues reviewing paper report, team brainstorming around glass whiteboard, man presenting growth slides on screen, online laptop video call meeting, tidy wooden desk with plant and coffee, employee pouring morning break coffee, stacked neat office document folders, and related standalone elements. Warm organic color palette of dark charcoal ink, sage green, mustard yellow, warm coral, and soft cream. Expressive hand-drawn brush linework with playful casual shapes and light flat color fills. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.

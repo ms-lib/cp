@@ -145,46 +145,46 @@
 ### PAGE 11 - RESOURCE PAGE (ILLUSTRATION ELEMENTS)
 **Layout:** Resource page (Canva reusable illustration set)  
 **Visual Style:** Flat Cartoon Illustration  
-**Illustration Theme:** Sport & Fitness  
+**Illustration Theme:** Sport  
 
 #### Elements (30)
 Each is a complete standalone illustration or scene matching this theme, not a fragment.
 
 1. **Boy kicking black-and-white soccer ball** — smiling player running smoothly across grassy field
 2. **Girl shooting orange basketball** — happy athlete tossing ball toward netted hoop
-3. **Runner crossing finish tape ribbon** — cheerful sprinter breaking red tape with arms raised
+3. **Sprinter crossing red finish tape** — cheerful runner breaking finish ribbon with arms raised
 4. **Swimmer gliding with blue goggles** — athlete swimming cleanly through sparkling pool lane
-5. **Black-and-white classic soccer ball** — round leather sports ball resting on green turf
-6. **Bright orange textured basketball** — classic bouncy court ball with crisp black seams
-7. **Yellow tennis ball and racket** — clean blue racket beside fuzzy neon tennis ball
-8. **Pair of white badminton shuttlecocks** — feathered birdies resting beside lightweight racket
-9. **Shiny gold champion winner trophy** — two-handled golden cup standing on dark wood base
-10. **First place gold medal on ribbon** — bright star medal hanging from striped blue strap
-11. **Pair of colorful running sneakers** — lightweight cushioned sports shoes ready for track
-12. **Blue metal gym dumbbell pair** — two neat hand weights resting side by side
-13. **Rolled purple yoga exercise mat** — soft foam fitness mat tied neatly with black strap
-14. **Referee metal whistle on cord** — bright silver coach whistle hanging from neck lanyard
-15. **Round silver pocket stopwatch** — classic sports timer showing clean start button
-16. **Flip-card tabletop scoreboard** — clean red and blue score flip board showing 3 to 2
-17. **Insulated blue gym water bottle** — sport squeeze flask beside clean cotton sweat towel
-18. **Wooden baseball bat and glove** — brown leather catcher mitt cradling white stitched ball
-19. **Bright red boxing gym gloves** — pair of padded training gloves tied together
-20. **Pink jump rope with wood handles** — coiled skipping rope ready for backyard workout
-21. **Orange plastic training cones** — four bright marker cones lined up for drills
-22. **Volleyball resting on sunny sand** — white-and-yellow court ball beside beach net post
-23. **Bicycle helmet and cycling jersey** — aerodynamic blue helmet next to sporty bike shirt
-24. **Table tennis paddles and orange ball** — red and black ping-pong bats beside light ball
-25. **Green golf ball on wooden tee** — dimpled golf ball sitting neatly on sunny turf
-26. **Bowling pins and shiny blue ball** — three standing white pins beside smooth bowling ball
-27. **Canvas sports duffle gym bag** — navy carry bag packed with towel and water bottle
-28. **Smart fitness watch showing steps** — wrist tracker displaying green sneaker step count
-29. **Wooden skateboard with bright stripes** — sleek four-wheel board angled ready for park
-30. **Green stadium turf flag corner** — crisp yellow corner flag waving gently on field
+5. **Classic black-and-white soccer ball** — round stitched sports ball resting on green turf
+6. **Bright orange basketball** — classic bouncy court ball with crisp black seams
+7. **Yellow tennis ball and blue racket** — clean sport racket beside fuzzy neon tennis ball
+8. **Pair of white shuttlecocks and racket** — feathered badminton birdies beside lightweight racket
+9. **Shiny gold champion trophy cup** — two-handled golden cup standing on dark wood base
+10. **Gold first-place medal on ribbon** — bright star medal hanging from striped blue strap
+11. **Pair of colorful running shoes** — lightweight cushioned sneakers ready for morning track
+12. **Blue metal gym hand weights** — two neat dumbbells resting cleanly side by side
+13. **Referee silver whistle on lanyard** — bright coach whistle hanging from woven neck strap
+14. **Classic round silver stopwatch** — pocket sports timer showing clean start button
+15. **Flip-card tabletop match scoreboard** — red and blue score board showing three to two
+16. **Insulated blue sport water bottle** — squeeze gym flask beside folded cotton sweat towel
+17. **Wooden baseball bat and glove** — brown leather mitt cradling white stitched baseball
+18. **Pair of padded red boxing gloves** — bright training gloves tied neatly together
+19. **Volleyball resting on sunny sand** — white-and-yellow ball beside beach net post
+20. **Bike helmet and cycling jersey** — aerodynamic blue helmet beside sporty cycling shirt
+21. **Red and black ping-pong paddles** — two table tennis bats next to orange ball
+22. **White golf ball on wooden tee** — dimpled golf ball sitting neatly on green grass
+23. **Three bowling pins and blue ball** — standing white pins beside smooth bowling ball
+24. **Navy canvas sports gear bag** — tidy gym carry bag packed with towel and shoes
+25. **Orange plastic training marker cones** — four bright cones lined up for outdoor drills
+26. **Wooden skateboard with colorful stripes** — sleek four-wheel board angled ready for park
+27. **Yellow corner flag on green field** — crisp stadium flag waving gently on turf
+28. **Pink jump rope with wooden handles** — coiled skipping rope ready for warm-up exercise
+29. **Archery round target with arrows** — colorful bullseye target hit cleanly in yellow center
+30. **Smart fitness watch showing steps** — wrist tracker displaying green sneaker step count
 
 #### Composition Notes
 - Full standalone character, object, and scene illustrations ready for any slide
 - Every item works on its own for slide cards, cover accents, stickers, or social posts
-- Good mix of single items, friendly characters, tools, and simple scenes
+- Good mix of single items, friendly characters, objects, and simple scenes
 
 #### Reference Prompt
-Flat cartoon illustration set of sport & fitness — boy kicking black-and-white soccer ball, girl shooting orange basketball, runner crossing finish tape ribbon, swimmer gliding with blue goggles, black-and-white classic soccer ball, bright orange textured basketball, yellow tennis ball and racket, pair of white badminton shuttlecocks, and related standalone elements. Bright modern color palette of warm orange, navy blue, sunny yellow, soft teal, and cream white. Rounded friendly cartoon shapes, clean simple shapes, smooth flat color fills without heavy texture. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.
+Flat cartoon illustration set of sport — boy kicking black-and-white soccer ball, girl shooting orange basketball, sprinter crossing red finish tape, swimmer gliding with blue goggles, classic black-and-white soccer ball, bright orange basketball, yellow tennis ball and blue racket, pair of white shuttlecocks and racket, and related standalone elements. Bright modern color palette of warm orange, navy blue, sunny yellow, soft teal, and cream white. Rounded friendly cartoon shapes, clean simple shapes, smooth flat color fills without heavy texture. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.

@@ -145,46 +145,46 @@
 ### PAGE 11 - RESOURCE PAGE (ILLUSTRATION ELEMENTS)
 **Layout:** Resource page (Canva reusable illustration set)  
 **Visual Style:** Hand-Drawn Brush Illustration  
-**Illustration Theme:** Food & Tasty Meals  
+**Illustration Theme:** Beauty & Skincare  
 
 #### Elements (30)
 Each is a complete standalone illustration or scene matching this theme, not a fragment.
 
-1. **Cheesy pepperoni pizza slice** — golden melted slice topped with red pepperoni and basil
-2. **Double cheeseburger with lettuce** — sesame bun stacked with patty, cheese, and tomato
-3. **Steaming Japanese ramen noodle bowl** — rich broth bowl topped with egg, nori, and chopsticks
-4. **Plate of colorful sushi rolls** — salmon nigiri and cucumber maki served with chopsticks
-5. **Fluffy pancake stack with butter** — three golden pancakes drizzled with warm maple syrup
-6. **Crispy folded beef taco plate** — hard corn shell packed with lettuce, cheese, and salsa
-7. **Healthy wooden salad bowl** — crisp greens, cherry tomatoes, cucumber, and avocado slices
-8. **Bowl of hot tomato cream soup** — ceramic bowl garnished with cream swirl and croutons
-9. **Golden French fries red box** — crisp salted potato strips packed upright in red cup
-10. **Plate of spaghetti with meatballs** — twirled pasta topped with red sauce and basil leaf
-11. **Cute bento box with rice bear** — tidy lunch box holding rice ball, egg, and broccoli
-12. **Toasted club sandwich halves** — three-layer bread stacked with cheese, egg, and greens
-13. **Steamed white rice bowl and egg** — warm rice dish topped with sunny fried egg and sesame
-14. **Plate of pan-fried crispy dumplings** — five golden gyoza beside small soy dipping dish
-15. **Hot dog bun with yellow mustard** — grilled sausage tucked cleanly inside soft warm bun
-16. **Wooden bowl of guacamole and chips** — crisp triangle tortilla chips circling fresh green dip
-17. **Golden crispy fried chicken drumstick** — warm savory chicken leg resting beside lemon wedge
-18. **Grilled cheese toast triangle cut** — melted golden sandwich stretching warm cheese pull
-19. **Bowl of creamy pasta macaroni** — comforting warm yellow pasta dish in blue bowl
-20. **Waffle cone with double ice cream** — pink strawberry and vanilla scoops on crisp cone
-21. **Slice of rich chocolate layer cake** — dark frosted cake slice topped with shiny berry
-22. **Warm bowl of golden curry rice** — white rice beside savory vegetable curry sauce
-23. **Paper bag of buttery movie popcorn** — striped red-and-white cup overflowing with fluffy popcorn
-24. **Plate of fresh spring summer rolls** — clear rice wraps stuffed with shrimp, mint, and carrots
-25. **Baked cheesy lasagna square slice** — warm layered pasta slice garnished with parsley
-26. **Breakfast plate with bacon and eggs** — sunny fried eggs beside toast and crispy strips
-27. **Bowl of fresh breakfast granola** — oat clusters topped with yogurt, honey, and berries
-28. **Skewered grilled veggie and meat satay** — two wooden sticks holding colorful charred skewers
-29. **Fluffy soft pretzel with cheese dip** — warm baked pretzel beside small cup of melted dip
-30. **Tray of warm baked garlic bread** — sliced crusty baguette brushed with herbs and butter
+1. **Classic red velvet lipstick tube** — shiny gold case twisted open showing bright crimson tip
+2. **Soft pink powder blush brush** — fluffy wooden makeup brush dusted gently with rose
+3. **Open rose-gold pocket mirror compact** — round vanity mirror showing smooth pressed face powder
+4. **Twelve-shade pastel eyeshadow palette** — open beauty case displaying warm coral and neutral squares
+5. **Crystal glass bow perfume bottle** — pretty pink fragrance bottle topped with shiny gold cap
+6. **Black mascara tube with spiral wand** — sleek lash bottle standing beside neat applicator wand
+7. **Glossy coral nail polish bottle** — square glass bottle resting beside tiny polish drop
+8. **Frosted glass face cream jar** — uncapped skincare moisturizer jar showing smooth white cream
+9. **Shiny pink lip gloss applicator tube** — clear tube showing rosy shimmer gloss inside
+10. **Peach teardrop makeup blending sponge** — soft bouncy beauty sponge sitting upright in holder
+11. **Golden dropper bottle of face serum** — clean glass bottle releasing single glowing serum drop
+12. **Pastel pink heart handheld mirror** — cute vanity mirror resting smoothly on wooden tray
+13. **Rosewater facial hydrating mist spray** — translucent spray bottle emitting cool fine water mist
+14. **Glass jar filled with cotton rounds** — tidy vanity canister holding fluffy white pads
+15. **Set of five matching eye brushes** — neat row of soft cream brushes fanned cleanly
+16. **Silver eyelash curler with pink pad** — curved metal lash press tool lying neatly flat
+17. **Green jade stone facial massage roller** — smooth double-head stone roller for calm morning care
+18. **Tinted yellow morning sunscreen tube** — handy skincare squeeze tube beside tiny sun badge
+19. **Pink silk spa sleep eye mask** — soft fluffy spa headband resting neatly beside mask
+20. **Foil packet hydrating sheet mask** — pastel skincare pouch decorated with soothing green aloe
+21. **Clear bottle of gentle micellar cleanser** — tall clean bottle resting beside fresh damp pad
+22. **Wooden wide-tooth hair detangling comb** — smooth wood comb resting beside satin hair scrunchie
+23. **Cute berry tinted lip balm stick** — pastel fruit lip care tube twisted slightly open
+24. **Quilted lavender travel makeup pouch** — zippered beauty bag holding lipstick and pocket mirror
+25. **Round plush white powder puff** — soft velvet puff resting inside mint beauty box
+26. **Champagne glow highlighter powder pan** — shiny round compact catching bright soft shimmer
+27. **Slanted rose-gold eyebrow tweezers** — precision beauty tweezers lying neatly side by side
+28. **Cream cheek tint pot opened cleanly** — round coral jar showing smooth creamy rose blush
+29. **Hair dryer blowing warm gentle air** — pastel pink salon dryer resting beside round brush
+30. **Clear acrylic tray with skincare set** — organized vanity tray displaying bottle, cream, and perfume
 
 #### Composition Notes
 - Full standalone character, object, and scene illustrations ready for any slide
 - Every item works on its own for slide cards, cover accents, stickers, or social posts
-- Good mix of single items, friendly characters, tools, and simple scenes
+- Good mix of single items, friendly characters, objects, and simple scenes
 
 #### Reference Prompt
-Hand-drawn brush illustration set of food & tasty meals — cheesy pepperoni pizza slice, double cheeseburger with lettuce, steaming japanese ramen noodle bowl, plate of colorful sushi rolls, fluffy pancake stack with butter, crispy folded beef taco plate, healthy wooden salad bowl, bowl of hot tomato cream soup, and related standalone elements. Warm organic color palette of dark charcoal ink, sage green, mustard yellow, warm coral, and soft cream. Expressive hand-drawn brush linework with playful casual shapes and light flat color fills. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.
+Hand-drawn brush illustration set of beauty & skincare — classic red velvet lipstick tube, soft pink powder blush brush, open rose-gold pocket mirror compact, twelve-shade pastel eyeshadow palette, crystal glass bow perfume bottle, black mascara tube with spiral wand, glossy coral nail polish bottle, frosted glass face cream jar, and related standalone elements. Warm organic color palette of dark charcoal ink, sage green, mustard yellow, warm coral, and soft cream. Expressive hand-drawn brush linework with playful casual shapes and light flat color fills. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.

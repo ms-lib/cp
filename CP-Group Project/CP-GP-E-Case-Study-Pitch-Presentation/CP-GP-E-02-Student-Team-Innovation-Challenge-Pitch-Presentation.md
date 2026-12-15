@@ -145,46 +145,46 @@
 ### PAGE 11 - RESOURCE PAGE (ILLUSTRATION ELEMENTS)
 **Layout:** Resource page (Canva reusable illustration set)  
 **Visual Style:** Flat Cartoon Illustration  
-**Illustration Theme:** Baker & Cafe Barista  
+**Illustration Theme:** Baby & Nursery  
 
 #### Elements (30)
 Each is a complete standalone illustration or scene matching this theme, not a fragment.
 
-1. **Baker pulling warm bread tray** — smiling baker holding baking sheet of golden loaves
-2. **Barista pouring milk heart latte** — friendly cafe worker pouring steamed milk into coffee cup
-3. **Pastry chef piping pink frosting** — happy baker decorating bright cupcake with icing bag
-4. **Barista wiping clean espresso bar** — cheerful cafe helper wearing striped green apron
-5. **Flaky golden butter croissant** — curved layered French pastry resting on small plate
-6. **Frosted pink donut with sprinkles** — round glazed ring donut topped with colorful candy bits
-7. **Latte mug with cream leaf art** — warm ceramic coffee cup sitting on matching saucer
-8. **Tall iced coffee glass with straw** — layered milk and espresso drink with cold ice cubes
-9. **Warm round sourdough bread loaf** — crusty scored bakery bread dusted lightly with flour
-10. **Box of colorful French macarons** — four pastel pink, mint, yellow, and lavender cookies
-11. **Three-tier birthday cake with cherry** — festive white cream cake topped with bright red fruit
-12. **Blueberry muffin in paper cup** — golden dome muffin bursting with juicy blue berries
-13. **Hot tea kettle pouring steam** — sleek gooseneck copper kettle beside ceramic dripper
-14. **Chrome espresso portafilter handle** — cafe coffee group handle packed with dark roast grounds
-15. **Wooden rolling pin and cookie cutter** — star and heart metal cutters beside rolled dough
-16. **Glass display jar of choc cookies** — clear counter cookie jar packed with crisp chocolate treats
-17. **Warm cinnamon roll with glaze** — swirled sweet bun drizzled neatly with white icing
-18. **Canvas cafe bakery takeout bag** — neat kraft paper bag stamped with tiny wheat badge
-19. **Digital espresso kitchen timer scale** — black barista scale weighing coffee beans cleanly
-20. **Whisking bowl of creamy batter** — glass mixing bowl beside wooden whisk and eggs
-21. **Sliced strawberry cream shortcake** — triangle cake piece layered with fresh red berries
-22. **Bag of roasted whole coffee beans** — kraft coffee pouch decorated with warm bean emblem
-23. **Soft twisted golden pretzel** — baked salted pretzel dusted lightly with white crystals
-24. **Chalkboard cafe pastry menu sign** — wooden A-frame street sign showing steaming cup sketch
-25. **Iced matcha green tea cup** — clear plastic-free glass showing green and white layers
-26. **Stack of warm golden waffles** — two crisp square waffles topped with maple syrup pat
-27. **Clean electric milk frother pitcher** — stainless steaming jug beside tiny cocoa shaker
-28. **Box of warm glazed scones** — open pink bakery box tied neatly with white twine
-29. **Slice of lattice cherry pie** — baked golden crust slice resting on dessert fork
-30. **Cozy wooden bistro cafe table** — round cafe table set with coffee mug and croissant
+1. **White wooden baby crib with mobile** — cozy nursery bed hung gently with dangling clouds
+2. **Cute yellow plastic rubber bath ducky** — smiling squeaky duck floating cleanly in bubble bath
+3. **Pastel striped wooden stacking rings** — classic colorful ring pyramid toy standing upright
+4. **Clear baby feeding milk bottle** — warm formula bottle marked cleanly with ounce ticks
+5. **Soft pastel silicone baby pacifier** — cute rounded soother resting beside embroidered bib
+6. **Cozy striped cotton baby onesie** — tiny short-sleeve infant romper hanging on small hanger
+7. **Plush brown teddy bear smiling** — soft stuffed bear wearing neat satin ribbon bow
+8. **Four-wheel mint green baby stroller** — modern folding pushchair shaded by clean curved canopy
+9. **Wooden rocking horse toy in nursery** — classic painted toy pony resting gently on curved rails
+10. **Colorful alphabet wooden toy blocks** — three pastel wooden cubes showing clean A, B, C letters
+11. **Soft quilted cotton baby bib** — pastel bear-printed feeding bib with snap strap
+12. **Cute pink pastel baby rattle shaker** — smooth ring rattle holding tiny colorful beads inside
+13. **Warm folded knit baby booties pair** — tiny cream knitted socks topped with fluffy pom-poms
+14. **White wooden nursery changing table** — tidy dresser topped with soft pad and diapers
+15. **Soft pastel cloud mobile hanging** — hanging felt clouds, moon, and stars swaying gently
+16. **Wooden baby high dining chair** — clean seat fitted with pastel tray and bowl
+17. **Warm baby food jar and soft spoon** — tiny apple puree jar beside rubber-tipped feeding spoon
+18. **Soft pastel hooded bear bath towel** — fluffy cotton towel folded neatly with cute ears
+19. **Baby sleeping peacefully on cloud pillow** — sweet infant napping calmly under warm knitted blanket
+20. **Stack of clean folded white diapers** — tidy nursery pile beside gentle baby wipe box
+21. **Wooden xylophone musical nursery toy** — colorful rainbow bars resting beside safe round mallet
+22. **Tiny round baby brush and comb** — soft natural bristle brush resting beside smooth comb
+23. **Board picture book with smiling sun** — thick sturdy baby book open on cozy nursery rug
+24. **Cute glowing star nursery night lamp** — warm dim bedside light comforting peaceful bedtime
+25. **Woven cotton nursery toy storage basket** — round rope basket overflowing softly with plush toys
+26. **Smiling baby crawling on colorful playmat** — happy infant reaching playfully toward soft fabric ball
+27. **Soft pastel knitted baby beanie hat** — cozy ribbed cap topped cleanly with fluffy yarn puff
+28. **Tiny yellow push-along wooden duck** — classic pull-cord toddler toy on smooth wooden wheels
+29. **Cozy pastel armchair for feeding** — comfortable rocking nursery chair beside soft footstool
+30. **Hanging wall bunting of pastel stars** — delicate felt garland brightening soft cream nursery wall
 
 #### Composition Notes
 - Full standalone character, object, and scene illustrations ready for any slide
 - Every item works on its own for slide cards, cover accents, stickers, or social posts
-- Good mix of single items, friendly characters, tools, and simple scenes
+- Good mix of single items, friendly characters, objects, and simple scenes
 
 #### Reference Prompt
-Flat cartoon illustration set of baker & cafe barista — baker pulling warm bread tray, barista pouring milk heart latte, pastry chef piping pink frosting, barista wiping clean espresso bar, flaky golden butter croissant, frosted pink donut with sprinkles, latte mug with cream leaf art, tall iced coffee glass with straw, and related standalone elements. Bright modern color palette of warm orange, navy blue, sunny yellow, soft teal, and cream white. Rounded friendly cartoon shapes, clean simple shapes, smooth flat color fills without heavy texture. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.
+Flat cartoon illustration set of baby & nursery — white wooden baby crib with mobile, cute yellow plastic rubber bath ducky, pastel striped wooden stacking rings, clear baby feeding milk bottle, soft pastel silicone baby pacifier, cozy striped cotton baby onesie, plush brown teddy bear smiling, four-wheel mint green baby stroller, and related standalone elements. Bright modern color palette of warm orange, navy blue, sunny yellow, soft teal, and cream white. Rounded friendly cartoon shapes, clean simple shapes, smooth flat color fills without heavy texture. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.

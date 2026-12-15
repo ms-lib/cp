@@ -145,46 +145,46 @@
 ### PAGE 11 - RESOURCE PAGE (ILLUSTRATION ELEMENTS)
 **Layout:** Resource page (Canva reusable illustration set)  
 **Visual Style:** Hand-Drawn Brush Illustration  
-**Illustration Theme:** Chef & Kitchen Tools  
+**Illustration Theme:** Gym  
 
 #### Elements (30)
 Each is a complete standalone illustration or scene matching this theme, not a fragment.
 
-1. **Smiling chef stirring big pot** — happy cook in tall white hat stirring warm soup pot
-2. **Female chef holding fresh tray** — chef carrying warm baked bread loaves on wooden board
-3. **Chef tossing veggies in pan** — cook smiling while flipping colorful chopped veggies in skillet
-4. **Chef seasoning a salad bowl** — friendly chef sprinkling herbs over bright green bowl
-5. **Tall white pleated chef hat** — classic puffy cotton cook toque standing upright
-6. **Sharp stainless chef knife** — clean kitchen blade with dark wooden handle on board
-7. **Wooden round cutting board** — warm wood chopping board with handy hanging hole
-8. **Deep red soup stockpot** — two-handled cooking pot with silver lid resting on top
-9. **Nonstick frying skillet pan** — wide black pan holding a sunny-side-up fried egg
-10. **Wire balloon kitchen whisk** — shiny steel whisk ready for mixing batter
-11. **Wooden cooking spoon and spatula** — crossed bamboo spoon and slotted turner set
-12. **Rolling pin with flour dust** — smooth wooden dough roller resting on dusted counter
-13. **Clean glass measuring cup** — clear jug marked with red cup lines for liquids
-14. **Colorful nesting mixing bowls** — stack of three bright ceramic bowls on kitchen shelf
-15. **Box metal cheese grater** — four-sided kitchen grater with sturdy top handle
-16. **Red fabric kitchen apron** — tied cotton cooking apron with handy front pocket
-17. **Padded oven mitt pair** — quilted heat gloves decorated with neat stripes
-18. **Silver soup serving ladle** — deep round metal ladle ready for stews
-19. **Digital kitchen timer dial** — round white timer set calmly for fifteen minutes
-20. **Glass olive oil pour bottle** — clear kitchen cruet bottle filled with golden oil
-21. **Salt and pepper wooden mills** — pair of classic turned wood spice grinders
-22. **Mesh wire kitchen strainer** — round fine sieve resting inside ceramic bowl
-23. **Electric stand cake mixer** — pastel kitchen mixer holding steel dough bowl
-24. **Striped cotton dish towel** — folded absorbent kitchen cloth hanging beside sink
-25. **Mortar and pestle herb grinder** — stone kitchen bowl used for crushing garlic and herbs
-26. **Metal vegetable peeler tool** — simple Y-shaped kitchen peeler beside fresh carrot
-27. **Pastry brush and muffin tin** — six-cup baking pan beside soft wooden butter brush
-28. **Wooden pepper spice rack** — small counter rack holding six labeled herb jars
-29. **Clean chef recipe notebook** — open kitchen notebook covered with neat ingredient notes
-30. **Warm steamed dumpling basket** — woven bamboo steamer stacked neatly on dining tray
+1. **Girl lifting colorful bar weights** — happy athlete pressing light barbell overhead smoothly
+2. **Boy doing bicep curl with dumbbell** — smiling gym member lifting blue metal hand weight
+3. **Modern indoor treadmill running machine** — sleek black cardio treadmill ready beside water flask
+4. **Heavy iron gym kettlebell weight** — matte black round kettlebell with sturdy wide handle
+5. **Row of chrome dumbbells on rack** — neat three-tier weight rack lined cleanly by size
+6. **Rolled foam yoga mat and towel** — teal fitness mat resting beside clean cotton sweat towel
+7. **Indoor stationary exercise spin bike** — sleek black cycling bike fitted with front display
+8. **Large blue inflatable stability gym ball** — bouncy workout ball resting calmly on studio floor
+9. **Wooden plyometric jump exercise box** — sturdy gym step box marked neatly with height numbers
+10. **Pair of padded weightlifting gym gloves** — black fingerless training grips lying flat side by side
+11. **Heavy braided black gym battle ropes** — thick coiled fitness ropes ready along studio turf
+12. **Shaker bottle filled with protein shake** — sleek black gym mixer flask beside orange scoop
+13. **Pull-up steel doorway fitness bar** — sturdy black workout bar mounted neatly with foam grips
+14. **Girl stretching happily in yoga plank** — calm fitness trainer holding strong steady plank pose
+15. **Boy skipping fast with jump rope** — energetic athlete jumping smoothly in athletic sneakers
+16. **Canvas navy gym duffle locker bag** — packed workout bag holding water bottle and towel
+17. **Wall-mounted digital gym timer clock** — bright red LED round timer counting workout intervals
+18. **Pair of colorful squat weight plates** — red and blue round rubber bumper plates leaning neatly
+19. **Soft blue foam muscle roller cylinder** — textured recovery roller resting on wooden gym floor
+20. **Colorful stretchy fabric resistance bands** — three pastel exercise loop bands stacked cleanly
+21. **Digital body scale showing green check** — clean glass bathroom fitness scale on tiled floor
+22. **Rowing machine set cleanly on floor** — sleek indoor rower ready for full-body cardio
+23. **Boy wiping brow with clean towel** — smiling athlete holding water bottle after workout
+24. **Healthy grilled chicken salad meal box** — tidy gym prep container packed with greens and grains
+25. **Locker room bench with padlock key** — clean wooden bench beside numbered metal gym lockers
+26. **Wireless sport earbuds in charge case** — sleek sweat-proof workout earphones resting cleanly open
+27. **Punching heavy gym bag hanging straight** — sturdy black boxing bag suspended from ceiling hook
+28. **Step aerobics bench riser platform** — pastel teal step deck resting solidly on rubber feet
+29. **Wooden gymnastic rings hanging down** — pair of smooth hanging gym rings on nylon straps
+30. **Girl cheering high-five after workout** — happy friends smiling together holding gym bottles
 
 #### Composition Notes
 - Full standalone character, object, and scene illustrations ready for any slide
 - Every item works on its own for slide cards, cover accents, stickers, or social posts
-- Good mix of single items, friendly characters, tools, and simple scenes
+- Good mix of single items, friendly characters, objects, and simple scenes
 
 #### Reference Prompt
-Hand-drawn brush illustration set of chef & kitchen tools — smiling chef stirring big pot, female chef holding fresh tray, chef tossing veggies in pan, chef seasoning a salad bowl, tall white pleated chef hat, sharp stainless chef knife, wooden round cutting board, deep red soup stockpot, and related standalone elements. Warm organic color palette of dark charcoal ink, sage green, mustard yellow, warm coral, and soft cream. Expressive hand-drawn brush linework with playful casual shapes and light flat color fills. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.
+Hand-drawn brush illustration set of gym — girl lifting colorful bar weights, boy doing bicep curl with dumbbell, modern indoor treadmill running machine, heavy iron gym kettlebell weight, row of chrome dumbbells on rack, rolled foam yoga mat and towel, indoor stationary exercise spin bike, large blue inflatable stability gym ball, and related standalone elements. Warm organic color palette of dark charcoal ink, sage green, mustard yellow, warm coral, and soft cream. Expressive hand-drawn brush linework with playful casual shapes and light flat color fills. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.

@@ -145,46 +145,46 @@
 ### PAGE 11 - RESOURCE PAGE (ILLUSTRATION ELEMENTS)
 **Layout:** Resource page (Canva reusable illustration set)  
 **Visual Style:** Hand-Drawn Brush Illustration  
-**Illustration Theme:** Sport & Fitness  
+**Illustration Theme:** Star Character With Many Poses  
 
 #### Elements (30)
 Each is a complete standalone illustration or scene matching this theme, not a fragment.
 
-1. **Boy kicking black-and-white soccer ball** — smiling player running smoothly across grassy field
-2. **Girl shooting orange basketball** — happy athlete tossing ball toward netted hoop
-3. **Runner crossing finish tape ribbon** — cheerful sprinter breaking red tape with arms raised
-4. **Swimmer gliding with blue goggles** — athlete swimming cleanly through sparkling pool lane
-5. **Black-and-white classic soccer ball** — round leather sports ball resting on green turf
-6. **Bright orange textured basketball** — classic bouncy court ball with crisp black seams
-7. **Yellow tennis ball and racket** — clean blue racket beside fuzzy neon tennis ball
-8. **Pair of white badminton shuttlecocks** — feathered birdies resting beside lightweight racket
-9. **Shiny gold champion winner trophy** — two-handled golden cup standing on dark wood base
-10. **First place gold medal on ribbon** — bright star medal hanging from striped blue strap
-11. **Pair of colorful running sneakers** — lightweight cushioned sports shoes ready for track
-12. **Blue metal gym dumbbell pair** — two neat hand weights resting side by side
-13. **Rolled purple yoga exercise mat** — soft foam fitness mat tied neatly with black strap
-14. **Referee metal whistle on cord** — bright silver coach whistle hanging from neck lanyard
-15. **Round silver pocket stopwatch** — classic sports timer showing clean start button
-16. **Flip-card tabletop scoreboard** — clean red and blue score flip board showing 3 to 2
-17. **Insulated blue gym water bottle** — sport squeeze flask beside clean cotton sweat towel
-18. **Wooden baseball bat and glove** — brown leather catcher mitt cradling white stitched ball
-19. **Bright red boxing gym gloves** — pair of padded training gloves tied together
-20. **Pink jump rope with wood handles** — coiled skipping rope ready for backyard workout
-21. **Orange plastic training cones** — four bright marker cones lined up for drills
-22. **Volleyball resting on sunny sand** — white-and-yellow court ball beside beach net post
-23. **Bicycle helmet and cycling jersey** — aerodynamic blue helmet next to sporty bike shirt
-24. **Table tennis paddles and orange ball** — red and black ping-pong bats beside light ball
-25. **Green golf ball on wooden tee** — dimpled golf ball sitting neatly on sunny turf
-26. **Bowling pins and shiny blue ball** — three standing white pins beside smooth bowling ball
-27. **Canvas sports duffle gym bag** — navy carry bag packed with towel and water bottle
-28. **Smart fitness watch showing steps** — wrist tracker displaying green sneaker step count
-29. **Wooden skateboard with bright stripes** — sleek four-wheel board angled ready for park
-30. **Green stadium turf flag corner** — crisp yellow corner flag waving gently on field
+1. **Smiling star waving hello** — cute yellow star character raising one hand warmly
+2. **Star character giving double thumbs up** — happy golden star cheering with bright grin
+3. **Star buddy jumping joyfully in air** — excited star character leaping with sparkles around
+4. **Star character reading open book** — cute star wearing glasses holding colorful storybook
+5. **Star buddy typing on silver laptop** — focused star character working calmly at desk
+6. **Star character holding winner trophy** — proud smiling star lifting shiny gold cup
+7. **Sleepy star wearing cozy nightcap** — gentle yellow star yawning on fluffy white cloud
+8. **Star character holding idea lightbulb** — clever star snapping fingers beside glowing yellow bulb
+9. **Star buddy waving tiny green flag** — cheerful star character marching forward happily
+10. **Star character hugging red heart** — sweet golden star holding big bright heart
+11. **Star buddy wearing cool sunglasses** — confident star character posing calmly with arms crossed
+12. **Star character holding wooden pencil** — creative star sketching notes on tall paper pad
+13. **Star buddy riding small red scooter** — playful star wearing safety helmet zipping forward
+14. **Star character sipping warm coffee mug** — relaxed star smiling calmly beside steaming cup
+15. **Star buddy listening on headphones** — happy star swaying smoothly to favorite music
+16. **Star character watering green sprout** — caring star pouring water onto tiny potted plant
+17. **Star buddy pointing at presentation chart** — teacher star gesturing cleanly toward rising graph
+18. **Star character cheering with megaphone** — energetic star calling out happy team message
+19. **Star buddy snapping photo with camera** — traveler star holding black retro camera smiling
+20. **Star character carrying school backpack** — ready star student walking cheerfully toward class
+21. **Star buddy balancing on one foot** — playful star stretching cheerfully in morning exercise
+22. **Star character peeking behind checklist** — cute star holding giant paper list with green ticks
+23. **Star buddy painting on canvas easel** — artist star holding brush and colorful palette
+24. **Star character wearing graduation cap** — proud graduate star holding rolled ribbon diploma
+25. **Star buddy juggling three colorful balls** — talented star entertaining friends with big smile
+26. **Star character winking with peace sign** — friendly star tilting gently in playful greeting pose
+27. **Star buddy holding umbrella in rain** — dry smiling star standing beneath yellow umbrella
+28. **Star character baking tray of cookies** — chef star wearing tiny white hat holding treats
+29. **Star buddy floating with colorful balloons** — happy star drifting up holding three party balloons
+30. **Two star buddies high-fiving together** — pair of cheerful stars clapping hands in celebration
 
 #### Composition Notes
 - Full standalone character, object, and scene illustrations ready for any slide
 - Every item works on its own for slide cards, cover accents, stickers, or social posts
-- Good mix of single items, friendly characters, tools, and simple scenes
+- Good mix of single items, friendly characters, objects, and simple scenes
 
 #### Reference Prompt
-Hand-drawn brush illustration set of sport & fitness — boy kicking black-and-white soccer ball, girl shooting orange basketball, runner crossing finish tape ribbon, swimmer gliding with blue goggles, black-and-white classic soccer ball, bright orange textured basketball, yellow tennis ball and racket, pair of white badminton shuttlecocks, and related standalone elements. Warm organic color palette of dark charcoal ink, sage green, mustard yellow, warm coral, and soft cream. Expressive hand-drawn brush linework with playful casual shapes and light flat color fills. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.
+Hand-drawn brush illustration set of star character with many poses — smiling star waving hello, star character giving double thumbs up, star buddy jumping joyfully in air, star character reading open book, star buddy typing on silver laptop, star character holding winner trophy, sleepy star wearing cozy nightcap, star character holding idea lightbulb, and related standalone elements. Warm organic color palette of dark charcoal ink, sage green, mustard yellow, warm coral, and soft cream. Expressive hand-drawn brush linework with playful casual shapes and light flat color fills. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.

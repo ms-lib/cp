@@ -145,46 +145,46 @@
 ### PAGE 11 - RESOURCE PAGE (ILLUSTRATION ELEMENTS)
 **Layout:** Resource page (Canva reusable illustration set)  
 **Visual Style:** Hand-Drawn Brush Illustration  
-**Illustration Theme:** Fruits & Fresh Harvest  
+**Illustration Theme:** Beauty & Skincare  
 
 #### Elements (30)
 Each is a complete standalone illustration or scene matching this theme, not a fragment.
 
-1. **Crisp shiny red orchard apple** — round bright red apple topped with crisp green leaf
-2. **Curved ripe yellow banana bunch** — three sweet golden bananas joined cleanly at top stem
-3. **Sweet red strawberry with green cap** — plump berry dotted neatly with tiny yellow seeds
-4. **Juicy red watermelon wedge slice** — triangle slice showing green rind and tiny black seeds
-5. **Golden ripe tropical mango fruit** — smooth orange-yellow mango resting beside green leaf
-6. **Crown-topped golden sweet pineapple** — patterned yellow pineapple with spiky green crown leaves
-7. **Bunch of deep purple sweet grapes** — plump round grapes hanging cleanly from curly green vine
-8. **Bright juicy orange with sliced half** — round citrus orange beside vibrant wedge half
-9. **Pair of shiny red twin cherries** — two glossy sweet cherries joined on curved green stem
-10. **Halved creamy green avocado fruit** — fresh split green avocado showing smooth round brown seed
-11. **Soft fuzzy pink-orange ripe peach** — sweet summer peach decorated with small green leaf
-12. **Cluster of plump blue blueberries** — handful of round dark-blue berries with tiny leaves
-13. **Green fuzzy kiwi cut cleanly open** — halved brown kiwi revealing bright green seeded center
-14. **Tall golden pear with green leaf** — classic bell-shaped orchard pear resting calmly upright
-15. **Sunny yellow lemon and half wedge** — bright tart lemon sitting beside juicy sliced wheel
-16. **Sweet orange papaya cut lengthwise** — halved tropical fruit showing neat dark round seeds
-17. **Bright pink scaled dragon fruit** — vivid magenta fruit halved cleanly with speckled white flesh
-18. **Ruby red open pomegranate fruit** — cracked crimson fruit revealing sparkling red seed jewels
-19. **Brown hairy coconut split with milk** — halved tropical coconut showing pure white fresh meat
-20. **Deep purple ripe orchard plum** — smooth round purple plum dusted softly with dew
-21. **Sweet fuzzy golden apricot pair** — two small orange apricots resting beside green sprig
-22. **Slice of bright green honeydew melon** — cool pale green melon wedge ready for summer snack
-23. **Crisp red pomegranate and orange bowl** — colorful woven basket overflowing with fresh mixed fruit
-24. **Fresh red raspberry berry trio** — three bumpy crimson raspberries clustered with tiny leaf
-25. **Tangy green lime wedges on plate** — bright zesty green limes cut cleanly into quarters
-26. **Exotic spiky red rambutan fruit** — cute hairy crimson fruit beside peeled white lychee
-27. **Yellow starfruit cut into star slices** — golden tropical carambola showing neat five-point slices
-28. **Deep purple fig halved softly** — tear-shaped fig revealing sweet rosy pink center
-29. **Basket of freshly picked blackberries** — dark shiny berries heaped cleanly in small wood punnet
-30. **Cantaloupe melon slice with sweet flesh** — orange juicy melon wedge resting on clean plate
+1. **Classic red velvet lipstick tube** — shiny gold case twisted open showing bright crimson tip
+2. **Soft pink powder blush brush** — fluffy wooden makeup brush dusted gently with rose
+3. **Open rose-gold pocket mirror compact** — round vanity mirror showing smooth pressed face powder
+4. **Twelve-shade pastel eyeshadow palette** — open beauty case displaying warm coral and neutral squares
+5. **Crystal glass bow perfume bottle** — pretty pink fragrance bottle topped with shiny gold cap
+6. **Black mascara tube with spiral wand** — sleek lash bottle standing beside neat applicator wand
+7. **Glossy coral nail polish bottle** — square glass bottle resting beside tiny polish drop
+8. **Frosted glass face cream jar** — uncapped skincare moisturizer jar showing smooth white cream
+9. **Shiny pink lip gloss applicator tube** — clear tube showing rosy shimmer gloss inside
+10. **Peach teardrop makeup blending sponge** — soft bouncy beauty sponge sitting upright in holder
+11. **Golden dropper bottle of face serum** — clean glass bottle releasing single glowing serum drop
+12. **Pastel pink heart handheld mirror** — cute vanity mirror resting smoothly on wooden tray
+13. **Rosewater facial hydrating mist spray** — translucent spray bottle emitting cool fine water mist
+14. **Glass jar filled with cotton rounds** — tidy vanity canister holding fluffy white pads
+15. **Set of five matching eye brushes** — neat row of soft cream brushes fanned cleanly
+16. **Silver eyelash curler with pink pad** — curved metal lash press tool lying neatly flat
+17. **Green jade stone facial massage roller** — smooth double-head stone roller for calm morning care
+18. **Tinted yellow morning sunscreen tube** — handy skincare squeeze tube beside tiny sun badge
+19. **Pink silk spa sleep eye mask** — soft fluffy spa headband resting neatly beside mask
+20. **Foil packet hydrating sheet mask** — pastel skincare pouch decorated with soothing green aloe
+21. **Clear bottle of gentle micellar cleanser** — tall clean bottle resting beside fresh damp pad
+22. **Wooden wide-tooth hair detangling comb** — smooth wood comb resting beside satin hair scrunchie
+23. **Cute berry tinted lip balm stick** — pastel fruit lip care tube twisted slightly open
+24. **Quilted lavender travel makeup pouch** — zippered beauty bag holding lipstick and pocket mirror
+25. **Round plush white powder puff** — soft velvet puff resting inside mint beauty box
+26. **Champagne glow highlighter powder pan** — shiny round compact catching bright soft shimmer
+27. **Slanted rose-gold eyebrow tweezers** — precision beauty tweezers lying neatly side by side
+28. **Cream cheek tint pot opened cleanly** — round coral jar showing smooth creamy rose blush
+29. **Hair dryer blowing warm gentle air** — pastel pink salon dryer resting beside round brush
+30. **Clear acrylic tray with skincare set** — organized vanity tray displaying bottle, cream, and perfume
 
 #### Composition Notes
 - Full standalone character, object, and scene illustrations ready for any slide
 - Every item works on its own for slide cards, cover accents, stickers, or social posts
-- Good mix of single items, friendly characters, tools, and simple scenes
+- Good mix of single items, friendly characters, objects, and simple scenes
 
 #### Reference Prompt
-Hand-drawn brush illustration set of fruits & fresh harvest — crisp shiny red orchard apple, curved ripe yellow banana bunch, sweet red strawberry with green cap, juicy red watermelon wedge slice, golden ripe tropical mango fruit, crown-topped golden sweet pineapple, bunch of deep purple sweet grapes, bright juicy orange with sliced half, and related standalone elements. Warm organic color palette of dark charcoal ink, sage green, mustard yellow, warm coral, and soft cream. Expressive hand-drawn brush linework with playful casual shapes and light flat color fills. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.
+Hand-drawn brush illustration set of beauty & skincare — classic red velvet lipstick tube, soft pink powder blush brush, open rose-gold pocket mirror compact, twelve-shade pastel eyeshadow palette, crystal glass bow perfume bottle, black mascara tube with spiral wand, glossy coral nail polish bottle, frosted glass face cream jar, and related standalone elements. Warm organic color palette of dark charcoal ink, sage green, mustard yellow, warm coral, and soft cream. Expressive hand-drawn brush linework with playful casual shapes and light flat color fills. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.

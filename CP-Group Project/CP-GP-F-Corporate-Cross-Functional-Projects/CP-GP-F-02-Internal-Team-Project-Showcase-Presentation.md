@@ -145,46 +145,46 @@
 ### PAGE 11 - RESOURCE PAGE (ILLUSTRATION ELEMENTS)
 **Layout:** Resource page (Canva reusable illustration set)  
 **Visual Style:** Flat Cartoon Illustration  
-**Illustration Theme:** Artist & Studio Tools  
+**Illustration Theme:** Music  
 
 #### Elements (30)
 Each is a complete standalone illustration or scene matching this theme, not a fragment.
 
-1. **Artist painting on wooden easel** — smiling painter holding brush beside colorful sunset canvas
-2. **Designer sketching on digital tablet** — creative illustrator drawing smoothly with white stylus
-3. **Girl mixing paint on palette** — artist testing bright orange and teal paint dots
-4. **Boy holding tall rolled posters** — young designer carrying colorful rolled prints happily
-5. **Wooden painter thumb palette** — oval board holding six bright blobs of acrylic paint
-6. **Jar of assorted paintbrushes** — mason jar packed with flat, round, and fan brushes
-7. **Standing wooden A-frame easel** — classic wood studio stand holding blank white canvas
-8. **Box of bright watercolor pans** — open metal tin showing twelve colorful paint squares
-9. **Squeezed red and blue paint tubes** — two rolled metal oil paint tubes beside palette knife
-10. **Crisp artist sketchbook open flat** — heavy paper pad showing neat flower pencil sketch
-11. **Rainbow stack of colored pencils** — twelve wooden sharpened pencils fanned out neatly
-12. **Set of bright alcohol art markers** — six thick chisel-tip markers standing in tray
-13. **Stainless steel painting knife** — angled diamond trowel beside thick dab of yellow paint
-14. **White ceramic rinse water cup** — clean paint water tumbler stained lightly with teal swirls
-15. **Wooden poseable studio mannequin** — small jointed wooden figure standing on desk
-16. **Pair of sharp craft scissors** — bright orange handle scissors resting beside colored paper
-17. **Bottle of craft paper glue** — clean white glue bottle beside colorful cut-out stars
-18. **Colorful origami paper cranes** — three folded red, yellow, and blue paper birds
-19. **Roll of patterned washi tape** — three cute pastel masking tapes stacked neatly
-20. **Clay pottery bowl on spinning wheel** — wet terracotta clay pot shaped gently on wheel
-21. **Clean white art apron with pockets** — canvas apron holding extra pencils and small rag
-22. **Color wheel swatch fan deck** — fanned rainbow paint chip cards showing bright shades
-23. **Desk clip lamp shining warmly** — adjustable orange metal lamp lighting drawing corner
-24. **Pencil sharpener and pink eraser** — tidy two-hole metal sharpener next to soft eraser
-25. **Linoleum carving block and roller** — green craft print pad beside rubber ink brayer
-26. **Framed leaf art wall print** — simple oak frame holding clean botanical painting
-27. **Spray fixative bottle and charcoal** — black vine charcoal sticks next to blending stump
-28. **Woven studio basket of yarn** — colorful knitting yarn balls in cozy wicker basket
-29. **Glass jar of shiny gold glitter** — craft shelf jar holding colorful paper confetti
-30. **Sturdy black portfolio carry case** — zipped art folder protecting finished poster boards
+1. **Classic wooden acoustic folk guitar** — warm brown six-string guitar resting upright cleanly
+2. **Bright yellow and black grand piano** — opened concert piano showing crisp black-and-white keys
+3. **Pair of pastel wireless headphones** — over-ear music headphones bouncing gently with notes
+4. **Shiny silver stage singing microphone** — classic handheld mic trailing cheerful floating music notes
+5. **Red and white rock electric guitar** — sleek double-cut guitar beside small practice amp
+6. **Full acoustic drum kit with cymbals** — snare, bass drum, and shiny brass cymbals arranged neatly
+7. **Golden brass concert jazz saxophone** — curved shiny sax gleaming smoothly with pearl keys
+8. **Warm brown violin with wooden bow** — classic orchestral fiddle resting diagonally across bow
+9. **Spinning black vinyl record turntable** — retro wooden player spinning classic LP disc cleanly
+10. **Bright brass marching band trumpet** — shiny three-valve horn gleaming with crisp music notes
+11. **Portable blue wireless Bluetooth speaker** — compact rounded speaker pulsing cleanly with rhythm waves
+12. **Wooden ukulele with bright floral stripe** — small four-string island guitar ready for sunny strumming
+13. **Sheet music book on metal stand** — open songbook displaying crisp treble clef and notes
+14. **Cheerful girl singing into microphone** — smiling singer wearing headphones holding silver mic
+15. **Boy strumming wooden acoustic guitar** — happy young musician sitting on stool playing chords
+16. **Colorful cassette tape with ribbon** — retro plastic music tape labeled neatly with marker
+17. **Wooden xylophone with pair of mallets** — rainbow rainbow-bar percussion toy resting beside sticks
+18. **Classic wooden tambourine with jingles** — round hand drum edged neatly with shiny silver discs
+19. **Long shiny silver concert flute** — slender woodwind instrument resting horizontally on velvet
+20. **Wooden triangle metronome ticking steady** — classic brass-pendulum tempo keeper on piano top
+21. **Bright red accordion squeeze box** — playful pleated folk instrument with ivory piano keys
+22. **Pair of wooden percussion maracas** — striped colorful shaker gourds dancing with music notes
+23. **Two-tone black studio mixer console** — neat soundboard showing tidy sliding fader knobs
+24. **Golden concert harp with taut strings** — tall carved wooden frame glowing cleanly with strings
+25. **Smartphone playing green music playlist** — clean phone screen showing play button and notes
+26. **Bright brass French horn coil** — smooth circular orchestral horn gleaming brightly
+27. **Pair of crisp wooden drumsticks** — crossed hickory sticks resting over small snare drum
+28. **Floating eighth and quarter music notes** — playful black and colored notes dancing in curve
+29. **Street busker playing lively cello** — smiling cellist sitting outdoors beside open instrument case
+30. **Cozy vinyl record stack in sleeve** — three colorful album jackets peeking out neatly
 
 #### Composition Notes
 - Full standalone character, object, and scene illustrations ready for any slide
 - Every item works on its own for slide cards, cover accents, stickers, or social posts
-- Good mix of single items, friendly characters, tools, and simple scenes
+- Good mix of single items, friendly characters, objects, and simple scenes
 
 #### Reference Prompt
-Flat cartoon illustration set of artist & studio tools — artist painting on wooden easel, designer sketching on digital tablet, girl mixing paint on palette, boy holding tall rolled posters, wooden painter thumb palette, jar of assorted paintbrushes, standing wooden a-frame easel, box of bright watercolor pans, and related standalone elements. Bright modern color palette of warm orange, navy blue, sunny yellow, soft teal, and cream white. Rounded friendly cartoon shapes, clean simple shapes, smooth flat color fills without heavy texture. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.
+Flat cartoon illustration set of music — classic wooden acoustic folk guitar, bright yellow and black grand piano, pair of pastel wireless headphones, shiny silver stage singing microphone, red and white rock electric guitar, full acoustic drum kit with cymbals, golden brass concert jazz saxophone, warm brown violin with wooden bow, and related standalone elements. Bright modern color palette of warm orange, navy blue, sunny yellow, soft teal, and cream white. Rounded friendly cartoon shapes, clean simple shapes, smooth flat color fills without heavy texture. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.

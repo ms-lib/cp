@@ -145,46 +145,46 @@
 ### PAGE 11 - RESOURCE PAGE (ILLUSTRATION ELEMENTS)
 **Layout:** Resource page (Canva reusable illustration set)  
 **Visual Style:** Hand-Drawn Brush Illustration  
-**Illustration Theme:** Makeup & Beauty Care  
+**Illustration Theme:** Wedding  
 
 #### Elements (30)
 Each is a complete standalone illustration or scene matching this theme, not a fragment.
 
-1. **Classic red velvet lipstick tube** — shiny gold case twisted open showing bright crimson tip
-2. **Fluffy pink powder blush brush** — soft wooden handle makeup brush dusted gently with rose
-3. **Round rose-gold compact mirror** — open pocket mirror showing pressed powder puff inside
-4. **Twelve-shade eyeshadow palette** — open pastel beauty case showing warm neutral and coral squares
-5. **Clear crystal glass perfume bottle** — elegant pink fragrance flacon topped with gold bow cap
-6. **Black mascara wand and tube** — sleek lash bottle beside neat spiral applicator brush
-7. **Glossy coral nail polish bottle** — square glass bottle with black cap beside tiny polish drop
-8. **Cream skincare moisturizer jar** — frosted glass jar uncapped showing silky white cream
-9. **Shiny pink lip gloss wand tube** — clear tube showing glittery rose gloss and soft tip
-10. **Teardrop peach makeup blending sponge** — soft bouncy beauty sponge sitting upright in holder
-11. **Dual-ended eyebrow brush pencil** — slim brown brow pencil featuring neat spoolie brush
-12. **Dropper bottle of golden face serum** — clean glass skincare bottle releasing single glowing drop
-13. **Pastel handheld vanity heart mirror** — cute pink mirror held upright by smooth handle
-14. **Refreshing rosewater facial mist spray** — sleek translucent spray bottle emitting fine cool mist
-15. **Glass jar of soft cotton rounds** — tidy vanity canister holding fluffy white cotton pads
-16. **Set of five slim eye brushes** — neat row of matching cream makeup brushes fanned out
-17. **Curling eyelash metal press tool** — silver lash curler with soft pink rubber cushion pad
-18. **Round jar of tinted cheek cream** — cute coral compact pot showing smooth creamy blush
-19. **Wooden wide-tooth hair detangling comb** — smooth peach wood comb resting beside silk hair tie
-20. **Tinted moisturizing sunscreen tube** — sunny yellow skincare squeeze tube ready for morning
-21. **Pink silk sleep eye mask and band** — soft fluffy spa headband resting neatly beside silk mask
-22. **Sheet facial hydration mask packet** — clean pastel foil skincare pouch decorated with aloe leaf
-23. **Slanted metal eyebrow tweezers** — precision rose-gold beauty tweezers lying cleanly flat
-24. **Chubby tinted berry lip balm stick** — cute pastel fruit lip care tube twisted slightly up
-25. **Mini travel beauty makeup zip bag** — quilted lavender pouch holding brushes and small mirror
-26. **Jade stone facial roller tool** — smooth green double-head roller used for calm skincare
-27. **Clear bottle of gentle micellar water** — tall clean cleanser bottle next to soft cotton pad
-28. **Dusting powder puff in velvet box** — round plush white puff resting inside mint beauty box
-29. **Glittery highlighter shimmer pan** — glowing champagne compact case catching bright light
-30. **Clean organized acrylic vanity tray** — neat clear tray arranging perfume, cream, and lipstick
+1. **Happy bride and groom holding hands** — smiling couple standing together in white gown and suit
+2. **Pair of shiny gold wedding rings** — two interlocked golden bands sparkling softly together
+3. **Floral wooden wedding arch with roses** — graceful ceremony arch draped with white and pink blooms
+4. **Three-tier white frosted wedding cake** — elegant floral cake topped cleanly with tiny gold topper
+5. **Hand-tied white rose bridal bouquet** — fresh white roses and eucalyptus wrapped in satin ribbon
+6. **Two champagne flutes toasting cheers** — crystal celebration glasses clinking softly with tiny bubbles
+7. **Folded cream wedding invitation envelope** — elegant card sealed neatly with wax gold stamp
+8. **Classic vintage white wedding car** — decorated getaway car trailing tin cans and ribbon
+9. **Two flying white peace doves** — graceful pair of birds carrying olive twig ribbon
+10. **Warm glowing fairy-light reception tent** — cozy outdoor canopy lit softly for evening dinner
+11. **Boutonniere white rose for suit lapel** — tiny fresh flower pinned neatly with satin tie
+12. **Wooden welcome wedding easel sign** — floral painted board greeting guests to celebration
+13. **Cute flower girl scattering petals** — smiling little girl tossing pink rose petals from basket
+14. **Ring bearer carrying velvet ring pillow** — proud little boy holding white satin cushion carefully
+15. **Couple dancing happily under warm lights** — bride and groom twirling gracefully on wooden floor
+16. **Two white ceramic wedding mugs** — matching bride and groom cups resting on saucer
+17. **Velvet ring box opened cleanly** — tiny emerald velvet case revealing sparkling diamond ring
+18. **Round guest table with floral centerpiece** — clean white linen dining table set with golden plates
+19. **Bride holding bouquet smiling warmly** — radiant bride posing happily in flowing lace veil
+20. **Groom adjusting neat black bow tie** — smiling groom wearing crisp suit and rose lapel
+21. **Wooden seating chart frame with cards** — tidy reception board listing colorful table assignments
+22. **Warm sparklers glowing during send-off** — guests holding golden sparklers over happy walking couple
+23. **Vintage polaroid camera snapping memories** — pastel instant camera beside smiling couple snapshot
+24. **Small boxed wedding favor candies** — tied pastel ribbon gift boxes stacked neatly for guests
+25. **Cozy outdoor garden aisle with petals** — white runner lined neatly with blooming flower jars
+26. **Pair of white pearl wedding shoes** — delicate satin bridal heels resting beside lace veil
+27. **Gold calligraphy place card on napkin** — folded cream dining napkin topped with name card
+28. **Heart-shaped red confetti shower** — tiny paper hearts floating gently over happy celebration
+29. **Cute cake topper silhouette of couple** — sweet golden heart topper resting on whipped cream
+30. **Newlywed couple driving away waving** — happy pair smiling inside decorated vintage car
 
 #### Composition Notes
 - Full standalone character, object, and scene illustrations ready for any slide
 - Every item works on its own for slide cards, cover accents, stickers, or social posts
-- Good mix of single items, friendly characters, tools, and simple scenes
+- Good mix of single items, friendly characters, objects, and simple scenes
 
 #### Reference Prompt
-Hand-drawn brush illustration set of makeup & beauty care — classic red velvet lipstick tube, fluffy pink powder blush brush, round rose-gold compact mirror, twelve-shade eyeshadow palette, clear crystal glass perfume bottle, black mascara wand and tube, glossy coral nail polish bottle, cream skincare moisturizer jar, and related standalone elements. Warm organic color palette of dark charcoal ink, sage green, mustard yellow, warm coral, and soft cream. Expressive hand-drawn brush linework with playful casual shapes and light flat color fills. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.
+Hand-drawn brush illustration set of wedding — happy bride and groom holding hands, pair of shiny gold wedding rings, floral wooden wedding arch with roses, three-tier white frosted wedding cake, hand-tied white rose bridal bouquet, two champagne flutes toasting cheers, folded cream wedding invitation envelope, classic vintage white wedding car, and related standalone elements. Warm organic color palette of dark charcoal ink, sage green, mustard yellow, warm coral, and soft cream. Expressive hand-drawn brush linework with playful casual shapes and light flat color fills. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.

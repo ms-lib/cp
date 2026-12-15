@@ -145,46 +145,46 @@
 ### PAGE 11 - RESOURCE PAGE (ILLUSTRATION ELEMENTS)
 **Layout:** Resource page (Canva reusable illustration set)  
 **Visual Style:** Hand-Drawn Brush Illustration  
-**Illustration Theme:** Chef & Kitchen Tools  
+**Illustration Theme:** Fashion  
 
 #### Elements (30)
 Each is a complete standalone illustration or scene matching this theme, not a fragment.
 
-1. **Smiling chef stirring big pot** — happy cook in tall white hat stirring warm soup pot
-2. **Female chef holding fresh tray** — chef carrying warm baked bread loaves on wooden board
-3. **Chef tossing veggies in pan** — cook smiling while flipping colorful chopped veggies in skillet
-4. **Chef seasoning a salad bowl** — friendly chef sprinkling herbs over bright green bowl
-5. **Tall white pleated chef hat** — classic puffy cotton cook toque standing upright
-6. **Sharp stainless chef knife** — clean kitchen blade with dark wooden handle on board
-7. **Wooden round cutting board** — warm wood chopping board with handy hanging hole
-8. **Deep red soup stockpot** — two-handled cooking pot with silver lid resting on top
-9. **Nonstick frying skillet pan** — wide black pan holding a sunny-side-up fried egg
-10. **Wire balloon kitchen whisk** — shiny steel whisk ready for mixing batter
-11. **Wooden cooking spoon and spatula** — crossed bamboo spoon and slotted turner set
-12. **Rolling pin with flour dust** — smooth wooden dough roller resting on dusted counter
-13. **Clean glass measuring cup** — clear jug marked with red cup lines for liquids
-14. **Colorful nesting mixing bowls** — stack of three bright ceramic bowls on kitchen shelf
-15. **Box metal cheese grater** — four-sided kitchen grater with sturdy top handle
-16. **Red fabric kitchen apron** — tied cotton cooking apron with handy front pocket
-17. **Padded oven mitt pair** — quilted heat gloves decorated with neat stripes
-18. **Silver soup serving ladle** — deep round metal ladle ready for stews
-19. **Digital kitchen timer dial** — round white timer set calmly for fifteen minutes
-20. **Glass olive oil pour bottle** — clear kitchen cruet bottle filled with golden oil
-21. **Salt and pepper wooden mills** — pair of classic turned wood spice grinders
-22. **Mesh wire kitchen strainer** — round fine sieve resting inside ceramic bowl
-23. **Electric stand cake mixer** — pastel kitchen mixer holding steel dough bowl
-24. **Striped cotton dish towel** — folded absorbent kitchen cloth hanging beside sink
-25. **Mortar and pestle herb grinder** — stone kitchen bowl used for crushing garlic and herbs
-26. **Metal vegetable peeler tool** — simple Y-shaped kitchen peeler beside fresh carrot
-27. **Pastry brush and muffin tin** — six-cup baking pan beside soft wooden butter brush
-28. **Wooden pepper spice rack** — small counter rack holding six labeled herb jars
-29. **Clean chef recipe notebook** — open kitchen notebook covered with neat ingredient notes
-30. **Warm steamed dumpling basket** — woven bamboo steamer stacked neatly on dining tray
+1. **Classic blue denim jacket on hanger** — tailored indigo jacket with neat metal button pockets
+2. **Flowing yellow floral summer dress** — breezy sleeveless dress decorated with tiny white daisies
+3. **Pair of crisp white canvas sneakers** — clean everyday lace-up shoes angled neatly forward
+4. **Stylish leather crossbody shoulder bag** — tan structured handbag featuring shiny gold buckle
+5. **Cozy oversized cream knit sweater** — soft ribbed wool pullover folded neatly on shelf
+6. **Dark tortoiseshell cat-eye sunglasses** — stylish retro frames gleaming gently in daylight
+7. **Classic pleated plaid school skirt** — neat navy-and-red tartan skirt hanging cleanly
+8. **Warm striped woven winter scarf** — cozy fringed knit scarf draped softly beside mittens
+9. **Wide-brimmed tan felt sun hat** — chic rounded hat trimmed cleanly with black ribbon
+10. **Tailored beige double-breasted trench coat** — classic belted coat hanging upright on wood hanger
+11. **High-waisted straight-leg blue jeans** — clean folded everyday denim pants on shelf
+12. **Pair of shiny black ankle boots** — sleek leather boots with sturdy low wooden heels
+13. **Silk patterned neck scarf square** — colorful paisley scarf knotted cleanly for handbag
+14. **Crisp white button-down cotton shirt** — pressed collared shirt hanging cleanly beside tie
+15. **Leather waist belt with gold buckle** — coiled brown belt punched cleanly with neat holes
+16. **Pair of dangling pearl gold earrings** — delicate round white pearls on simple gold hooks
+17. **Classic wristwatch with tan strap** — clean round gold watch face showing tidy hands
+18. **Soft pastel pink canvas tote bag** — roomy everyday shoulder bag holding magazine and scarf
+19. **Cozy patterned wool winter socks** — two warm striped socks tucked neatly together
+20. **Boy wearing cool layered hoodie outfit** — stylish young model standing casually in sneakers
+21. **Girl posing in striped blazer set** — confident young woman carrying neat tan handbag
+22. **Wooden boutique clothing display rack** — tidy garment rail holding colorful hanging outfits
+23. **Tailor tape measure and sewing mannequin** — studio dress form wrapped neatly with yellow tape
+24. **Pair of cozy fuzzy home slippers** — soft cream slip-on house shoes resting side by side
+25. **Baseball cap in crisp forest green** — clean curved cotton cap ready for sunny walk
+26. **Sleek black leather backpack purse** — compact everyday commuter bag with gold zippers
+27. **Soft pleated coral evening maxi dress** — graceful long dress hanging neatly on brass hanger
+28. **Striped nautical long-sleeve Breton top** — classic navy-and-white cotton shirt folded flat
+29. **Pair of sporty retro high-top sneakers** — bold red-and-white canvas shoes with crisp laces
+30. **Jewelry stand holding rings and necklace** — wooden vanity tree displaying delicate gold chains
 
 #### Composition Notes
 - Full standalone character, object, and scene illustrations ready for any slide
 - Every item works on its own for slide cards, cover accents, stickers, or social posts
-- Good mix of single items, friendly characters, tools, and simple scenes
+- Good mix of single items, friendly characters, objects, and simple scenes
 
 #### Reference Prompt
-Hand-drawn brush illustration set of chef & kitchen tools — smiling chef stirring big pot, female chef holding fresh tray, chef tossing veggies in pan, chef seasoning a salad bowl, tall white pleated chef hat, sharp stainless chef knife, wooden round cutting board, deep red soup stockpot, and related standalone elements. Warm organic color palette of dark charcoal ink, sage green, mustard yellow, warm coral, and soft cream. Expressive hand-drawn brush linework with playful casual shapes and light flat color fills. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.
+Hand-drawn brush illustration set of fashion — classic blue denim jacket on hanger, flowing yellow floral summer dress, pair of crisp white canvas sneakers, stylish leather crossbody shoulder bag, cozy oversized cream knit sweater, dark tortoiseshell cat-eye sunglasses, classic pleated plaid school skirt, warm striped woven winter scarf, and related standalone elements. Warm organic color palette of dark charcoal ink, sage green, mustard yellow, warm coral, and soft cream. Expressive hand-drawn brush linework with playful casual shapes and light flat color fills. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.

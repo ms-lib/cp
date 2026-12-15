@@ -145,46 +145,46 @@
 ### PAGE 11 - RESOURCE PAGE (ILLUSTRATION ELEMENTS)
 **Layout:** Resource page (Canva reusable illustration set)  
 **Visual Style:** Flat Cartoon Illustration  
-**Illustration Theme:** Doctor & Medical Equipment  
+**Illustration Theme:** Flowers  
 
 #### Elements (30)
 Each is a complete standalone illustration or scene matching this theme, not a fragment.
 
-1. **Smiling female doctor waving hello** — friendly doctor in white coat with stethoscope around neck
-2. **Male doctor holding patient clipboard** — smiling doctor pointing at a simple health checklist
-3. **Doctor listening with stethoscope** — caring doctor checking a friendly teddy bear patient
-4. **Doctor checking bright tablet chart** — physician holding a clean medical tablet with heart icon
-5. **Silver medical stethoscope** — classic curved doctor stethoscope with round chest piece
-6. **Digital clinical thermometer** — clean white thermometer showing normal green check screen
-7. **Red cross first-aid carry case** — white medical box with bright red cross and sturdy handle
-8. **Sticky bandage strip pair** — two clean peach adhesive bandages crossed neatly
-9. **Orange vitamin pill bottle** — clear medicine jar filled with cheerful yellow round tablets
-10. **Glass medicine dropper bottle** — tiny amber bottle with rubber squeeze dropper beside spoon
-11. **Blue medical face mask** — folded protective ear-loop mask with neat soft pleats
-12. **Blood pressure arm cuff** — wrap cuff attached by tube to simple round gauge
-13. **Clean medical clipboard and pen** — wooden clipboard holding blank chart and blue click pen
-14. **Laboratory table microscope** — neat medical microscope resting on flat clean base
-15. **Test tube rack with samples** — three clear glass tubes sitting upright in wooden stand
-16. **Bright white ambulance van** — friendly medical van marked with clean red cross badge
-17. **Cozy hospital checkup bed** — clean clinic bed with neatly folded pillow and blanket
-18. **Vision eye chart poster** — simple wall chart displaying big clean E letter lines
-19. **Heart monitor screen wave** — small bedside monitor displaying steady green heartbeat line
-20. **Medical syringe with cap** — clean plastic checkup syringe resting beside cotton ball
-21. **Doctor reflex knee hammer** — classic triangular rubber checkup hammer with silver handle
-22. **Compact ear otoscope tool** — handheld clinic ear light with bright yellow lens tip
-23. **Foldable medical wheelchair** — light blue rolling clinic chair with clean rubber wheels
-24. **Liquid cough syrup spoon** — clear measuring spoon resting beside neat medicine cup
-25. **Pair of clean clinic gloves** — two light blue protective gloves lying flat side by side
-26. **White doctor coat on hanger** — pressed medical lab coat with pocket pen hanging neatly
-27. **Crutches leaning against wall** — pair of lightweight silver walking crutches with soft pads
-28. **Healthy apple and stethoscope** — bright red apple sitting inside curved doctor stethoscope
-29. **Small ice pack pouch** — blue reusable cooling compress bag tied cleanly at top
-30. **Medical health file folder** — clean blue folder labeled with bright red heart tab
+1. **Tall sunny yellow sunflower** — bright big sunflower with brown center and green leaves
+2. **Three pink tulips tied with ribbon** — fresh spring bouquet wrapped neatly in kraft paper
+3. **Classic red garden rose stem** — blooming crimson rose with crisp green leaves
+4. **Cheerful white daisy flower bunch** — fresh wild daisies with sunny yellow centers
+5. **Tied purple lavender sprig bundle** — fragrant violet stems wrapped cleanly with twine
+6. **Pink cherry blossom branch** — delicate five-petal blooms along curved brown twig
+7. **Floating pink lotus on green leaf** — calm water flower resting smoothly on wide pad
+8. **Cream trumpet lily on green stem** — graceful white lily with golden stamen glowing
+9. **Soft blue hydrangea cluster** — full fluffy round bloom of tiny sky-blue petals
+10. **Fluffy pink garden peony bloom** — layered soft petals opening brightly in sunshine
+11. **Bright orange marigold blossom** — ruffled golden flower growing in terracotta pot
+12. **White jasmine vine blossoms** — star-shaped tiny white blooms with deep green leaves
+13. **Purple orchid in white ceramic pot** — elegant indoor bloom tied cleanly to wood stake
+14. **Yellow spring daffodil trumpet** — bright golden flower blooming beside green blades
+15. **Red meadow poppy flower swaying** — soft scarlet petals with dark center in breeze
+16. **White dandelion puff ball** — fluffy round seed head floating tiny wishes away
+17. **Curved bluebell forest flower stem** — arched green stem hanging tiny blue bell blooms
+18. **Colorful purple and yellow pansies** — trio of velvet garden flower faces blooming
+19. **Glass mason jar of wildflowers** — clear jar packed brightly with colorful meadow blooms
+20. **Watering pot pouring on flowerbed** — yellow garden can nourishing blooming sunny daisies
+21. **Woven circular daisy flower crown** — braided wreath of tiny pink buds and white petals
+22. **Sunny yellow buttercup flower patch** — glossy golden petals blooming cleanly in spring grass
+23. **Pink carnation in glass bud vase** — ruffled blossom standing upright on wooden table
+24. **Rustic flower shop wooden cart** — two-wheel cart displaying buckets of fresh cut blooms
+25. **Pressed daisy paper bookmark** — clear book ribbon decorated with flat dried flowers
+26. **Hanging ceramic pot of pearls** — green trailing plant overflowing cleanly down planter
+27. **Clover patch with four-leaf bloom** — fresh bright green clovers growing in mossy soil
+28. **Bouquet of mixed yellow and coral blooms** — cheerful wrapped floral bunch tied with ribbon
+29. **Tiny chamomile flowers on wooden tray** — dainty white blossoms gathered gently for tea
+30. **Window box overflowing with geraniums** — red and pink blooms thriving on sunny sill
 
 #### Composition Notes
 - Full standalone character, object, and scene illustrations ready for any slide
 - Every item works on its own for slide cards, cover accents, stickers, or social posts
-- Good mix of single items, friendly characters, tools, and simple scenes
+- Good mix of single items, friendly characters, objects, and simple scenes
 
 #### Reference Prompt
-Flat cartoon illustration set of doctor & medical equipment — smiling female doctor waving hello, male doctor holding patient clipboard, doctor listening with stethoscope, doctor checking bright tablet chart, silver medical stethoscope, digital clinical thermometer, red cross first-aid carry case, sticky bandage strip pair, and related standalone elements. Bright modern color palette of warm orange, navy blue, sunny yellow, soft teal, and cream white. Rounded friendly cartoon shapes, clean simple shapes, smooth flat color fills without heavy texture. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.
+Flat cartoon illustration set of flowers — tall sunny yellow sunflower, three pink tulips tied with ribbon, classic red garden rose stem, cheerful white daisy flower bunch, tied purple lavender sprig bundle, pink cherry blossom branch, floating pink lotus on green leaf, cream trumpet lily on green stem, and related standalone elements. Bright modern color palette of warm orange, navy blue, sunny yellow, soft teal, and cream white. Rounded friendly cartoon shapes, clean simple shapes, smooth flat color fills without heavy texture. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.

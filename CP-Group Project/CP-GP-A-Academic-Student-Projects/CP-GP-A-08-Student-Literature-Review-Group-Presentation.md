@@ -145,46 +145,46 @@
 ### PAGE 11 - RESOURCE PAGE (ILLUSTRATION ELEMENTS)
 **Layout:** Resource page (Canva reusable illustration set)  
 **Visual Style:** Hand-Drawn Brush Illustration  
-**Illustration Theme:** Artist & Studio Tools  
+**Illustration Theme:** Animals  
 
 #### Elements (30)
 Each is a complete standalone illustration or scene matching this theme, not a fragment.
 
-1. **Artist painting on wooden easel** — smiling painter holding brush beside colorful sunset canvas
-2. **Designer sketching on digital tablet** — creative illustrator drawing smoothly with white stylus
-3. **Girl mixing paint on palette** — artist testing bright orange and teal paint dots
-4. **Boy holding tall rolled posters** — young designer carrying colorful rolled prints happily
-5. **Wooden painter thumb palette** — oval board holding six bright blobs of acrylic paint
-6. **Jar of assorted paintbrushes** — mason jar packed with flat, round, and fan brushes
-7. **Standing wooden A-frame easel** — classic wood studio stand holding blank white canvas
-8. **Box of bright watercolor pans** — open metal tin showing twelve colorful paint squares
-9. **Squeezed red and blue paint tubes** — two rolled metal oil paint tubes beside palette knife
-10. **Crisp artist sketchbook open flat** — heavy paper pad showing neat flower pencil sketch
-11. **Rainbow stack of colored pencils** — twelve wooden sharpened pencils fanned out neatly
-12. **Set of bright alcohol art markers** — six thick chisel-tip markers standing in tray
-13. **Stainless steel painting knife** — angled diamond trowel beside thick dab of yellow paint
-14. **White ceramic rinse water cup** — clean paint water tumbler stained lightly with teal swirls
-15. **Wooden poseable studio mannequin** — small jointed wooden figure standing on desk
-16. **Pair of sharp craft scissors** — bright orange handle scissors resting beside colored paper
-17. **Bottle of craft paper glue** — clean white glue bottle beside colorful cut-out stars
-18. **Colorful origami paper cranes** — three folded red, yellow, and blue paper birds
-19. **Roll of patterned washi tape** — three cute pastel masking tapes stacked neatly
-20. **Clay pottery bowl on spinning wheel** — wet terracotta clay pot shaped gently on wheel
-21. **Clean white art apron with pockets** — canvas apron holding extra pencils and small rag
-22. **Color wheel swatch fan deck** — fanned rainbow paint chip cards showing bright shades
-23. **Desk clip lamp shining warmly** — adjustable orange metal lamp lighting drawing corner
-24. **Pencil sharpener and pink eraser** — tidy two-hole metal sharpener next to soft eraser
-25. **Linoleum carving block and roller** — green craft print pad beside rubber ink brayer
-26. **Framed leaf art wall print** — simple oak frame holding clean botanical painting
-27. **Spray fixative bottle and charcoal** — black vine charcoal sticks next to blending stump
-28. **Woven studio basket of yarn** — colorful knitting yarn balls in cozy wicker basket
-29. **Glass jar of shiny gold glitter** — craft shelf jar holding colorful paper confetti
-30. **Sturdy black portfolio carry case** — zipped art folder protecting finished poster boards
+1. **Sitting orange tabby kitten** — cute striped cat tilting head with curled tail
+2. **Happy golden puppy with blue collar** — friendly dog sitting calmly wagging fluffy tail
+3. **Chubby panda chewing green bamboo** — black and white bear sitting happily with bamboo
+4. **Clever red fox curled softly** — woodland fox with fluffy white-tipped tail smiling
+5. **Fluffy white bunny holding carrot** — sweet long-eared rabbit nibbling orange carrot
+6. **Sleepy gray koala hugging branch** — round koala resting peacefully on green tree limb
+7. **Friendly brown bear waving paw** — smiling forest bear standing calmly on green grass
+8. **Playful baby lion cub sitting** — cute yellow cub with fluffy orange mane smiling
+9. **Emperor penguin sliding on belly** — cute black-and-white bird waving tiny flippers
+10. **Wise brown owl perched at night** — big-eyed owl resting calmly under crescent moon
+11. **Green frog sitting on lily pad** — smiling pond frog next to soft pink flower
+12. **Yellow baby duckling swimming gently** — tiny duck paddling peacefully through blue ripples
+13. **Tall spotted giraffe reaching leaves** — friendly long-necked giraffe munching green treetop
+14. **Baby gray elephant spraying water** — happy little elephant lifting trunk with water drops
+15. **Playful striped orange tiger cub** — cute tiger peeking happily out of tall grass
+16. **Fluffy white sheep on green hill** — gentle woolly lamb smiling softly in meadow
+17. **Tiny hedgehog carrying red apple** — cute prickly woodland friend walking with apple
+18. **Squirrel holding big brown acorn** — fluffy-tailed squirrel sitting upright on wooden log
+19. **Pink piglet smiling happily** — cute curly-tailed piglet waving little trotters
+20. **Spotted dairy cow eating clover** — gentle black-and-white cow standing in sunny field
+21. **Colorful macaw parrot on swing** — bright red and blue bird smiling on perch
+22. **Brown sea otter floating on back** — playful otter balancing smooth seashell on tummy
+23. **Gentle white swan gliding on pond** — graceful bird curving long neck over calm water
+24. **Happy brown horse running freely** — strong friendly horse galloping across green meadow
+25. **Cute striped black-and-white zebra** — friendly zebra standing tall flicking tail calmly
+26. **Smiling baby turtle peeking out** — green box turtle poking head from patterned shell
+27. **Little deer fawn in flower meadow** — spotted young deer standing gently beside daisies
+28. **Fluffy red squirrel peeking from tree** — cute woodland squirrel looking out of oak hollow
+29. **Sleepy orange cat curled in basket** — cozy kitten napping peacefully on soft blanket
+30. **Tiny yellow canary singing on branch** — cheerful songbird perched on spring twig
 
 #### Composition Notes
 - Full standalone character, object, and scene illustrations ready for any slide
 - Every item works on its own for slide cards, cover accents, stickers, or social posts
-- Good mix of single items, friendly characters, tools, and simple scenes
+- Good mix of single items, friendly characters, objects, and simple scenes
 
 #### Reference Prompt
-Hand-drawn brush illustration set of artist & studio tools — artist painting on wooden easel, designer sketching on digital tablet, girl mixing paint on palette, boy holding tall rolled posters, wooden painter thumb palette, jar of assorted paintbrushes, standing wooden a-frame easel, box of bright watercolor pans, and related standalone elements. Warm organic color palette of dark charcoal ink, sage green, mustard yellow, warm coral, and soft cream. Expressive hand-drawn brush linework with playful casual shapes and light flat color fills. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.
+Hand-drawn brush illustration set of animals — sitting orange tabby kitten, happy golden puppy with blue collar, chubby panda chewing green bamboo, clever red fox curled softly, fluffy white bunny holding carrot, sleepy gray koala hugging branch, friendly brown bear waving paw, playful baby lion cub sitting, and related standalone elements. Warm organic color palette of dark charcoal ink, sage green, mustard yellow, warm coral, and soft cream. Expressive hand-drawn brush linework with playful casual shapes and light flat color fills. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.

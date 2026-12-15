@@ -145,46 +145,46 @@
 ### PAGE 11 - RESOURCE PAGE (ILLUSTRATION ELEMENTS)
 **Layout:** Resource page (Canva reusable illustration set)  
 **Visual Style:** Flat Cartoon Illustration  
-**Illustration Theme:** Scientist & Lab Equipment  
+**Illustration Theme:** Sea Life  
 
 #### Elements (30)
 Each is a complete standalone illustration or scene matching this theme, not a fragment.
 
-1. **Scientist holding glowing blue flask** — smiling researcher in lab coat holding round glass beaker
-2. **Female scientist looking in microscope** — researcher wearing safety glasses inspecting slide closely
-3. **Two scientists comparing lab notes** — partners pointing together at green plant sample in jar
-4. **Scientist writing on glass board** — researcher drawing simple molecule rings with blue marker
-5. **Clear glass conical Erlenmeyer flask** — wide-bottom flask filled halfway with bright aqua liquid
-6. **Graduated measuring cylinder** — tall clear lab tube marked with tidy white measurement lines
-7. **Wooden rack of colored test tubes** — four tubes holding yellow, blue, green, and orange liquids
-8. **Double-lens optical microscope** — clean white lab microscope with tidy sample stage
-9. **Clear protective safety goggles** — transparent lab eyewear resting beside clean cloth
-10. **Glass petri dish with leaf sample** — shallow round lab dish holding green sprout leaf
-11. **Digital analytical lab scale** — sleek small white lab balance weighing salt crystals
-12. **Bunsen burner with gentle blue flame** — brass lab heater resting safely on metal tripod
-13. **Liquid pipette dropper tool** — clear glass dropper releasing single water drop
-14. **White porcelain mortar and pestle** — smooth lab bowl used for grinding dry herbs
-15. **Glowing green molecule model** — balls and sticks joined cleanly in simple atom shape
-16. **Open lab observation notebook** — spiral field book covered with neat chart sketches
-17. **Glass funnel and filter paper** — clear funnel resting inside tall narrow bottle neck
-18. **Metal laboratory tweezers pair** — slim precision forceps holding tiny pebble sample
-19. **Colorful pH indicator strip card** — rainbow color strip next to small glass beaker
-20. **Spinning lab centrifuge unit** — compact white bench machine holding capped sample tubes
-21. **Clean glass magnifying hand lens** — round lens inspecting tiny soil crystals closely
-22. **White cotton scientist lab coat** — buttoned protective coat with pocket badge
-23. **Glass bottle with stopper lid** — amber chemical-safe lab jar with neat paper label
-24. **Wall periodic blocks chart** — simple colorful grid card showing element squares
-25. **Solar cell mini test panel** — tiny wired solar square lighting up bright small bulb
-26. **Weather barometer desk dial** — brass round gauge measuring calm room air pressure
-27. **Stopwatch timing lab reaction** — silver pocket timer held over clear water dish
-28. **Clean ceramic evaporation dish** — small white porcelain cup resting on lab tray
-29. **Laptop displaying clean bar chart** — research laptop showing rising green experiment bars
-30. **First-aid eye wash station sign** — bright green lab safety placard near clean sink
+1. **Gentle olive sea turtle swimming** — graceful turtle gliding smoothly over sandy ocean floor
+2. **Two blue humpback whales gliding** — big mother whale and tiny calf swimming cleanly together
+3. **Orange clownfish peeking from coral** — bright striped fish hiding playfully in pink sea anemone
+4. **Three gray dolphins leaping waves** — joyful dolphins arcing cleanly above sparkling blue water
+5. **Purple friendly octopus waving arms** — cute spotted octopus floating calmly beside seashells
+6. **Bright orange five-arm starfish** — textured sea star resting peacefully on clean rock
+7. **Smiling red beach crab walking** — cute crab scuttling sideways past spiral shell
+8. **Translucent pink moon jellyfish floating** — graceful ocean jelly drifting smoothly with soft ribbons
+9. **Tiny yellow seahorse holding kelp** — cute sea horse curling tail around green seaweed
+10. **Colorful coral reef underwater garden** — branching corals sheltering tiny bright tropical fish
+11. **Playful brown harbor seal waving** — cute spotted seal balancing gently on coastal rock
+12. **Flat blue spotted manta ray gliding** — graceful wide sea ray flying through clear water
+13. **Pink spiral conch seashell and pearl** — smooth ocean shell sitting beside tiny shiny white pearl
+14. **Friendly blue hammerhead shark swimming** — sleek ocean shark gliding calmly across deep water
+15. **School of tiny silver fish swimming** — five little shiny fish moving together in wave
+16. **Green swaying underwater kelp forest** — tall golden-green sea fronds dancing in calm current
+17. **Spiky round yellow pufferfish inflated** — cute surprised ocean fish floating with tiny fins
+18. **White seagull perched on harbor post** — coastal seabird watching calm blue waves cheerfully
+19. **Green sea grass meadow underwater** — lush ocean floor grass sheltering tiny striped fish
+20. **Red spiky lobster walking ocean floor** — clean coastal lobster stepping past mossy seabed stone
+21. **Snorkeler floating gently above reef** — swimmer watching colorful fish through clear blue mask
+22. **Plump walrus resting on cool rock** — friendly whiskered sea animal sunning near waves
+23. **Glowing blue bioluminescent wave swirl** — sparkling night ocean ripples glowing softly
+24. **Tiny hermit crab inside striped shell** — cute little crab peeking cautiously from snail home
+25. **Bright yellow angel fish swimming** — flat striped reef fish gliding beside sea fan
+26. **Two sea otters holding paws afloat** — happy brown otters drifting together in kelp bed
+27. **Rocky tidal pool with shells** — clear shallow beach pool holding starfish and anemones
+28. **Blue swordfish leaping cleanly up** — sleek fast ocean fish arcing smoothly above water
+29. **Pelican gliding low over turquoise bay** — wide-winged coastal bird skimming peacefully over waves
+30. **Sunken wooden chest beside coral** — cute cartoon treasure box surrounded by curious fish
 
 #### Composition Notes
 - Full standalone character, object, and scene illustrations ready for any slide
 - Every item works on its own for slide cards, cover accents, stickers, or social posts
-- Good mix of single items, friendly characters, tools, and simple scenes
+- Good mix of single items, friendly characters, objects, and simple scenes
 
 #### Reference Prompt
-Flat cartoon illustration set of scientist & lab equipment — scientist holding glowing blue flask, female scientist looking in microscope, two scientists comparing lab notes, scientist writing on glass board, clear glass conical erlenmeyer flask, graduated measuring cylinder, wooden rack of colored test tubes, double-lens optical microscope, and related standalone elements. Bright modern color palette of warm orange, navy blue, sunny yellow, soft teal, and cream white. Rounded friendly cartoon shapes, clean simple shapes, smooth flat color fills without heavy texture. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.
+Flat cartoon illustration set of sea life — gentle olive sea turtle swimming, two blue humpback whales gliding, orange clownfish peeking from coral, three gray dolphins leaping waves, purple friendly octopus waving arms, bright orange five-arm starfish, smiling red beach crab walking, translucent pink moon jellyfish floating, and related standalone elements. Bright modern color palette of warm orange, navy blue, sunny yellow, soft teal, and cream white. Rounded friendly cartoon shapes, clean simple shapes, smooth flat color fills without heavy texture. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.

@@ -145,46 +145,46 @@
 ### PAGE 11 - RESOURCE PAGE (ILLUSTRATION ELEMENTS)
 **Layout:** Resource page (Canva reusable illustration set)  
 **Visual Style:** Flat Cartoon Illustration  
-**Illustration Theme:** Cartoon & Cute Mascots  
+**Illustration Theme:** Music  
 
 #### Elements (30)
 Each is a complete standalone illustration or scene matching this theme, not a fragment.
 
-1. **Smiling yellow star giving thumbs up** — cute cartoon star character winking happily
-2. **Cheerful white fluffy cloud buddy** — happy cartoon cloud smiling under tiny sunbeam
-3. **Waving yellow pencil mascot** — cute sharpened pencil character with tiny shoes smiling
-4. **Happy open book mascot cheering** — friendly cartoon book raising tiny arms in excitement
-5. **Cute blue water drop character** — smiling droplet mascot wearing bright little boots
-6. **Bouncing green leaf buddy waving** — happy leafy mascot waving cheerily with big eyes
-7. **Glowing idea lightbulb character** — smiling yellow bulb mascot snapping tiny fingers
-8. **Cheerful red apple mascot reading** — cute fruit buddy wearing glasses holding tiny book
-9. **Smiling Earth globe buddy hugging** — happy blue-green planet character opening arms warmly
-10. **Cute boxy robot waving hello** — friendly pastel robot with glowing heart screen smiling
-11. **Rainbow arch with happy cloud ends** — bright five-color rainbow smiling gently over hills
-12. **Cheerful yellow banana character dancing** — playful cartoon banana jumping happily in sneakers
-13. **Sleepy crescent moon wearing cap** — cozy yellow moon smiling softly beside tiny stars
-14. **Busy orange carrot character jogging** — healthy veggie mascot wearing sweatband and running
-15. **Smiling pink donut buddy winking** — cute frosted donut character giving peace sign
-16. **Happy coffee cup mascot waving** — warm takeaway cup character steaming gently with smile
-17. **Cheerful square sticky note buddy** — yellow memo pad character holding tiny red pencil
-18. **Cute magnifying glass detective buddy** — happy lens mascot wearing tiny detective hat
-19. **Bouncing basketball character cheering** — smiling orange ball mascot wearing white headband
-20. **Playful paper airplane soaring** — cute folded plane leaving dotted loop trail behind
-21. **Smiling green backpack buddy walking** — cheerful school bag mascot strolling forward happily
-22. **Happy camera mascot snapping flash** — retro teal camera character winking while taking photo
-23. **Tiny smiling cactus in clay pot** — cute potted green cactus wearing tiny pink flower
-24. **Cheering trophy mascot lifting arms** — proud golden cup character smiling brightly
-25. **Smiling alarm clock buddy ringing** — cute retro clock character jumping eagerly at dawn
-26. **Happy speech bubble holding heart** — clean white comic bubble with bright red heart inside
-27. **Cute yellow sun wearing sunglasses** — cool sunny character smiling broadly with rays
-28. **Playful rocket mascot zooming up** — happy red-and-white rocket blasting colorful stars
-29. **Friendly milk carton buddy waving** — smiling blue carton character holding tiny straw
-30. **Cute paint brush buddy splashing color** — happy artist brush character drawing rainbow swirl
+1. **Classic wooden acoustic folk guitar** — warm brown six-string guitar resting upright cleanly
+2. **Bright yellow and black grand piano** — opened concert piano showing crisp black-and-white keys
+3. **Pair of pastel wireless headphones** — over-ear music headphones bouncing gently with notes
+4. **Shiny silver stage singing microphone** — classic handheld mic trailing cheerful floating music notes
+5. **Red and white rock electric guitar** — sleek double-cut guitar beside small practice amp
+6. **Full acoustic drum kit with cymbals** — snare, bass drum, and shiny brass cymbals arranged neatly
+7. **Golden brass concert jazz saxophone** — curved shiny sax gleaming smoothly with pearl keys
+8. **Warm brown violin with wooden bow** — classic orchestral fiddle resting diagonally across bow
+9. **Spinning black vinyl record turntable** — retro wooden player spinning classic LP disc cleanly
+10. **Bright brass marching band trumpet** — shiny three-valve horn gleaming with crisp music notes
+11. **Portable blue wireless Bluetooth speaker** — compact rounded speaker pulsing cleanly with rhythm waves
+12. **Wooden ukulele with bright floral stripe** — small four-string island guitar ready for sunny strumming
+13. **Sheet music book on metal stand** — open songbook displaying crisp treble clef and notes
+14. **Cheerful girl singing into microphone** — smiling singer wearing headphones holding silver mic
+15. **Boy strumming wooden acoustic guitar** — happy young musician sitting on stool playing chords
+16. **Colorful cassette tape with ribbon** — retro plastic music tape labeled neatly with marker
+17. **Wooden xylophone with pair of mallets** — rainbow rainbow-bar percussion toy resting beside sticks
+18. **Classic wooden tambourine with jingles** — round hand drum edged neatly with shiny silver discs
+19. **Long shiny silver concert flute** — slender woodwind instrument resting horizontally on velvet
+20. **Wooden triangle metronome ticking steady** — classic brass-pendulum tempo keeper on piano top
+21. **Bright red accordion squeeze box** — playful pleated folk instrument with ivory piano keys
+22. **Pair of wooden percussion maracas** — striped colorful shaker gourds dancing with music notes
+23. **Two-tone black studio mixer console** — neat soundboard showing tidy sliding fader knobs
+24. **Golden concert harp with taut strings** — tall carved wooden frame glowing cleanly with strings
+25. **Smartphone playing green music playlist** — clean phone screen showing play button and notes
+26. **Bright brass French horn coil** — smooth circular orchestral horn gleaming brightly
+27. **Pair of crisp wooden drumsticks** — crossed hickory sticks resting over small snare drum
+28. **Floating eighth and quarter music notes** — playful black and colored notes dancing in curve
+29. **Street busker playing lively cello** — smiling cellist sitting outdoors beside open instrument case
+30. **Cozy vinyl record stack in sleeve** — three colorful album jackets peeking out neatly
 
 #### Composition Notes
 - Full standalone character, object, and scene illustrations ready for any slide
 - Every item works on its own for slide cards, cover accents, stickers, or social posts
-- Good mix of single items, friendly characters, tools, and simple scenes
+- Good mix of single items, friendly characters, objects, and simple scenes
 
 #### Reference Prompt
-Flat cartoon illustration set of cartoon & cute mascots — smiling yellow star giving thumbs up, cheerful white fluffy cloud buddy, waving yellow pencil mascot, happy open book mascot cheering, cute blue water drop character, bouncing green leaf buddy waving, glowing idea lightbulb character, cheerful red apple mascot reading, and related standalone elements. Bright modern color palette of warm orange, navy blue, sunny yellow, soft teal, and cream white. Rounded friendly cartoon shapes, clean simple shapes, smooth flat color fills without heavy texture. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.
+Flat cartoon illustration set of music — classic wooden acoustic folk guitar, bright yellow and black grand piano, pair of pastel wireless headphones, shiny silver stage singing microphone, red and white rock electric guitar, full acoustic drum kit with cymbals, golden brass concert jazz saxophone, warm brown violin with wooden bow, and related standalone elements. Bright modern color palette of warm orange, navy blue, sunny yellow, soft teal, and cream white. Rounded friendly cartoon shapes, clean simple shapes, smooth flat color fills without heavy texture. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.

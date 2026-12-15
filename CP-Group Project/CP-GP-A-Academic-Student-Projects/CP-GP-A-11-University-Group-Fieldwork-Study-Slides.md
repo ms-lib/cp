@@ -145,46 +145,46 @@
 ### PAGE 11 - RESOURCE PAGE (ILLUSTRATION ELEMENTS)
 **Layout:** Resource page (Canva reusable illustration set)  
 **Visual Style:** Flat Cartoon Illustration  
-**Illustration Theme:** Flowers & Potted Blooms  
+**Illustration Theme:** Gardening  
 
 #### Elements (30)
 Each is a complete standalone illustration or scene matching this theme, not a fragment.
 
-1. **Tall bright yellow sunflower bloom** — happy big sunflower with rich brown center and green leaves
-2. **Three pink tulips tied with ribbon** — fresh spring bouquet wrapped neatly in brown kraft paper
-3. **Classic red garden rose stem** — blooming crimson rose with neat green thorny leaves
-4. **Cheerful white daisies with yellow centers** — bunch of fresh wild daisies smiling in sunshine
-5. **Fragrant purple lavender sprig bundle** — three tied violet stems tied gently with hemp string
-6. **Pink cherry blossom blooming branch** — delicate five-petal pink blooms along curved brown twig
-7. **Cute prickly cactus in terracotta pot** — green desert cactus topped with tiny yellow flower
-8. **Floating pink lotus flower on leaf** — calm blooming water flower resting on wide green pad
-9. **Cream lily blossom with golden stamen** — graceful trumpet flower blooming on tall green stem
-10. **Soft blue hydrangea round cluster** — full fluffy ball of tiny blue garden flowers
-11. **Fluffy pink peony garden bloom** — layered soft petals opening brightly in morning sun
-12. **Bright orange marigold garden flower** — ruffled golden-orange bloom growing in tidy herb pot
-13. **White jasmine vine blossoms on sprig** — star-shaped tiny white flowers with deep green leaves
-14. **Purple orchid stem in white ceramic pot** — elegant indoor plant growing neatly along wood stake
-15. **Sunny yellow daffodil spring trumpet** — bright golden spring flower blooming beside green blades
-16. **Red wild poppy flower swaying** — delicate scarlet petals with dark center in meadow breeze
-17. **Fluffy white dandelion puff ball** — round seed head scattering tiny floating wishes in wind
-18. **Bluebell forest flower arch stem** — curved green stem hanging sweet blue bell blooms
-19. **Colorful pansy flower face trio** — purple, yellow, and white velvet garden pansies
-20. **Green watering can pouring on daisies** — yellow metal watering pot nourishing blooming garden bed
-21. **Glass mason jar bouquet of wildflowers** — clear glass jar packed with colorful meadow blooms
-22. **String of green succulent pearls** — hanging ceramic planter overflowing with round green leaves
-23. **Sunlit windowsill with three herb pots** — terracotta flower pots blooming happily on wood ledge
-24. **Pressed flower bookmark card** — clear paper bookmark decorated with flat dried daisies
-25. **Woven flower crown headband** — circle wreath braided with tiny pink buds and white blooms
-26. **Bright yellow buttercup wildflower patch** — glossy golden petals blooming cleanly in spring grass
-27. **Striped carnation flower in tiny vase** — ruffled pink bloom standing tall in glass bud vase
-28. **Green wooden flower shop cart** — two-wheel rustic cart displaying buckets of fresh blooms
-29. **Soft baby's breath white cloud sprig** — airy bunch of tiny white blossoms beside pink rose
-30. **Four-leaf clover lucky green patch** — fresh bright green clovers growing in mossy soil
+1. **Bright yellow metal watering can** — garden pot pouring gentle shower drops onto green leaves
+2. **Gardener holding potted tomato plant** — smiling person in straw hat holding healthy vine
+3. **Steel hand trowel and garden fork** — two wooden-handled digging tools resting neatly on soil
+4. **Green metal backyard wheelbarrow** — sturdy one-wheel garden cart loaded with dark rich dirt
+5. **Terracotta clay pot with sprouting seedling** — warm orange clay pot holding two fresh green leaves
+6. **Pair of green cotton gardening gloves** — padded work gloves lying cleanly beside seed packets
+7. **Colorful paper flower seed envelopes** — three bright packets showing sunflower, carrot, and basil
+8. **Coiled green backyard water hose** — neat garden hose resting beside brass spray nozzle
+9. **Wooden raised backyard veggie bed** — tidy timber box growing lettuce, radishes, and herbs
+10. **Small wooden compost scrap bin** — slatted outdoor garden bin turning leaves into soil
+11. **Orange sharp plant pruning shears** — clean garden clippers resting beside snipped rose stem
+12. **Wide woven straw sun garden hat** — breathable sun hat tied gently with sage ribbon
+13. **Row of three herb pots on bench** — basil, mint, and rosemary growing neatly on bench
+14. **Wooden garden potting workbench** — cozy backyard table stacked with clay pots and trowel
+15. **Rain barrel collecting roof water** — sturdy wooden barrel beside sunny garden flowerbed
+16. **Hand kneeling to plant young sapling** — caring hands pressing soft dirt around baby tree
+17. **Busy honeybee visiting blooming daisy** — cheerful yellow bee pollinating sunny garden bed
+18. **Green plastic backyard lawn sprinkler** — cheerful fan sprinkler arcing cool droplets over grass
+19. **Cute wooden birdfeeder on post** — tiny timber house hanging cleanly beside blooming bush
+20. **Wicker harvest basket of fresh tomatoes** — garden basket overflowing with red cherry tomatoes
+21. **Pair of green rubber garden boots** — clean waterproof boots resting outside porch door
+22. **Tiny green greenhouse with glass panes** — cozy backyard glass house filled with potted blooms
+23. **Garden rake gathering autumn leaves** — long wooden rake pulling gold leaves into neat pile
+24. **Painted wooden plant label sticks** — five cute markers naming carrots, peas, and herbs
+25. **Clay pot stack resting beside bag** — potting soil bag next to nested terracotta pots
+26. **Ladybug perched on bright green leaf** — tiny red spotted beetle resting safely in garden
+27. **Climbing green bean vine on trellis** — wooden A-frame ladder covered in blooming pods
+28. **Hanging coconut basket of trailing ferns** — lush green patio planter swinging gently from chain
+29. **Stone garden pathway lined with blooms** — stepping stones winding through cheerful daisy borders
+30. **Smiling kids watering yard sunflowers** — two children holding small cans beside tall yellow blooms
 
 #### Composition Notes
 - Full standalone character, object, and scene illustrations ready for any slide
 - Every item works on its own for slide cards, cover accents, stickers, or social posts
-- Good mix of single items, friendly characters, tools, and simple scenes
+- Good mix of single items, friendly characters, objects, and simple scenes
 
 #### Reference Prompt
-Flat cartoon illustration set of flowers & potted blooms — tall bright yellow sunflower bloom, three pink tulips tied with ribbon, classic red garden rose stem, cheerful white daisies with yellow centers, fragrant purple lavender sprig bundle, pink cherry blossom blooming branch, cute prickly cactus in terracotta pot, floating pink lotus flower on leaf, and related standalone elements. Bright modern color palette of warm orange, navy blue, sunny yellow, soft teal, and cream white. Rounded friendly cartoon shapes, clean simple shapes, smooth flat color fills without heavy texture. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.
+Flat cartoon illustration set of gardening — bright yellow metal watering can, gardener holding potted tomato plant, steel hand trowel and garden fork, green metal backyard wheelbarrow, terracotta clay pot with sprouting seedling, pair of green cotton gardening gloves, colorful paper flower seed envelopes, coiled green backyard water hose, and related standalone elements. Bright modern color palette of warm orange, navy blue, sunny yellow, soft teal, and cream white. Rounded friendly cartoon shapes, clean simple shapes, smooth flat color fills without heavy texture. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.

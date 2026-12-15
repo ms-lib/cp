@@ -145,46 +145,46 @@
 ### PAGE 11 - RESOURCE PAGE (ILLUSTRATION ELEMENTS)
 **Layout:** Resource page (Canva reusable illustration set)  
 **Visual Style:** Flat Cartoon Illustration  
-**Illustration Theme:** Girl Characters & Poses  
+**Illustration Theme:** Magical Fantasy  
 
 #### Elements (30)
 Each is a complete standalone illustration or scene matching this theme, not a fragment.
 
-1. **Smiling girl waving cheerful hello** — girl in yellow sweater raising right hand warmly
-2. **Girl reading hardcover book calmly** — girl with glasses sitting comfortably holding open novel
-3. **Girl typing on silver desk laptop** — focused young woman smiling while working on laptop
-4. **Girl writing notes in spiral pad** — student holding pen thoughtfully over open study notebook
-5. **Girl drinking iced coffee with straw** — cheerful girl walking smoothly holding cold cafe drink
-6. **Girl riding mint green bicycle** — happy girl wearing sun hat pedaling down sunny lane
-7. **Girl painting flowers on wooden canvas** — creative girl holding palette and brush in studio
-8. **Girl celebrating victory with arms up** — excited girl jumping joyfully with bright smile
-9. **Girl listening to music on headphones** — relaxed girl swaying happily wearing pastel over-ear headphones
-10. **Girl carrying fresh flower bouquet** — smiling girl hugging bright paper-wrapped daisy bundle
-11. **Girl walking with backpack to school** — cheerful student carrying books and orange canvas bag
-12. **Girl pointing cleanly at chart board** — confident young presenter gesturing toward clean graph
-13. **Girl watering green potted plant** — caring girl holding yellow watering can over balcony herbs
-14. **Girl taking snapshot with retro camera** — happy traveler holding small camera up to eye
-15. **Girl stretching in morning yoga pose** — calm girl wearing gym outfit standing in tree balance
-16. **Girl baking warm muffins in apron** — smiling home baker holding tray of golden treats
-17. **Girl walking cute brown puppy outdoors** — cheerful girl holding blue leash beside trotting dog
-18. **Girl shopping with green cloth bag** — smiling shopper carrying fresh carrots and bread home
-19. **Girl chatting happily on smartphone** — friendly girl holding phone while smiling warmly
-20. **Girl sitting cross-legged with tablet** — relaxed student sketching ideas cleanly on tablet
-21. **Girl holding warm steaming tea mug** — cozy girl wearing knit cardigan sipping morning tea
-22. **Girl singing happily into microphone** — confident girl holding silver mic with musical notes
-23. **Girl jumping rope in sunny park** — active girl smiling brightly while skipping pink rope
-24. **Girl holding big red heart gift** — kind friend presenting wrapped gift box tied with bow
-25. **Girl sitting at sunlit cafe table** — smiling girl journaling quietly beside latte cup
-26. **Girl holding bright yellow umbrella** — cheerful girl walking happily beneath light spring rain
-27. **Girl checking magnifying lens outdoors** — curious girl inspecting green garden leaf closely
-28. **Girl giving encouraging thumbs up** — friendly girl smiling proudly in blue denim jacket
-29. **Girl sleeping peacefully on soft pillow** — cozy girl resting calmly under starry night blanket
-30. **Girl tossing graduation cap up high** — proud student smiling warmly in dark graduation gown
+1. **Pointed blue wizard hat with stars** — tall curved velvet hat decorated with golden moon and stars
+2. **Sparkling wooden fairy magic wand** — slender wand tipped cleanly with glowing golden star
+3. **Cute friendly baby green dragon** — smiling little winged dragon puffing tiny warm sparks
+4. **White unicorn with rainbow flowing mane** — graceful magical horse standing beneath bright stars
+5. **Tall fairytale castle with pink flags** — dreamy stone tower castle framed by fluffy clouds
+6. **Swirling crystal ball on brass stand** — glowing lavender fortune sphere shining with tiny stars
+7. **Glowing pink heart potion bottle** — round glass flask tied with cork and golden sparkles
+8. **Old leather-bound magic spell book** — open glowing book floating golden rune sparkles upward
+9. **Delicate butterfly fairy wings pair** — shimmering pastel translucent wings catching soft light
+10. **Cute smiling witch cat wearing hat** — black kitten sitting calmly wearing tiny pointed hat
+11. **Wooden flying broomstick with ribbon** — classic swept twig broom floating gently above grass
+12. **Glowing golden fairy lantern jar** — clear mason jar filled softly with tiny sparkling lights
+13. **Enchanted glowing forest mushroom house** — cute red-capped toadstool cottage with tiny wood door
+14. **Bright rainbow bridge over puffy clouds** — colorful arc glowing softly across dreamy pastel sky
+15. **Silver magic key with winged handle** — ornate antique key sprouting tiny delicate feather wings
+16. **Cute wizard owl carrying sealed scroll** — wise snowy owl holding rolled parchment in beak
+17. **Ancient gnarled glowing wishing tree** — wide fantasy oak tree hanging glowing paper lanterns
+18. **Golden crown studded with pastel gems** — shiny royal tiara sparkling brightly on velvet cushion
+19. **Shining silver crescent moon staff** — long wizard staff cradling glowing floating crystal
+20. **Friendly little blue goblin waving** — cute cheerful forest creature holding glowing lantern
+21. **Dreamy flying Pegasus winged horse** — white winged steed soaring gracefully above clouds
+22. **Golden hourglass with swirling star sand** — ornate magic timer holding sparkling purple dust
+23. **Magical floating tea cup pouring glow** — delicate floral porcelain cup levitating over saucer
+24. **Treasure chest glowing with bright gems** — wooden fantasy chest filled with rubies and sapphires
+25. **Cute mermaid sitting on moonlit rock** — smiling sea maiden waving gently beside singing fish
+26. **Compass pointing toward golden star** — ornate magical pocket compass glowing warmly
+27. **Potted singing magical flower sprout** — cheerful glowing pink blossom smiling in clay pot
+28. **Warm glowing Phoenix feather quill** — bright orange-gold feather pen dipping in star ink
+29. **Elf archer holding wooden leaf bow** — smiling woodland sprite standing gently beside deer
+30. **Starry night cape billowing with moons** — flowing midnight cloak patterned cleanly with gold stars
 
 #### Composition Notes
 - Full standalone character, object, and scene illustrations ready for any slide
 - Every item works on its own for slide cards, cover accents, stickers, or social posts
-- Good mix of single items, friendly characters, tools, and simple scenes
+- Good mix of single items, friendly characters, objects, and simple scenes
 
 #### Reference Prompt
-Flat cartoon illustration set of girl characters & poses — smiling girl waving cheerful hello, girl reading hardcover book calmly, girl typing on silver desk laptop, girl writing notes in spiral pad, girl drinking iced coffee with straw, girl riding mint green bicycle, girl painting flowers on wooden canvas, girl celebrating victory with arms up, and related standalone elements. Bright modern color palette of warm orange, navy blue, sunny yellow, soft teal, and cream white. Rounded friendly cartoon shapes, clean simple shapes, smooth flat color fills without heavy texture. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.
+Flat cartoon illustration set of magical fantasy — pointed blue wizard hat with stars, sparkling wooden fairy magic wand, cute friendly baby green dragon, white unicorn with rainbow flowing mane, tall fairytale castle with pink flags, swirling crystal ball on brass stand, glowing pink heart potion bottle, old leather-bound magic spell book, and related standalone elements. Bright modern color palette of warm orange, navy blue, sunny yellow, soft teal, and cream white. Rounded friendly cartoon shapes, clean simple shapes, smooth flat color fills without heavy texture. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.

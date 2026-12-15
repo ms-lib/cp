@@ -145,46 +145,46 @@
 ### PAGE 11 - RESOURCE PAGE (ILLUSTRATION ELEMENTS)
 **Layout:** Resource page (Canva reusable illustration set)  
 **Visual Style:** Flat Cartoon Illustration  
-**Illustration Theme:** Doctor & Medical Equipment  
+**Illustration Theme:** Magical Fantasy  
 
 #### Elements (30)
 Each is a complete standalone illustration or scene matching this theme, not a fragment.
 
-1. **Smiling female doctor waving hello** — friendly doctor in white coat with stethoscope around neck
-2. **Male doctor holding patient clipboard** — smiling doctor pointing at a simple health checklist
-3. **Doctor listening with stethoscope** — caring doctor checking a friendly teddy bear patient
-4. **Doctor checking bright tablet chart** — physician holding a clean medical tablet with heart icon
-5. **Silver medical stethoscope** — classic curved doctor stethoscope with round chest piece
-6. **Digital clinical thermometer** — clean white thermometer showing normal green check screen
-7. **Red cross first-aid carry case** — white medical box with bright red cross and sturdy handle
-8. **Sticky bandage strip pair** — two clean peach adhesive bandages crossed neatly
-9. **Orange vitamin pill bottle** — clear medicine jar filled with cheerful yellow round tablets
-10. **Glass medicine dropper bottle** — tiny amber bottle with rubber squeeze dropper beside spoon
-11. **Blue medical face mask** — folded protective ear-loop mask with neat soft pleats
-12. **Blood pressure arm cuff** — wrap cuff attached by tube to simple round gauge
-13. **Clean medical clipboard and pen** — wooden clipboard holding blank chart and blue click pen
-14. **Laboratory table microscope** — neat medical microscope resting on flat clean base
-15. **Test tube rack with samples** — three clear glass tubes sitting upright in wooden stand
-16. **Bright white ambulance van** — friendly medical van marked with clean red cross badge
-17. **Cozy hospital checkup bed** — clean clinic bed with neatly folded pillow and blanket
-18. **Vision eye chart poster** — simple wall chart displaying big clean E letter lines
-19. **Heart monitor screen wave** — small bedside monitor displaying steady green heartbeat line
-20. **Medical syringe with cap** — clean plastic checkup syringe resting beside cotton ball
-21. **Doctor reflex knee hammer** — classic triangular rubber checkup hammer with silver handle
-22. **Compact ear otoscope tool** — handheld clinic ear light with bright yellow lens tip
-23. **Foldable medical wheelchair** — light blue rolling clinic chair with clean rubber wheels
-24. **Liquid cough syrup spoon** — clear measuring spoon resting beside neat medicine cup
-25. **Pair of clean clinic gloves** — two light blue protective gloves lying flat side by side
-26. **White doctor coat on hanger** — pressed medical lab coat with pocket pen hanging neatly
-27. **Crutches leaning against wall** — pair of lightweight silver walking crutches with soft pads
-28. **Healthy apple and stethoscope** — bright red apple sitting inside curved doctor stethoscope
-29. **Small ice pack pouch** — blue reusable cooling compress bag tied cleanly at top
-30. **Medical health file folder** — clean blue folder labeled with bright red heart tab
+1. **Pointed blue wizard hat with stars** — tall curved velvet hat decorated with golden moon and stars
+2. **Sparkling wooden fairy magic wand** — slender wand tipped cleanly with glowing golden star
+3. **Cute friendly baby green dragon** — smiling little winged dragon puffing tiny warm sparks
+4. **White unicorn with rainbow flowing mane** — graceful magical horse standing beneath bright stars
+5. **Tall fairytale castle with pink flags** — dreamy stone tower castle framed by fluffy clouds
+6. **Swirling crystal ball on brass stand** — glowing lavender fortune sphere shining with tiny stars
+7. **Glowing pink heart potion bottle** — round glass flask tied with cork and golden sparkles
+8. **Old leather-bound magic spell book** — open glowing book floating golden rune sparkles upward
+9. **Delicate butterfly fairy wings pair** — shimmering pastel translucent wings catching soft light
+10. **Cute smiling witch cat wearing hat** — black kitten sitting calmly wearing tiny pointed hat
+11. **Wooden flying broomstick with ribbon** — classic swept twig broom floating gently above grass
+12. **Glowing golden fairy lantern jar** — clear mason jar filled softly with tiny sparkling lights
+13. **Enchanted glowing forest mushroom house** — cute red-capped toadstool cottage with tiny wood door
+14. **Bright rainbow bridge over puffy clouds** — colorful arc glowing softly across dreamy pastel sky
+15. **Silver magic key with winged handle** — ornate antique key sprouting tiny delicate feather wings
+16. **Cute wizard owl carrying sealed scroll** — wise snowy owl holding rolled parchment in beak
+17. **Ancient gnarled glowing wishing tree** — wide fantasy oak tree hanging glowing paper lanterns
+18. **Golden crown studded with pastel gems** — shiny royal tiara sparkling brightly on velvet cushion
+19. **Shining silver crescent moon staff** — long wizard staff cradling glowing floating crystal
+20. **Friendly little blue goblin waving** — cute cheerful forest creature holding glowing lantern
+21. **Dreamy flying Pegasus winged horse** — white winged steed soaring gracefully above clouds
+22. **Golden hourglass with swirling star sand** — ornate magic timer holding sparkling purple dust
+23. **Magical floating tea cup pouring glow** — delicate floral porcelain cup levitating over saucer
+24. **Treasure chest glowing with bright gems** — wooden fantasy chest filled with rubies and sapphires
+25. **Cute mermaid sitting on moonlit rock** — smiling sea maiden waving gently beside singing fish
+26. **Compass pointing toward golden star** — ornate magical pocket compass glowing warmly
+27. **Potted singing magical flower sprout** — cheerful glowing pink blossom smiling in clay pot
+28. **Warm glowing Phoenix feather quill** — bright orange-gold feather pen dipping in star ink
+29. **Elf archer holding wooden leaf bow** — smiling woodland sprite standing gently beside deer
+30. **Starry night cape billowing with moons** — flowing midnight cloak patterned cleanly with gold stars
 
 #### Composition Notes
 - Full standalone character, object, and scene illustrations ready for any slide
 - Every item works on its own for slide cards, cover accents, stickers, or social posts
-- Good mix of single items, friendly characters, tools, and simple scenes
+- Good mix of single items, friendly characters, objects, and simple scenes
 
 #### Reference Prompt
-Flat cartoon illustration set of doctor & medical equipment — smiling female doctor waving hello, male doctor holding patient clipboard, doctor listening with stethoscope, doctor checking bright tablet chart, silver medical stethoscope, digital clinical thermometer, red cross first-aid carry case, sticky bandage strip pair, and related standalone elements. Bright modern color palette of warm orange, navy blue, sunny yellow, soft teal, and cream white. Rounded friendly cartoon shapes, clean simple shapes, smooth flat color fills without heavy texture. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.
+Flat cartoon illustration set of magical fantasy — pointed blue wizard hat with stars, sparkling wooden fairy magic wand, cute friendly baby green dragon, white unicorn with rainbow flowing mane, tall fairytale castle with pink flags, swirling crystal ball on brass stand, glowing pink heart potion bottle, old leather-bound magic spell book, and related standalone elements. Bright modern color palette of warm orange, navy blue, sunny yellow, soft teal, and cream white. Rounded friendly cartoon shapes, clean simple shapes, smooth flat color fills without heavy texture. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.

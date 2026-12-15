@@ -145,46 +145,46 @@
 ### PAGE 11 - RESOURCE PAGE (ILLUSTRATION ELEMENTS)
 **Layout:** Resource page (Canva reusable illustration set)  
 **Visual Style:** Flat Cartoon Illustration  
-**Illustration Theme:** Baker & Cafe Barista  
+**Illustration Theme:** Coffee Shop  
 
 #### Elements (30)
 Each is a complete standalone illustration or scene matching this theme, not a fragment.
 
-1. **Baker pulling warm bread tray** — smiling baker holding baking sheet of golden loaves
-2. **Barista pouring milk heart latte** — friendly cafe worker pouring steamed milk into coffee cup
-3. **Pastry chef piping pink frosting** — happy baker decorating bright cupcake with icing bag
-4. **Barista wiping clean espresso bar** — cheerful cafe helper wearing striped green apron
-5. **Flaky golden butter croissant** — curved layered French pastry resting on small plate
-6. **Frosted pink donut with sprinkles** — round glazed ring donut topped with colorful candy bits
-7. **Latte mug with cream leaf art** — warm ceramic coffee cup sitting on matching saucer
-8. **Tall iced coffee glass with straw** — layered milk and espresso drink with cold ice cubes
-9. **Warm round sourdough bread loaf** — crusty scored bakery bread dusted lightly with flour
-10. **Box of colorful French macarons** — four pastel pink, mint, yellow, and lavender cookies
-11. **Three-tier birthday cake with cherry** — festive white cream cake topped with bright red fruit
-12. **Blueberry muffin in paper cup** — golden dome muffin bursting with juicy blue berries
-13. **Hot tea kettle pouring steam** — sleek gooseneck copper kettle beside ceramic dripper
-14. **Chrome espresso portafilter handle** — cafe coffee group handle packed with dark roast grounds
-15. **Wooden rolling pin and cookie cutter** — star and heart metal cutters beside rolled dough
-16. **Glass display jar of choc cookies** — clear counter cookie jar packed with crisp chocolate treats
-17. **Warm cinnamon roll with glaze** — swirled sweet bun drizzled neatly with white icing
-18. **Canvas cafe bakery takeout bag** — neat kraft paper bag stamped with tiny wheat badge
-19. **Digital espresso kitchen timer scale** — black barista scale weighing coffee beans cleanly
-20. **Whisking bowl of creamy batter** — glass mixing bowl beside wooden whisk and eggs
-21. **Sliced strawberry cream shortcake** — triangle cake piece layered with fresh red berries
-22. **Bag of roasted whole coffee beans** — kraft coffee pouch decorated with warm bean emblem
-23. **Soft twisted golden pretzel** — baked salted pretzel dusted lightly with white crystals
-24. **Chalkboard cafe pastry menu sign** — wooden A-frame street sign showing steaming cup sketch
-25. **Iced matcha green tea cup** — clear plastic-free glass showing green and white layers
-26. **Stack of warm golden waffles** — two crisp square waffles topped with maple syrup pat
-27. **Clean electric milk frother pitcher** — stainless steaming jug beside tiny cocoa shaker
-28. **Box of warm glazed scones** — open pink bakery box tied neatly with white twine
-29. **Slice of lattice cherry pie** — baked golden crust slice resting on dessert fork
-30. **Cozy wooden bistro cafe table** — round cafe table set with coffee mug and croissant
+1. **Steaming latte mug with foam heart** — warm porcelain cup sitting cleanly on matching saucer
+2. **Tall iced coffee glass with milk swirl** — clear cup showing espresso, cold milk, and ice
+3. **Kraft takeaway paper coffee cup** — clean sleeved hot cup topped with neat sip lid
+4. **Barista pouring milk art behind bar** — smiling cafe worker wearing green striped apron
+5. **Shiny chrome espresso machine with cups** — cafe coffee maker steaming cleanly beside stacked mugs
+6. **Green iced matcha latte in clear cup** — layered bright green tea over fresh milk and ice
+7. **Paper coffee bag of roasted beans** — warm brown coffee pouch stamped with bean badge
+8. **Glass pour-over dripper coffee carafe** — sleek glass server brewing warm black filter coffee
+9. **Cozy wooden bistro table for two** — round cafe table set with mugs and croissant
+10. **Chalkboard coffee menu stand outside** — wooden street sign showing steaming cup and prices
+11. **Two friends chatting over coffee cups** — happy customers laughing together at sunny cafe table
+12. **Girl typing on laptop at cafe corner** — freelancer working calmly beside iced latte glass
+13. **Glass display jar of choc cookies** — clear counter jar filled with crisp bakery cookies
+14. **Stainless gooseneck hot water kettle** — sleek pour-over kettle steaming softly over dripper
+15. **Coffee grinder filled with dark beans** — compact counter grinder crushing fresh roasted beans
+16. **Cozy window seat with cafe plants** — sunny wooden bench lined with green potted ferns
+17. **Warm mug of frothy spiced chai latte** — ceramic cup dusted softly with golden spice powder
+18. **Barista carrying wooden serving tray** — friendly server holding two lattes and muffin plate
+19. **Chrome portafilter packed with coffee** — espresso handle resting neatly beside wooden tamper
+20. **Tiny espresso shot cup on saucer** — classic white demitasse cup beside tiny silver spoon
+21. **Cafe pastry case displaying fresh tarts** — clear glass counter case showing croissants and scones
+22. **Cute awning storefront of cozy cafe** — striped green awning framing warm coffee shop window
+23. **Reusable travel tumbler filled at bar** — barista pouring warm coffee into customer steel mug
+24. **Golden coffee beans scattered cleanly** — handful of rich roasted brown beans with tiny leaf
+25. **Digital coffee scale weighing dripper** — clean black barista scale sitting under glass carafe
+26. **Cozy armchair with book and latte** — relaxed cafe reading nook beside warm floor lamp
+27. **Tray of four colorful takeaway drinks** — cardboard carrier holding iced coffee, matcha, and tea
+28. **Cold brew glass bottle with label** — amber glass cafe bottle chilled beside ice cubes
+29. **Wooden sugar jar and spoon on table** — neat cafe table caddy holding sugar and napkins
+30. **Warm string lights over cafe patio** — outdoor sidewalk tables glowing warmly at evening dusk
 
 #### Composition Notes
 - Full standalone character, object, and scene illustrations ready for any slide
 - Every item works on its own for slide cards, cover accents, stickers, or social posts
-- Good mix of single items, friendly characters, tools, and simple scenes
+- Good mix of single items, friendly characters, objects, and simple scenes
 
 #### Reference Prompt
-Flat cartoon illustration set of baker & cafe barista — baker pulling warm bread tray, barista pouring milk heart latte, pastry chef piping pink frosting, barista wiping clean espresso bar, flaky golden butter croissant, frosted pink donut with sprinkles, latte mug with cream leaf art, tall iced coffee glass with straw, and related standalone elements. Bright modern color palette of warm orange, navy blue, sunny yellow, soft teal, and cream white. Rounded friendly cartoon shapes, clean simple shapes, smooth flat color fills without heavy texture. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.
+Flat cartoon illustration set of coffee shop — steaming latte mug with foam heart, tall iced coffee glass with milk swirl, kraft takeaway paper coffee cup, barista pouring milk art behind bar, shiny chrome espresso machine with cups, green iced matcha latte in clear cup, paper coffee bag of roasted beans, glass pour-over dripper coffee carafe, and related standalone elements. Bright modern color palette of warm orange, navy blue, sunny yellow, soft teal, and cream white. Rounded friendly cartoon shapes, clean simple shapes, smooth flat color fills without heavy texture. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.

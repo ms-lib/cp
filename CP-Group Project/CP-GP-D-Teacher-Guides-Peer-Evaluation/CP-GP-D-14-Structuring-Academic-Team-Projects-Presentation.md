@@ -145,46 +145,46 @@
 ### PAGE 11 - RESOURCE PAGE (ILLUSTRATION ELEMENTS)
 **Layout:** Resource page (Canva reusable illustration set)  
 **Visual Style:** Hand-Drawn Brush Illustration  
-**Illustration Theme:** Girl Characters & Poses  
+**Illustration Theme:** Dinosaurs  
 
 #### Elements (30)
 Each is a complete standalone illustration or scene matching this theme, not a fragment.
 
-1. **Smiling girl waving cheerful hello** — girl in yellow sweater raising right hand warmly
-2. **Girl reading hardcover book calmly** — girl with glasses sitting comfortably holding open novel
-3. **Girl typing on silver desk laptop** — focused young woman smiling while working on laptop
-4. **Girl writing notes in spiral pad** — student holding pen thoughtfully over open study notebook
-5. **Girl drinking iced coffee with straw** — cheerful girl walking smoothly holding cold cafe drink
-6. **Girl riding mint green bicycle** — happy girl wearing sun hat pedaling down sunny lane
-7. **Girl painting flowers on wooden canvas** — creative girl holding palette and brush in studio
-8. **Girl celebrating victory with arms up** — excited girl jumping joyfully with bright smile
-9. **Girl listening to music on headphones** — relaxed girl swaying happily wearing pastel over-ear headphones
-10. **Girl carrying fresh flower bouquet** — smiling girl hugging bright paper-wrapped daisy bundle
-11. **Girl walking with backpack to school** — cheerful student carrying books and orange canvas bag
-12. **Girl pointing cleanly at chart board** — confident young presenter gesturing toward clean graph
-13. **Girl watering green potted plant** — caring girl holding yellow watering can over balcony herbs
-14. **Girl taking snapshot with retro camera** — happy traveler holding small camera up to eye
-15. **Girl stretching in morning yoga pose** — calm girl wearing gym outfit standing in tree balance
-16. **Girl baking warm muffins in apron** — smiling home baker holding tray of golden treats
-17. **Girl walking cute brown puppy outdoors** — cheerful girl holding blue leash beside trotting dog
-18. **Girl shopping with green cloth bag** — smiling shopper carrying fresh carrots and bread home
-19. **Girl chatting happily on smartphone** — friendly girl holding phone while smiling warmly
-20. **Girl sitting cross-legged with tablet** — relaxed student sketching ideas cleanly on tablet
-21. **Girl holding warm steaming tea mug** — cozy girl wearing knit cardigan sipping morning tea
-22. **Girl singing happily into microphone** — confident girl holding silver mic with musical notes
-23. **Girl jumping rope in sunny park** — active girl smiling brightly while skipping pink rope
-24. **Girl holding big red heart gift** — kind friend presenting wrapped gift box tied with bow
-25. **Girl sitting at sunlit cafe table** — smiling girl journaling quietly beside latte cup
-26. **Girl holding bright yellow umbrella** — cheerful girl walking happily beneath light spring rain
-27. **Girl checking magnifying lens outdoors** — curious girl inspecting green garden leaf closely
-28. **Girl giving encouraging thumbs up** — friendly girl smiling proudly in blue denim jacket
-29. **Girl sleeping peacefully on soft pillow** — cozy girl resting calmly under starry night blanket
-30. **Girl tossing graduation cap up high** — proud student smiling warmly in dark graduation gown
+1. **Friendly green long-neck Brontosaurus** — smiling herbivore dinosaur standing calmly beside tall fern
+2. **Cute orange baby T-Rex waving** — happy little dinosaur smiling cheerfully with tiny arms
+3. **Three-horned Triceratops eating leaves** — gentle blue-green dinosaur munching fresh prehistoric plants
+4. **Plated Stegosaurus walking calmly** — purple-and-teal dinosaur showing bright back plates
+5. **Flying green Pterodactyl soaring sky** — wide-winged reptile gliding smoothly past soft clouds
+6. **Spotted baby dinosaur hatching egg** — cute little dino peeking happily from cracked shell
+7. **Armored Ankylosaurus with club tail** — friendly tan dinosaur walking steadily over mossy rocks
+8. **Crested orange Parasaurolophus standing** — gentle duck-billed dino calling out beside river
+9. **Swimming blue Plesiosaur in ocean** — friendly long-necked water dinosaur gliding over waves
+10. **Nest of three speckled dino eggs** — warm mossy nest holding safe unhatched dinosaur eggs
+11. **Smiling cartoon dinosaur reading book** — cute green dino wearing glasses holding big book
+12. **Baby dino wearing birthday party hat** — cheerful little dinosaur celebrating beside frosted cake
+13. **Prehistoric smoking volcano mountain** — tall rocky volcano puffing gentle warm gray smoke
+14. **Giant tropical prehistoric fern leaves** — lush ancient palm fronds framing green jungle ground
+15. **Clean fossil dinosaur bone skeleton** — museum white fossil bones resting on sandy rock
+16. **Spiral shell fossil embedded in stone** — neat ancient ammonite swirl preserved cleanly on rock
+17. **Large dinosaur three-toed footprint** — clear muddy track printed deeply in soft earth
+18. **Playful baby Velociraptor running happily** — cute striped small dino chasing fluttering dragonfly
+19. **Two baby dinosaurs playing together** — green and yellow dinos rolling gently in grass
+20. **Dinosaur holding tiny red balloon** — sweet pastel dino smiling brightly at floating balloon
+21. **Sail-backed orange Spinosaurus by river** — colorful finned dinosaur wading gently in shallow water
+22. **Museum glass display of dino skull** — clean exhibit hall frame showing friendly fossil skull
+23. **Cute dino watering small green sprout** — helpful blue dinosaur holding yellow watering can
+24. **Sleepy dinosaur napping on grassy hill** — tired green long-neck resting peacefully under moon
+25. **Dino riding tiny colorful skateboard** — cool cartoon T-Rex balancing happily on park board
+26. **Explorer kid holding magnifier by fossil** — curious child inspecting spiral rock track outdoors
+27. **Prehistoric palm tree with coconuts** — tall curved ancient tree shading sunny jungle trail
+28. **Dino peeking curiously behind big rock** — shy little yellow dinosaur smiling playfully out
+29. **Smiling dino holding warm coffee cup** — cozy cartoon dinosaur waking up happily at dawn
+30. **Three dinosaurs marching in single line** — happy dino friends walking together across green valley
 
 #### Composition Notes
 - Full standalone character, object, and scene illustrations ready for any slide
 - Every item works on its own for slide cards, cover accents, stickers, or social posts
-- Good mix of single items, friendly characters, tools, and simple scenes
+- Good mix of single items, friendly characters, objects, and simple scenes
 
 #### Reference Prompt
-Hand-drawn brush illustration set of girl characters & poses — smiling girl waving cheerful hello, girl reading hardcover book calmly, girl typing on silver desk laptop, girl writing notes in spiral pad, girl drinking iced coffee with straw, girl riding mint green bicycle, girl painting flowers on wooden canvas, girl celebrating victory with arms up, and related standalone elements. Warm organic color palette of dark charcoal ink, sage green, mustard yellow, warm coral, and soft cream. Expressive hand-drawn brush linework with playful casual shapes and light flat color fills. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.
+Hand-drawn brush illustration set of dinosaurs — friendly green long-neck brontosaurus, cute orange baby t-rex waving, three-horned triceratops eating leaves, plated stegosaurus walking calmly, flying green pterodactyl soaring sky, spotted baby dinosaur hatching egg, armored ankylosaurus with club tail, crested orange parasaurolophus standing, and related standalone elements. Warm organic color palette of dark charcoal ink, sage green, mustard yellow, warm coral, and soft cream. Expressive hand-drawn brush linework with playful casual shapes and light flat color fills. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.

@@ -145,46 +145,46 @@
 ### PAGE 11 - RESOURCE PAGE (ILLUSTRATION ELEMENTS)
 **Layout:** Resource page (Canva reusable illustration set)  
 **Visual Style:** Flat Cartoon Illustration  
-**Illustration Theme:** Doctor & Medical Equipment  
+**Illustration Theme:** Camping  
 
 #### Elements (30)
 Each is a complete standalone illustration or scene matching this theme, not a fragment.
 
-1. **Smiling female doctor waving hello** — friendly doctor in white coat with stethoscope around neck
-2. **Male doctor holding patient clipboard** — smiling doctor pointing at a simple health checklist
-3. **Doctor listening with stethoscope** — caring doctor checking a friendly teddy bear patient
-4. **Doctor checking bright tablet chart** — physician holding a clean medical tablet with heart icon
-5. **Silver medical stethoscope** — classic curved doctor stethoscope with round chest piece
-6. **Digital clinical thermometer** — clean white thermometer showing normal green check screen
-7. **Red cross first-aid carry case** — white medical box with bright red cross and sturdy handle
-8. **Sticky bandage strip pair** — two clean peach adhesive bandages crossed neatly
-9. **Orange vitamin pill bottle** — clear medicine jar filled with cheerful yellow round tablets
-10. **Glass medicine dropper bottle** — tiny amber bottle with rubber squeeze dropper beside spoon
-11. **Blue medical face mask** — folded protective ear-loop mask with neat soft pleats
-12. **Blood pressure arm cuff** — wrap cuff attached by tube to simple round gauge
-13. **Clean medical clipboard and pen** — wooden clipboard holding blank chart and blue click pen
-14. **Laboratory table microscope** — neat medical microscope resting on flat clean base
-15. **Test tube rack with samples** — three clear glass tubes sitting upright in wooden stand
-16. **Bright white ambulance van** — friendly medical van marked with clean red cross badge
-17. **Cozy hospital checkup bed** — clean clinic bed with neatly folded pillow and blanket
-18. **Vision eye chart poster** — simple wall chart displaying big clean E letter lines
-19. **Heart monitor screen wave** — small bedside monitor displaying steady green heartbeat line
-20. **Medical syringe with cap** — clean plastic checkup syringe resting beside cotton ball
-21. **Doctor reflex knee hammer** — classic triangular rubber checkup hammer with silver handle
-22. **Compact ear otoscope tool** — handheld clinic ear light with bright yellow lens tip
-23. **Foldable medical wheelchair** — light blue rolling clinic chair with clean rubber wheels
-24. **Liquid cough syrup spoon** — clear measuring spoon resting beside neat medicine cup
-25. **Pair of clean clinic gloves** — two light blue protective gloves lying flat side by side
-26. **White doctor coat on hanger** — pressed medical lab coat with pocket pen hanging neatly
-27. **Crutches leaning against wall** — pair of lightweight silver walking crutches with soft pads
-28. **Healthy apple and stethoscope** — bright red apple sitting inside curved doctor stethoscope
-29. **Small ice pack pouch** — blue reusable cooling compress bag tied cleanly at top
-30. **Medical health file folder** — clean blue folder labeled with bright red heart tab
+1. **Cozy orange triangular camping tent** — pitched dome tent glowing warmly beneath starry sky
+2. **Crackling campfire on ring of stones** — warm yellow logs burning calmly with tiny sparks
+3. **Roasting marshmallows on wooden sticks** — two sweet white marshmallows toasting gently over fire
+4. **Tall pine forest under crescent moon** — deep green evergreen trees framing peaceful night hills
+5. **Cozy rolled sleeping bag and pillow** — bright blue plaid camping roll tied with leather straps
+6. **Sturdy green hiking travel backpack** — packed outdoor rucksack strapped cleanly with rolled mat
+7. **Glowing yellow hanging camp lantern** — classic metal oil lantern casting warm golden light
+8. **Blue enamel tin camp coffee mug** — speckled metal mug steaming gently beside log
+9. **Brass pocket hiking compass tool** — open gold-trimmed directional compass pointing clearly north
+10. **Wooden hiking signpost on mountain trail** — rustic trail arrow guiding walkers toward scenic lake
+11. **Black field binoculars on leather strap** — handy birdwatching glasses resting on tree stump
+12. **Folded blue canvas camping chair** — lightweight outdoor chair sitting cleanly beside cooler
+13. **Silver camping cooking pot over tripod** — camp kettle hanging cleanly above warm glowing embers
+14. **Wooden kayak paddle beside red canoe** — clean river canoe resting gently on pebbled shore
+15. **Pair of sturdy brown hiking boots** — laced outdoor trail boots beside coiled climbing rope
+16. **Insulated red outdoor picnic cooler** — sturdy ice chest keeping fresh snacks cold at camp
+17. **Warm cozy flannel plaid camp shirt** — red-and-black folded wool shirt beside knit beanie
+18. **Swiss multi-tool pocket camper gadget** — handy folded red camp tool showing corkscrew and saw
+19. **Open paper forest trail map** — folded green park map marked with red dotted route
+20. **Two hikers walking along sunny ridge** — friends carrying backpacks waving happily on mountain trail
+21. **Cozy tree-strung striped camp hammock** — colorful fabric hammock hanging calmly between two pines
+22. **Retro yellow camper van by lake** — parked adventure van beside awning and camp table
+23. **Friendly acoustic guitar by campfire** — wooden guitar leaning gently against mossy forest log
+24. **Stainless insulated travel water canteen** — sturdy green hiker flask clipped cleanly with carabiner
+25. **Owl sitting calmly above camp tent** — round woodland owl watching quietly from pine branch
+26. **Clear starry Milky Way night sky** — bright stars twinkling peacefully over quiet mountain peaks
+27. **Wooden picnic table under tall trees** — park bench set with metal plates and thermos
+28. **Small red first-aid pouch for trail** — zipped outdoor kit clipped neatly to backpack strap
+29. **Pair of wooden trekking hiking poles** — adjustable walking sticks planted cleanly beside trail stone
+30. **Cozy mug of hot soup by fire** — warm camp dinner held gratefully in wool mittens
 
 #### Composition Notes
 - Full standalone character, object, and scene illustrations ready for any slide
 - Every item works on its own for slide cards, cover accents, stickers, or social posts
-- Good mix of single items, friendly characters, tools, and simple scenes
+- Good mix of single items, friendly characters, objects, and simple scenes
 
 #### Reference Prompt
-Flat cartoon illustration set of doctor & medical equipment — smiling female doctor waving hello, male doctor holding patient clipboard, doctor listening with stethoscope, doctor checking bright tablet chart, silver medical stethoscope, digital clinical thermometer, red cross first-aid carry case, sticky bandage strip pair, and related standalone elements. Bright modern color palette of warm orange, navy blue, sunny yellow, soft teal, and cream white. Rounded friendly cartoon shapes, clean simple shapes, smooth flat color fills without heavy texture. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.
+Flat cartoon illustration set of camping — cozy orange triangular camping tent, crackling campfire on ring of stones, roasting marshmallows on wooden sticks, tall pine forest under crescent moon, cozy rolled sleeping bag and pillow, sturdy green hiking travel backpack, glowing yellow hanging camp lantern, blue enamel tin camp coffee mug, and related standalone elements. Bright modern color palette of warm orange, navy blue, sunny yellow, soft teal, and cream white. Rounded friendly cartoon shapes, clean simple shapes, smooth flat color fills without heavy texture. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.

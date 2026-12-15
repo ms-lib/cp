@@ -145,46 +145,46 @@
 ### PAGE 11 - RESOURCE PAGE (ILLUSTRATION ELEMENTS)
 **Layout:** Resource page (Canva reusable illustration set)  
 **Visual Style:** Flat Cartoon Illustration  
-**Illustration Theme:** Makeup & Beauty Care  
+**Illustration Theme:** Doctor & Medical Equipment  
 
 #### Elements (30)
 Each is a complete standalone illustration or scene matching this theme, not a fragment.
 
-1. **Classic red velvet lipstick tube** — shiny gold case twisted open showing bright crimson tip
-2. **Fluffy pink powder blush brush** — soft wooden handle makeup brush dusted gently with rose
-3. **Round rose-gold compact mirror** — open pocket mirror showing pressed powder puff inside
-4. **Twelve-shade eyeshadow palette** — open pastel beauty case showing warm neutral and coral squares
-5. **Clear crystal glass perfume bottle** — elegant pink fragrance flacon topped with gold bow cap
-6. **Black mascara wand and tube** — sleek lash bottle beside neat spiral applicator brush
-7. **Glossy coral nail polish bottle** — square glass bottle with black cap beside tiny polish drop
-8. **Cream skincare moisturizer jar** — frosted glass jar uncapped showing silky white cream
-9. **Shiny pink lip gloss wand tube** — clear tube showing glittery rose gloss and soft tip
-10. **Teardrop peach makeup blending sponge** — soft bouncy beauty sponge sitting upright in holder
-11. **Dual-ended eyebrow brush pencil** — slim brown brow pencil featuring neat spoolie brush
-12. **Dropper bottle of golden face serum** — clean glass skincare bottle releasing single glowing drop
-13. **Pastel handheld vanity heart mirror** — cute pink mirror held upright by smooth handle
-14. **Refreshing rosewater facial mist spray** — sleek translucent spray bottle emitting fine cool mist
-15. **Glass jar of soft cotton rounds** — tidy vanity canister holding fluffy white cotton pads
-16. **Set of five slim eye brushes** — neat row of matching cream makeup brushes fanned out
-17. **Curling eyelash metal press tool** — silver lash curler with soft pink rubber cushion pad
-18. **Round jar of tinted cheek cream** — cute coral compact pot showing smooth creamy blush
-19. **Wooden wide-tooth hair detangling comb** — smooth peach wood comb resting beside silk hair tie
-20. **Tinted moisturizing sunscreen tube** — sunny yellow skincare squeeze tube ready for morning
-21. **Pink silk sleep eye mask and band** — soft fluffy spa headband resting neatly beside silk mask
-22. **Sheet facial hydration mask packet** — clean pastel foil skincare pouch decorated with aloe leaf
-23. **Slanted metal eyebrow tweezers** — precision rose-gold beauty tweezers lying cleanly flat
-24. **Chubby tinted berry lip balm stick** — cute pastel fruit lip care tube twisted slightly up
-25. **Mini travel beauty makeup zip bag** — quilted lavender pouch holding brushes and small mirror
-26. **Jade stone facial roller tool** — smooth green double-head roller used for calm skincare
-27. **Clear bottle of gentle micellar water** — tall clean cleanser bottle next to soft cotton pad
-28. **Dusting powder puff in velvet box** — round plush white puff resting inside mint beauty box
-29. **Glittery highlighter shimmer pan** — glowing champagne compact case catching bright light
-30. **Clean organized acrylic vanity tray** — neat clear tray arranging perfume, cream, and lipstick
+1. **Smiling female doctor waving hello** — friendly doctor in white coat with stethoscope
+2. **Male doctor holding health clipboard** — smiling physician pointing at clean medical checklist
+3. **Doctor checking teddy bear patient** — caring doctor listening kindly with stethoscope
+4. **Doctor holding digital health tablet** — physician smiling beside heart icon on tablet
+5. **Silver medical chest stethoscope** — classic curved stethoscope with round chest piece
+6. **Digital white clinical thermometer** — clean thermometer displaying safe green check reading
+7. **White first-aid carry box with cross** — sturdy medical kit marked with bright red cross
+8. **Pair of crossed adhesive bandages** — two clean peach bandage strips crossed neatly
+9. **Bottle of sunny yellow vitamins** — clear jar filled with cheerful round health tablets
+10. **Glass dropper bottle beside spoon** — small amber liquid medicine jar with rubber dropper
+11. **Folded blue ear-loop face mask** — clean protective clinic mask with soft pleats
+12. **Blood pressure cuff and dial gauge** — arm wrap connected smoothly to round pressure meter
+13. **Wooden medical clipboard and pen** — tidy patient chart clipped neatly beside blue pen
+14. **Clean optical table microscope** — white medical microscope standing on flat lab base
+15. **Wooden rack of three test tubes** — clear sample tubes resting upright in stand
+16. **Bright white ambulance rescue van** — helpful medical van marked with clean red stripe
+17. **Cozy clinic checkup examination bed** — tidy white hospital bed with folded blue blanket
+18. **Wall eye-vision letter test chart** — simple white chart showing large E letter lines
+19. **Small bedside heart monitor screen** — digital clinic screen displaying steady green wave
+20. **Capped checkup syringe and cotton** — clean plastic syringe resting beside soft cotton pad
+21. **Doctor triangular reflex hammer** — classic rubber checkup hammer with shiny silver handle
+22. **Handheld clinic ear otoscope light** — compact diagnostic tool with bright yellow tip
+23. **Light blue rolling clinic wheelchair** — foldable medical chair with clean black wheels
+24. **Measuring cup and syrup spoon** — clear liquid medicine cup resting beside plastic spoon
+25. **Pair of light blue clinic gloves** — two protective medical gloves lying flat side by side
+26. **Pressed white doctor coat on hanger** — clean medical lab coat with pocket clip pen
+27. **Pair of silver walking crutches** — lightweight adjustable support crutches with soft pads
+28. **Shiny red apple inside stethoscope** — healthy orchard apple framed gently by doctor tube
+29. **Blue reusable cooling ice bag** — soft fabric clinic compress tied neatly at top
+30. **Medical file folder with heart tab** — tidy blue health folder labeled with red heart
 
 #### Composition Notes
 - Full standalone character, object, and scene illustrations ready for any slide
 - Every item works on its own for slide cards, cover accents, stickers, or social posts
-- Good mix of single items, friendly characters, tools, and simple scenes
+- Good mix of single items, friendly characters, objects, and simple scenes
 
 #### Reference Prompt
-Flat cartoon illustration set of makeup & beauty care — classic red velvet lipstick tube, fluffy pink powder blush brush, round rose-gold compact mirror, twelve-shade eyeshadow palette, clear crystal glass perfume bottle, black mascara wand and tube, glossy coral nail polish bottle, cream skincare moisturizer jar, and related standalone elements. Bright modern color palette of warm orange, navy blue, sunny yellow, soft teal, and cream white. Rounded friendly cartoon shapes, clean simple shapes, smooth flat color fills without heavy texture. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.
+Flat cartoon illustration set of doctor & medical equipment — smiling female doctor waving hello, male doctor holding health clipboard, doctor checking teddy bear patient, doctor holding digital health tablet, silver medical chest stethoscope, digital white clinical thermometer, white first-aid carry box with cross, pair of crossed adhesive bandages, and related standalone elements. Bright modern color palette of warm orange, navy blue, sunny yellow, soft teal, and cream white. Rounded friendly cartoon shapes, clean simple shapes, smooth flat color fills without heavy texture. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.

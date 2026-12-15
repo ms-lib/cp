@@ -145,46 +145,46 @@
 ### PAGE 11 - RESOURCE PAGE (ILLUSTRATION ELEMENTS)
 **Layout:** Resource page (Canva reusable illustration set)  
 **Visual Style:** Flat Cartoon Illustration  
-**Illustration Theme:** Engineer & Builder Tools  
+**Illustration Theme:** Animals  
 
 #### Elements (30)
 Each is a complete standalone illustration or scene matching this theme, not a fragment.
 
-1. **Smiling engineer in yellow hard hat** — builder holding rolled blue floorplan under one arm
-2. **Female architect pointing at model** — planner smiling beside tiny white building block model
-3. **Engineer inspecting beam with magnifier** — worker in orange vest checking green rooftop design
-4. **Two builders reviewing blueprint table** — engineers leaning over open floorplan with ruler
-5. **Bright yellow safety hard hat** — sturdy protective helmet sitting neatly upright
-6. **Rolled blue architectural blueprints** — three paper construction rolls tied with black band
-7. **Steel claw carpenter hammer** — classic metal hammer with smooth wooden grip
-8. **Open silver adjustable wrench** — strong mechanic wrench resting beside shiny steel bolt
-9. **Yellow retractable tape measure** — pocket measuring tape pulled slightly open
-10. **Bubble spirit level ruler** — bright yellow straight level showing centered green bubble
-11. **Orange cross-head screwdriver** — handy screwdriver resting next to three brass screws
-12. **Red metal tool carry box** — sturdy hinged toolbox overflowing neatly with hand tools
-13. **Orange and white traffic cone** — clean safety marker cone standing upright
-14. **Hand carpenter wood saw** — sharp tooth saw with bright orange plastic handle
-15. **Silver drafting compass tool** — precision metal divider drawing neat circle arc
-16. **Protective ear muffs and goggles** — safety gear set keeping builders comfortable on site
-17. **Cordless electric power drill** — compact yellow battery drill with tidy bit tip
-18. **Stacked red clay building bricks** — three neat construction bricks resting with trowel
-19. **Green surveyor tripod transit** — bright yellow surveying scope standing on three legs
-20. **Stainless L-shaped framing square** — silver right-angle ruler marked with clear inches
-21. **Pair of heavy leather work gloves** — sturdy tan builder gloves lying flat together
-22. **Bright orange reflective safety vest** — zipped sleeveless work vest with silver stripes
-23. **Wooden folding carpenter ruler** — zig-zag yellow wood ruler partially unfolded
-24. **Wheelbarrow filled with clean sand** — green garden and site cart with sturdy black wheel
-25. **Metal clamp holding wood block** — red C-clamp tightening cleanly onto wooden board
-26. **Portable site floodlight lamp** — yellow work lantern mounted on short carry frame
-27. **Tiny wind turbine scale model** — white desk prototype showing clean green engineering
-28. **Solar roof mini house model** — wooden model cottage topped with blue panel tiles
-29. **Calculator and engineering notepad** — desk pad covered with neat triangle math notes
-30. **Stepladder folded cleanly upright** — lightweight aluminum four-step ladder
+1. **Sitting orange tabby kitten** — cute striped cat tilting head with curled tail
+2. **Happy golden puppy with blue collar** — friendly dog sitting calmly wagging fluffy tail
+3. **Chubby panda chewing green bamboo** — black and white bear sitting happily with bamboo
+4. **Clever red fox curled softly** — woodland fox with fluffy white-tipped tail smiling
+5. **Fluffy white bunny holding carrot** — sweet long-eared rabbit nibbling orange carrot
+6. **Sleepy gray koala hugging branch** — round koala resting peacefully on green tree limb
+7. **Friendly brown bear waving paw** — smiling forest bear standing calmly on green grass
+8. **Playful baby lion cub sitting** — cute yellow cub with fluffy orange mane smiling
+9. **Emperor penguin sliding on belly** — cute black-and-white bird waving tiny flippers
+10. **Wise brown owl perched at night** — big-eyed owl resting calmly under crescent moon
+11. **Green frog sitting on lily pad** — smiling pond frog next to soft pink flower
+12. **Yellow baby duckling swimming gently** — tiny duck paddling peacefully through blue ripples
+13. **Tall spotted giraffe reaching leaves** — friendly long-necked giraffe munching green treetop
+14. **Baby gray elephant spraying water** — happy little elephant lifting trunk with water drops
+15. **Playful striped orange tiger cub** — cute tiger peeking happily out of tall grass
+16. **Fluffy white sheep on green hill** — gentle woolly lamb smiling softly in meadow
+17. **Tiny hedgehog carrying red apple** — cute prickly woodland friend walking with apple
+18. **Squirrel holding big brown acorn** — fluffy-tailed squirrel sitting upright on wooden log
+19. **Pink piglet smiling happily** — cute curly-tailed piglet waving little trotters
+20. **Spotted dairy cow eating clover** — gentle black-and-white cow standing in sunny field
+21. **Colorful macaw parrot on swing** — bright red and blue bird smiling on perch
+22. **Brown sea otter floating on back** — playful otter balancing smooth seashell on tummy
+23. **Gentle white swan gliding on pond** — graceful bird curving long neck over calm water
+24. **Happy brown horse running freely** — strong friendly horse galloping across green meadow
+25. **Cute striped black-and-white zebra** — friendly zebra standing tall flicking tail calmly
+26. **Smiling baby turtle peeking out** — green box turtle poking head from patterned shell
+27. **Little deer fawn in flower meadow** — spotted young deer standing gently beside daisies
+28. **Fluffy red squirrel peeking from tree** — cute woodland squirrel looking out of oak hollow
+29. **Sleepy orange cat curled in basket** — cozy kitten napping peacefully on soft blanket
+30. **Tiny yellow canary singing on branch** — cheerful songbird perched on spring twig
 
 #### Composition Notes
 - Full standalone character, object, and scene illustrations ready for any slide
 - Every item works on its own for slide cards, cover accents, stickers, or social posts
-- Good mix of single items, friendly characters, tools, and simple scenes
+- Good mix of single items, friendly characters, objects, and simple scenes
 
 #### Reference Prompt
-Flat cartoon illustration set of engineer & builder tools — smiling engineer in yellow hard hat, female architect pointing at model, engineer inspecting beam with magnifier, two builders reviewing blueprint table, bright yellow safety hard hat, rolled blue architectural blueprints, steel claw carpenter hammer, open silver adjustable wrench, and related standalone elements. Bright modern color palette of warm orange, navy blue, sunny yellow, soft teal, and cream white. Rounded friendly cartoon shapes, clean simple shapes, smooth flat color fills without heavy texture. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.
+Flat cartoon illustration set of animals — sitting orange tabby kitten, happy golden puppy with blue collar, chubby panda chewing green bamboo, clever red fox curled softly, fluffy white bunny holding carrot, sleepy gray koala hugging branch, friendly brown bear waving paw, playful baby lion cub sitting, and related standalone elements. Bright modern color palette of warm orange, navy blue, sunny yellow, soft teal, and cream white. Rounded friendly cartoon shapes, clean simple shapes, smooth flat color fills without heavy texture. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.

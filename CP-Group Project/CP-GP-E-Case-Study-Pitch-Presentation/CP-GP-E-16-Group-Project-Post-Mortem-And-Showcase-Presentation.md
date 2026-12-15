@@ -145,46 +145,46 @@
 ### PAGE 11 - RESOURCE PAGE (ILLUSTRATION ELEMENTS)
 **Layout:** Resource page (Canva reusable illustration set)  
 **Visual Style:** Hand-Drawn Brush Illustration  
-**Illustration Theme:** Artist & Studio Tools  
+**Illustration Theme:** Vegetables  
 
 #### Elements (30)
 Each is a complete standalone illustration or scene matching this theme, not a fragment.
 
-1. **Artist painting on wooden easel** — smiling painter holding brush beside colorful sunset canvas
-2. **Designer sketching on digital tablet** — creative illustrator drawing smoothly with white stylus
-3. **Girl mixing paint on palette** — artist testing bright orange and teal paint dots
-4. **Boy holding tall rolled posters** — young designer carrying colorful rolled prints happily
-5. **Wooden painter thumb palette** — oval board holding six bright blobs of acrylic paint
-6. **Jar of assorted paintbrushes** — mason jar packed with flat, round, and fan brushes
-7. **Standing wooden A-frame easel** — classic wood studio stand holding blank white canvas
-8. **Box of bright watercolor pans** — open metal tin showing twelve colorful paint squares
-9. **Squeezed red and blue paint tubes** — two rolled metal oil paint tubes beside palette knife
-10. **Crisp artist sketchbook open flat** — heavy paper pad showing neat flower pencil sketch
-11. **Rainbow stack of colored pencils** — twelve wooden sharpened pencils fanned out neatly
-12. **Set of bright alcohol art markers** — six thick chisel-tip markers standing in tray
-13. **Stainless steel painting knife** — angled diamond trowel beside thick dab of yellow paint
-14. **White ceramic rinse water cup** — clean paint water tumbler stained lightly with teal swirls
-15. **Wooden poseable studio mannequin** — small jointed wooden figure standing on desk
-16. **Pair of sharp craft scissors** — bright orange handle scissors resting beside colored paper
-17. **Bottle of craft paper glue** — clean white glue bottle beside colorful cut-out stars
-18. **Colorful origami paper cranes** — three folded red, yellow, and blue paper birds
-19. **Roll of patterned washi tape** — three cute pastel masking tapes stacked neatly
-20. **Clay pottery bowl on spinning wheel** — wet terracotta clay pot shaped gently on wheel
-21. **Clean white art apron with pockets** — canvas apron holding extra pencils and small rag
-22. **Color wheel swatch fan deck** — fanned rainbow paint chip cards showing bright shades
-23. **Desk clip lamp shining warmly** — adjustable orange metal lamp lighting drawing corner
-24. **Pencil sharpener and pink eraser** — tidy two-hole metal sharpener next to soft eraser
-25. **Linoleum carving block and roller** — green craft print pad beside rubber ink brayer
-26. **Framed leaf art wall print** — simple oak frame holding clean botanical painting
-27. **Spray fixative bottle and charcoal** — black vine charcoal sticks next to blending stump
-28. **Woven studio basket of yarn** — colorful knitting yarn balls in cozy wicker basket
-29. **Glass jar of shiny gold glitter** — craft shelf jar holding colorful paper confetti
-30. **Sturdy black portfolio carry case** — zipped art folder protecting finished poster boards
+1. **Crisp orange carrots with green tops** — three fresh crunchy garden carrots tied together
+2. **Bright green tree-like broccoli head** — fluffy green florets sitting atop thick crisp stalk
+3. **Shiny purple plump garden eggplant** — smooth glossy aubergine topped with green stem cap
+4. **Round juicy red vine tomato** — bright red tomato resting beside tiny green stem
+5. **Golden yellow corn cob with husks** — sweet yellow kernels peeking cleanly out of green leaves
+6. **Crisp red and yellow bell peppers** — two shiny sweet peppers sitting side by side
+7. **Leafy green fresh romaine lettuce** — crisp layered salad greens tied gently at base
+8. **Earthy brown potatoes and sweet yam** — three smooth hearty tubers resting on linen cloth
+9. **Warm orange autumn round pumpkin** — ribbed orange squash topped with curly green vine
+10. **Layers of purple red garden onion** — round glossy purple onion beside sliced crisp ring
+11. **Fresh white head of garlic cloves** — plump garlic bulb resting beside two peeled cloves
+12. **Green bumpy crisp garden cucumber** — long dark-green cucumber beside two fresh round slices
+13. **Bunch of crisp green celery stalks** — tall crunchy stalks topped with bright leafy tips
+14. **Smooth purple-and-white round radish** — two bright crisp garden radishes with green leaves
+15. **Green snap peas in open pod** — split bright pea pod showing five tidy round peas
+16. **Creamy white head of cauliflower** — fluffy white florets cradled by soft green leaves
+17. **Bright red fiery chili pepper pair** — two glossy curved red peppers with slender green stems
+18. **Earthy round brown garden mushrooms** — three cute button mushrooms dusted lightly with soil
+19. **Deep red earthy beetroot with leaves** — plump round beet topped with tall red-veined stems
+20. **Bundle of crisp green asparagus spears** — six slender green stalks tied neatly with hemp string
+21. **Fresh green spinach leaf bunch** — tender dark-green leaves gathered cleanly in bundle
+22. **Long green courgette zucchini squash** — smooth dark-green squash resting beside yellow bloom
+23. **Pale green tall leek stalks** — two crisp layered leeks freshly washed from garden
+24. **Green curly kale cabbage leaf** — crisp ruffled superfood leaves bursting from thick stem
+25. **Bright red striped rhubarb stalks** — tall ruby stalks topped with neat green fan leaves
+26. **Orange slices of sweet butternut squash** — halved golden squash showing neat curved seed hollow
+27. **Crisp green bok choy cabbage** — tidy Chinese cabbage head with bright white stems
+28. **Woven harvest basket of fresh veggies** — garden basket packed with carrots, peppers, and greens
+29. **Fresh artichoke bud with layered leaves** — round green garden artichoke standing upright cleanly
+30. **Wooden cutting board with chopped greens** — clean board holding sliced cucumber, tomatoes, and herbs
 
 #### Composition Notes
 - Full standalone character, object, and scene illustrations ready for any slide
 - Every item works on its own for slide cards, cover accents, stickers, or social posts
-- Good mix of single items, friendly characters, tools, and simple scenes
+- Good mix of single items, friendly characters, objects, and simple scenes
 
 #### Reference Prompt
-Hand-drawn brush illustration set of artist & studio tools — artist painting on wooden easel, designer sketching on digital tablet, girl mixing paint on palette, boy holding tall rolled posters, wooden painter thumb palette, jar of assorted paintbrushes, standing wooden a-frame easel, box of bright watercolor pans, and related standalone elements. Warm organic color palette of dark charcoal ink, sage green, mustard yellow, warm coral, and soft cream. Expressive hand-drawn brush linework with playful casual shapes and light flat color fills. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.
+Hand-drawn brush illustration set of vegetables — crisp orange carrots with green tops, bright green tree-like broccoli head, shiny purple plump garden eggplant, round juicy red vine tomato, golden yellow corn cob with husks, crisp red and yellow bell peppers, leafy green fresh romaine lettuce, earthy brown potatoes and sweet yam, and related standalone elements. Warm organic color palette of dark charcoal ink, sage green, mustard yellow, warm coral, and soft cream. Expressive hand-drawn brush linework with playful casual shapes and light flat color fills. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.

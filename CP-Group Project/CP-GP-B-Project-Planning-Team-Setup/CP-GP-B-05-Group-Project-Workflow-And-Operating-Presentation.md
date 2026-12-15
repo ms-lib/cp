@@ -145,46 +145,46 @@
 ### PAGE 11 - RESOURCE PAGE (ILLUSTRATION ELEMENTS)
 **Layout:** Resource page (Canva reusable illustration set)  
 **Visual Style:** Hand-Drawn Brush Illustration  
-**Illustration Theme:** Space & Antariksa  
+**Illustration Theme:** Gardening  
 
 #### Elements (30)
 Each is a complete standalone illustration or scene matching this theme, not a fragment.
 
-1. **Astronaut floating happily in space** — smiling explorer in white spacesuit waving gently
-2. **Red and white rocket blasting off** — sleek upright rocket shooting bright orange flame stars
-3. **Glowing yellow crescent moon and stars** — smiling moon curve surrounded by sparkling gold stars
-4. **Golden ringed Saturn planet floating** — striped cream planet tilted cleanly inside wide rings
-5. **Bright shooting star with golden tail** — fast streaking star leaving sparkling dust ribbon
-6. **Blue tripod sky telescope pointing up** — classic brass-trimmed backyard telescope angled at night sky
-7. **Orbiting space satellite with solar wings** — silver communication satellite spreading two blue panels
-8. **Large modular space station gliding** — orbiting white research hub floating high above Earth
-9. **Icy blue comet streaking past stars** — bright glowing comet trailing crisp ice tail
-10. **Six-wheel Mars exploration rover** — small orange-and-white rover rolling over red crater
-11. **White astronaut space helmet visor** — round protective visor reflecting colorful planet stars
-12. **Solar system planets lined up neatly** — warm yellow sun flanked by colorful orbiting planets
-13. **Colorful purple and blue nebula cloud** — swirling starry space cloud glowing softly in night sky
-14. **Friendly green alien in round saucer** — cute three-eyed alien smiling inside silver UFO
-15. **Half-lit Earth globe seen from orbit** — blue and green planet glowing against dark starry sky
-16. **Cratered full moon surface sphere** — pale gray round moon marked with gentle round craters
-17. **Red planet Mars in dusty glow** — warm rust-red sphere floating calmly near tiny moons
-18. **Constellation Dipper stars connected** — seven bright stars linked cleanly by thin white lines
-19. **Astronaut planting tiny flag on moon** — space explorer standing proudly beside white lunar lander
-20. **White space shuttle flying upward** — winged reusable spacecraft gliding cleanly past clouds
-21. **Giant glowing orange sun with flares** — bright warm solar sphere radiating gentle golden loops
-22. **Tethered spacewalk astronaut waving** — floating explorer attached safely by white line to craft
-23. **Meteor rock tumbling past stars** — textured gray space asteroid floating gently in orbit
-24. **Observatory white dome with telescope** — hilltop astronomy dome opening calmly toward starry night
-25. **Rocket blueprint sketch on blueprint pad** — technical drawing showing neat fin and nose cone
-26. **Binoculars stargazing at night clouds** — black field binoculars pointed up toward Milky Way
-27. **Floating zero-gravity fruit snack** — playful apples and juice pouch drifting inside cabin
-28. **Space mission patch embroidered badge** — round blue cloth badge showing rocket orbiting golden stars
-29. **Ice blue distant planet Neptune** — cool deep-blue striped giant floating with tiny moon
-30. **Two kids looking through sky telescope** — boy and girl gazing excitedly at glowing full moon
+1. **Bright yellow metal watering can** — garden pot pouring gentle shower drops onto green leaves
+2. **Gardener holding potted tomato plant** — smiling person in straw hat holding healthy vine
+3. **Steel hand trowel and garden fork** — two wooden-handled digging tools resting neatly on soil
+4. **Green metal backyard wheelbarrow** — sturdy one-wheel garden cart loaded with dark rich dirt
+5. **Terracotta clay pot with sprouting seedling** — warm orange clay pot holding two fresh green leaves
+6. **Pair of green cotton gardening gloves** — padded work gloves lying cleanly beside seed packets
+7. **Colorful paper flower seed envelopes** — three bright packets showing sunflower, carrot, and basil
+8. **Coiled green backyard water hose** — neat garden hose resting beside brass spray nozzle
+9. **Wooden raised backyard veggie bed** — tidy timber box growing lettuce, radishes, and herbs
+10. **Small wooden compost scrap bin** — slatted outdoor garden bin turning leaves into soil
+11. **Orange sharp plant pruning shears** — clean garden clippers resting beside snipped rose stem
+12. **Wide woven straw sun garden hat** — breathable sun hat tied gently with sage ribbon
+13. **Row of three herb pots on bench** — basil, mint, and rosemary growing neatly on bench
+14. **Wooden garden potting workbench** — cozy backyard table stacked with clay pots and trowel
+15. **Rain barrel collecting roof water** — sturdy wooden barrel beside sunny garden flowerbed
+16. **Hand kneeling to plant young sapling** — caring hands pressing soft dirt around baby tree
+17. **Busy honeybee visiting blooming daisy** — cheerful yellow bee pollinating sunny garden bed
+18. **Green plastic backyard lawn sprinkler** — cheerful fan sprinkler arcing cool droplets over grass
+19. **Cute wooden birdfeeder on post** — tiny timber house hanging cleanly beside blooming bush
+20. **Wicker harvest basket of fresh tomatoes** — garden basket overflowing with red cherry tomatoes
+21. **Pair of green rubber garden boots** — clean waterproof boots resting outside porch door
+22. **Tiny green greenhouse with glass panes** — cozy backyard glass house filled with potted blooms
+23. **Garden rake gathering autumn leaves** — long wooden rake pulling gold leaves into neat pile
+24. **Painted wooden plant label sticks** — five cute markers naming carrots, peas, and herbs
+25. **Clay pot stack resting beside bag** — potting soil bag next to nested terracotta pots
+26. **Ladybug perched on bright green leaf** — tiny red spotted beetle resting safely in garden
+27. **Climbing green bean vine on trellis** — wooden A-frame ladder covered in blooming pods
+28. **Hanging coconut basket of trailing ferns** — lush green patio planter swinging gently from chain
+29. **Stone garden pathway lined with blooms** — stepping stones winding through cheerful daisy borders
+30. **Smiling kids watering yard sunflowers** — two children holding small cans beside tall yellow blooms
 
 #### Composition Notes
 - Full standalone character, object, and scene illustrations ready for any slide
 - Every item works on its own for slide cards, cover accents, stickers, or social posts
-- Good mix of single items, friendly characters, tools, and simple scenes
+- Good mix of single items, friendly characters, objects, and simple scenes
 
 #### Reference Prompt
-Hand-drawn brush illustration set of space & antariksa — astronaut floating happily in space, red and white rocket blasting off, glowing yellow crescent moon and stars, golden ringed saturn planet floating, bright shooting star with golden tail, blue tripod sky telescope pointing up, orbiting space satellite with solar wings, large modular space station gliding, and related standalone elements. Warm organic color palette of dark charcoal ink, sage green, mustard yellow, warm coral, and soft cream. Expressive hand-drawn brush linework with playful casual shapes and light flat color fills. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.
+Hand-drawn brush illustration set of gardening — bright yellow metal watering can, gardener holding potted tomato plant, steel hand trowel and garden fork, green metal backyard wheelbarrow, terracotta clay pot with sprouting seedling, pair of green cotton gardening gloves, colorful paper flower seed envelopes, coiled green backyard water hose, and related standalone elements. Warm organic color palette of dark charcoal ink, sage green, mustard yellow, warm coral, and soft cream. Expressive hand-drawn brush linework with playful casual shapes and light flat color fills. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.

@@ -145,46 +145,46 @@
 ### PAGE 11 - RESOURCE PAGE (ILLUSTRATION ELEMENTS)
 **Layout:** Resource page (Canva reusable illustration set)  
 **Visual Style:** Hand-Drawn Brush Illustration  
-**Illustration Theme:** Cartoon & Cute Mascots  
+**Illustration Theme:** Cute Character With Many Poses  
 
 #### Elements (30)
 Each is a complete standalone illustration or scene matching this theme, not a fragment.
 
-1. **Smiling yellow star giving thumbs up** — cute cartoon star character winking happily
-2. **Cheerful white fluffy cloud buddy** — happy cartoon cloud smiling under tiny sunbeam
-3. **Waving yellow pencil mascot** — cute sharpened pencil character with tiny shoes smiling
-4. **Happy open book mascot cheering** — friendly cartoon book raising tiny arms in excitement
-5. **Cute blue water drop character** — smiling droplet mascot wearing bright little boots
-6. **Bouncing green leaf buddy waving** — happy leafy mascot waving cheerily with big eyes
-7. **Glowing idea lightbulb character** — smiling yellow bulb mascot snapping tiny fingers
-8. **Cheerful red apple mascot reading** — cute fruit buddy wearing glasses holding tiny book
-9. **Smiling Earth globe buddy hugging** — happy blue-green planet character opening arms warmly
-10. **Cute boxy robot waving hello** — friendly pastel robot with glowing heart screen smiling
-11. **Rainbow arch with happy cloud ends** — bright five-color rainbow smiling gently over hills
-12. **Cheerful yellow banana character dancing** — playful cartoon banana jumping happily in sneakers
-13. **Sleepy crescent moon wearing cap** — cozy yellow moon smiling softly beside tiny stars
-14. **Busy orange carrot character jogging** — healthy veggie mascot wearing sweatband and running
-15. **Smiling pink donut buddy winking** — cute frosted donut character giving peace sign
-16. **Happy coffee cup mascot waving** — warm takeaway cup character steaming gently with smile
-17. **Cheerful square sticky note buddy** — yellow memo pad character holding tiny red pencil
-18. **Cute magnifying glass detective buddy** — happy lens mascot wearing tiny detective hat
-19. **Bouncing basketball character cheering** — smiling orange ball mascot wearing white headband
-20. **Playful paper airplane soaring** — cute folded plane leaving dotted loop trail behind
-21. **Smiling green backpack buddy walking** — cheerful school bag mascot strolling forward happily
-22. **Happy camera mascot snapping flash** — retro teal camera character winking while taking photo
-23. **Tiny smiling cactus in clay pot** — cute potted green cactus wearing tiny pink flower
-24. **Cheering trophy mascot lifting arms** — proud golden cup character smiling brightly
-25. **Smiling alarm clock buddy ringing** — cute retro clock character jumping eagerly at dawn
-26. **Happy speech bubble holding heart** — clean white comic bubble with bright red heart inside
-27. **Cute yellow sun wearing sunglasses** — cool sunny character smiling broadly with rays
-28. **Playful rocket mascot zooming up** — happy red-and-white rocket blasting colorful stars
-29. **Friendly milk carton buddy waving** — smiling blue carton character holding tiny straw
-30. **Cute paint brush buddy splashing color** — happy artist brush character drawing rainbow swirl
+1. **Cute blob buddy waving hello** — round cheerful orange mascot raising tiny arm happily
+2. **Cute buddy working on white laptop** — focused smiling mascot typing neatly at cozy desk
+3. **Cute character holding giant pencil** — happy buddy carrying oversized yellow pencil across floor
+4. **Cute buddy cheering with arms raised** — excited round character jumping joyfully with sparkles
+5. **Cute character reading open storybook** — sweet mascot wearing round glasses holding colorful book
+6. **Cute buddy holding bright idea bulb** — clever character smiling brightly beside glowing yellow bulb
+7. **Cute character sipping warm coffee cup** — relaxed cozy buddy holding steaming ceramic mug
+8. **Cute buddy giving double thumbs up** — encouraging smiling mascot posing with happy grin
+9. **Cute character peeking over whiteboard** — playful buddy pointing neatly at rising bar graph
+10. **Cute buddy wearing cozy headphones** — happy mascot swaying smoothly to cheerful music notes
+11. **Cute character hugging big red heart** — sweet warm mascot cradling bright heart shape
+12. **Cute buddy napping on fluffy cloud** — sleepy character resting calmly with tiny nightcap
+13. **Cute character riding green bicycle** — happy buddy wearing helmet pedaling down sunny path
+14. **Cute buddy watering green potted plant** — caring mascot pouring water onto fresh garden sprout
+15. **Cute character holding winner trophy** — proud smiling mascot lifting shiny gold cup
+16. **Cute buddy carrying school backpack** — ready mascot walking cheerfully holding stack of books
+17. **Cute character snapping retro camera** — traveler buddy smiling while holding black camera
+18. **Cute buddy baking warm chocolate cookies** — chef mascot wearing tiny white hat holding tray
+19. **Cute character holding bright megaphone** — energetic mascot announcing exciting news with big smile
+20. **Cute buddy stretching in morning yoga** — active character balancing happily on one foot
+21. **Cute character peeking from gift box** — playful mascot popping out of ribbon-tied present
+22. **Cute buddy writing checklist with pen** — organized mascot marking bright green ticks on pad
+23. **Cute character holding yellow umbrella** — dry smiling mascot standing calmly under gentle rain
+24. **Cute buddy painting on tiny canvas** — artist mascot holding wooden palette and teal brush
+25. **Cute character blowing birthday balloon** — happy party mascot holding three floating balloons
+26. **Cute buddy lounging in comfy armchair** — relaxed character sipping tea inside cozy living chair
+27. **Cute character wearing graduation cap** — proud scholar mascot holding rolled ribbon diploma
+28. **Cute buddy running with finish ribbon** — sporty mascot wearing headband crossing finish line
+29. **Cute character waving from cardboard rocket** — imaginative mascot blasting smoothly into starry sky
+30. **Two cute buddies high-fiving together** — pair of cheerful mascots clapping hands in celebration
 
 #### Composition Notes
 - Full standalone character, object, and scene illustrations ready for any slide
 - Every item works on its own for slide cards, cover accents, stickers, or social posts
-- Good mix of single items, friendly characters, tools, and simple scenes
+- Good mix of single items, friendly characters, objects, and simple scenes
 
 #### Reference Prompt
-Hand-drawn brush illustration set of cartoon & cute mascots — smiling yellow star giving thumbs up, cheerful white fluffy cloud buddy, waving yellow pencil mascot, happy open book mascot cheering, cute blue water drop character, bouncing green leaf buddy waving, glowing idea lightbulb character, cheerful red apple mascot reading, and related standalone elements. Warm organic color palette of dark charcoal ink, sage green, mustard yellow, warm coral, and soft cream. Expressive hand-drawn brush linework with playful casual shapes and light flat color fills. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.
+Hand-drawn brush illustration set of cute character with many poses — cute blob buddy waving hello, cute buddy working on white laptop, cute character holding giant pencil, cute buddy cheering with arms raised, cute character reading open storybook, cute buddy holding bright idea bulb, cute character sipping warm coffee cup, cute buddy giving double thumbs up, and related standalone elements. Warm organic color palette of dark charcoal ink, sage green, mustard yellow, warm coral, and soft cream. Expressive hand-drawn brush linework with playful casual shapes and light flat color fills. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.

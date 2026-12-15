@@ -145,46 +145,46 @@
 ### PAGE 11 - RESOURCE PAGE (ILLUSTRATION ELEMENTS)
 **Layout:** Resource page (Canva reusable illustration set)  
 **Visual Style:** Flat Cartoon Illustration  
-**Illustration Theme:** Space & Antariksa  
+**Illustration Theme:** Flowers  
 
 #### Elements (30)
 Each is a complete standalone illustration or scene matching this theme, not a fragment.
 
-1. **Astronaut floating happily in space** — smiling explorer in white spacesuit waving gently
-2. **Red and white rocket blasting off** — sleek upright rocket shooting bright orange flame stars
-3. **Glowing yellow crescent moon and stars** — smiling moon curve surrounded by sparkling gold stars
-4. **Golden ringed Saturn planet floating** — striped cream planet tilted cleanly inside wide rings
-5. **Bright shooting star with golden tail** — fast streaking star leaving sparkling dust ribbon
-6. **Blue tripod sky telescope pointing up** — classic brass-trimmed backyard telescope angled at night sky
-7. **Orbiting space satellite with solar wings** — silver communication satellite spreading two blue panels
-8. **Large modular space station gliding** — orbiting white research hub floating high above Earth
-9. **Icy blue comet streaking past stars** — bright glowing comet trailing crisp ice tail
-10. **Six-wheel Mars exploration rover** — small orange-and-white rover rolling over red crater
-11. **White astronaut space helmet visor** — round protective visor reflecting colorful planet stars
-12. **Solar system planets lined up neatly** — warm yellow sun flanked by colorful orbiting planets
-13. **Colorful purple and blue nebula cloud** — swirling starry space cloud glowing softly in night sky
-14. **Friendly green alien in round saucer** — cute three-eyed alien smiling inside silver UFO
-15. **Half-lit Earth globe seen from orbit** — blue and green planet glowing against dark starry sky
-16. **Cratered full moon surface sphere** — pale gray round moon marked with gentle round craters
-17. **Red planet Mars in dusty glow** — warm rust-red sphere floating calmly near tiny moons
-18. **Constellation Dipper stars connected** — seven bright stars linked cleanly by thin white lines
-19. **Astronaut planting tiny flag on moon** — space explorer standing proudly beside white lunar lander
-20. **White space shuttle flying upward** — winged reusable spacecraft gliding cleanly past clouds
-21. **Giant glowing orange sun with flares** — bright warm solar sphere radiating gentle golden loops
-22. **Tethered spacewalk astronaut waving** — floating explorer attached safely by white line to craft
-23. **Meteor rock tumbling past stars** — textured gray space asteroid floating gently in orbit
-24. **Observatory white dome with telescope** — hilltop astronomy dome opening calmly toward starry night
-25. **Rocket blueprint sketch on blueprint pad** — technical drawing showing neat fin and nose cone
-26. **Binoculars stargazing at night clouds** — black field binoculars pointed up toward Milky Way
-27. **Floating zero-gravity fruit snack** — playful apples and juice pouch drifting inside cabin
-28. **Space mission patch embroidered badge** — round blue cloth badge showing rocket orbiting golden stars
-29. **Ice blue distant planet Neptune** — cool deep-blue striped giant floating with tiny moon
-30. **Two kids looking through sky telescope** — boy and girl gazing excitedly at glowing full moon
+1. **Tall sunny yellow sunflower** — bright big sunflower with brown center and green leaves
+2. **Three pink tulips tied with ribbon** — fresh spring bouquet wrapped neatly in kraft paper
+3. **Classic red garden rose stem** — blooming crimson rose with crisp green leaves
+4. **Cheerful white daisy flower bunch** — fresh wild daisies with sunny yellow centers
+5. **Tied purple lavender sprig bundle** — fragrant violet stems wrapped cleanly with twine
+6. **Pink cherry blossom branch** — delicate five-petal blooms along curved brown twig
+7. **Floating pink lotus on green leaf** — calm water flower resting smoothly on wide pad
+8. **Cream trumpet lily on green stem** — graceful white lily with golden stamen glowing
+9. **Soft blue hydrangea cluster** — full fluffy round bloom of tiny sky-blue petals
+10. **Fluffy pink garden peony bloom** — layered soft petals opening brightly in sunshine
+11. **Bright orange marigold blossom** — ruffled golden flower growing in terracotta pot
+12. **White jasmine vine blossoms** — star-shaped tiny white blooms with deep green leaves
+13. **Purple orchid in white ceramic pot** — elegant indoor bloom tied cleanly to wood stake
+14. **Yellow spring daffodil trumpet** — bright golden flower blooming beside green blades
+15. **Red meadow poppy flower swaying** — soft scarlet petals with dark center in breeze
+16. **White dandelion puff ball** — fluffy round seed head floating tiny wishes away
+17. **Curved bluebell forest flower stem** — arched green stem hanging tiny blue bell blooms
+18. **Colorful purple and yellow pansies** — trio of velvet garden flower faces blooming
+19. **Glass mason jar of wildflowers** — clear jar packed brightly with colorful meadow blooms
+20. **Watering pot pouring on flowerbed** — yellow garden can nourishing blooming sunny daisies
+21. **Woven circular daisy flower crown** — braided wreath of tiny pink buds and white petals
+22. **Sunny yellow buttercup flower patch** — glossy golden petals blooming cleanly in spring grass
+23. **Pink carnation in glass bud vase** — ruffled blossom standing upright on wooden table
+24. **Rustic flower shop wooden cart** — two-wheel cart displaying buckets of fresh cut blooms
+25. **Pressed daisy paper bookmark** — clear book ribbon decorated with flat dried flowers
+26. **Hanging ceramic pot of pearls** — green trailing plant overflowing cleanly down planter
+27. **Clover patch with four-leaf bloom** — fresh bright green clovers growing in mossy soil
+28. **Bouquet of mixed yellow and coral blooms** — cheerful wrapped floral bunch tied with ribbon
+29. **Tiny chamomile flowers on wooden tray** — dainty white blossoms gathered gently for tea
+30. **Window box overflowing with geraniums** — red and pink blooms thriving on sunny sill
 
 #### Composition Notes
 - Full standalone character, object, and scene illustrations ready for any slide
 - Every item works on its own for slide cards, cover accents, stickers, or social posts
-- Good mix of single items, friendly characters, tools, and simple scenes
+- Good mix of single items, friendly characters, objects, and simple scenes
 
 #### Reference Prompt
-Flat cartoon illustration set of space & antariksa — astronaut floating happily in space, red and white rocket blasting off, glowing yellow crescent moon and stars, golden ringed saturn planet floating, bright shooting star with golden tail, blue tripod sky telescope pointing up, orbiting space satellite with solar wings, large modular space station gliding, and related standalone elements. Bright modern color palette of warm orange, navy blue, sunny yellow, soft teal, and cream white. Rounded friendly cartoon shapes, clean simple shapes, smooth flat color fills without heavy texture. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.
+Flat cartoon illustration set of flowers — tall sunny yellow sunflower, three pink tulips tied with ribbon, classic red garden rose stem, cheerful white daisy flower bunch, tied purple lavender sprig bundle, pink cherry blossom branch, floating pink lotus on green leaf, cream trumpet lily on green stem, and related standalone elements. Bright modern color palette of warm orange, navy blue, sunny yellow, soft teal, and cream white. Rounded friendly cartoon shapes, clean simple shapes, smooth flat color fills without heavy texture. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.

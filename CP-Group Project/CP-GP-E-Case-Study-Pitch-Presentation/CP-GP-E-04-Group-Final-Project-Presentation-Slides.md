@@ -145,46 +145,46 @@
 ### PAGE 11 - RESOURCE PAGE (ILLUSTRATION ELEMENTS)
 **Layout:** Resource page (Canva reusable illustration set)  
 **Visual Style:** Flat Cartoon Illustration  
-**Illustration Theme:** Food & Tasty Meals  
+**Illustration Theme:** Wedding  
 
 #### Elements (30)
 Each is a complete standalone illustration or scene matching this theme, not a fragment.
 
-1. **Cheesy pepperoni pizza slice** — golden melted slice topped with red pepperoni and basil
-2. **Double cheeseburger with lettuce** — sesame bun stacked with patty, cheese, and tomato
-3. **Steaming Japanese ramen noodle bowl** — rich broth bowl topped with egg, nori, and chopsticks
-4. **Plate of colorful sushi rolls** — salmon nigiri and cucumber maki served with chopsticks
-5. **Fluffy pancake stack with butter** — three golden pancakes drizzled with warm maple syrup
-6. **Crispy folded beef taco plate** — hard corn shell packed with lettuce, cheese, and salsa
-7. **Healthy wooden salad bowl** — crisp greens, cherry tomatoes, cucumber, and avocado slices
-8. **Bowl of hot tomato cream soup** — ceramic bowl garnished with cream swirl and croutons
-9. **Golden French fries red box** — crisp salted potato strips packed upright in red cup
-10. **Plate of spaghetti with meatballs** — twirled pasta topped with red sauce and basil leaf
-11. **Cute bento box with rice bear** — tidy lunch box holding rice ball, egg, and broccoli
-12. **Toasted club sandwich halves** — three-layer bread stacked with cheese, egg, and greens
-13. **Steamed white rice bowl and egg** — warm rice dish topped with sunny fried egg and sesame
-14. **Plate of pan-fried crispy dumplings** — five golden gyoza beside small soy dipping dish
-15. **Hot dog bun with yellow mustard** — grilled sausage tucked cleanly inside soft warm bun
-16. **Wooden bowl of guacamole and chips** — crisp triangle tortilla chips circling fresh green dip
-17. **Golden crispy fried chicken drumstick** — warm savory chicken leg resting beside lemon wedge
-18. **Grilled cheese toast triangle cut** — melted golden sandwich stretching warm cheese pull
-19. **Bowl of creamy pasta macaroni** — comforting warm yellow pasta dish in blue bowl
-20. **Waffle cone with double ice cream** — pink strawberry and vanilla scoops on crisp cone
-21. **Slice of rich chocolate layer cake** — dark frosted cake slice topped with shiny berry
-22. **Warm bowl of golden curry rice** — white rice beside savory vegetable curry sauce
-23. **Paper bag of buttery movie popcorn** — striped red-and-white cup overflowing with fluffy popcorn
-24. **Plate of fresh spring summer rolls** — clear rice wraps stuffed with shrimp, mint, and carrots
-25. **Baked cheesy lasagna square slice** — warm layered pasta slice garnished with parsley
-26. **Breakfast plate with bacon and eggs** — sunny fried eggs beside toast and crispy strips
-27. **Bowl of fresh breakfast granola** — oat clusters topped with yogurt, honey, and berries
-28. **Skewered grilled veggie and meat satay** — two wooden sticks holding colorful charred skewers
-29. **Fluffy soft pretzel with cheese dip** — warm baked pretzel beside small cup of melted dip
-30. **Tray of warm baked garlic bread** — sliced crusty baguette brushed with herbs and butter
+1. **Happy bride and groom holding hands** — smiling couple standing together in white gown and suit
+2. **Pair of shiny gold wedding rings** — two interlocked golden bands sparkling softly together
+3. **Floral wooden wedding arch with roses** — graceful ceremony arch draped with white and pink blooms
+4. **Three-tier white frosted wedding cake** — elegant floral cake topped cleanly with tiny gold topper
+5. **Hand-tied white rose bridal bouquet** — fresh white roses and eucalyptus wrapped in satin ribbon
+6. **Two champagne flutes toasting cheers** — crystal celebration glasses clinking softly with tiny bubbles
+7. **Folded cream wedding invitation envelope** — elegant card sealed neatly with wax gold stamp
+8. **Classic vintage white wedding car** — decorated getaway car trailing tin cans and ribbon
+9. **Two flying white peace doves** — graceful pair of birds carrying olive twig ribbon
+10. **Warm glowing fairy-light reception tent** — cozy outdoor canopy lit softly for evening dinner
+11. **Boutonniere white rose for suit lapel** — tiny fresh flower pinned neatly with satin tie
+12. **Wooden welcome wedding easel sign** — floral painted board greeting guests to celebration
+13. **Cute flower girl scattering petals** — smiling little girl tossing pink rose petals from basket
+14. **Ring bearer carrying velvet ring pillow** — proud little boy holding white satin cushion carefully
+15. **Couple dancing happily under warm lights** — bride and groom twirling gracefully on wooden floor
+16. **Two white ceramic wedding mugs** — matching bride and groom cups resting on saucer
+17. **Velvet ring box opened cleanly** — tiny emerald velvet case revealing sparkling diamond ring
+18. **Round guest table with floral centerpiece** — clean white linen dining table set with golden plates
+19. **Bride holding bouquet smiling warmly** — radiant bride posing happily in flowing lace veil
+20. **Groom adjusting neat black bow tie** — smiling groom wearing crisp suit and rose lapel
+21. **Wooden seating chart frame with cards** — tidy reception board listing colorful table assignments
+22. **Warm sparklers glowing during send-off** — guests holding golden sparklers over happy walking couple
+23. **Vintage polaroid camera snapping memories** — pastel instant camera beside smiling couple snapshot
+24. **Small boxed wedding favor candies** — tied pastel ribbon gift boxes stacked neatly for guests
+25. **Cozy outdoor garden aisle with petals** — white runner lined neatly with blooming flower jars
+26. **Pair of white pearl wedding shoes** — delicate satin bridal heels resting beside lace veil
+27. **Gold calligraphy place card on napkin** — folded cream dining napkin topped with name card
+28. **Heart-shaped red confetti shower** — tiny paper hearts floating gently over happy celebration
+29. **Cute cake topper silhouette of couple** — sweet golden heart topper resting on whipped cream
+30. **Newlywed couple driving away waving** — happy pair smiling inside decorated vintage car
 
 #### Composition Notes
 - Full standalone character, object, and scene illustrations ready for any slide
 - Every item works on its own for slide cards, cover accents, stickers, or social posts
-- Good mix of single items, friendly characters, tools, and simple scenes
+- Good mix of single items, friendly characters, objects, and simple scenes
 
 #### Reference Prompt
-Flat cartoon illustration set of food & tasty meals — cheesy pepperoni pizza slice, double cheeseburger with lettuce, steaming japanese ramen noodle bowl, plate of colorful sushi rolls, fluffy pancake stack with butter, crispy folded beef taco plate, healthy wooden salad bowl, bowl of hot tomato cream soup, and related standalone elements. Bright modern color palette of warm orange, navy blue, sunny yellow, soft teal, and cream white. Rounded friendly cartoon shapes, clean simple shapes, smooth flat color fills without heavy texture. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.
+Flat cartoon illustration set of wedding — happy bride and groom holding hands, pair of shiny gold wedding rings, floral wooden wedding arch with roses, three-tier white frosted wedding cake, hand-tied white rose bridal bouquet, two champagne flutes toasting cheers, folded cream wedding invitation envelope, classic vintage white wedding car, and related standalone elements. Bright modern color palette of warm orange, navy blue, sunny yellow, soft teal, and cream white. Rounded friendly cartoon shapes, clean simple shapes, smooth flat color fills without heavy texture. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.

@@ -145,46 +145,46 @@
 ### PAGE 11 - RESOURCE PAGE (ILLUSTRATION ELEMENTS)
 **Layout:** Resource page (Canva reusable illustration set)  
 **Visual Style:** Flat Cartoon Illustration  
-**Illustration Theme:** Food & Tasty Meals  
+**Illustration Theme:** Gaming  
 
 #### Elements (30)
 Each is a complete standalone illustration or scene matching this theme, not a fragment.
 
-1. **Cheesy pepperoni pizza slice** — golden melted slice topped with red pepperoni and basil
-2. **Double cheeseburger with lettuce** — sesame bun stacked with patty, cheese, and tomato
-3. **Steaming Japanese ramen noodle bowl** — rich broth bowl topped with egg, nori, and chopsticks
-4. **Plate of colorful sushi rolls** — salmon nigiri and cucumber maki served with chopsticks
-5. **Fluffy pancake stack with butter** — three golden pancakes drizzled with warm maple syrup
-6. **Crispy folded beef taco plate** — hard corn shell packed with lettuce, cheese, and salsa
-7. **Healthy wooden salad bowl** — crisp greens, cherry tomatoes, cucumber, and avocado slices
-8. **Bowl of hot tomato cream soup** — ceramic bowl garnished with cream swirl and croutons
-9. **Golden French fries red box** — crisp salted potato strips packed upright in red cup
-10. **Plate of spaghetti with meatballs** — twirled pasta topped with red sauce and basil leaf
-11. **Cute bento box with rice bear** — tidy lunch box holding rice ball, egg, and broccoli
-12. **Toasted club sandwich halves** — three-layer bread stacked with cheese, egg, and greens
-13. **Steamed white rice bowl and egg** — warm rice dish topped with sunny fried egg and sesame
-14. **Plate of pan-fried crispy dumplings** — five golden gyoza beside small soy dipping dish
-15. **Hot dog bun with yellow mustard** — grilled sausage tucked cleanly inside soft warm bun
-16. **Wooden bowl of guacamole and chips** — crisp triangle tortilla chips circling fresh green dip
-17. **Golden crispy fried chicken drumstick** — warm savory chicken leg resting beside lemon wedge
-18. **Grilled cheese toast triangle cut** — melted golden sandwich stretching warm cheese pull
-19. **Bowl of creamy pasta macaroni** — comforting warm yellow pasta dish in blue bowl
-20. **Waffle cone with double ice cream** — pink strawberry and vanilla scoops on crisp cone
-21. **Slice of rich chocolate layer cake** — dark frosted cake slice topped with shiny berry
-22. **Warm bowl of golden curry rice** — white rice beside savory vegetable curry sauce
-23. **Paper bag of buttery movie popcorn** — striped red-and-white cup overflowing with fluffy popcorn
-24. **Plate of fresh spring summer rolls** — clear rice wraps stuffed with shrimp, mint, and carrots
-25. **Baked cheesy lasagna square slice** — warm layered pasta slice garnished with parsley
-26. **Breakfast plate with bacon and eggs** — sunny fried eggs beside toast and crispy strips
-27. **Bowl of fresh breakfast granola** — oat clusters topped with yogurt, honey, and berries
-28. **Skewered grilled veggie and meat satay** — two wooden sticks holding colorful charred skewers
-29. **Fluffy soft pretzel with cheese dip** — warm baked pretzel beside small cup of melted dip
-30. **Tray of warm baked garlic bread** — sliced crusty baguette brushed with herbs and butter
+1. **Modern black wireless game controller** — ergonomic console gamepad showing bright colored buttons
+2. **Retro handheld pixel pocket console** — cute pastel portable game boy displaying smiling star
+3. **Glowing RGB gaming over-ear headset** — sleek mic headset glowing neatly with teal accents
+4. **Classic arcade cabinet machine glowing** — colorful coin-op arcade unit showing joystick and screen
+5. **Gaming desktop monitor and keyboard** — clean desk setup with glowing mechanical keyboard and mouse
+6. **Sleek white modern home game console** — tall curved console standing neatly beside matching controller
+7. **Cozy ergonomic gaming desk chair** — sporty black-and-orange padded chair ready for long play
+8. **Shiny white virtual reality headset** — sleek VR goggles resting neatly beside motion controllers
+9. **Set of colorful polyhedral tabletop dice** — bright red and purple gaming dice scattered cleanly
+10. **Classic wooden chess king and pawn** — carved white and dark game pieces on checkered square
+11. **Pixelated red video game heart icon** — retro square-block heart glowing brightly for extra life
+12. **Shiny gold pixelated game coin** — floating retro arcade coin spinning brightly in air
+13. **Boy wearing headset playing controller** — happy gamer leaning forward smiling warmly at screen
+14. **Girl playing cozy handheld console** — smiling player relaxing on beanbag holding portable game
+15. **Blue racing steering wheel controller** — sim racing wheel and pedals set cleanly on stand
+16. **Tabletop board game card and tokens** — colorful game path board with wooden player pieces
+17. **Retro green monochrome arcade joystick** — classic single-stick controller with bright red top ball
+18. **Golden pixelated winner trophy cup** — shiny digital achievement cup sparkling cleanly
+19. **Handheld Nintendo-style dual-joypad console** — wide screen console framed with red and blue grips
+20. **Snack bowl and soda beside controller** — bowl of salty popcorn ready next to game pad
+21. **Pixel treasure chest opening coins** — cute wooden game chest overflowing cleanly with gems
+22. **Glowing neon speech bubble saying GG** — bright game chat icon floating playfully with stars
+23. **Portable external SSD game drive** — sleek black pocket storage unit beside USB cable
+24. **Colorful stacked game cartridge set** — three retro plastic game carts resting neatly upright
+25. **Two friends sitting on couch gaming** — happy duo holding wireless controllers cheering together
+26. **Blue mana potion game flask icon** — cute round glass bottle glowing softly with blue elixir
+27. **Pixel shield and wooden board badge** — clean retro game crest icon decorated with gold star
+28. **Glowing neon play button controller badge** — round gaming emblem combining joystick and star
+29. **Cat sleeping peacefully on game desk** — cozy orange kitten curled beside mechanical keyboard
+30. **Stopwatch speedrun timer icon glowing** — sleek digital timer counting fast personal record
 
 #### Composition Notes
 - Full standalone character, object, and scene illustrations ready for any slide
 - Every item works on its own for slide cards, cover accents, stickers, or social posts
-- Good mix of single items, friendly characters, tools, and simple scenes
+- Good mix of single items, friendly characters, objects, and simple scenes
 
 #### Reference Prompt
-Flat cartoon illustration set of food & tasty meals — cheesy pepperoni pizza slice, double cheeseburger with lettuce, steaming japanese ramen noodle bowl, plate of colorful sushi rolls, fluffy pancake stack with butter, crispy folded beef taco plate, healthy wooden salad bowl, bowl of hot tomato cream soup, and related standalone elements. Bright modern color palette of warm orange, navy blue, sunny yellow, soft teal, and cream white. Rounded friendly cartoon shapes, clean simple shapes, smooth flat color fills without heavy texture. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.
+Flat cartoon illustration set of gaming — modern black wireless game controller, retro handheld pixel pocket console, glowing rgb gaming over-ear headset, classic arcade cabinet machine glowing, gaming desktop monitor and keyboard, sleek white modern home game console, cozy ergonomic gaming desk chair, shiny white virtual reality headset, and related standalone elements. Bright modern color palette of warm orange, navy blue, sunny yellow, soft teal, and cream white. Rounded friendly cartoon shapes, clean simple shapes, smooth flat color fills without heavy texture. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.

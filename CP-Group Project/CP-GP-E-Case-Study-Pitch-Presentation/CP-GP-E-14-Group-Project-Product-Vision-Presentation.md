@@ -145,46 +145,46 @@
 ### PAGE 11 - RESOURCE PAGE (ILLUSTRATION ELEMENTS)
 **Layout:** Resource page (Canva reusable illustration set)  
 **Visual Style:** Hand-Drawn Brush Illustration  
-**Illustration Theme:** Boy Characters & Poses  
+**Illustration Theme:** Transportations  
 
 #### Elements (30)
 Each is a complete standalone illustration or scene matching this theme, not a fragment.
 
-1. **Smiling boy waving warm greeting** — friendly boy in orange jacket raising hand cheerfully
-2. **Boy working happily on laptop** — young man smiling while typing on clean desk laptop
-3. **Boy holding blue school notebook** — student carrying books and sharpened pencil under arm
-4. **Boy playing acoustic wooden guitar** — happy boy strumming chords calmly while sitting on stool
-5. **Boy riding bright red skateboard** — cool kid wearing helmet balancing smoothly down sidewalk
-6. **Boy kicking black-and-white soccer ball** — active boy running cheerfully across green park grass
-7. **Boy reading thick adventure book** — curious boy smiling deeply inside cozy armchair
-8. **Boy drinking fresh juice through straw** — cheerful boy holding chilled orange cup after play
-9. **Boy giving friendly double thumbs up** — confident boy smiling brightly in clean green tee
-10. **Boy wearing blue studio headphones** — relaxed boy nodding along happily to favorite music
-11. **Boy snapping photo with black camera** — smiling boy holding camera ready on sunny day trip
-12. **Boy watering young park sapling** — helpful boy pouring water gently onto baby tree
-13. **Boy pointing proudly at presentation board** — young speaker standing beside neat growth bar chart
-14. **Boy walking fluffy white dog on leash** — happy boy strolling through neighborhood park with pet
-15. **Boy lifting light blue gym dumbbells** — smiling boy exercising energetically in sporty outfit
-16. **Boy baking pizza dough in apron** — cheerful young cook tossing flour on kitchen counter
-17. **Boy carrying cloth bag of groceries** — helpful boy holding reusable market bag full of apples
-18. **Boy riding blue mountain bicycle** — smiling boy pedaling steadily along tree-lined path
-19. **Boy drawing rocket sketch on tablet** — creative kid smiling while holding white stylus pen
-20. **Boy catching football with big smile** — active boy leaping happily to grab brown ball
-21. **Boy holding tall telescope outdoors** — curious boy adjusting tripod scope toward evening moon
-22. **Boy resting peacefully in hammock** — relaxed boy napping gently beneath green backyard trees
-23. **Boy checking smartphone text message** — smiling boy standing casually holding black phone
-24. **Boy painting blue house birdhouse** — crafty boy brushing neat paint onto wooden birdhouse
-25. **Boy holding big golden trophy cup** — proud champion smiling broadly after school contest
-26. **Boy carrying stacked cardboard boxes** — helpful friend moving neat boxes during group setup
-27. **Boy sitting thoughtfully with chin hand** — curious student pondering clever idea beside lightbulb
-28. **Boy jumping happily in autumn leaves** — cheerful kid wearing warm scarf tossing orange leaves
-29. **Boy pouring tea into ceramic mug** — calm boy preparing warm drink at tidy wooden table
-30. **Boy waving farewell beside yellow bus** — smiling student carrying backpack before boarding school bus
+1. **Bright yellow school bus driving** — classic kids bus stopping cleanly with round headlights
+2. **Sleek blue city commuter train** — modern passenger train gliding smoothly along straight track
+3. **Cheerful red double-decker bus** — two-story city tour bus rolling down clean avenue
+4. **Mint green bicycle with basket** — classic city bike fitted with cute brown front basket
+5. **Red retro motor scooter parked** — tidy city scooter with round headlight and mirror
+6. **Compact yellow city taxi cab** — friendly neighborhood car topped with clean taxi sign
+7. **White passenger jet climbing sky** — clean commercial airplane flying upward past soft clouds
+8. **Blue-and-white coastal sailboat** — tall canvas sailboat gliding calmly over blue waves
+9. **Orange city underground metro car** — fast subway train stopped neatly by station sign
+10. **Clean white neighborhood delivery van** — tidy box courier van moving smoothly down street
+11. **Colorful striped hot air balloon** — rainbow adventure balloon floating calmly above clouds
+12. **Shiny red fire ladder truck** — rescue truck carrying white extendable side ladder
+13. **Fast aerodynamic high-speed bullet train** — white-and-blue express train gliding smoothly forward
+14. **Large ocean container freighter ship** — blue-and-red cargo vessel stacked neatly with boxes
+15. **Green city streetcar on rails** — clean electric tram rolling past sunny sidewalk lamp
+16. **Small yellow harbor tugboat** — cute sturdy boat puffing tiny white bubble
+17. **Green electric family hatchback car** — clean compact car parked beside green leaf charger
+18. **Red farm pickup truck carrying crates** — sturdy truck loaded cleanly with wooden fruit boxes
+19. **Blue trail mountain bicycle** — sporty sturdy bike resting upright on kickstand
+20. **Orange rescue helicopter in flight** — tidy chopper spinning wide rotor blades above hills
+21. **Blue folding city kick scooter** — lightweight two-wheel scooter ready for sidewalk ride
+22. **Yellow adventure camper travel van** — cozy road-trip van topped with wooden roof rack
+23. **Yellow farm tractor pulling cart** — friendly tractor rolling along grassy country field
+24. **Double-deck white passenger ferry** — calm harbor ferry gliding smoothly across blue bay
+25. **White medical ambulance vehicle** — helpful emergency van marked with clean red cross
+26. **Three-wheel cargo delivery trike** — pedal bike carrying wooden front delivery box
+27. **Green street traffic signal post** — classic corner signal glowing bright green light
+28. **Shaded city bus stop shelter** — tidy glass transit stop beside wooden seating bench
+29. **Red hillside cable tram car** — charming street trolley riding calmly uphill track
+30. **Wooden lakeside rowboat with oars** — cozy small boat resting gently on clear water
 
 #### Composition Notes
 - Full standalone character, object, and scene illustrations ready for any slide
 - Every item works on its own for slide cards, cover accents, stickers, or social posts
-- Good mix of single items, friendly characters, tools, and simple scenes
+- Good mix of single items, friendly characters, objects, and simple scenes
 
 #### Reference Prompt
-Hand-drawn brush illustration set of boy characters & poses — smiling boy waving warm greeting, boy working happily on laptop, boy holding blue school notebook, boy playing acoustic wooden guitar, boy riding bright red skateboard, boy kicking black-and-white soccer ball, boy reading thick adventure book, boy drinking fresh juice through straw, and related standalone elements. Warm organic color palette of dark charcoal ink, sage green, mustard yellow, warm coral, and soft cream. Expressive hand-drawn brush linework with playful casual shapes and light flat color fills. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.
+Hand-drawn brush illustration set of transportations — bright yellow school bus driving, sleek blue city commuter train, cheerful red double-decker bus, mint green bicycle with basket, red retro motor scooter parked, compact yellow city taxi cab, white passenger jet climbing sky, blue-and-white coastal sailboat, and related standalone elements. Warm organic color palette of dark charcoal ink, sage green, mustard yellow, warm coral, and soft cream. Expressive hand-drawn brush linework with playful casual shapes and light flat color fills. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.

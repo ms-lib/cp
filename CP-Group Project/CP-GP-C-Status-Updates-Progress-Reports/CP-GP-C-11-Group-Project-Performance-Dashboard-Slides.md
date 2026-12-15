@@ -145,46 +145,46 @@
 ### PAGE 11 - RESOURCE PAGE (ILLUSTRATION ELEMENTS)
 **Layout:** Resource page (Canva reusable illustration set)  
 **Visual Style:** Flat Cartoon Illustration  
-**Illustration Theme:** Girl Characters & Poses  
+**Illustration Theme:** Home Activities  
 
 #### Elements (30)
 Each is a complete standalone illustration or scene matching this theme, not a fragment.
 
-1. **Smiling girl waving cheerful hello** — girl in yellow sweater raising right hand warmly
-2. **Girl reading hardcover book calmly** — girl with glasses sitting comfortably holding open novel
-3. **Girl typing on silver desk laptop** — focused young woman smiling while working on laptop
-4. **Girl writing notes in spiral pad** — student holding pen thoughtfully over open study notebook
-5. **Girl drinking iced coffee with straw** — cheerful girl walking smoothly holding cold cafe drink
-6. **Girl riding mint green bicycle** — happy girl wearing sun hat pedaling down sunny lane
-7. **Girl painting flowers on wooden canvas** — creative girl holding palette and brush in studio
-8. **Girl celebrating victory with arms up** — excited girl jumping joyfully with bright smile
-9. **Girl listening to music on headphones** — relaxed girl swaying happily wearing pastel over-ear headphones
-10. **Girl carrying fresh flower bouquet** — smiling girl hugging bright paper-wrapped daisy bundle
-11. **Girl walking with backpack to school** — cheerful student carrying books and orange canvas bag
-12. **Girl pointing cleanly at chart board** — confident young presenter gesturing toward clean graph
-13. **Girl watering green potted plant** — caring girl holding yellow watering can over balcony herbs
-14. **Girl taking snapshot with retro camera** — happy traveler holding small camera up to eye
-15. **Girl stretching in morning yoga pose** — calm girl wearing gym outfit standing in tree balance
-16. **Girl baking warm muffins in apron** — smiling home baker holding tray of golden treats
-17. **Girl walking cute brown puppy outdoors** — cheerful girl holding blue leash beside trotting dog
-18. **Girl shopping with green cloth bag** — smiling shopper carrying fresh carrots and bread home
-19. **Girl chatting happily on smartphone** — friendly girl holding phone while smiling warmly
-20. **Girl sitting cross-legged with tablet** — relaxed student sketching ideas cleanly on tablet
-21. **Girl holding warm steaming tea mug** — cozy girl wearing knit cardigan sipping morning tea
-22. **Girl singing happily into microphone** — confident girl holding silver mic with musical notes
-23. **Girl jumping rope in sunny park** — active girl smiling brightly while skipping pink rope
-24. **Girl holding big red heart gift** — kind friend presenting wrapped gift box tied with bow
-25. **Girl sitting at sunlit cafe table** — smiling girl journaling quietly beside latte cup
-26. **Girl holding bright yellow umbrella** — cheerful girl walking happily beneath light spring rain
-27. **Girl checking magnifying lens outdoors** — curious girl inspecting green garden leaf closely
-28. **Girl giving encouraging thumbs up** — friendly girl smiling proudly in blue denim jacket
-29. **Girl sleeping peacefully on soft pillow** — cozy girl resting calmly under starry night blanket
-30. **Girl tossing graduation cap up high** — proud student smiling warmly in dark graduation gown
+1. **Girl reading book in cozy armchair** — smiling person relaxing under warm lamp beside cat
+2. **Family cooking dinner together in kitchen** — parents and kids chopping veggies at wooden counter
+3. **Boy watering indoor potted houseplants** — helpful kid holding yellow watering can by window
+4. **Man sweeping living room floor cleanly** — smiling homeowner holding wooden broom by tidy rug
+5. **Mom folding warm fresh laundry stack** — clean folded towels and shirts resting in wicker basket
+6. **Girl baking chocolate cookies in oven** — happy home baker sliding cookie tray cleanly inside
+7. **Boy playing guitar on soft bedroom rug** — relaxed kid strumming acoustic guitar beside pillows
+8. **Family watching movie together on sofa** — parents and kids sharing big popcorn bowl smiling
+9. **Girl painting watercolors at dining table** — creative kid enjoying quiet afternoon art corner
+10. **Man fixing loose kitchen cabinet hinge** — handy parent holding yellow screwdriver smiling calmly
+11. **Two kids building wooden block tower** — children sitting cheerfully on soft rug stacking blocks
+12. **Girl drinking warm tea by rainy window** — cozy reader watching soft raindrops holding ceramic mug
+13. **Boy bathing happy puppy in tub** — smiling kid washing fluffy dog covered in soap bubbles
+14. **Family eating pancake breakfast at table** — parents and kids cheering orange juice glasses together
+15. **Woman arranging fresh flowers in vase** — smiling homeowner placing yellow tulips on counter
+16. **Boy organizing books on wooden shelf** — tidy kid stacking colorful novels neatly by color
+17. **Couple enjoying morning coffee on balcony** — two people chatting happily beside potted herbs
+18. **Girl practicing yoga stretches on mat** — calm woman doing morning stretch in sunny room
+19. **Man ironing crisp cotton shirt on board** — neat steam iron pressing white collared shirt smoothly
+20. **Kids drawing chalkboard doodles in room** — two siblings smiling while coloring tiny house stars
+21. **Girl journaling peacefully at wooden desk** — young woman writing daily notes beside glowing candle
+22. **Boy feeding orange tabby cat bowl** — caring kid pouring dry kibble into cute ceramic dish
+23. **Family playing evening board game** — parents and kids rolling dice happily around rug
+24. **Woman wiping clean sunny kitchen counter** — smiling parent dusting dining table with cotton cloth
+25. **Man grilling veggies on backyard patio** — happy dad flipping colorful skewers on small grill
+26. **Girl sewing button onto cozy sweater** — patient maker stitching neat wooden button with thread
+27. **Boy napping peacefully inside blanket fort** — cozy kid reading flashlight book under sheet tent
+28. **Family sorting recycling bins by door** — parents and kids placing glass jars cleanly in bin
+29. **Woman hanging white sheets in backyard** — fresh clean laundry fluttering gently in sunny breeze
+30. **Kids brushing teeth side by side** — two smiling siblings standing neatly by bathroom sink
 
 #### Composition Notes
 - Full standalone character, object, and scene illustrations ready for any slide
 - Every item works on its own for slide cards, cover accents, stickers, or social posts
-- Good mix of single items, friendly characters, tools, and simple scenes
+- Good mix of single items, friendly characters, objects, and simple scenes
 
 #### Reference Prompt
-Flat cartoon illustration set of girl characters & poses — smiling girl waving cheerful hello, girl reading hardcover book calmly, girl typing on silver desk laptop, girl writing notes in spiral pad, girl drinking iced coffee with straw, girl riding mint green bicycle, girl painting flowers on wooden canvas, girl celebrating victory with arms up, and related standalone elements. Bright modern color palette of warm orange, navy blue, sunny yellow, soft teal, and cream white. Rounded friendly cartoon shapes, clean simple shapes, smooth flat color fills without heavy texture. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.
+Flat cartoon illustration set of home activities — girl reading book in cozy armchair, family cooking dinner together in kitchen, boy watering indoor potted houseplants, man sweeping living room floor cleanly, mom folding warm fresh laundry stack, girl baking chocolate cookies in oven, boy playing guitar on soft bedroom rug, family watching movie together on sofa, and related standalone elements. Bright modern color palette of warm orange, navy blue, sunny yellow, soft teal, and cream white. Rounded friendly cartoon shapes, clean simple shapes, smooth flat color fills without heavy texture. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.

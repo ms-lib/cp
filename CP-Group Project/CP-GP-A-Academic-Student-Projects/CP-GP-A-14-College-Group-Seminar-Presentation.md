@@ -145,46 +145,46 @@
 ### PAGE 11 - RESOURCE PAGE (ILLUSTRATION ELEMENTS)
 **Layout:** Resource page (Canva reusable illustration set)  
 **Visual Style:** Hand-Drawn Brush Illustration  
-**Illustration Theme:** Teacher & Classroom Tools  
+**Illustration Theme:** School Activity  
 
 #### Elements (30)
 Each is a complete standalone illustration or scene matching this theme, not a fragment.
 
-1. **Smiling teacher pointing at chalkboard** — friendly educator holding wooden pointer beside green board
-2. **Teacher reading storybook aloud** — kind teacher sitting in chair holding open colorful book
-3. **Teacher greeting arriving students** — educator smiling warmly at classroom door with waving hand
-4. **Teacher checking homework notebook** — educator holding red grading pen over open notebook
-5. **Wide green classroom chalkboard** — wooden-framed board displaying simple white chalk stars
-6. **Colorful chalk sticks box** — open box showing white, yellow, and pink chalk sticks
-7. **Wooden teacher desk apple** — shiny red apple with green leaf sitting on stacked books
-8. **Spinning classroom world globe** — blue and green desk globe mounted on wooden stand
-9. **Stack of three colorful textbooks** — blue, yellow, and green hardcover books stacked neatly
-10. **Bright yellow school bell** — classic brass hand bell with smooth wooden grip
-11. **Clean white dry-erase board** — classroom whiteboard beside blue and orange markers
-12. **Round wooden wall clock** — clear classroom clock showing ten o'clock morning time
-13. **Glass fishbowl science corner** — round bowl with tiny orange goldfish by classroom window
-14. **Gold star sticker sheet** — bright yellow star stickers neatly arranged for student rewards
-15. **Wooden attendance clipboard** — classroom list clipped cleanly beside sharpened pencil
-16. **Desk organizer cup with pens** — ceramic cup filled with scissors, rulers, and markers
-17. **Student wooden desk and chair** — clean classroom study desk topped with closed notebook
-18. **Colorful alphabet wall banner** — triangle flags spelling simple cheerful classroom letters
-19. **Sand hourglass classroom timer** — three-minute clear timer filled with golden sand
-20. **School backpack beside locker** — navy canvas backpack resting next to clean book pile
-21. **Art project paper folder** — bright green pocket folder holding student drawings
-22. **Classroom calendar chart board** — simple monthly grid marked with colorful sunny days
-23. **Box of colored wax crayons** — bright yellow box showing twelve sharp crayon tips
-24. **Plastic triangle geometry set** — clear protractor and set square resting beside compass
-25. **Paper certificate with ribbon** — rolled achievement scroll tied neatly with red ribbon
-26. **Small potted desk fern** — green leafy classroom plant brightening teacher windowsill
-27. **Stack of graded quiz sheets** — neat paper pile stamped with happy smiley badge
-28. **Wooden bookcase with labeled bins** — tidy classroom shelf holding colorful reading baskets
-29. **Red whistle on blue lanyard** — teacher recess whistle hanging from woven neck strap
-30. **Welcome chalkboard door sign** — hanging wooden plaque greeting students to class
+1. **Kids raising hands in bright class** — two smiling students eager to answer teacher question
+2. **Group of students reading together** — three classmates sharing books around sunny library table
+3. **Boy giving presentation with chart board** — confident student pointing cleanly at project poster
+4. **Girl writing neatly on green chalkboard** — smiling student holding white chalk writing math sum
+5. **Two kids building volcano science model** — partners carefully adding baking soda in lab apron
+6. **Students painting colorful class mural** — three friends holding brushes painting bright wall canvas
+7. **Kids eating lunch together at cafeteria** — smiling classmates opening colorful bento boxes at table
+8. **Students lining up beside yellow bus** — happy kids wearing backpacks boarding morning school bus
+9. **Girl checking books at school library** — student holding stacked novels by tidy wooden shelves
+10. **Kids planting garden seeds in yard** — classmates pouring water over raised school flower boxes
+11. **Students playing soccer during recess** — energetic kids passing ball on grassy school field
+12. **Two friends studying at laptop desk** — partners taking notes together beside open textbooks
+13. **Kids marching in school music band** — students playing drum, trumpet, and flute cheerfully
+14. **Teacher helping kid with science lens** — kind educator guiding student inspecting leaf sample
+15. **Students putting recycling in green bins** — two classmates sorting paper and bottles cleanly
+16. **Kids sitting on rug for storytime** — young students listening happily while teacher reads
+17. **Girl practicing spelling on tablet** — focused student tapping clean letters on classroom desk
+18. **Two boys sharing art glue and scissors** — helpful friends crafting paper rockets at art table
+19. **Students winning science fair blue ribbon** — proud team smiling beside colorful poster display
+20. **Kids singing together in school choir** — happy children holding music folders singing joyfully
+21. **Boy storing books in hall locker** — tidy student organizing notebooks inside blue school locker
+22. **Girl painting clay bowl in art class** — creative student smiling warmly in splattered apron
+23. **Students stretching in morning gym class** — kids in gym outfits doing cheerful jumping jacks
+24. **Two friends sharing umbrella walking home** — smiling classmates strolling happily under rain clouds
+25. **Kids taking notes during field trip** — students holding clipboards looking at museum exhibit
+26. **Girl checking microscope in biology lab** — curious student wearing goggles studying tiny slide
+27. **Students decorating classroom door banner** — friends taping colorful stars around welcome board
+28. **Boy handing teacher graded paper** — polite student smiling near tidy classroom desk
+29. **Classmates high-fiving after group talk** — team celebrating completed project presentation happily
+30. **Kids waving goodbye at school gate** — happy students walking home at afternoon bell
 
 #### Composition Notes
 - Full standalone character, object, and scene illustrations ready for any slide
 - Every item works on its own for slide cards, cover accents, stickers, or social posts
-- Good mix of single items, friendly characters, tools, and simple scenes
+- Good mix of single items, friendly characters, objects, and simple scenes
 
 #### Reference Prompt
-Hand-drawn brush illustration set of teacher & classroom tools — smiling teacher pointing at chalkboard, teacher reading storybook aloud, teacher greeting arriving students, teacher checking homework notebook, wide green classroom chalkboard, colorful chalk sticks box, wooden teacher desk apple, spinning classroom world globe, and related standalone elements. Warm organic color palette of dark charcoal ink, sage green, mustard yellow, warm coral, and soft cream. Expressive hand-drawn brush linework with playful casual shapes and light flat color fills. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.
+Hand-drawn brush illustration set of school activity — kids raising hands in bright class, group of students reading together, boy giving presentation with chart board, girl writing neatly on green chalkboard, two kids building volcano science model, students painting colorful class mural, kids eating lunch together at cafeteria, students lining up beside yellow bus, and related standalone elements. Warm organic color palette of dark charcoal ink, sage green, mustard yellow, warm coral, and soft cream. Expressive hand-drawn brush linework with playful casual shapes and light flat color fills. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.

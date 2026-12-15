@@ -145,46 +145,46 @@
 ### PAGE 11 - RESOURCE PAGE (ILLUSTRATION ELEMENTS)
 **Layout:** Resource page (Canva reusable illustration set)  
 **Visual Style:** Flat Cartoon Illustration  
-**Illustration Theme:** Sport & Fitness  
+**Illustration Theme:** Doctor & Medical Equipment  
 
 #### Elements (30)
 Each is a complete standalone illustration or scene matching this theme, not a fragment.
 
-1. **Boy kicking black-and-white soccer ball** — smiling player running smoothly across grassy field
-2. **Girl shooting orange basketball** — happy athlete tossing ball toward netted hoop
-3. **Runner crossing finish tape ribbon** — cheerful sprinter breaking red tape with arms raised
-4. **Swimmer gliding with blue goggles** — athlete swimming cleanly through sparkling pool lane
-5. **Black-and-white classic soccer ball** — round leather sports ball resting on green turf
-6. **Bright orange textured basketball** — classic bouncy court ball with crisp black seams
-7. **Yellow tennis ball and racket** — clean blue racket beside fuzzy neon tennis ball
-8. **Pair of white badminton shuttlecocks** — feathered birdies resting beside lightweight racket
-9. **Shiny gold champion winner trophy** — two-handled golden cup standing on dark wood base
-10. **First place gold medal on ribbon** — bright star medal hanging from striped blue strap
-11. **Pair of colorful running sneakers** — lightweight cushioned sports shoes ready for track
-12. **Blue metal gym dumbbell pair** — two neat hand weights resting side by side
-13. **Rolled purple yoga exercise mat** — soft foam fitness mat tied neatly with black strap
-14. **Referee metal whistle on cord** — bright silver coach whistle hanging from neck lanyard
-15. **Round silver pocket stopwatch** — classic sports timer showing clean start button
-16. **Flip-card tabletop scoreboard** — clean red and blue score flip board showing 3 to 2
-17. **Insulated blue gym water bottle** — sport squeeze flask beside clean cotton sweat towel
-18. **Wooden baseball bat and glove** — brown leather catcher mitt cradling white stitched ball
-19. **Bright red boxing gym gloves** — pair of padded training gloves tied together
-20. **Pink jump rope with wood handles** — coiled skipping rope ready for backyard workout
-21. **Orange plastic training cones** — four bright marker cones lined up for drills
-22. **Volleyball resting on sunny sand** — white-and-yellow court ball beside beach net post
-23. **Bicycle helmet and cycling jersey** — aerodynamic blue helmet next to sporty bike shirt
-24. **Table tennis paddles and orange ball** — red and black ping-pong bats beside light ball
-25. **Green golf ball on wooden tee** — dimpled golf ball sitting neatly on sunny turf
-26. **Bowling pins and shiny blue ball** — three standing white pins beside smooth bowling ball
-27. **Canvas sports duffle gym bag** — navy carry bag packed with towel and water bottle
-28. **Smart fitness watch showing steps** — wrist tracker displaying green sneaker step count
-29. **Wooden skateboard with bright stripes** — sleek four-wheel board angled ready for park
-30. **Green stadium turf flag corner** — crisp yellow corner flag waving gently on field
+1. **Smiling female doctor waving hello** — friendly doctor in white coat with stethoscope
+2. **Male doctor holding health clipboard** — smiling physician pointing at clean medical checklist
+3. **Doctor checking teddy bear patient** — caring doctor listening kindly with stethoscope
+4. **Doctor holding digital health tablet** — physician smiling beside heart icon on tablet
+5. **Silver medical chest stethoscope** — classic curved stethoscope with round chest piece
+6. **Digital white clinical thermometer** — clean thermometer displaying safe green check reading
+7. **White first-aid carry box with cross** — sturdy medical kit marked with bright red cross
+8. **Pair of crossed adhesive bandages** — two clean peach bandage strips crossed neatly
+9. **Bottle of sunny yellow vitamins** — clear jar filled with cheerful round health tablets
+10. **Glass dropper bottle beside spoon** — small amber liquid medicine jar with rubber dropper
+11. **Folded blue ear-loop face mask** — clean protective clinic mask with soft pleats
+12. **Blood pressure cuff and dial gauge** — arm wrap connected smoothly to round pressure meter
+13. **Wooden medical clipboard and pen** — tidy patient chart clipped neatly beside blue pen
+14. **Clean optical table microscope** — white medical microscope standing on flat lab base
+15. **Wooden rack of three test tubes** — clear sample tubes resting upright in stand
+16. **Bright white ambulance rescue van** — helpful medical van marked with clean red stripe
+17. **Cozy clinic checkup examination bed** — tidy white hospital bed with folded blue blanket
+18. **Wall eye-vision letter test chart** — simple white chart showing large E letter lines
+19. **Small bedside heart monitor screen** — digital clinic screen displaying steady green wave
+20. **Capped checkup syringe and cotton** — clean plastic syringe resting beside soft cotton pad
+21. **Doctor triangular reflex hammer** — classic rubber checkup hammer with shiny silver handle
+22. **Handheld clinic ear otoscope light** — compact diagnostic tool with bright yellow tip
+23. **Light blue rolling clinic wheelchair** — foldable medical chair with clean black wheels
+24. **Measuring cup and syrup spoon** — clear liquid medicine cup resting beside plastic spoon
+25. **Pair of light blue clinic gloves** — two protective medical gloves lying flat side by side
+26. **Pressed white doctor coat on hanger** — clean medical lab coat with pocket clip pen
+27. **Pair of silver walking crutches** — lightweight adjustable support crutches with soft pads
+28. **Shiny red apple inside stethoscope** — healthy orchard apple framed gently by doctor tube
+29. **Blue reusable cooling ice bag** — soft fabric clinic compress tied neatly at top
+30. **Medical file folder with heart tab** — tidy blue health folder labeled with red heart
 
 #### Composition Notes
 - Full standalone character, object, and scene illustrations ready for any slide
 - Every item works on its own for slide cards, cover accents, stickers, or social posts
-- Good mix of single items, friendly characters, tools, and simple scenes
+- Good mix of single items, friendly characters, objects, and simple scenes
 
 #### Reference Prompt
-Flat cartoon illustration set of sport & fitness — boy kicking black-and-white soccer ball, girl shooting orange basketball, runner crossing finish tape ribbon, swimmer gliding with blue goggles, black-and-white classic soccer ball, bright orange textured basketball, yellow tennis ball and racket, pair of white badminton shuttlecocks, and related standalone elements. Bright modern color palette of warm orange, navy blue, sunny yellow, soft teal, and cream white. Rounded friendly cartoon shapes, clean simple shapes, smooth flat color fills without heavy texture. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.
+Flat cartoon illustration set of doctor & medical equipment — smiling female doctor waving hello, male doctor holding health clipboard, doctor checking teddy bear patient, doctor holding digital health tablet, silver medical chest stethoscope, digital white clinical thermometer, white first-aid carry box with cross, pair of crossed adhesive bandages, and related standalone elements. Bright modern color palette of warm orange, navy blue, sunny yellow, soft teal, and cream white. Rounded friendly cartoon shapes, clean simple shapes, smooth flat color fills without heavy texture. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.

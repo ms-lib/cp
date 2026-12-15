@@ -145,46 +145,46 @@
 ### PAGE 11 - RESOURCE PAGE (ILLUSTRATION ELEMENTS)
 **Layout:** Resource page (Canva reusable illustration set)  
 **Visual Style:** Flat Cartoon Illustration  
-**Illustration Theme:** Boy Characters & Poses  
+**Illustration Theme:** Gym  
 
 #### Elements (30)
 Each is a complete standalone illustration or scene matching this theme, not a fragment.
 
-1. **Smiling boy waving warm greeting** — friendly boy in orange jacket raising hand cheerfully
-2. **Boy working happily on laptop** — young man smiling while typing on clean desk laptop
-3. **Boy holding blue school notebook** — student carrying books and sharpened pencil under arm
-4. **Boy playing acoustic wooden guitar** — happy boy strumming chords calmly while sitting on stool
-5. **Boy riding bright red skateboard** — cool kid wearing helmet balancing smoothly down sidewalk
-6. **Boy kicking black-and-white soccer ball** — active boy running cheerfully across green park grass
-7. **Boy reading thick adventure book** — curious boy smiling deeply inside cozy armchair
-8. **Boy drinking fresh juice through straw** — cheerful boy holding chilled orange cup after play
-9. **Boy giving friendly double thumbs up** — confident boy smiling brightly in clean green tee
-10. **Boy wearing blue studio headphones** — relaxed boy nodding along happily to favorite music
-11. **Boy snapping photo with black camera** — smiling boy holding camera ready on sunny day trip
-12. **Boy watering young park sapling** — helpful boy pouring water gently onto baby tree
-13. **Boy pointing proudly at presentation board** — young speaker standing beside neat growth bar chart
-14. **Boy walking fluffy white dog on leash** — happy boy strolling through neighborhood park with pet
-15. **Boy lifting light blue gym dumbbells** — smiling boy exercising energetically in sporty outfit
-16. **Boy baking pizza dough in apron** — cheerful young cook tossing flour on kitchen counter
-17. **Boy carrying cloth bag of groceries** — helpful boy holding reusable market bag full of apples
-18. **Boy riding blue mountain bicycle** — smiling boy pedaling steadily along tree-lined path
-19. **Boy drawing rocket sketch on tablet** — creative kid smiling while holding white stylus pen
-20. **Boy catching football with big smile** — active boy leaping happily to grab brown ball
-21. **Boy holding tall telescope outdoors** — curious boy adjusting tripod scope toward evening moon
-22. **Boy resting peacefully in hammock** — relaxed boy napping gently beneath green backyard trees
-23. **Boy checking smartphone text message** — smiling boy standing casually holding black phone
-24. **Boy painting blue house birdhouse** — crafty boy brushing neat paint onto wooden birdhouse
-25. **Boy holding big golden trophy cup** — proud champion smiling broadly after school contest
-26. **Boy carrying stacked cardboard boxes** — helpful friend moving neat boxes during group setup
-27. **Boy sitting thoughtfully with chin hand** — curious student pondering clever idea beside lightbulb
-28. **Boy jumping happily in autumn leaves** — cheerful kid wearing warm scarf tossing orange leaves
-29. **Boy pouring tea into ceramic mug** — calm boy preparing warm drink at tidy wooden table
-30. **Boy waving farewell beside yellow bus** — smiling student carrying backpack before boarding school bus
+1. **Girl lifting colorful bar weights** — happy athlete pressing light barbell overhead smoothly
+2. **Boy doing bicep curl with dumbbell** — smiling gym member lifting blue metal hand weight
+3. **Modern indoor treadmill running machine** — sleek black cardio treadmill ready beside water flask
+4. **Heavy iron gym kettlebell weight** — matte black round kettlebell with sturdy wide handle
+5. **Row of chrome dumbbells on rack** — neat three-tier weight rack lined cleanly by size
+6. **Rolled foam yoga mat and towel** — teal fitness mat resting beside clean cotton sweat towel
+7. **Indoor stationary exercise spin bike** — sleek black cycling bike fitted with front display
+8. **Large blue inflatable stability gym ball** — bouncy workout ball resting calmly on studio floor
+9. **Wooden plyometric jump exercise box** — sturdy gym step box marked neatly with height numbers
+10. **Pair of padded weightlifting gym gloves** — black fingerless training grips lying flat side by side
+11. **Heavy braided black gym battle ropes** — thick coiled fitness ropes ready along studio turf
+12. **Shaker bottle filled with protein shake** — sleek black gym mixer flask beside orange scoop
+13. **Pull-up steel doorway fitness bar** — sturdy black workout bar mounted neatly with foam grips
+14. **Girl stretching happily in yoga plank** — calm fitness trainer holding strong steady plank pose
+15. **Boy skipping fast with jump rope** — energetic athlete jumping smoothly in athletic sneakers
+16. **Canvas navy gym duffle locker bag** — packed workout bag holding water bottle and towel
+17. **Wall-mounted digital gym timer clock** — bright red LED round timer counting workout intervals
+18. **Pair of colorful squat weight plates** — red and blue round rubber bumper plates leaning neatly
+19. **Soft blue foam muscle roller cylinder** — textured recovery roller resting on wooden gym floor
+20. **Colorful stretchy fabric resistance bands** — three pastel exercise loop bands stacked cleanly
+21. **Digital body scale showing green check** — clean glass bathroom fitness scale on tiled floor
+22. **Rowing machine set cleanly on floor** — sleek indoor rower ready for full-body cardio
+23. **Boy wiping brow with clean towel** — smiling athlete holding water bottle after workout
+24. **Healthy grilled chicken salad meal box** — tidy gym prep container packed with greens and grains
+25. **Locker room bench with padlock key** — clean wooden bench beside numbered metal gym lockers
+26. **Wireless sport earbuds in charge case** — sleek sweat-proof workout earphones resting cleanly open
+27. **Punching heavy gym bag hanging straight** — sturdy black boxing bag suspended from ceiling hook
+28. **Step aerobics bench riser platform** — pastel teal step deck resting solidly on rubber feet
+29. **Wooden gymnastic rings hanging down** — pair of smooth hanging gym rings on nylon straps
+30. **Girl cheering high-five after workout** — happy friends smiling together holding gym bottles
 
 #### Composition Notes
 - Full standalone character, object, and scene illustrations ready for any slide
 - Every item works on its own for slide cards, cover accents, stickers, or social posts
-- Good mix of single items, friendly characters, tools, and simple scenes
+- Good mix of single items, friendly characters, objects, and simple scenes
 
 #### Reference Prompt
-Flat cartoon illustration set of boy characters & poses — smiling boy waving warm greeting, boy working happily on laptop, boy holding blue school notebook, boy playing acoustic wooden guitar, boy riding bright red skateboard, boy kicking black-and-white soccer ball, boy reading thick adventure book, boy drinking fresh juice through straw, and related standalone elements. Bright modern color palette of warm orange, navy blue, sunny yellow, soft teal, and cream white. Rounded friendly cartoon shapes, clean simple shapes, smooth flat color fills without heavy texture. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.
+Flat cartoon illustration set of gym — girl lifting colorful bar weights, boy doing bicep curl with dumbbell, modern indoor treadmill running machine, heavy iron gym kettlebell weight, row of chrome dumbbells on rack, rolled foam yoga mat and towel, indoor stationary exercise spin bike, large blue inflatable stability gym ball, and related standalone elements. Bright modern color palette of warm orange, navy blue, sunny yellow, soft teal, and cream white. Rounded friendly cartoon shapes, clean simple shapes, smooth flat color fills without heavy texture. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.

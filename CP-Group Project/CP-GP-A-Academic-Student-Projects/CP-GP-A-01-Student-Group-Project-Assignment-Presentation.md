@@ -145,46 +145,46 @@
 ### PAGE 11 - RESOURCE PAGE (ILLUSTRATION ELEMENTS)
 **Layout:** Resource page (Canva reusable illustration set)  
 **Visual Style:** Hand-Drawn Brush Illustration  
-**Illustration Theme:** Doctor & Medical Equipment  
+**Illustration Theme:** Students  
 
 #### Elements (30)
 Each is a complete standalone illustration or scene matching this theme, not a fragment.
 
-1. **Smiling female doctor waving hello** — friendly doctor in white coat with stethoscope around neck
-2. **Male doctor holding patient clipboard** — smiling doctor pointing at a simple health checklist
-3. **Doctor listening with stethoscope** — caring doctor checking a friendly teddy bear patient
-4. **Doctor checking bright tablet chart** — physician holding a clean medical tablet with heart icon
-5. **Silver medical stethoscope** — classic curved doctor stethoscope with round chest piece
-6. **Digital clinical thermometer** — clean white thermometer showing normal green check screen
-7. **Red cross first-aid carry case** — white medical box with bright red cross and sturdy handle
-8. **Sticky bandage strip pair** — two clean peach adhesive bandages crossed neatly
-9. **Orange vitamin pill bottle** — clear medicine jar filled with cheerful yellow round tablets
-10. **Glass medicine dropper bottle** — tiny amber bottle with rubber squeeze dropper beside spoon
-11. **Blue medical face mask** — folded protective ear-loop mask with neat soft pleats
-12. **Blood pressure arm cuff** — wrap cuff attached by tube to simple round gauge
-13. **Clean medical clipboard and pen** — wooden clipboard holding blank chart and blue click pen
-14. **Laboratory table microscope** — neat medical microscope resting on flat clean base
-15. **Test tube rack with samples** — three clear glass tubes sitting upright in wooden stand
-16. **Bright white ambulance van** — friendly medical van marked with clean red cross badge
-17. **Cozy hospital checkup bed** — clean clinic bed with neatly folded pillow and blanket
-18. **Vision eye chart poster** — simple wall chart displaying big clean E letter lines
-19. **Heart monitor screen wave** — small bedside monitor displaying steady green heartbeat line
-20. **Medical syringe with cap** — clean plastic checkup syringe resting beside cotton ball
-21. **Doctor reflex knee hammer** — classic triangular rubber checkup hammer with silver handle
-22. **Compact ear otoscope tool** — handheld clinic ear light with bright yellow lens tip
-23. **Foldable medical wheelchair** — light blue rolling clinic chair with clean rubber wheels
-24. **Liquid cough syrup spoon** — clear measuring spoon resting beside neat medicine cup
-25. **Pair of clean clinic gloves** — two light blue protective gloves lying flat side by side
-26. **White doctor coat on hanger** — pressed medical lab coat with pocket pen hanging neatly
-27. **Crutches leaning against wall** — pair of lightweight silver walking crutches with soft pads
-28. **Healthy apple and stethoscope** — bright red apple sitting inside curved doctor stethoscope
-29. **Small ice pack pouch** — blue reusable cooling compress bag tied cleanly at top
-30. **Medical health file folder** — clean blue folder labeled with bright red heart tab
+1. **Smiling girl student holding textbooks** — cheerful student carrying colorful notebooks and backpack
+2. **Boy student typing on study laptop** — focused student working cleanly on library table
+3. **Two students discussing group project** — partners pointing together at bright notebook mind map
+4. **Girl student raising hand in class** — eager student smiling warmly from wooden classroom desk
+5. **Boy student reading thick library book** — curious student sitting calmly on cozy floor cushion
+6. **Three students celebrating project win** — happy classmates high-fiving beside poster display
+7. **Girl student writing notes with highlighter** — organized student marking yellow lines in spiral pad
+8. **Boy student riding bike to campus** — smiling student carrying backpack along sunny bike path
+9. **Students studying together over coffee** — four friends gathered cleanly around library desk
+10. **Girl student presenting with chart board** — confident speaker pointing cleanly at growth bar graph
+11. **Boy student checking microscope slide** — curious science student wearing protective lab goggles
+12. **Girl student organizing locker notebooks** — tidy student placing books cleanly inside blue locker
+13. **Two students sharing music headphones** — smiling classmates sitting on campus bench listening
+14. **Boy student packing canvas school bag** — organized student zipping backpack with pencil case
+15. **Girl student painting poster in studio** — creative student holding bright brush beside project board
+16. **Students eating healthy lunch at table** — friends opening bento boxes and reusable bottles together
+17. **Boy student solving equation on board** — happy student holding chalk standing at green board
+18. **Girl student searching library bookshelves** — reader reaching cleanly toward colorful stacked novels
+19. **Two students walking with umbrellas** — friends chatting happily walking across rainy campus
+20. **Graduate student tossing cap upward** — proud student smiling brightly in black gown
+21. **Boy student taking notes on tablet** — focused learner sketching cleanly with digital stylus
+22. **Girl student watering school garden bed** — caring student holding yellow can outdoors after class
+23. **Students playing guitar on campus lawn** — friends sitting under shady oak tree singing songs
+24. **Boy student carrying stack of folders** — helpful classmate delivering neat papers to teacher
+25. **Girl student tying running track shoes** — active student preparing cleanly for afternoon gym
+26. **Two students smiling holding science globe** — partners inspecting colorful world map together
+27. **Boy student resting tired chin on desk** — thoughtful student pondering clever math puzzle calmly
+28. **Girl student waving goodbye at gate** — cheerful student heading home carrying cloth tote
+29. **Students taking group photo in yard** — four smiling friends posing happily with backpacks
+30. **Boy and girl holding gold trophy** — proud team smiling broadly after school contest
 
 #### Composition Notes
 - Full standalone character, object, and scene illustrations ready for any slide
 - Every item works on its own for slide cards, cover accents, stickers, or social posts
-- Good mix of single items, friendly characters, tools, and simple scenes
+- Good mix of single items, friendly characters, objects, and simple scenes
 
 #### Reference Prompt
-Hand-drawn brush illustration set of doctor & medical equipment — smiling female doctor waving hello, male doctor holding patient clipboard, doctor listening with stethoscope, doctor checking bright tablet chart, silver medical stethoscope, digital clinical thermometer, red cross first-aid carry case, sticky bandage strip pair, and related standalone elements. Warm organic color palette of dark charcoal ink, sage green, mustard yellow, warm coral, and soft cream. Expressive hand-drawn brush linework with playful casual shapes and light flat color fills. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.
+Hand-drawn brush illustration set of students — smiling girl student holding textbooks, boy student typing on study laptop, two students discussing group project, girl student raising hand in class, boy student reading thick library book, three students celebrating project win, girl student writing notes with highlighter, boy student riding bike to campus, and related standalone elements. Warm organic color palette of dark charcoal ink, sage green, mustard yellow, warm coral, and soft cream. Expressive hand-drawn brush linework with playful casual shapes and light flat color fills. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.

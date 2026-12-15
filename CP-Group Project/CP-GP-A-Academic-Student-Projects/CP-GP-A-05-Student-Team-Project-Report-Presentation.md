@@ -145,46 +145,46 @@
 ### PAGE 11 - RESOURCE PAGE (ILLUSTRATION ELEMENTS)
 **Layout:** Resource page (Canva reusable illustration set)  
 **Visual Style:** Hand-Drawn Brush Illustration  
-**Illustration Theme:** Scientist & Lab Equipment  
+**Illustration Theme:** Fruit  
 
 #### Elements (30)
 Each is a complete standalone illustration or scene matching this theme, not a fragment.
 
-1. **Scientist holding glowing blue flask** — smiling researcher in lab coat holding round glass beaker
-2. **Female scientist looking in microscope** — researcher wearing safety glasses inspecting slide closely
-3. **Two scientists comparing lab notes** — partners pointing together at green plant sample in jar
-4. **Scientist writing on glass board** — researcher drawing simple molecule rings with blue marker
-5. **Clear glass conical Erlenmeyer flask** — wide-bottom flask filled halfway with bright aqua liquid
-6. **Graduated measuring cylinder** — tall clear lab tube marked with tidy white measurement lines
-7. **Wooden rack of colored test tubes** — four tubes holding yellow, blue, green, and orange liquids
-8. **Double-lens optical microscope** — clean white lab microscope with tidy sample stage
-9. **Clear protective safety goggles** — transparent lab eyewear resting beside clean cloth
-10. **Glass petri dish with leaf sample** — shallow round lab dish holding green sprout leaf
-11. **Digital analytical lab scale** — sleek small white lab balance weighing salt crystals
-12. **Bunsen burner with gentle blue flame** — brass lab heater resting safely on metal tripod
-13. **Liquid pipette dropper tool** — clear glass dropper releasing single water drop
-14. **White porcelain mortar and pestle** — smooth lab bowl used for grinding dry herbs
-15. **Glowing green molecule model** — balls and sticks joined cleanly in simple atom shape
-16. **Open lab observation notebook** — spiral field book covered with neat chart sketches
-17. **Glass funnel and filter paper** — clear funnel resting inside tall narrow bottle neck
-18. **Metal laboratory tweezers pair** — slim precision forceps holding tiny pebble sample
-19. **Colorful pH indicator strip card** — rainbow color strip next to small glass beaker
-20. **Spinning lab centrifuge unit** — compact white bench machine holding capped sample tubes
-21. **Clean glass magnifying hand lens** — round lens inspecting tiny soil crystals closely
-22. **White cotton scientist lab coat** — buttoned protective coat with pocket badge
-23. **Glass bottle with stopper lid** — amber chemical-safe lab jar with neat paper label
-24. **Wall periodic blocks chart** — simple colorful grid card showing element squares
-25. **Solar cell mini test panel** — tiny wired solar square lighting up bright small bulb
-26. **Weather barometer desk dial** — brass round gauge measuring calm room air pressure
-27. **Stopwatch timing lab reaction** — silver pocket timer held over clear water dish
-28. **Clean ceramic evaporation dish** — small white porcelain cup resting on lab tray
-29. **Laptop displaying clean bar chart** — research laptop showing rising green experiment bars
-30. **First-aid eye wash station sign** — bright green lab safety placard near clean sink
+1. **Crisp shiny red apple** — round red apple topped with a fresh green leaf
+2. **Curved yellow banana bunch** — three ripe yellow bananas joined neatly at top stem
+3. **Plump red strawberry with cap** — sweet red berry dotted cleanly with tiny yellow seeds
+4. **Juicy red watermelon triangle slice** — fresh melon wedge showing green rind and dark seeds
+5. **Golden tropical mango fruit** — smooth orange-yellow mango resting beside a green leaf
+6. **Spiky-crowned golden pineapple** — sweet patterned yellow pineapple with green leafy top
+7. **Bunch of purple sweet grapes** — round plump grapes hanging cleanly from curly green vine
+8. **Bright orange with sliced half** — round juicy orange beside a bright citrus wedge
+9. **Pair of shiny red cherries** — two glossy red cherries joined on curved green stems
+10. **Halved creamy green avocado** — fresh split green avocado showing smooth brown pit
+11. **Soft fuzzy pink-orange peach** — sweet summer peach decorated with small green leaf
+12. **Cluster of plump blueberries** — handful of round dark-blue berries with tiny green leaves
+13. **Fuzzy brown kiwi cut open** — halved kiwi revealing bright green fruit and tiny seeds
+14. **Tall golden orchard pear** — classic bell-shaped yellow pear standing upright with leaf
+15. **Bright yellow lemon and wheel** — tart yellow lemon resting beside a juicy sliced wheel
+16. **Orange papaya halved lengthwise** — halved tropical fruit showing neat dark round seeds
+17. **Pink scaled dragon fruit half** — bright pink fruit cut open showing white speckled center
+18. **Open ruby red pomegranate** — cracked crimson fruit showing shiny red seed jewels
+19. **Split coconut with white meat** — brown tropical coconut opened to show fresh white inside
+20. **Smooth purple orchard plum** — round deep-purple plum with tiny curved stem
+21. **Pair of sweet orange apricots** — two small fuzzy apricots resting beside green leaf
+22. **Cool green honeydew melon slice** — fresh pale green melon wedge ready for summer snack
+23. **Cluster of bumpy red raspberries** — three bright crimson raspberries grouped with tiny leaf
+24. **Zesty green lime quarters** — fresh cut green limes arranged neatly on small plate
+25. **Spiky red rambutan and lychee** — fuzzy red fruit beside peeled sweet white fruit
+26. **Golden starfruit five-point slices** — yellow tropical fruit sliced cleanly into star shapes
+27. **Halved purple garden fig** — tear-shaped fig showing sweet soft pink inside
+28. **Small wooden box of blackberries** — dark shiny berries heaped cleanly in tiny punnet
+29. **Sweet orange cantaloupe slice** — juicy orange melon wedge resting on clean dish
+30. **Woven basket of mixed fruits** — sunny harvest basket filled with apples, pears, and grapes
 
 #### Composition Notes
 - Full standalone character, object, and scene illustrations ready for any slide
 - Every item works on its own for slide cards, cover accents, stickers, or social posts
-- Good mix of single items, friendly characters, tools, and simple scenes
+- Good mix of single items, friendly characters, objects, and simple scenes
 
 #### Reference Prompt
-Hand-drawn brush illustration set of scientist & lab equipment — scientist holding glowing blue flask, female scientist looking in microscope, two scientists comparing lab notes, scientist writing on glass board, clear glass conical erlenmeyer flask, graduated measuring cylinder, wooden rack of colored test tubes, double-lens optical microscope, and related standalone elements. Warm organic color palette of dark charcoal ink, sage green, mustard yellow, warm coral, and soft cream. Expressive hand-drawn brush linework with playful casual shapes and light flat color fills. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.
+Hand-drawn brush illustration set of fruit — crisp shiny red apple, curved yellow banana bunch, plump red strawberry with cap, juicy red watermelon triangle slice, golden tropical mango fruit, spiky-crowned golden pineapple, bunch of purple sweet grapes, bright orange with sliced half, and related standalone elements. Warm organic color palette of dark charcoal ink, sage green, mustard yellow, warm coral, and soft cream. Expressive hand-drawn brush linework with playful casual shapes and light flat color fills. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.

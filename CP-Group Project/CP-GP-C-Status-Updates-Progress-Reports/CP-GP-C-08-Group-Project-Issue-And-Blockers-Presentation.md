@@ -145,46 +145,46 @@
 ### PAGE 11 - RESOURCE PAGE (ILLUSTRATION ELEMENTS)
 **Layout:** Resource page (Canva reusable illustration set)  
 **Visual Style:** Hand-Drawn Brush Illustration  
-**Illustration Theme:** Flowers & Potted Blooms  
+**Illustration Theme:** Baby & Nursery  
 
 #### Elements (30)
 Each is a complete standalone illustration or scene matching this theme, not a fragment.
 
-1. **Tall bright yellow sunflower bloom** — happy big sunflower with rich brown center and green leaves
-2. **Three pink tulips tied with ribbon** — fresh spring bouquet wrapped neatly in brown kraft paper
-3. **Classic red garden rose stem** — blooming crimson rose with neat green thorny leaves
-4. **Cheerful white daisies with yellow centers** — bunch of fresh wild daisies smiling in sunshine
-5. **Fragrant purple lavender sprig bundle** — three tied violet stems tied gently with hemp string
-6. **Pink cherry blossom blooming branch** — delicate five-petal pink blooms along curved brown twig
-7. **Cute prickly cactus in terracotta pot** — green desert cactus topped with tiny yellow flower
-8. **Floating pink lotus flower on leaf** — calm blooming water flower resting on wide green pad
-9. **Cream lily blossom with golden stamen** — graceful trumpet flower blooming on tall green stem
-10. **Soft blue hydrangea round cluster** — full fluffy ball of tiny blue garden flowers
-11. **Fluffy pink peony garden bloom** — layered soft petals opening brightly in morning sun
-12. **Bright orange marigold garden flower** — ruffled golden-orange bloom growing in tidy herb pot
-13. **White jasmine vine blossoms on sprig** — star-shaped tiny white flowers with deep green leaves
-14. **Purple orchid stem in white ceramic pot** — elegant indoor plant growing neatly along wood stake
-15. **Sunny yellow daffodil spring trumpet** — bright golden spring flower blooming beside green blades
-16. **Red wild poppy flower swaying** — delicate scarlet petals with dark center in meadow breeze
-17. **Fluffy white dandelion puff ball** — round seed head scattering tiny floating wishes in wind
-18. **Bluebell forest flower arch stem** — curved green stem hanging sweet blue bell blooms
-19. **Colorful pansy flower face trio** — purple, yellow, and white velvet garden pansies
-20. **Green watering can pouring on daisies** — yellow metal watering pot nourishing blooming garden bed
-21. **Glass mason jar bouquet of wildflowers** — clear glass jar packed with colorful meadow blooms
-22. **String of green succulent pearls** — hanging ceramic planter overflowing with round green leaves
-23. **Sunlit windowsill with three herb pots** — terracotta flower pots blooming happily on wood ledge
-24. **Pressed flower bookmark card** — clear paper bookmark decorated with flat dried daisies
-25. **Woven flower crown headband** — circle wreath braided with tiny pink buds and white blooms
-26. **Bright yellow buttercup wildflower patch** — glossy golden petals blooming cleanly in spring grass
-27. **Striped carnation flower in tiny vase** — ruffled pink bloom standing tall in glass bud vase
-28. **Green wooden flower shop cart** — two-wheel rustic cart displaying buckets of fresh blooms
-29. **Soft baby's breath white cloud sprig** — airy bunch of tiny white blossoms beside pink rose
-30. **Four-leaf clover lucky green patch** — fresh bright green clovers growing in mossy soil
+1. **White wooden baby crib with mobile** — cozy nursery bed hung gently with dangling clouds
+2. **Cute yellow plastic rubber bath ducky** — smiling squeaky duck floating cleanly in bubble bath
+3. **Pastel striped wooden stacking rings** — classic colorful ring pyramid toy standing upright
+4. **Clear baby feeding milk bottle** — warm formula bottle marked cleanly with ounce ticks
+5. **Soft pastel silicone baby pacifier** — cute rounded soother resting beside embroidered bib
+6. **Cozy striped cotton baby onesie** — tiny short-sleeve infant romper hanging on small hanger
+7. **Plush brown teddy bear smiling** — soft stuffed bear wearing neat satin ribbon bow
+8. **Four-wheel mint green baby stroller** — modern folding pushchair shaded by clean curved canopy
+9. **Wooden rocking horse toy in nursery** — classic painted toy pony resting gently on curved rails
+10. **Colorful alphabet wooden toy blocks** — three pastel wooden cubes showing clean A, B, C letters
+11. **Soft quilted cotton baby bib** — pastel bear-printed feeding bib with snap strap
+12. **Cute pink pastel baby rattle shaker** — smooth ring rattle holding tiny colorful beads inside
+13. **Warm folded knit baby booties pair** — tiny cream knitted socks topped with fluffy pom-poms
+14. **White wooden nursery changing table** — tidy dresser topped with soft pad and diapers
+15. **Soft pastel cloud mobile hanging** — hanging felt clouds, moon, and stars swaying gently
+16. **Wooden baby high dining chair** — clean seat fitted with pastel tray and bowl
+17. **Warm baby food jar and soft spoon** — tiny apple puree jar beside rubber-tipped feeding spoon
+18. **Soft pastel hooded bear bath towel** — fluffy cotton towel folded neatly with cute ears
+19. **Baby sleeping peacefully on cloud pillow** — sweet infant napping calmly under warm knitted blanket
+20. **Stack of clean folded white diapers** — tidy nursery pile beside gentle baby wipe box
+21. **Wooden xylophone musical nursery toy** — colorful rainbow bars resting beside safe round mallet
+22. **Tiny round baby brush and comb** — soft natural bristle brush resting beside smooth comb
+23. **Board picture book with smiling sun** — thick sturdy baby book open on cozy nursery rug
+24. **Cute glowing star nursery night lamp** — warm dim bedside light comforting peaceful bedtime
+25. **Woven cotton nursery toy storage basket** — round rope basket overflowing softly with plush toys
+26. **Smiling baby crawling on colorful playmat** — happy infant reaching playfully toward soft fabric ball
+27. **Soft pastel knitted baby beanie hat** — cozy ribbed cap topped cleanly with fluffy yarn puff
+28. **Tiny yellow push-along wooden duck** — classic pull-cord toddler toy on smooth wooden wheels
+29. **Cozy pastel armchair for feeding** — comfortable rocking nursery chair beside soft footstool
+30. **Hanging wall bunting of pastel stars** — delicate felt garland brightening soft cream nursery wall
 
 #### Composition Notes
 - Full standalone character, object, and scene illustrations ready for any slide
 - Every item works on its own for slide cards, cover accents, stickers, or social posts
-- Good mix of single items, friendly characters, tools, and simple scenes
+- Good mix of single items, friendly characters, objects, and simple scenes
 
 #### Reference Prompt
-Hand-drawn brush illustration set of flowers & potted blooms — tall bright yellow sunflower bloom, three pink tulips tied with ribbon, classic red garden rose stem, cheerful white daisies with yellow centers, fragrant purple lavender sprig bundle, pink cherry blossom blooming branch, cute prickly cactus in terracotta pot, floating pink lotus flower on leaf, and related standalone elements. Warm organic color palette of dark charcoal ink, sage green, mustard yellow, warm coral, and soft cream. Expressive hand-drawn brush linework with playful casual shapes and light flat color fills. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.
+Hand-drawn brush illustration set of baby & nursery — white wooden baby crib with mobile, cute yellow plastic rubber bath ducky, pastel striped wooden stacking rings, clear baby feeding milk bottle, soft pastel silicone baby pacifier, cozy striped cotton baby onesie, plush brown teddy bear smiling, four-wheel mint green baby stroller, and related standalone elements. Warm organic color palette of dark charcoal ink, sage green, mustard yellow, warm coral, and soft cream. Expressive hand-drawn brush linework with playful casual shapes and light flat color fills. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.
