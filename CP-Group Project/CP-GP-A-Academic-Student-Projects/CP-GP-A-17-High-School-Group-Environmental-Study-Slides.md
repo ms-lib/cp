@@ -150,36 +150,36 @@
 #### Elements (30)
 Each is a complete standalone illustration or scene matching this theme, not a fragment.
 
-1. **Bright yellow metal watering can** — garden pot pouring gentle shower drops onto green leaves
-2. **Gardener holding potted tomato plant** — smiling person in straw hat holding healthy vine
-3. **Steel hand trowel and garden fork** — two wooden-handled digging tools resting neatly on soil
-4. **Green metal backyard wheelbarrow** — sturdy one-wheel garden cart loaded with dark rich dirt
-5. **Terracotta clay pot with sprouting seedling** — warm orange clay pot holding two fresh green leaves
-6. **Pair of green cotton gardening gloves** — padded work gloves lying cleanly beside seed packets
-7. **Colorful paper flower seed envelopes** — three bright packets showing sunflower, carrot, and basil
-8. **Coiled green backyard water hose** — neat garden hose resting beside brass spray nozzle
-9. **Wooden raised backyard veggie bed** — tidy timber box growing lettuce, radishes, and herbs
-10. **Small wooden compost scrap bin** — slatted outdoor garden bin turning leaves into soil
-11. **Orange sharp plant pruning shears** — clean garden clippers resting beside snipped rose stem
-12. **Wide woven straw sun garden hat** — breathable sun hat tied gently with sage ribbon
-13. **Row of three herb pots on bench** — basil, mint, and rosemary growing neatly on bench
-14. **Wooden garden potting workbench** — cozy backyard table stacked with clay pots and trowel
-15. **Rain barrel collecting roof water** — sturdy wooden barrel beside sunny garden flowerbed
-16. **Hand kneeling to plant young sapling** — caring hands pressing soft dirt around baby tree
-17. **Busy honeybee visiting blooming daisy** — cheerful yellow bee pollinating sunny garden bed
-18. **Green plastic backyard lawn sprinkler** — cheerful fan sprinkler arcing cool droplets over grass
-19. **Cute wooden birdfeeder on post** — tiny timber house hanging cleanly beside blooming bush
-20. **Wicker harvest basket of fresh tomatoes** — garden basket overflowing with red cherry tomatoes
-21. **Pair of green rubber garden boots** — clean waterproof boots resting outside porch door
-22. **Tiny green greenhouse with glass panes** — cozy backyard glass house filled with potted blooms
-23. **Garden rake gathering autumn leaves** — long wooden rake pulling gold leaves into neat pile
-24. **Painted wooden plant label sticks** — five cute markers naming carrots, peas, and herbs
-25. **Clay pot stack resting beside bag** — potting soil bag next to nested terracotta pots
-26. **Ladybug perched on bright green leaf** — tiny red spotted beetle resting safely in garden
-27. **Climbing green bean vine on trellis** — wooden A-frame ladder covered in blooming pods
-28. **Hanging coconut basket of trailing ferns** — lush green patio planter swinging gently from chain
-29. **Stone garden pathway lined with blooms** — stepping stones winding through cheerful daisy borders
-30. **Smiling kids watering yard sunflowers** — two children holding small cans beside tall yellow blooms
+1. **Copper long-spout indoor watering can** — sleek shiny pot pouring water on living-room fern
+2. **Girl harvesting bright red ripe strawberries** — happy gardener placing sweet berries into wicker basket
+3. **Clean metal soil sieve sifting dirt** — round garden mesh frame shaking smooth compost
+4. **Foldable fabric garden carry tote** — green pocketed tool bag holding gloves and pruners
+5. **Window ledge packed with cacti pots** — five cute prickly plants blooming on sunny sill
+6. **Knee foam cushion pad beside trowel** — soft green garden mat resting cleanly on grass
+7. **Glass jar rooting green herb cuttings** — clear water jar growing fresh white basil roots
+8. **Watering rose attachment spraying fine mist** — round brass shower spout sprinkling gentle droplets
+9. **Recycled pallet wooden wall herb rack** — hanging timber shelf filled with colorful painted cans
+10. **Three-bin wooden yard compost bay** — tidy outdoor boxes sorting leaves, twigs, and soil
+11. **Pocket folding pruning knife wooden grip** — tidy curved garden blade resting beside twine roll
+12. **Cotton sun hat resting on bench** — wide pale garden hat beside cold water bottle
+13. **Mini fairy garden inside broken pot** — cute tiny stairs and moss tucked inside clay planter
+14. **White picket garden gate with arch** — charming wooden yard entrance covered in pink blooms
+15. **Wooden insect bee hotel on post** — multi-room bamboo tube shelter welcoming garden bees
+16. **Girl planting sunflower seeds in row** — child pressing brown striped seeds into neat soil line
+17. **Dragonfly hovering over backyard pond** — iridescent blue insect gliding smoothly over water lilies
+18. **Rain sensor meter staked in flowerbed** — clear plastic tube measuring fresh morning showers
+19. **Clay strawberry jar with side pockets** — tall round pot sprouting lush berries from every hole
+20. **Woven trug basket holding freshly cut herbs** — shallow wooden harvest basket filled with rosemary and mint
+21. **Clean garden clogs resting by porch** — lightweight green slip-on shoes sitting beside potted fern
+22. **Solar glass pathway lanterns glowing dusk** — three small solar lights illuminating blooming border
+23. **Manual reel lawn mower on grass** — quiet non-electric push mower cutting neat green turf
+24. **Spool of green soft plant tie wire** — tidy garden twine beside snipped wooden plant tags
+25. **Stacked wooden nursery flats of pansies** — colorful spring flower trays ready for planting
+26. **Tiny frog hiding beneath wide hosta leaf** — cute green garden helper peeking out cleanly
+27. **Clear glass bell cloche over sprout** — protective dome warming delicate spring lettuce plant
+28. **Colorful ceramic mushroom garden stakes** — three spotted red clay toadstools decorating flower pot
+29. **Winding red brick garden walkway** — tidy curved brick path bordered with bright marigolds
+30. **Friends trading potted plant cuttings outdoors** — two smiling neighbors swapping baby succulents happily
 
 #### Composition Notes
 - Full standalone character, object, and scene illustrations ready for any slide
@@ -187,4 +187,4 @@ Each is a complete standalone illustration or scene matching this theme, not a f
 - Good mix of single items, friendly characters, objects, and simple scenes
 
 #### Reference Prompt
-Hand-drawn brush illustration set of gardening — bright yellow metal watering can, gardener holding potted tomato plant, steel hand trowel and garden fork, green metal backyard wheelbarrow, terracotta clay pot with sprouting seedling, pair of green cotton gardening gloves, colorful paper flower seed envelopes, coiled green backyard water hose, and related standalone elements. Warm organic color palette of dark charcoal ink, sage green, mustard yellow, warm coral, and soft cream. Expressive hand-drawn brush linework with playful casual shapes and light flat color fills. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.
+Hand-drawn brush illustration set of gardening — copper long-spout indoor watering can, girl harvesting bright red ripe strawberries, clean metal soil sieve sifting dirt, foldable fabric garden carry tote, window ledge packed with cacti pots, knee foam cushion pad beside trowel, glass jar rooting green herb cuttings, watering rose attachment spraying fine mist, and related standalone elements. Warm organic color palette of dark charcoal ink, sage green, mustard yellow, warm coral, and soft cream. Expressive hand-drawn brush linework with playful casual shapes and light flat color fills. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.

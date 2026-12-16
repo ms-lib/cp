@@ -145,41 +145,41 @@
 ### PAGE 11 - RESOURCE PAGE (ILLUSTRATION ELEMENTS)
 **Layout:** Resource page (Canva reusable illustration set)  
 **Visual Style:** Flat Cartoon Illustration  
-**Illustration Theme:** Doctor & Medical Equipment  
+**Illustration Theme:** Bakery & Pastry  
 
 #### Elements (30)
 Each is a complete standalone illustration or scene matching this theme, not a fragment.
 
-1. **Smiling female doctor waving hello** — friendly doctor in white coat with stethoscope
-2. **Male doctor holding health clipboard** — smiling physician pointing at clean medical checklist
-3. **Doctor checking teddy bear patient** — caring doctor listening kindly with stethoscope
-4. **Doctor holding digital health tablet** — physician smiling beside heart icon on tablet
-5. **Silver medical chest stethoscope** — classic curved stethoscope with round chest piece
-6. **Digital white clinical thermometer** — clean thermometer displaying safe green check reading
-7. **White first-aid carry box with cross** — sturdy medical kit marked with bright red cross
-8. **Pair of crossed adhesive bandages** — two clean peach bandage strips crossed neatly
-9. **Bottle of sunny yellow vitamins** — clear jar filled with cheerful round health tablets
-10. **Glass dropper bottle beside spoon** — small amber liquid medicine jar with rubber dropper
-11. **Folded blue ear-loop face mask** — clean protective clinic mask with soft pleats
-12. **Blood pressure cuff and dial gauge** — arm wrap connected smoothly to round pressure meter
-13. **Wooden medical clipboard and pen** — tidy patient chart clipped neatly beside blue pen
-14. **Clean optical table microscope** — white medical microscope standing on flat lab base
-15. **Wooden rack of three test tubes** — clear sample tubes resting upright in stand
-16. **Bright white ambulance rescue van** — helpful medical van marked with clean red stripe
-17. **Cozy clinic checkup examination bed** — tidy white hospital bed with folded blue blanket
-18. **Wall eye-vision letter test chart** — simple white chart showing large E letter lines
-19. **Small bedside heart monitor screen** — digital clinic screen displaying steady green wave
-20. **Capped checkup syringe and cotton** — clean plastic syringe resting beside soft cotton pad
-21. **Doctor triangular reflex hammer** — classic rubber checkup hammer with shiny silver handle
-22. **Handheld clinic ear otoscope light** — compact diagnostic tool with bright yellow tip
-23. **Light blue rolling clinic wheelchair** — foldable medical chair with clean black wheels
-24. **Measuring cup and syrup spoon** — clear liquid medicine cup resting beside plastic spoon
-25. **Pair of light blue clinic gloves** — two protective medical gloves lying flat side by side
-26. **Pressed white doctor coat on hanger** — clean medical lab coat with pocket clip pen
-27. **Pair of silver walking crutches** — lightweight adjustable support crutches with soft pads
-28. **Shiny red apple inside stethoscope** — healthy orchard apple framed gently by doctor tube
-29. **Blue reusable cooling ice bag** — soft fabric clinic compress tied neatly at top
-30. **Medical file folder with heart tab** — tidy blue health folder labeled with red heart
+1. **Flaky golden crescent butter croissant** — layered baked French pastry resting on small dish
+2. **Frosted pink donut with rainbow sprinkles** — round sweet ring donut glazed brightly on top
+3. **Warm crusty round sourdough loaf** — scored artisan bread dusted lightly with white flour
+4. **Box of four pastel French macarons** — pink, mint, yellow, and lavender cookies lined neatly
+5. **Blueberry muffin in pleated paper cup** — golden dome muffin bursting with juicy blue berries
+6. **Warm swirled cinnamon bun with glaze** — soft sweet roll drizzled neatly with white icing
+7. **Soft golden salted baked pretzel** — twisted bakery knot sprinkled lightly with white salt
+8. **Slice of strawberry cream shortcake** — triangle cake piece layered with fresh red berries
+9. **Warm lattice-crust cherry fruit pie** — golden baked pie dish resting beside dessert server
+10. **Bag of crusty French bread baguettes** — three golden loaves tucked cleanly in paper bag
+11. **Chocolate eclair topped with shiny glaze** — long cream puff bar drizzled cleanly with dark icing
+12. **Stack of crisp chocolate chip cookies** — five warm baked cookies piled neatly on plate
+13. **Baker pulling warm tray from oven** — smiling chef holding baking sheet of fresh rolls
+14. **Pastry chef piping pink cupcake frosting** — friendly baker decorating sweet treat with icing bag
+15. **Strawberry fruit tart with custard glaze** — golden pastry shell filled neatly with bright berries
+16. **Plate of warm golden Belgian waffles** — two crisp square waffles dusted with powdered sugar
+17. **Tall layered rainbow celebration cake** — bright frosted cake topped cleanly with berry crown
+18. **Wooden rolling pin and star cutters** — smooth dough roller beside metal star cookie shapes
+19. **Glass dome cake stand with treats** — clear counter stand protecting freshly frosted cupcakes
+20. **Open pink bakery box tied with string** — sweet pastry box filled neatly with glazed scones
+21. **Tray of warm baked cheese brioche** — fluffy golden pull-apart buns cooling on wire rack
+22. **Lemon meringue tartlet with swirl** — tiny golden pie topped with toasted white peaks
+23. **Crisp sugar-dusted palmier pastry heart** — flaky folded puff cookies resting on doily plate
+24. **Chalkboard bakery menu A-frame sign** — wooden street board sketching warm bread and croissant
+25. **Bowl of whipped vanilla batter and whisk** — mixing bowl beside wire whisk and golden eggs
+26. **Cream-filled cannoli with chocolate chips** — crisp rolled pastry shell dusted with white sugar
+27. **Display rack of colorful glazed donuts** — bakery wall pegs holding six bright ring treats
+28. **Bag of white baking flour and scoop** — kraft paper flour sack beside tidy wooden scoop
+29. **Warm apple strudel slice on plate** — flaky rolled fruit pastry dusted lightly with spice
+30. **Cozy bakery shelf with bread baskets** — wooden counter shelves stacked warmly with loaves
 
 #### Composition Notes
 - Full standalone character, object, and scene illustrations ready for any slide
@@ -187,4 +187,4 @@ Each is a complete standalone illustration or scene matching this theme, not a f
 - Good mix of single items, friendly characters, objects, and simple scenes
 
 #### Reference Prompt
-Flat cartoon illustration set of doctor & medical equipment — smiling female doctor waving hello, male doctor holding health clipboard, doctor checking teddy bear patient, doctor holding digital health tablet, silver medical chest stethoscope, digital white clinical thermometer, white first-aid carry box with cross, pair of crossed adhesive bandages, and related standalone elements. Bright modern color palette of warm orange, navy blue, sunny yellow, soft teal, and cream white. Rounded friendly cartoon shapes, clean simple shapes, smooth flat color fills without heavy texture. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.
+Flat cartoon illustration set of bakery & pastry — flaky golden crescent butter croissant, frosted pink donut with rainbow sprinkles, warm crusty round sourdough loaf, box of four pastel french macarons, blueberry muffin in pleated paper cup, warm swirled cinnamon bun with glaze, soft golden salted baked pretzel, slice of strawberry cream shortcake, and related standalone elements. Bright modern color palette of warm orange, navy blue, sunny yellow, soft teal, and cream white. Rounded friendly cartoon shapes, clean simple shapes, smooth flat color fills without heavy texture. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.

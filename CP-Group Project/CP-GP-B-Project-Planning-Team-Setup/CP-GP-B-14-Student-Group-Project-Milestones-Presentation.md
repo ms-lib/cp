@@ -145,41 +145,41 @@
 ### PAGE 11 - RESOURCE PAGE (ILLUSTRATION ELEMENTS)
 **Layout:** Resource page (Canva reusable illustration set)  
 **Visual Style:** Flat Cartoon Illustration  
-**Illustration Theme:** Sea Life  
+**Illustration Theme:** Beverages  
 
 #### Elements (30)
 Each is a complete standalone illustration or scene matching this theme, not a fragment.
 
-1. **Gentle olive sea turtle swimming** — graceful turtle gliding smoothly over sandy ocean floor
-2. **Two blue humpback whales gliding** — big mother whale and tiny calf swimming cleanly together
-3. **Orange clownfish peeking from coral** — bright striped fish hiding playfully in pink sea anemone
-4. **Three gray dolphins leaping waves** — joyful dolphins arcing cleanly above sparkling blue water
-5. **Purple friendly octopus waving arms** — cute spotted octopus floating calmly beside seashells
-6. **Bright orange five-arm starfish** — textured sea star resting peacefully on clean rock
-7. **Smiling red beach crab walking** — cute crab scuttling sideways past spiral shell
-8. **Translucent pink moon jellyfish floating** — graceful ocean jelly drifting smoothly with soft ribbons
-9. **Tiny yellow seahorse holding kelp** — cute sea horse curling tail around green seaweed
-10. **Colorful coral reef underwater garden** — branching corals sheltering tiny bright tropical fish
-11. **Playful brown harbor seal waving** — cute spotted seal balancing gently on coastal rock
-12. **Flat blue spotted manta ray gliding** — graceful wide sea ray flying through clear water
-13. **Pink spiral conch seashell and pearl** — smooth ocean shell sitting beside tiny shiny white pearl
-14. **Friendly blue hammerhead shark swimming** — sleek ocean shark gliding calmly across deep water
-15. **School of tiny silver fish swimming** — five little shiny fish moving together in wave
-16. **Green swaying underwater kelp forest** — tall golden-green sea fronds dancing in calm current
-17. **Spiky round yellow pufferfish inflated** — cute surprised ocean fish floating with tiny fins
-18. **White seagull perched on harbor post** — coastal seabird watching calm blue waves cheerfully
-19. **Green sea grass meadow underwater** — lush ocean floor grass sheltering tiny striped fish
-20. **Red spiky lobster walking ocean floor** — clean coastal lobster stepping past mossy seabed stone
-21. **Snorkeler floating gently above reef** — swimmer watching colorful fish through clear blue mask
-22. **Plump walrus resting on cool rock** — friendly whiskered sea animal sunning near waves
-23. **Glowing blue bioluminescent wave swirl** — sparkling night ocean ripples glowing softly
-24. **Tiny hermit crab inside striped shell** — cute little crab peeking cautiously from snail home
-25. **Bright yellow angel fish swimming** — flat striped reef fish gliding beside sea fan
-26. **Two sea otters holding paws afloat** — happy brown otters drifting together in kelp bed
-27. **Rocky tidal pool with shells** — clear shallow beach pool holding starfish and anemones
-28. **Blue swordfish leaping cleanly up** — sleek fast ocean fish arcing smoothly above water
-29. **Pelican gliding low over turquoise bay** — wide-winged coastal bird skimming peacefully over waves
-30. **Sunken wooden chest beside coral** — cute cartoon treasure box surrounded by curious fish
+1. **Matcha boba milk tea in bear cup** — cute rounded clear bottle filled with green tea pearls
+2. **Cold brew espresso tonic over orange** — layered dark coffee over sparkling citrus slice and ice
+3. **Warm turmeric golden milk ceramic mug** — bright yellow spiced cup dusted gently with cinnamon
+4. **Pitcher of pink strawberry lemonade** — clear glass jug sparkling with fresh berries and lemons
+5. **Tall banana mango layered smoothie glass** — sunny yellow-and-orange blended fruit drink with straw
+6. **Iced green jasmine tea with mint** — chilled glass pitcher topped with crisp green leaves
+7. **Whipped dalgona frothy coffee glass** — thick caramel coffee foam resting atop cold white milk
+8. **Wooden tray of colorful fruit juices** — three small glasses of orange, berry, and kiwi juice
+9. **Retro teal glass bottle of cream soda** — chilled fizzy drink sweating cool droplets on coaster
+10. **Fresh pineapple juice served in pineapple** — hollowed tropical fruit holding cold straw drink
+11. **Glass milk bottle with paper cap** — classic vintage bottle filled cleanly with fresh milk
+12. **Ceramic Japanese matcha bowl and whisk** — handmade green pottery bowl beside bamboo tea whisk
+13. **Chilled chocolate peanut butter shake** — tall frosty glass topped with dark chocolate drizzle
+14. **Tall sparkling cucumber basil spritzer** — clear soda glass loaded with crisp green cucumber ribbons
+15. **Reusable pastel travel coffee tumbler** — sleek insulated cup decorated with tiny smiling cloud
+16. **Glass pitcher of warm spiced apple cider** — clear jug floating cinnamon sticks and apple wheels
+17. **Blueberry frost yogurt smoothie cup** — deep violet blended drink topped with granola sprinkle
+18. **Clear bottle of cold infused berry water** — glass flask sparkling with sliced strawberries and blueberries
+19. **Cast iron black teapot with tiny cups** — classic Asian tea kettle beside two warm ceramic cups
+20. **Sparkling pink grapefruit soda can** — chilled bright citrus drink beside fresh wedge
+21. **Tall glass of creamy horchata cinnamon** — milky chilled rice drink dusted lightly with spice
+22. **Classic diner strawberry ice cream float** — pink fizzy soda topped cleanly with vanilla scoop
+23. **Iced ruby cranberry lime spritzer glass** — bright red berry fizz garnished with lime wheel
+24. **Glass jar of kombucha tea with fruit** — sparkling brewed amber drink garnished with peach slice
+25. **Green apple juice box with apple icon** — bright kids drink carton resting beside fresh fruit
+26. **Insulated camping bottle pouring hot cocoa** — wide travel thermos filling striped tin camp mug
+27. **Tall vanilla caramel frappe with whip** — icy blended coffee topped with golden caramel drizzle
+28. **Green kiwi spinach fresh juice bottle** — clean clear bottle bursting with bright emerald juice
+29. **Double espresso macchiato in clear glass** — small warm layered coffee marked with soft foam
+30. **Two friends clinking cold lemonade glasses** — smiling hands raising chilled citrus cups in sunshine
 
 #### Composition Notes
 - Full standalone character, object, and scene illustrations ready for any slide
@@ -187,4 +187,4 @@ Each is a complete standalone illustration or scene matching this theme, not a f
 - Good mix of single items, friendly characters, objects, and simple scenes
 
 #### Reference Prompt
-Flat cartoon illustration set of sea life — gentle olive sea turtle swimming, two blue humpback whales gliding, orange clownfish peeking from coral, three gray dolphins leaping waves, purple friendly octopus waving arms, bright orange five-arm starfish, smiling red beach crab walking, translucent pink moon jellyfish floating, and related standalone elements. Bright modern color palette of warm orange, navy blue, sunny yellow, soft teal, and cream white. Rounded friendly cartoon shapes, clean simple shapes, smooth flat color fills without heavy texture. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.
+Flat cartoon illustration set of beverages — matcha boba milk tea in bear cup, cold brew espresso tonic over orange, warm turmeric golden milk ceramic mug, pitcher of pink strawberry lemonade, tall banana mango layered smoothie glass, iced green jasmine tea with mint, whipped dalgona frothy coffee glass, wooden tray of colorful fruit juices, and related standalone elements. Bright modern color palette of warm orange, navy blue, sunny yellow, soft teal, and cream white. Rounded friendly cartoon shapes, clean simple shapes, smooth flat color fills without heavy texture. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.

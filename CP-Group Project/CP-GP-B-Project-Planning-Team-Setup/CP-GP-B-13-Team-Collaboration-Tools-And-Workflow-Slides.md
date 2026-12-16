@@ -145,41 +145,41 @@
 ### PAGE 11 - RESOURCE PAGE (ILLUSTRATION ELEMENTS)
 **Layout:** Resource page (Canva reusable illustration set)  
 **Visual Style:** Hand-Drawn Brush Illustration  
-**Illustration Theme:** Fashion  
+**Illustration Theme:** Vegetables  
 
 #### Elements (30)
 Each is a complete standalone illustration or scene matching this theme, not a fragment.
 
-1. **Classic blue denim jacket on hanger** — tailored indigo jacket with neat metal button pockets
-2. **Flowing yellow floral summer dress** — breezy sleeveless dress decorated with tiny white daisies
-3. **Pair of crisp white canvas sneakers** — clean everyday lace-up shoes angled neatly forward
-4. **Stylish leather crossbody shoulder bag** — tan structured handbag featuring shiny gold buckle
-5. **Cozy oversized cream knit sweater** — soft ribbed wool pullover folded neatly on shelf
-6. **Dark tortoiseshell cat-eye sunglasses** — stylish retro frames gleaming gently in daylight
-7. **Classic pleated plaid school skirt** — neat navy-and-red tartan skirt hanging cleanly
-8. **Warm striped woven winter scarf** — cozy fringed knit scarf draped softly beside mittens
-9. **Wide-brimmed tan felt sun hat** — chic rounded hat trimmed cleanly with black ribbon
-10. **Tailored beige double-breasted trench coat** — classic belted coat hanging upright on wood hanger
-11. **High-waisted straight-leg blue jeans** — clean folded everyday denim pants on shelf
-12. **Pair of shiny black ankle boots** — sleek leather boots with sturdy low wooden heels
-13. **Silk patterned neck scarf square** — colorful paisley scarf knotted cleanly for handbag
-14. **Crisp white button-down cotton shirt** — pressed collared shirt hanging cleanly beside tie
-15. **Leather waist belt with gold buckle** — coiled brown belt punched cleanly with neat holes
-16. **Pair of dangling pearl gold earrings** — delicate round white pearls on simple gold hooks
-17. **Classic wristwatch with tan strap** — clean round gold watch face showing tidy hands
-18. **Soft pastel pink canvas tote bag** — roomy everyday shoulder bag holding magazine and scarf
-19. **Cozy patterned wool winter socks** — two warm striped socks tucked neatly together
-20. **Boy wearing cool layered hoodie outfit** — stylish young model standing casually in sneakers
-21. **Girl posing in striped blazer set** — confident young woman carrying neat tan handbag
-22. **Wooden boutique clothing display rack** — tidy garment rail holding colorful hanging outfits
-23. **Tailor tape measure and sewing mannequin** — studio dress form wrapped neatly with yellow tape
-24. **Pair of cozy fuzzy home slippers** — soft cream slip-on house shoes resting side by side
-25. **Baseball cap in crisp forest green** — clean curved cotton cap ready for sunny walk
-26. **Sleek black leather backpack purse** — compact everyday commuter bag with gold zippers
-27. **Soft pleated coral evening maxi dress** — graceful long dress hanging neatly on brass hanger
-28. **Striped nautical long-sleeve Breton top** — classic navy-and-white cotton shirt folded flat
-29. **Pair of sporty retro high-top sneakers** — bold red-and-white canvas shoes with crisp laces
-30. **Jewelry stand holding rings and necklace** — wooden vanity tree displaying delicate gold chains
+1. **Crisp orange carrots with green tops** — three fresh crunchy garden carrots tied together
+2. **Bright green tree-like broccoli head** — fluffy green florets sitting atop thick crisp stalk
+3. **Shiny purple plump garden eggplant** — smooth glossy aubergine topped with green stem cap
+4. **Round juicy red vine tomato** — bright red tomato resting beside tiny green stem
+5. **Golden yellow corn cob with husks** — sweet yellow kernels peeking cleanly out of green leaves
+6. **Crisp red and yellow bell peppers** — two shiny sweet peppers sitting side by side
+7. **Leafy green fresh romaine lettuce** — crisp layered salad greens tied gently at base
+8. **Earthy brown potatoes and sweet yam** — three smooth hearty tubers resting on linen cloth
+9. **Warm orange autumn round pumpkin** — ribbed orange squash topped with curly green vine
+10. **Layers of purple red garden onion** — round glossy purple onion beside sliced crisp ring
+11. **Fresh white head of garlic cloves** — plump garlic bulb resting beside two peeled cloves
+12. **Green bumpy crisp garden cucumber** — long dark-green cucumber beside two fresh round slices
+13. **Bunch of crisp green celery stalks** — tall crunchy stalks topped with bright leafy tips
+14. **Smooth purple-and-white round radish** — two bright crisp garden radishes with green leaves
+15. **Green snap peas in open pod** — split bright pea pod showing five tidy round peas
+16. **Creamy white head of cauliflower** — fluffy white florets cradled by soft green leaves
+17. **Bright red fiery chili pepper pair** — two glossy curved red peppers with slender green stems
+18. **Earthy round brown garden mushrooms** — three cute button mushrooms dusted lightly with soil
+19. **Deep red earthy beetroot with leaves** — plump round beet topped with tall red-veined stems
+20. **Bundle of crisp green asparagus spears** — six slender green stalks tied neatly with hemp string
+21. **Fresh green spinach leaf bunch** — tender dark-green leaves gathered cleanly in bundle
+22. **Long green courgette zucchini squash** — smooth dark-green squash resting beside yellow bloom
+23. **Pale green tall leek stalks** — two crisp layered leeks freshly washed from garden
+24. **Green curly kale cabbage leaf** — crisp ruffled superfood leaves bursting from thick stem
+25. **Bright red striped rhubarb stalks** — tall ruby stalks topped with neat green fan leaves
+26. **Orange slices of sweet butternut squash** — halved golden squash showing neat curved seed hollow
+27. **Crisp green bok choy cabbage** — tidy Chinese cabbage head with bright white stems
+28. **Woven harvest basket of fresh veggies** — garden basket packed with carrots, peppers, and greens
+29. **Fresh artichoke bud with layered leaves** — round green garden artichoke standing upright cleanly
+30. **Wooden cutting board with chopped greens** — clean board holding sliced cucumber, tomatoes, and herbs
 
 #### Composition Notes
 - Full standalone character, object, and scene illustrations ready for any slide
@@ -187,4 +187,4 @@ Each is a complete standalone illustration or scene matching this theme, not a f
 - Good mix of single items, friendly characters, objects, and simple scenes
 
 #### Reference Prompt
-Hand-drawn brush illustration set of fashion — classic blue denim jacket on hanger, flowing yellow floral summer dress, pair of crisp white canvas sneakers, stylish leather crossbody shoulder bag, cozy oversized cream knit sweater, dark tortoiseshell cat-eye sunglasses, classic pleated plaid school skirt, warm striped woven winter scarf, and related standalone elements. Warm organic color palette of dark charcoal ink, sage green, mustard yellow, warm coral, and soft cream. Expressive hand-drawn brush linework with playful casual shapes and light flat color fills. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.
+Hand-drawn brush illustration set of vegetables — crisp orange carrots with green tops, bright green tree-like broccoli head, shiny purple plump garden eggplant, round juicy red vine tomato, golden yellow corn cob with husks, crisp red and yellow bell peppers, leafy green fresh romaine lettuce, earthy brown potatoes and sweet yam, and related standalone elements. Warm organic color palette of dark charcoal ink, sage green, mustard yellow, warm coral, and soft cream. Expressive hand-drawn brush linework with playful casual shapes and light flat color fills. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.

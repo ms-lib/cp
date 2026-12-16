@@ -145,41 +145,41 @@
 ### PAGE 11 - RESOURCE PAGE (ILLUSTRATION ELEMENTS)
 **Layout:** Resource page (Canva reusable illustration set)  
 **Visual Style:** Hand-Drawn Brush Illustration  
-**Illustration Theme:** Baby & Nursery  
+**Illustration Theme:** Beauty & Skincare  
 
 #### Elements (30)
 Each is a complete standalone illustration or scene matching this theme, not a fragment.
 
-1. **White wooden baby crib with mobile** — cozy nursery bed hung gently with dangling clouds
-2. **Cute yellow plastic rubber bath ducky** — smiling squeaky duck floating cleanly in bubble bath
-3. **Pastel striped wooden stacking rings** — classic colorful ring pyramid toy standing upright
-4. **Clear baby feeding milk bottle** — warm formula bottle marked cleanly with ounce ticks
-5. **Soft pastel silicone baby pacifier** — cute rounded soother resting beside embroidered bib
-6. **Cozy striped cotton baby onesie** — tiny short-sleeve infant romper hanging on small hanger
-7. **Plush brown teddy bear smiling** — soft stuffed bear wearing neat satin ribbon bow
-8. **Four-wheel mint green baby stroller** — modern folding pushchair shaded by clean curved canopy
-9. **Wooden rocking horse toy in nursery** — classic painted toy pony resting gently on curved rails
-10. **Colorful alphabet wooden toy blocks** — three pastel wooden cubes showing clean A, B, C letters
-11. **Soft quilted cotton baby bib** — pastel bear-printed feeding bib with snap strap
-12. **Cute pink pastel baby rattle shaker** — smooth ring rattle holding tiny colorful beads inside
-13. **Warm folded knit baby booties pair** — tiny cream knitted socks topped with fluffy pom-poms
-14. **White wooden nursery changing table** — tidy dresser topped with soft pad and diapers
-15. **Soft pastel cloud mobile hanging** — hanging felt clouds, moon, and stars swaying gently
-16. **Wooden baby high dining chair** — clean seat fitted with pastel tray and bowl
-17. **Warm baby food jar and soft spoon** — tiny apple puree jar beside rubber-tipped feeding spoon
-18. **Soft pastel hooded bear bath towel** — fluffy cotton towel folded neatly with cute ears
-19. **Baby sleeping peacefully on cloud pillow** — sweet infant napping calmly under warm knitted blanket
-20. **Stack of clean folded white diapers** — tidy nursery pile beside gentle baby wipe box
-21. **Wooden xylophone musical nursery toy** — colorful rainbow bars resting beside safe round mallet
-22. **Tiny round baby brush and comb** — soft natural bristle brush resting beside smooth comb
-23. **Board picture book with smiling sun** — thick sturdy baby book open on cozy nursery rug
-24. **Cute glowing star nursery night lamp** — warm dim bedside light comforting peaceful bedtime
-25. **Woven cotton nursery toy storage basket** — round rope basket overflowing softly with plush toys
-26. **Smiling baby crawling on colorful playmat** — happy infant reaching playfully toward soft fabric ball
-27. **Soft pastel knitted baby beanie hat** — cozy ribbed cap topped cleanly with fluffy yarn puff
-28. **Tiny yellow push-along wooden duck** — classic pull-cord toddler toy on smooth wooden wheels
-29. **Cozy pastel armchair for feeding** — comfortable rocking nursery chair beside soft footstool
-30. **Hanging wall bunting of pastel stars** — delicate felt garland brightening soft cream nursery wall
+1. **Two berry pink matte lipsticks open** — gold and rose cases twisted slightly showing creamy tips
+2. **Set of three fluffy bamboo brushes** — soft tapered cheek, powder, and contour makeup brushes
+3. **Lighted round tabletop vanity makeup mirror** — glowing white stand mirror tilting gently on tray
+4. **Compact four-quad shimmer eyeshadow case** — square rose-gold palette holding four warm neutral pans
+5. **Round peach frosted glass perfume bottle** — sleek fragrance flacon topped cleanly with wooden ball
+6. **Curved waterproof lengthening mascara tube** — bright pink lash tube resting beside neat brush
+7. **Trio of pastel pink nail polishes** — mint, lilac, and coral nail bottles lined neatly
+8. **White pump bottle of gentle facial wash** — clean cleanser dispenser resting beside soft bubbles
+9. **Squeeze tube of hydrating berry lip balm** — handy pink lip care tube resting beside tiny cherry
+10. **Pair of silicone face mask spatulas** — pastel peach beauty applicators resting by open jar
+11. **Blue dropper glass bottle hyaluronic serum** — clean glass skincare vial dropping clear water bead
+12. **Cute bunny-ear headband for washing face** — soft fluffy pink spa band resting on clean towel
+13. **Bamboo bottle of soothing green toner** — minimalist eco bottle beside tiny green aloe leaf
+14. **Stacked wooden jar of cotton swabs** — tidy bathroom organizer holding clean cotton buds
+15. **Velvet cushion compact foundation opened** — sleek white case revealing soft sponge applicator
+16. **Stainless heated eyelash curl wand** — slim pastel beauty tool resting neatly on counter
+17. **Pink rose quartz Gua Sha stone** — smooth heart-shaped facial massage tool lying flat
+18. **Roll-on cooling under-eye steel serum** — slim silver wand bottle beside fresh cucumber slice
+19. **Warm scented soy spa candle jar** — frosted lavender glass candle glowing softly beside towel
+20. **Cucumber slices cooling over folded towel** — two fresh green rounds beside chilled spa mask
+21. **Jar of sugar body scrub with spoon** — pink sparkling exfoliating jar beside tiny wooden scoop
+22. **Silk satin pillowcase folded neatly pink** — smooth shiny bedding protecting delicate evening hair
+23. **Liquid blush bottle with soft doe wand** — cute peach glass bottle showing bright rosy tint
+24. **Hard-shell pastel vanity travel case** — mini pink suitcase organizer packed neatly with brushes
+25. **Pumice stone and wooden foot brush** — natural spa care tools resting beside folded washcloth
+26. **Gold compact bronzer showing sun pattern** — embossed warm powder pan glowing softly in light
+27. **Clear glass cup holding five clean brushes** — marble vanity holder organizing neat eye and lip brushes
+28. **Tube of soothing overnight hand cream** — pastel lavender skincare tube resting beside almond
+29. **Electric facial cleansing brush head soft** — compact pastel pink sonic brush resting on stand
+30. **Girl smiling applying gentle cheek blush** — happy young woman brushing rosy glow in mirror
 
 #### Composition Notes
 - Full standalone character, object, and scene illustrations ready for any slide
@@ -187,4 +187,4 @@ Each is a complete standalone illustration or scene matching this theme, not a f
 - Good mix of single items, friendly characters, objects, and simple scenes
 
 #### Reference Prompt
-Hand-drawn brush illustration set of baby & nursery — white wooden baby crib with mobile, cute yellow plastic rubber bath ducky, pastel striped wooden stacking rings, clear baby feeding milk bottle, soft pastel silicone baby pacifier, cozy striped cotton baby onesie, plush brown teddy bear smiling, four-wheel mint green baby stroller, and related standalone elements. Warm organic color palette of dark charcoal ink, sage green, mustard yellow, warm coral, and soft cream. Expressive hand-drawn brush linework with playful casual shapes and light flat color fills. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.
+Hand-drawn brush illustration set of beauty & skincare — two berry pink matte lipsticks open, set of three fluffy bamboo brushes, lighted round tabletop vanity makeup mirror, compact four-quad shimmer eyeshadow case, round peach frosted glass perfume bottle, curved waterproof lengthening mascara tube, trio of pastel pink nail polishes, white pump bottle of gentle facial wash, and related standalone elements. Warm organic color palette of dark charcoal ink, sage green, mustard yellow, warm coral, and soft cream. Expressive hand-drawn brush linework with playful casual shapes and light flat color fills. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.

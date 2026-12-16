@@ -145,41 +145,41 @@
 ### PAGE 11 - RESOURCE PAGE (ILLUSTRATION ELEMENTS)
 **Layout:** Resource page (Canva reusable illustration set)  
 **Visual Style:** Flat Cartoon Illustration  
-**Illustration Theme:** Camping  
+**Illustration Theme:** Birthday Party  
 
 #### Elements (30)
 Each is a complete standalone illustration or scene matching this theme, not a fragment.
 
-1. **Cozy orange triangular camping tent** — pitched dome tent glowing warmly beneath starry sky
-2. **Crackling campfire on ring of stones** — warm yellow logs burning calmly with tiny sparks
-3. **Roasting marshmallows on wooden sticks** — two sweet white marshmallows toasting gently over fire
-4. **Tall pine forest under crescent moon** — deep green evergreen trees framing peaceful night hills
-5. **Cozy rolled sleeping bag and pillow** — bright blue plaid camping roll tied with leather straps
-6. **Sturdy green hiking travel backpack** — packed outdoor rucksack strapped cleanly with rolled mat
-7. **Glowing yellow hanging camp lantern** — classic metal oil lantern casting warm golden light
-8. **Blue enamel tin camp coffee mug** — speckled metal mug steaming gently beside log
-9. **Brass pocket hiking compass tool** — open gold-trimmed directional compass pointing clearly north
-10. **Wooden hiking signpost on mountain trail** — rustic trail arrow guiding walkers toward scenic lake
-11. **Black field binoculars on leather strap** — handy birdwatching glasses resting on tree stump
-12. **Folded blue canvas camping chair** — lightweight outdoor chair sitting cleanly beside cooler
-13. **Silver camping cooking pot over tripod** — camp kettle hanging cleanly above warm glowing embers
-14. **Wooden kayak paddle beside red canoe** — clean river canoe resting gently on pebbled shore
-15. **Pair of sturdy brown hiking boots** — laced outdoor trail boots beside coiled climbing rope
-16. **Insulated red outdoor picnic cooler** — sturdy ice chest keeping fresh snacks cold at camp
-17. **Warm cozy flannel plaid camp shirt** — red-and-black folded wool shirt beside knit beanie
-18. **Swiss multi-tool pocket camper gadget** — handy folded red camp tool showing corkscrew and saw
-19. **Open paper forest trail map** — folded green park map marked with red dotted route
-20. **Two hikers walking along sunny ridge** — friends carrying backpacks waving happily on mountain trail
-21. **Cozy tree-strung striped camp hammock** — colorful fabric hammock hanging calmly between two pines
-22. **Retro yellow camper van by lake** — parked adventure van beside awning and camp table
-23. **Friendly acoustic guitar by campfire** — wooden guitar leaning gently against mossy forest log
-24. **Stainless insulated travel water canteen** — sturdy green hiker flask clipped cleanly with carabiner
-25. **Owl sitting calmly above camp tent** — round woodland owl watching quietly from pine branch
-26. **Clear starry Milky Way night sky** — bright stars twinkling peacefully over quiet mountain peaks
-27. **Wooden picnic table under tall trees** — park bench set with metal plates and thermos
-28. **Small red first-aid pouch for trail** — zipped outdoor kit clipped neatly to backpack strap
-29. **Pair of wooden trekking hiking poles** — adjustable walking sticks planted cleanly beside trail stone
-30. **Cozy mug of hot soup by fire** — warm camp dinner held gratefully in wool mittens
+1. **Cute smiling frosted cake character waving** — happy pastel cake buddy topped with lit candle
+2. **Archway of colorful pastel party balloons** — curved cluster of peach, mint, and yellow balloons
+3. **Open gift box bursting paper stars** — striped box lifting lid shooting bright colorful confetti
+4. **Three cute animal-ear party headbands** — cat, bunny, and bear ears headbands lined neatly
+5. **Two cupcakes clinking like party toast** — frosted pink and blue treats held cheerfully together
+6. **Ribbon banner spelled cheers in pastels** — hand-lettered pennant flags hanging cleanly in curve
+7. **Hand bell ringing cheerful party time** — shiny brass celebration bell surrounded by tiny stars
+8. **Tiered porcelain cake stand with macarons** — three-level stand packed with pastel French cookies
+9. **Three friends singing happy song together** — kids smiling warmly clapping hands around glowing cake
+10. **Tray of juice boxes wearing party hats** — cute lunch drinks decorated playfully for kids party
+11. **Pop-up 3D birthday cake paper card** — open greeting card revealing colorful folded paper cake
+12. **Plate of frosted ice cream cake slice** — layered mint and chocolate wedge beside silver spoon
+13. **Cotton candy cloud swirl on cone** — fluffy pastel pink and blue sugar puff on stick
+14. **Gift bag overflowing with tissue paper** — tall striped bag peeking cleanly with gold ribbon
+15. **Photo booth wooden frame with props** — cardboard mustache, glasses, and crown beside camera
+16. **Banana split sundae glass for sharing** — colorful ice cream treat topped with nuts and berry
+17. **Tiny bicycle basket carrying party gifts** — mint bike loaded cheerfully with balloons and boxes
+18. **Sparkling star fountain candle glowing** — tall silver cone emitting gentle golden spark shower
+19. **Paper confetti canon twisting confetti** — bright blue popper scattering pastel paper circles
+20. **Plate of dinosaur-shaped sugar cookies** — cute iced dino biscuits arranged neatly for party
+21. **Colorful glow-stick bracelets in jar** — bright neon rings glowing softly inside glass jar
+22. **Backyard trampoline with floating balloons** — sunny outdoor bouncy mat surrounded by party flags
+23. **Kids lining up to hit star pinata** — happy group cheering safely in sunny backyard party
+24. **Girl tossing colorful confetti upward happily** — smiling child laughing under raining pastel paper bits
+25. **Clean compostable bamboo party cutlery set** — wooden forks, spoons, and paper plates stacked neatly
+26. **Bouquet of polka-dot foil balloons tied** — five floating balloons anchored by gold star weight
+27. **Warm waffle ice cream bar topping bowls** — sprinkles, berries, and chocolate chips beside warm waffles
+28. **Tiny toy party horn blowing bubbles** — pastel bubble wand floating iridescent spheres in sun
+29. **Tray of fresh fruit skewers rainbow** — healthy party bites arranged neatly in colorful rows
+30. **Sleeping puppy wearing tiny party hat** — tired cute dog napping beside leftover gift ribbon
 
 #### Composition Notes
 - Full standalone character, object, and scene illustrations ready for any slide
@@ -187,4 +187,4 @@ Each is a complete standalone illustration or scene matching this theme, not a f
 - Good mix of single items, friendly characters, objects, and simple scenes
 
 #### Reference Prompt
-Flat cartoon illustration set of camping — cozy orange triangular camping tent, crackling campfire on ring of stones, roasting marshmallows on wooden sticks, tall pine forest under crescent moon, cozy rolled sleeping bag and pillow, sturdy green hiking travel backpack, glowing yellow hanging camp lantern, blue enamel tin camp coffee mug, and related standalone elements. Bright modern color palette of warm orange, navy blue, sunny yellow, soft teal, and cream white. Rounded friendly cartoon shapes, clean simple shapes, smooth flat color fills without heavy texture. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.
+Flat cartoon illustration set of birthday party — cute smiling frosted cake character waving, archway of colorful pastel party balloons, open gift box bursting paper stars, three cute animal-ear party headbands, two cupcakes clinking like party toast, ribbon banner spelled cheers in pastels, hand bell ringing cheerful party time, tiered porcelain cake stand with macarons, and related standalone elements. Bright modern color palette of warm orange, navy blue, sunny yellow, soft teal, and cream white. Rounded friendly cartoon shapes, clean simple shapes, smooth flat color fills without heavy texture. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.

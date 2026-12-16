@@ -145,41 +145,41 @@
 ### PAGE 11 - RESOURCE PAGE (ILLUSTRATION ELEMENTS)
 **Layout:** Resource page (Canva reusable illustration set)  
 **Visual Style:** Flat Cartoon Illustration  
-**Illustration Theme:** Camping  
+**Illustration Theme:** Doctor & Medical Equipment  
 
 #### Elements (30)
 Each is a complete standalone illustration or scene matching this theme, not a fragment.
 
-1. **Cozy orange triangular camping tent** — pitched dome tent glowing warmly beneath starry sky
-2. **Crackling campfire on ring of stones** — warm yellow logs burning calmly with tiny sparks
-3. **Roasting marshmallows on wooden sticks** — two sweet white marshmallows toasting gently over fire
-4. **Tall pine forest under crescent moon** — deep green evergreen trees framing peaceful night hills
-5. **Cozy rolled sleeping bag and pillow** — bright blue plaid camping roll tied with leather straps
-6. **Sturdy green hiking travel backpack** — packed outdoor rucksack strapped cleanly with rolled mat
-7. **Glowing yellow hanging camp lantern** — classic metal oil lantern casting warm golden light
-8. **Blue enamel tin camp coffee mug** — speckled metal mug steaming gently beside log
-9. **Brass pocket hiking compass tool** — open gold-trimmed directional compass pointing clearly north
-10. **Wooden hiking signpost on mountain trail** — rustic trail arrow guiding walkers toward scenic lake
-11. **Black field binoculars on leather strap** — handy birdwatching glasses resting on tree stump
-12. **Folded blue canvas camping chair** — lightweight outdoor chair sitting cleanly beside cooler
-13. **Silver camping cooking pot over tripod** — camp kettle hanging cleanly above warm glowing embers
-14. **Wooden kayak paddle beside red canoe** — clean river canoe resting gently on pebbled shore
-15. **Pair of sturdy brown hiking boots** — laced outdoor trail boots beside coiled climbing rope
-16. **Insulated red outdoor picnic cooler** — sturdy ice chest keeping fresh snacks cold at camp
-17. **Warm cozy flannel plaid camp shirt** — red-and-black folded wool shirt beside knit beanie
-18. **Swiss multi-tool pocket camper gadget** — handy folded red camp tool showing corkscrew and saw
-19. **Open paper forest trail map** — folded green park map marked with red dotted route
-20. **Two hikers walking along sunny ridge** — friends carrying backpacks waving happily on mountain trail
-21. **Cozy tree-strung striped camp hammock** — colorful fabric hammock hanging calmly between two pines
-22. **Retro yellow camper van by lake** — parked adventure van beside awning and camp table
-23. **Friendly acoustic guitar by campfire** — wooden guitar leaning gently against mossy forest log
-24. **Stainless insulated travel water canteen** — sturdy green hiker flask clipped cleanly with carabiner
-25. **Owl sitting calmly above camp tent** — round woodland owl watching quietly from pine branch
-26. **Clear starry Milky Way night sky** — bright stars twinkling peacefully over quiet mountain peaks
-27. **Wooden picnic table under tall trees** — park bench set with metal plates and thermos
-28. **Small red first-aid pouch for trail** — zipped outdoor kit clipped neatly to backpack strap
-29. **Pair of wooden trekking hiking poles** — adjustable walking sticks planted cleanly beside trail stone
-30. **Cozy mug of hot soup by fire** — warm camp dinner held gratefully in wool mittens
+1. **Female doctor checking child height chart** — smiling physician measuring young patient beside wall tape
+2. **Male doctor holding bright x-ray sheet** — friendly doctor pointing gently at clean bone scan
+3. **Nurse smiling holding clip patient chart** — kind caregiver wearing blue scrubs waving cheerfully
+4. **Doctor pouring medicine drop carefully** — physician in white coat measuring liquid in tiny cup
+5. **Curved green doctor stethoscope lying flat** — neat teal medical stethoscope coiled smoothly on desk
+6. **Glass mercury-free clinic fever thermometer** — clean classic thermometer resting inside protective clear case
+7. **Opened red first-aid kit showing supplies** — medical case packed neatly with gauze, tape, and scissors
+8. **Round colorful kids star bandages set** — cheerful spotted and star-shaped adhesive plasters
+9. **Tray of pastel daily vitamin capsules** — tidy weekly pill organizer box marked cleanly by day
+10. **Squeeze bottle of soothing hand sanitizer** — clean pump gel bottle protecting clinic hands
+11. **Box of folded clean white tissues** — soft clinic tissue dispenser resting beside water cup
+12. **Digital wrist blood pressure monitor** — compact white health cuff displaying clear green numbers
+13. **Spiral clinic appointment desk calendar** — open medical schedule marked with red checkup heart
+14. **Glass jar of wooden tongue depressors** — clean counter container filled with smooth birch sticks
+15. **Medical test tube held with gloved hand** — protective blue glove lifting clean capped sample tube
+16. **Doctor bag in classic brown leather** — vintage hinged medical carry case with gold clasp
+17. **Clean examination room stool on wheels** — rolling round silver clinic chair resting calmly
+18. **Wall skeleton anatomy poster on board** — friendly simplified classroom chart showing clean bones
+19. **Hand-held pulse oximeter finger clip** — tiny white health clip showing glowing green heart rate
+20. **Bottle of gentle pink antiseptic lotion** — clean skincare medical bottle beside soft cotton balls
+21. **Folded crisp blue surgical clinic scrubs** — tidy V-neck top and pants stacked on locker shelf
+22. **Hospital medicine rolling utility cart** — two-tier silver cart carrying trays and gauze jars
+23. **Soft neck support foam collar brace** — clean cream cushioned collar resting beside health chart
+24. **Bottle of ear drops beside dropper** — tiny white medicine vial next to clean cotton swab
+25. **Shiny steel kidney-shaped medical tray** — clean curved stainless dish holding cotton and tweezers
+26. **Stethoscope shaped into caring red heart** — curved silver medical tubing framing bright red heart
+27. **Clean water glass next to vitamin pill** — clear tumbler sitting beside single orange daily tablet
+28. **Pediatric clinic scale for checking baby** — sleek white tray scale lined with soft blue towel
+29. **Warm microwaveable clinic heat pack** — soft quilted fabric pouch tied cleanly with ribbon
+30. **Clinic thank-you note beside red apple** — cheerful card resting on desk beside crisp orchard fruit
 
 #### Composition Notes
 - Full standalone character, object, and scene illustrations ready for any slide
@@ -187,4 +187,4 @@ Each is a complete standalone illustration or scene matching this theme, not a f
 - Good mix of single items, friendly characters, objects, and simple scenes
 
 #### Reference Prompt
-Flat cartoon illustration set of camping — cozy orange triangular camping tent, crackling campfire on ring of stones, roasting marshmallows on wooden sticks, tall pine forest under crescent moon, cozy rolled sleeping bag and pillow, sturdy green hiking travel backpack, glowing yellow hanging camp lantern, blue enamel tin camp coffee mug, and related standalone elements. Bright modern color palette of warm orange, navy blue, sunny yellow, soft teal, and cream white. Rounded friendly cartoon shapes, clean simple shapes, smooth flat color fills without heavy texture. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.
+Flat cartoon illustration set of doctor & medical equipment — female doctor checking child height chart, male doctor holding bright x-ray sheet, nurse smiling holding clip patient chart, doctor pouring medicine drop carefully, curved green doctor stethoscope lying flat, glass mercury-free clinic fever thermometer, opened red first-aid kit showing supplies, round colorful kids star bandages set, and related standalone elements. Bright modern color palette of warm orange, navy blue, sunny yellow, soft teal, and cream white. Rounded friendly cartoon shapes, clean simple shapes, smooth flat color fills without heavy texture. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.

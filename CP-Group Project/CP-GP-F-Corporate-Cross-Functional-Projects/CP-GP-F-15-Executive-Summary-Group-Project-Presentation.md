@@ -145,41 +145,41 @@
 ### PAGE 11 - RESOURCE PAGE (ILLUSTRATION ELEMENTS)
 **Layout:** Resource page (Canva reusable illustration set)  
 **Visual Style:** Flat Cartoon Illustration  
-**Illustration Theme:** Gym  
+**Illustration Theme:** Astronaut  
 
 #### Elements (30)
 Each is a complete standalone illustration or scene matching this theme, not a fragment.
 
-1. **Girl lifting colorful bar weights** — happy athlete pressing light barbell overhead smoothly
-2. **Boy doing bicep curl with dumbbell** — smiling gym member lifting blue metal hand weight
-3. **Modern indoor treadmill running machine** — sleek black cardio treadmill ready beside water flask
-4. **Heavy iron gym kettlebell weight** — matte black round kettlebell with sturdy wide handle
-5. **Row of chrome dumbbells on rack** — neat three-tier weight rack lined cleanly by size
-6. **Rolled foam yoga mat and towel** — teal fitness mat resting beside clean cotton sweat towel
-7. **Indoor stationary exercise spin bike** — sleek black cycling bike fitted with front display
-8. **Large blue inflatable stability gym ball** — bouncy workout ball resting calmly on studio floor
-9. **Wooden plyometric jump exercise box** — sturdy gym step box marked neatly with height numbers
-10. **Pair of padded weightlifting gym gloves** — black fingerless training grips lying flat side by side
-11. **Heavy braided black gym battle ropes** — thick coiled fitness ropes ready along studio turf
-12. **Shaker bottle filled with protein shake** — sleek black gym mixer flask beside orange scoop
-13. **Pull-up steel doorway fitness bar** — sturdy black workout bar mounted neatly with foam grips
-14. **Girl stretching happily in yoga plank** — calm fitness trainer holding strong steady plank pose
-15. **Boy skipping fast with jump rope** — energetic athlete jumping smoothly in athletic sneakers
-16. **Canvas navy gym duffle locker bag** — packed workout bag holding water bottle and towel
-17. **Wall-mounted digital gym timer clock** — bright red LED round timer counting workout intervals
-18. **Pair of colorful squat weight plates** — red and blue round rubber bumper plates leaning neatly
-19. **Soft blue foam muscle roller cylinder** — textured recovery roller resting on wooden gym floor
-20. **Colorful stretchy fabric resistance bands** — three pastel exercise loop bands stacked cleanly
-21. **Digital body scale showing green check** — clean glass bathroom fitness scale on tiled floor
-22. **Rowing machine set cleanly on floor** — sleek indoor rower ready for full-body cardio
-23. **Boy wiping brow with clean towel** — smiling athlete holding water bottle after workout
-24. **Healthy grilled chicken salad meal box** — tidy gym prep container packed with greens and grains
-25. **Locker room bench with padlock key** — clean wooden bench beside numbered metal gym lockers
-26. **Wireless sport earbuds in charge case** — sleek sweat-proof workout earphones resting cleanly open
-27. **Punching heavy gym bag hanging straight** — sturdy black boxing bag suspended from ceiling hook
-28. **Step aerobics bench riser platform** — pastel teal step deck resting solidly on rubber feet
-29. **Wooden gymnastic rings hanging down** — pair of smooth hanging gym rings on nylon straps
-30. **Girl cheering high-five after workout** — happy friends smiling together holding gym bottles
+1. **Astronaut floating holding red balloon star** — playful explorer drifting gently beside tiny planet
+2. **Cartoon red rocket smiling blasting stars** — cute upright spacecraft winking cheerfully as it launches
+3. **White helmet floating next to boots** — neatly arranged gear waiting calmly inside shuttle bay
+4. **Astronaut planting green sprout in dome** — caring space gardener watering tiny plant under glass
+5. **Golden shooting star wishing arc trail** — sparkling bright star curving softly across indigo sky
+6. **Giant ringed planet surrounded tiny moons** — warm cream Saturn floating peacefully with five pebbles
+7. **Tiny cube satellite glowing solar wings** — compact sleek research probe flying smoothly in orbit
+8. **Two astronauts driving moon rover together** — smiling explorers riding buggy past flag on crater
+9. **International space dock connecting two pods** — sleek white orbiting cylinders docked cleanly together
+10. **Astronaut waving heart sign toward Earth** — loving explorer looking warmly down at blue home
+11. **Astronaut practicing backflip inside cabin** — playful explorer tumbling cheerfully in zero gravity
+12. **Spaceplane glider landing smoothly on runway** — sleek winged white shuttle touching down cleanly
+13. **Brass antique star-gazing sextant tool** — ornate navigation tool resting neatly beside star map
+14. **Cluster of sparkling silver dust asteroids** — floating gray space rocks drifting calmly in belt
+15. **Bright blue icy planet Neptune glowing** — cool sapphire sphere floating quietly in distant dark
+16. **Astronaut floating beside coffee pouch straw** — smiling explorer sipping warm drink calmly midair
+17. **Astronaut snapping selfie in front moon** — happy space explorer holding shiny silver camera
+18. **Sun, Earth, and moon aligned cleanly** — simple orbital diagram showing clean white dotted paths
+19. **Astronaut floating out of open hatch** — explorer stepping carefully onto sleek space station rail
+20. **Colorful aurora glowing over north pole** — shimmering green and purple ribbons dancing above Earth
+21. **Rocket countdown clock showing three seconds** — digital launch timer glowing brightly beside control desk
+22. **Pair of white padded lunar space boots** — heavy ribbed explorer boots standing side by side
+23. **Girl dreaming of stars beside astronaut toy** — smiling kid gazing peacefully out bedroom night window
+24. **Alien waving kindly from crescent moon** — cute green visitor holding tiny starry welcome sign
+25. **Open blueprint displaying Saturn rocket stages** — technical space chart neatly labeled with fin lines
+26. **Giant radar telescope array in desert** — three white dishes listening calmly under starry evening
+27. **Boy building cardboard box rocket ship** — imaginative kid wearing colander helmet smiling broadly
+28. **Astronaut cat floating beside yarn ball** — cute orange tabby wearing clear round space helmet
+29. **Golden constellation zodiac stars mapped cleanly** — delicate white lines linking twinkling autumn stars
+30. **Astronaut waving goodbye from rocket hatch** — smiling explorer climbing neatly inside white capsule
 
 #### Composition Notes
 - Full standalone character, object, and scene illustrations ready for any slide
@@ -187,4 +187,4 @@ Each is a complete standalone illustration or scene matching this theme, not a f
 - Good mix of single items, friendly characters, objects, and simple scenes
 
 #### Reference Prompt
-Flat cartoon illustration set of gym — girl lifting colorful bar weights, boy doing bicep curl with dumbbell, modern indoor treadmill running machine, heavy iron gym kettlebell weight, row of chrome dumbbells on rack, rolled foam yoga mat and towel, indoor stationary exercise spin bike, large blue inflatable stability gym ball, and related standalone elements. Bright modern color palette of warm orange, navy blue, sunny yellow, soft teal, and cream white. Rounded friendly cartoon shapes, clean simple shapes, smooth flat color fills without heavy texture. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.
+Flat cartoon illustration set of astronaut — astronaut floating holding red balloon star, cartoon red rocket smiling blasting stars, white helmet floating next to boots, astronaut planting green sprout in dome, golden shooting star wishing arc trail, giant ringed planet surrounded tiny moons, tiny cube satellite glowing solar wings, two astronauts driving moon rover together, and related standalone elements. Bright modern color palette of warm orange, navy blue, sunny yellow, soft teal, and cream white. Rounded friendly cartoon shapes, clean simple shapes, smooth flat color fills without heavy texture. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.

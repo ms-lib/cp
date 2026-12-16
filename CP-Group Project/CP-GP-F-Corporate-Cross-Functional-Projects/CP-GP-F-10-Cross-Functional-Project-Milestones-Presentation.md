@@ -145,41 +145,41 @@
 ### PAGE 11 - RESOURCE PAGE (ILLUSTRATION ELEMENTS)
 **Layout:** Resource page (Canva reusable illustration set)  
 **Visual Style:** Flat Cartoon Illustration  
-**Illustration Theme:** Coffee Shop  
+**Illustration Theme:** Dinosaurs  
 
 #### Elements (30)
 Each is a complete standalone illustration or scene matching this theme, not a fragment.
 
-1. **Steaming latte mug with foam heart** — warm porcelain cup sitting cleanly on matching saucer
-2. **Tall iced coffee glass with milk swirl** — clear cup showing espresso, cold milk, and ice
-3. **Kraft takeaway paper coffee cup** — clean sleeved hot cup topped with neat sip lid
-4. **Barista pouring milk art behind bar** — smiling cafe worker wearing green striped apron
-5. **Shiny chrome espresso machine with cups** — cafe coffee maker steaming cleanly beside stacked mugs
-6. **Green iced matcha latte in clear cup** — layered bright green tea over fresh milk and ice
-7. **Paper coffee bag of roasted beans** — warm brown coffee pouch stamped with bean badge
-8. **Glass pour-over dripper coffee carafe** — sleek glass server brewing warm black filter coffee
-9. **Cozy wooden bistro table for two** — round cafe table set with mugs and croissant
-10. **Chalkboard coffee menu stand outside** — wooden street sign showing steaming cup and prices
-11. **Two friends chatting over coffee cups** — happy customers laughing together at sunny cafe table
-12. **Girl typing on laptop at cafe corner** — freelancer working calmly beside iced latte glass
-13. **Glass display jar of choc cookies** — clear counter jar filled with crisp bakery cookies
-14. **Stainless gooseneck hot water kettle** — sleek pour-over kettle steaming softly over dripper
-15. **Coffee grinder filled with dark beans** — compact counter grinder crushing fresh roasted beans
-16. **Cozy window seat with cafe plants** — sunny wooden bench lined with green potted ferns
-17. **Warm mug of frothy spiced chai latte** — ceramic cup dusted softly with golden spice powder
-18. **Barista carrying wooden serving tray** — friendly server holding two lattes and muffin plate
-19. **Chrome portafilter packed with coffee** — espresso handle resting neatly beside wooden tamper
-20. **Tiny espresso shot cup on saucer** — classic white demitasse cup beside tiny silver spoon
-21. **Cafe pastry case displaying fresh tarts** — clear glass counter case showing croissants and scones
-22. **Cute awning storefront of cozy cafe** — striped green awning framing warm coffee shop window
-23. **Reusable travel tumbler filled at bar** — barista pouring warm coffee into customer steel mug
-24. **Golden coffee beans scattered cleanly** — handful of rich roasted brown beans with tiny leaf
-25. **Digital coffee scale weighing dripper** — clean black barista scale sitting under glass carafe
-26. **Cozy armchair with book and latte** — relaxed cafe reading nook beside warm floor lamp
-27. **Tray of four colorful takeaway drinks** — cardboard carrier holding iced coffee, matcha, and tea
-28. **Cold brew glass bottle with label** — amber glass cafe bottle chilled beside ice cubes
-29. **Wooden sugar jar and spoon on table** — neat cafe table caddy holding sugar and napkins
-30. **Warm string lights over cafe patio** — outdoor sidewalk tables glowing warmly at evening dusk
+1. **Long-neck dino stretching over rainbow** — cheerful tall blue dinosaur smiling beneath bright arc
+2. **T-Rex wearing tall white chef hat** — happy orange dino flipping pancake in kitchen pan
+3. **Triceratops giving gentle nose boop** — sweet blue-and-yellow dino greeting butterfly friend
+4. **Stegosaurus wearing colorful knit winter scarf** — cozy purple plated dino standing calmly in snow
+5. **Pterodactyl carrying tiny gift ribbon box** — helpful flying dino soaring cheerfully over hills
+6. **Three baby dinos hatching simultaneously** — three cute pastel heads popping up from nest
+7. **Ankylosaurus playing soccer with stone ball** — playful armored dino nudging round rock happily
+8. **Parasaurolophus wearing bright headphones smiling** — groovy crested dino swaying smoothly to music notes
+9. **Plesiosaur balancing beach ball on nose** — playful ocean dinosaur splashing gently in calm lagoon
+10. **Mossy fern cradle holding blue egg** — glowing speckled dinosaur egg resting safely in leaves
+11. **Dinosaur typing happily on tiny laptop** — clever green dino wearing glasses working at desk
+12. **Dino wearing shiny gold winner crown** — proud pastel dinosaur lifting silver trophy cup
+13. **Gentle river winding through canyon valley** — clear water flowing peacefully beneath fern cliffs
+14. **Giant ancient pinecone beside mossy log** — textured brown forest cone resting on green moss
+15. **Dig site trowel brushing dusty skull** — paleontologist brush sweeping sand gently off fossil
+16. **Amber stone holding tiny preserved insect** — glowing golden resin pebble shining cleanly in light
+17. **Dino measuring height beside tall palm** — cute little green dino standing proudly on tiptoes
+18. **Raptor wearing cool green roller skates** — fast smiling dino gliding cleanly down sunny path
+19. **Two long-neck dinos making heart neck** — sweet pastel pair curving graceful necks together
+20. **Dino floating calmly in swimming ring** — relaxed blue dinosaur lounging on yellow pool float
+21. **Spinosaurus catching jumping silver fish** — cheerful finned dinosaur smiling cleanly beside river
+22. **Museum ticket and dino fossil brochure** — neat folded flyer displaying clean museum exhibit map
+23. **Dino watering potted sunflower with can** — caring orange dino tending bright yellow bloom
+24. **Baby dino curled inside cozy slipper** — tiny sleepy dinosaur napping peacefully in plush shoe
+25. **Dino flying bright red diamond kite** — happy yellow dino running swiftly across breezy hill
+26. **Plush stuffed green T-Rex toy** — soft stitched dinosaur sitting calmly on bed shelf
+27. **Prehistoric mossy stepping stones stream** — clear sparkling creek lined with big ancient leaves
+28. **Dino holding wooden easel and brush** — artistic blue dinosaur painting sunny green hills
+29. **Two dinos clinking giant coconut drinks** — smiling buddies relaxing under shady jungle palm
+30. **Happy dinosaur family walking at sunset** — big and small dinos strolling calmly toward warm horizon
 
 #### Composition Notes
 - Full standalone character, object, and scene illustrations ready for any slide
@@ -187,4 +187,4 @@ Each is a complete standalone illustration or scene matching this theme, not a f
 - Good mix of single items, friendly characters, objects, and simple scenes
 
 #### Reference Prompt
-Flat cartoon illustration set of coffee shop — steaming latte mug with foam heart, tall iced coffee glass with milk swirl, kraft takeaway paper coffee cup, barista pouring milk art behind bar, shiny chrome espresso machine with cups, green iced matcha latte in clear cup, paper coffee bag of roasted beans, glass pour-over dripper coffee carafe, and related standalone elements. Bright modern color palette of warm orange, navy blue, sunny yellow, soft teal, and cream white. Rounded friendly cartoon shapes, clean simple shapes, smooth flat color fills without heavy texture. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.
+Flat cartoon illustration set of dinosaurs — long-neck dino stretching over rainbow, t-rex wearing tall white chef hat, triceratops giving gentle nose boop, stegosaurus wearing colorful knit winter scarf, pterodactyl carrying tiny gift ribbon box, three baby dinos hatching simultaneously, ankylosaurus playing soccer with stone ball, parasaurolophus wearing bright headphones smiling, and related standalone elements. Bright modern color palette of warm orange, navy blue, sunny yellow, soft teal, and cream white. Rounded friendly cartoon shapes, clean simple shapes, smooth flat color fills without heavy texture. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.

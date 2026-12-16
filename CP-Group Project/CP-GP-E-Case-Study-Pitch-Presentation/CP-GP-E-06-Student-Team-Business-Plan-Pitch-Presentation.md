@@ -145,41 +145,41 @@
 ### PAGE 11 - RESOURCE PAGE (ILLUSTRATION ELEMENTS)
 **Layout:** Resource page (Canva reusable illustration set)  
 **Visual Style:** Flat Cartoon Illustration  
-**Illustration Theme:** Fruit  
+**Illustration Theme:** Vintage & Stamps  
 
 #### Elements (30)
 Each is a complete standalone illustration or scene matching this theme, not a fragment.
 
-1. **Crisp shiny red apple** — round red apple topped with a fresh green leaf
-2. **Curved yellow banana bunch** — three ripe yellow bananas joined neatly at top stem
-3. **Plump red strawberry with cap** — sweet red berry dotted cleanly with tiny yellow seeds
-4. **Juicy red watermelon triangle slice** — fresh melon wedge showing green rind and dark seeds
-5. **Golden tropical mango fruit** — smooth orange-yellow mango resting beside a green leaf
-6. **Spiky-crowned golden pineapple** — sweet patterned yellow pineapple with green leafy top
-7. **Bunch of purple sweet grapes** — round plump grapes hanging cleanly from curly green vine
-8. **Bright orange with sliced half** — round juicy orange beside a bright citrus wedge
-9. **Pair of shiny red cherries** — two glossy red cherries joined on curved green stems
-10. **Halved creamy green avocado** — fresh split green avocado showing smooth brown pit
-11. **Soft fuzzy pink-orange peach** — sweet summer peach decorated with small green leaf
-12. **Cluster of plump blueberries** — handful of round dark-blue berries with tiny green leaves
-13. **Fuzzy brown kiwi cut open** — halved kiwi revealing bright green fruit and tiny seeds
-14. **Tall golden orchard pear** — classic bell-shaped yellow pear standing upright with leaf
-15. **Bright yellow lemon and wheel** — tart yellow lemon resting beside a juicy sliced wheel
-16. **Orange papaya halved lengthwise** — halved tropical fruit showing neat dark round seeds
-17. **Pink scaled dragon fruit half** — bright pink fruit cut open showing white speckled center
-18. **Open ruby red pomegranate** — cracked crimson fruit showing shiny red seed jewels
-19. **Split coconut with white meat** — brown tropical coconut opened to show fresh white inside
-20. **Smooth purple orchard plum** — round deep-purple plum with tiny curved stem
-21. **Pair of sweet orange apricots** — two small fuzzy apricots resting beside green leaf
-22. **Cool green honeydew melon slice** — fresh pale green melon wedge ready for summer snack
-23. **Cluster of bumpy red raspberries** — three bright crimson raspberries grouped with tiny leaf
-24. **Zesty green lime quarters** — fresh cut green limes arranged neatly on small plate
-25. **Spiky red rambutan and lychee** — fuzzy red fruit beside peeled sweet white fruit
-26. **Golden starfruit five-point slices** — yellow tropical fruit sliced cleanly into star shapes
-27. **Halved purple garden fig** — tear-shaped fig showing sweet soft pink inside
-28. **Small wooden box of blackberries** — dark shiny berries heaped cleanly in tiny punnet
-29. **Sweet orange cantaloupe slice** — juicy orange melon wedge resting on clean dish
-30. **Woven basket of mixed fruits** — sunny harvest basket filled with apples, pears, and grapes
+1. **Perforated vintage mountain postage stamp** — scalloped paper postage stamp showing pastel retro peaks
+2. **Set of three floral postage stamps** — rose, tulip, and fern vintage stamps arranged neatly
+3. **Retro airmail striped postage envelope** — cream letter trimmed cleanly with red-and-blue borders
+4. **Burgundy wax-sealed parchment letter** — antique folded stationery sealed neatly with stamped crest
+5. **Classic black mechanical typewriter** — vintage desk typewriter holding crisp white paper sheet
+6. **Retro rotary dial cream telephone** — old-fashioned coiled-cord home phone resting cleanly
+7. **Brass horn antique vinyl gramophone** — classic wooden record player gleaming with golden horn
+8. **Engraved gold antique pocket watch** — open round hinged timepiece dangling on fine chain
+9. **Two vintage red cinema ticket stubs** — perforated paper admit-one tickets stacked diagonally
+10. **Classic brown leather buckled trunk** — antique travel chest strapped neatly with brass corners
+11. **Retro wooden tabletop radio receiver** — vintage rounded radio showing glowing warm frequency dial
+12. **Antique ornate brass skeleton key** — detailed vintage keyhole key resting on cream doily
+13. **Vintage twin-lens reflex film camera** — classic boxy black-and-silver camera on woven strap
+14. **Old glass inkwell with feather quill** — faceted ink bottle holding curved white writing plume
+15. **Wooden postbox painted classic crimson** — standing neighborhood vintage pillar letterbox
+16. **Retro 35mm movie reel film strip** — spooled black film reel beside curving celluloid strip
+17. **Classic double-bell metal alarm clock** — mint green retro bedside clock ringing morning chime
+18. **Vintage bicycle with tan leather seat** — classic high-bar roadster resting calmly on kickstand
+19. **Brass apothecary bottle with cork** — small tinted vintage glass bottle tied with paper tag
+20. **Antique wooden mantel pendulum clock** — carved warm wood shelf clock showing Roman numerals
+21. **Vintage sepia botanical butterfly postcard** — stamped scalloped card displaying detailed monarch sketch
+22. **Brass candle holder with taper candle** — classic chamberstick glowing warmly beside matches box
+23. **Retro accordion folding bellows camera** — antique brown leather field camera gleaming with chrome
+24. **Classic round rubber postmark ink stamp** — wooden office postmark stamp inked beside round cancellation
+25. **Vintage leather-bound diary with lock** — worn tan clasp journal tied gently with ribbon
+26. **Antique brass maritime pocket compass** — aged nautical compass opened neatly showing compass rose
+27. **Blue-ribboned pleated vintage award rosette** — classic scalloped satin prize badge pinned cleanly
+28. **Aged brass tabletop magnifying loupe** — three-legged jewelers glass resting over stamped card
+29. **Vintage glass soda siphon seltzer bottle** — mesh-wrapped retro sparkling water bottle with metal top
+30. **Retro cream metal bread storage box** — classic roll-top kitchen tin labeled neatly in script
 
 #### Composition Notes
 - Full standalone character, object, and scene illustrations ready for any slide
@@ -187,4 +187,4 @@ Each is a complete standalone illustration or scene matching this theme, not a f
 - Good mix of single items, friendly characters, objects, and simple scenes
 
 #### Reference Prompt
-Flat cartoon illustration set of fruit — crisp shiny red apple, curved yellow banana bunch, plump red strawberry with cap, juicy red watermelon triangle slice, golden tropical mango fruit, spiky-crowned golden pineapple, bunch of purple sweet grapes, bright orange with sliced half, and related standalone elements. Bright modern color palette of warm orange, navy blue, sunny yellow, soft teal, and cream white. Rounded friendly cartoon shapes, clean simple shapes, smooth flat color fills without heavy texture. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.
+Flat cartoon illustration set of vintage & stamps — perforated vintage mountain postage stamp, set of three floral postage stamps, retro airmail striped postage envelope, burgundy wax-sealed parchment letter, classic black mechanical typewriter, retro rotary dial cream telephone, brass horn antique vinyl gramophone, engraved gold antique pocket watch, and related standalone elements. Bright modern color palette of warm orange, navy blue, sunny yellow, soft teal, and cream white. Rounded friendly cartoon shapes, clean simple shapes, smooth flat color fills without heavy texture. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.

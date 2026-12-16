@@ -145,41 +145,41 @@
 ### PAGE 11 - RESOURCE PAGE (ILLUSTRATION ELEMENTS)
 **Layout:** Resource page (Canva reusable illustration set)  
 **Visual Style:** Flat Cartoon Illustration  
-**Illustration Theme:** Sport  
+**Illustration Theme:** Beauty & Skincare  
 
 #### Elements (30)
 Each is a complete standalone illustration or scene matching this theme, not a fragment.
 
-1. **Boy kicking black-and-white soccer ball** — smiling player running smoothly across grassy field
-2. **Girl shooting orange basketball** — happy athlete tossing ball toward netted hoop
-3. **Sprinter crossing red finish tape** — cheerful runner breaking finish ribbon with arms raised
-4. **Swimmer gliding with blue goggles** — athlete swimming cleanly through sparkling pool lane
-5. **Classic black-and-white soccer ball** — round stitched sports ball resting on green turf
-6. **Bright orange basketball** — classic bouncy court ball with crisp black seams
-7. **Yellow tennis ball and blue racket** — clean sport racket beside fuzzy neon tennis ball
-8. **Pair of white shuttlecocks and racket** — feathered badminton birdies beside lightweight racket
-9. **Shiny gold champion trophy cup** — two-handled golden cup standing on dark wood base
-10. **Gold first-place medal on ribbon** — bright star medal hanging from striped blue strap
-11. **Pair of colorful running shoes** — lightweight cushioned sneakers ready for morning track
-12. **Blue metal gym hand weights** — two neat dumbbells resting cleanly side by side
-13. **Referee silver whistle on lanyard** — bright coach whistle hanging from woven neck strap
-14. **Classic round silver stopwatch** — pocket sports timer showing clean start button
-15. **Flip-card tabletop match scoreboard** — red and blue score board showing three to two
-16. **Insulated blue sport water bottle** — squeeze gym flask beside folded cotton sweat towel
-17. **Wooden baseball bat and glove** — brown leather mitt cradling white stitched baseball
-18. **Pair of padded red boxing gloves** — bright training gloves tied neatly together
-19. **Volleyball resting on sunny sand** — white-and-yellow ball beside beach net post
-20. **Bike helmet and cycling jersey** — aerodynamic blue helmet beside sporty cycling shirt
-21. **Red and black ping-pong paddles** — two table tennis bats next to orange ball
-22. **White golf ball on wooden tee** — dimpled golf ball sitting neatly on green grass
-23. **Three bowling pins and blue ball** — standing white pins beside smooth bowling ball
-24. **Navy canvas sports gear bag** — tidy gym carry bag packed with towel and shoes
-25. **Orange plastic training marker cones** — four bright cones lined up for outdoor drills
-26. **Wooden skateboard with colorful stripes** — sleek four-wheel board angled ready for park
-27. **Yellow corner flag on green field** — crisp stadium flag waving gently on turf
-28. **Pink jump rope with wooden handles** — coiled skipping rope ready for warm-up exercise
-29. **Archery round target with arrows** — colorful bullseye target hit cleanly in yellow center
-30. **Smart fitness watch showing steps** — wrist tracker displaying green sneaker step count
+1. **Classic red velvet lipstick tube** — shiny gold case twisted open showing bright crimson tip
+2. **Soft pink powder blush brush** — fluffy wooden makeup brush dusted gently with rose
+3. **Open rose-gold pocket mirror compact** — round vanity mirror showing smooth pressed face powder
+4. **Twelve-shade pastel eyeshadow palette** — open beauty case displaying warm coral and neutral squares
+5. **Crystal glass bow perfume bottle** — pretty pink fragrance bottle topped with shiny gold cap
+6. **Black mascara tube with spiral wand** — sleek lash bottle standing beside neat applicator wand
+7. **Glossy coral nail polish bottle** — square glass bottle resting beside tiny polish drop
+8. **Frosted glass face cream jar** — uncapped skincare moisturizer jar showing smooth white cream
+9. **Shiny pink lip gloss applicator tube** — clear tube showing rosy shimmer gloss inside
+10. **Peach teardrop makeup blending sponge** — soft bouncy beauty sponge sitting upright in holder
+11. **Golden dropper bottle of face serum** — clean glass bottle releasing single glowing serum drop
+12. **Pastel pink heart handheld mirror** — cute vanity mirror resting smoothly on wooden tray
+13. **Rosewater facial hydrating mist spray** — translucent spray bottle emitting cool fine water mist
+14. **Glass jar filled with cotton rounds** — tidy vanity canister holding fluffy white pads
+15. **Set of five matching eye brushes** — neat row of soft cream brushes fanned cleanly
+16. **Silver eyelash curler with pink pad** — curved metal lash press tool lying neatly flat
+17. **Green jade stone facial massage roller** — smooth double-head stone roller for calm morning care
+18. **Tinted yellow morning sunscreen tube** — handy skincare squeeze tube beside tiny sun badge
+19. **Pink silk spa sleep eye mask** — soft fluffy spa headband resting neatly beside mask
+20. **Foil packet hydrating sheet mask** — pastel skincare pouch decorated with soothing green aloe
+21. **Clear bottle of gentle micellar cleanser** — tall clean bottle resting beside fresh damp pad
+22. **Wooden wide-tooth hair detangling comb** — smooth wood comb resting beside satin hair scrunchie
+23. **Cute berry tinted lip balm stick** — pastel fruit lip care tube twisted slightly open
+24. **Quilted lavender travel makeup pouch** — zippered beauty bag holding lipstick and pocket mirror
+25. **Round plush white powder puff** — soft velvet puff resting inside mint beauty box
+26. **Champagne glow highlighter powder pan** — shiny round compact catching bright soft shimmer
+27. **Slanted rose-gold eyebrow tweezers** — precision beauty tweezers lying neatly side by side
+28. **Cream cheek tint pot opened cleanly** — round coral jar showing smooth creamy rose blush
+29. **Hair dryer blowing warm gentle air** — pastel pink salon dryer resting beside round brush
+30. **Clear acrylic tray with skincare set** — organized vanity tray displaying bottle, cream, and perfume
 
 #### Composition Notes
 - Full standalone character, object, and scene illustrations ready for any slide
@@ -187,4 +187,4 @@ Each is a complete standalone illustration or scene matching this theme, not a f
 - Good mix of single items, friendly characters, objects, and simple scenes
 
 #### Reference Prompt
-Flat cartoon illustration set of sport — boy kicking black-and-white soccer ball, girl shooting orange basketball, sprinter crossing red finish tape, swimmer gliding with blue goggles, classic black-and-white soccer ball, bright orange basketball, yellow tennis ball and blue racket, pair of white shuttlecocks and racket, and related standalone elements. Bright modern color palette of warm orange, navy blue, sunny yellow, soft teal, and cream white. Rounded friendly cartoon shapes, clean simple shapes, smooth flat color fills without heavy texture. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.
+Flat cartoon illustration set of beauty & skincare — classic red velvet lipstick tube, soft pink powder blush brush, open rose-gold pocket mirror compact, twelve-shade pastel eyeshadow palette, crystal glass bow perfume bottle, black mascara tube with spiral wand, glossy coral nail polish bottle, frosted glass face cream jar, and related standalone elements. Bright modern color palette of warm orange, navy blue, sunny yellow, soft teal, and cream white. Rounded friendly cartoon shapes, clean simple shapes, smooth flat color fills without heavy texture. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.

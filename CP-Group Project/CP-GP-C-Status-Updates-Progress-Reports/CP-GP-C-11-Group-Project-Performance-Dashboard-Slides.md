@@ -145,41 +145,41 @@
 ### PAGE 11 - RESOURCE PAGE (ILLUSTRATION ELEMENTS)
 **Layout:** Resource page (Canva reusable illustration set)  
 **Visual Style:** Flat Cartoon Illustration  
-**Illustration Theme:** Home Activities  
+**Illustration Theme:** Sea Life  
 
 #### Elements (30)
 Each is a complete standalone illustration or scene matching this theme, not a fragment.
 
-1. **Girl reading book in cozy armchair** — smiling person relaxing under warm lamp beside cat
-2. **Family cooking dinner together in kitchen** — parents and kids chopping veggies at wooden counter
-3. **Boy watering indoor potted houseplants** — helpful kid holding yellow watering can by window
-4. **Man sweeping living room floor cleanly** — smiling homeowner holding wooden broom by tidy rug
-5. **Mom folding warm fresh laundry stack** — clean folded towels and shirts resting in wicker basket
-6. **Girl baking chocolate cookies in oven** — happy home baker sliding cookie tray cleanly inside
-7. **Boy playing guitar on soft bedroom rug** — relaxed kid strumming acoustic guitar beside pillows
-8. **Family watching movie together on sofa** — parents and kids sharing big popcorn bowl smiling
-9. **Girl painting watercolors at dining table** — creative kid enjoying quiet afternoon art corner
-10. **Man fixing loose kitchen cabinet hinge** — handy parent holding yellow screwdriver smiling calmly
-11. **Two kids building wooden block tower** — children sitting cheerfully on soft rug stacking blocks
-12. **Girl drinking warm tea by rainy window** — cozy reader watching soft raindrops holding ceramic mug
-13. **Boy bathing happy puppy in tub** — smiling kid washing fluffy dog covered in soap bubbles
-14. **Family eating pancake breakfast at table** — parents and kids cheering orange juice glasses together
-15. **Woman arranging fresh flowers in vase** — smiling homeowner placing yellow tulips on counter
-16. **Boy organizing books on wooden shelf** — tidy kid stacking colorful novels neatly by color
-17. **Couple enjoying morning coffee on balcony** — two people chatting happily beside potted herbs
-18. **Girl practicing yoga stretches on mat** — calm woman doing morning stretch in sunny room
-19. **Man ironing crisp cotton shirt on board** — neat steam iron pressing white collared shirt smoothly
-20. **Kids drawing chalkboard doodles in room** — two siblings smiling while coloring tiny house stars
-21. **Girl journaling peacefully at wooden desk** — young woman writing daily notes beside glowing candle
-22. **Boy feeding orange tabby cat bowl** — caring kid pouring dry kibble into cute ceramic dish
-23. **Family playing evening board game** — parents and kids rolling dice happily around rug
-24. **Woman wiping clean sunny kitchen counter** — smiling parent dusting dining table with cotton cloth
-25. **Man grilling veggies on backyard patio** — happy dad flipping colorful skewers on small grill
-26. **Girl sewing button onto cozy sweater** — patient maker stitching neat wooden button with thread
-27. **Boy napping peacefully inside blanket fort** — cozy kid reading flashlight book under sheet tent
-28. **Family sorting recycling bins by door** — parents and kids placing glass jars cleanly in bin
-29. **Woman hanging white sheets in backyard** — fresh clean laundry fluttering gently in sunny breeze
-30. **Kids brushing teeth side by side** — two smiling siblings standing neatly by bathroom sink
+1. **Gentle olive sea turtle swimming** — graceful turtle gliding smoothly over sandy ocean floor
+2. **Two blue humpback whales gliding** — big mother whale and tiny calf swimming cleanly together
+3. **Orange clownfish peeking from coral** — bright striped fish hiding playfully in pink sea anemone
+4. **Three gray dolphins leaping waves** — joyful dolphins arcing cleanly above sparkling blue water
+5. **Purple friendly octopus waving arms** — cute spotted octopus floating calmly beside seashells
+6. **Bright orange five-arm starfish** — textured sea star resting peacefully on clean rock
+7. **Smiling red beach crab walking** — cute crab scuttling sideways past spiral shell
+8. **Translucent pink moon jellyfish floating** — graceful ocean jelly drifting smoothly with soft ribbons
+9. **Tiny yellow seahorse holding kelp** — cute sea horse curling tail around green seaweed
+10. **Colorful coral reef underwater garden** — branching corals sheltering tiny bright tropical fish
+11. **Playful brown harbor seal waving** — cute spotted seal balancing gently on coastal rock
+12. **Flat blue spotted manta ray gliding** — graceful wide sea ray flying through clear water
+13. **Pink spiral conch seashell and pearl** — smooth ocean shell sitting beside tiny shiny white pearl
+14. **Friendly blue hammerhead shark swimming** — sleek ocean shark gliding calmly across deep water
+15. **School of tiny silver fish swimming** — five little shiny fish moving together in wave
+16. **Green swaying underwater kelp forest** — tall golden-green sea fronds dancing in calm current
+17. **Spiky round yellow pufferfish inflated** — cute surprised ocean fish floating with tiny fins
+18. **White seagull perched on harbor post** — coastal seabird watching calm blue waves cheerfully
+19. **Green sea grass meadow underwater** — lush ocean floor grass sheltering tiny striped fish
+20. **Red spiky lobster walking ocean floor** — clean coastal lobster stepping past mossy seabed stone
+21. **Snorkeler floating gently above reef** — swimmer watching colorful fish through clear blue mask
+22. **Plump walrus resting on cool rock** — friendly whiskered sea animal sunning near waves
+23. **Glowing blue bioluminescent wave swirl** — sparkling night ocean ripples glowing softly
+24. **Tiny hermit crab inside striped shell** — cute little crab peeking cautiously from snail home
+25. **Bright yellow angel fish swimming** — flat striped reef fish gliding beside sea fan
+26. **Two sea otters holding paws afloat** — happy brown otters drifting together in kelp bed
+27. **Rocky tidal pool with shells** — clear shallow beach pool holding starfish and anemones
+28. **Blue swordfish leaping cleanly up** — sleek fast ocean fish arcing smoothly above water
+29. **Pelican gliding low over turquoise bay** — wide-winged coastal bird skimming peacefully over waves
+30. **Sunken wooden chest beside coral** — cute cartoon treasure box surrounded by curious fish
 
 #### Composition Notes
 - Full standalone character, object, and scene illustrations ready for any slide
@@ -187,4 +187,4 @@ Each is a complete standalone illustration or scene matching this theme, not a f
 - Good mix of single items, friendly characters, objects, and simple scenes
 
 #### Reference Prompt
-Flat cartoon illustration set of home activities — girl reading book in cozy armchair, family cooking dinner together in kitchen, boy watering indoor potted houseplants, man sweeping living room floor cleanly, mom folding warm fresh laundry stack, girl baking chocolate cookies in oven, boy playing guitar on soft bedroom rug, family watching movie together on sofa, and related standalone elements. Bright modern color palette of warm orange, navy blue, sunny yellow, soft teal, and cream white. Rounded friendly cartoon shapes, clean simple shapes, smooth flat color fills without heavy texture. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.
+Flat cartoon illustration set of sea life — gentle olive sea turtle swimming, two blue humpback whales gliding, orange clownfish peeking from coral, three gray dolphins leaping waves, purple friendly octopus waving arms, bright orange five-arm starfish, smiling red beach crab walking, translucent pink moon jellyfish floating, and related standalone elements. Bright modern color palette of warm orange, navy blue, sunny yellow, soft teal, and cream white. Rounded friendly cartoon shapes, clean simple shapes, smooth flat color fills without heavy texture. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.

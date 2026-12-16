@@ -145,41 +145,41 @@
 ### PAGE 11 - RESOURCE PAGE (ILLUSTRATION ELEMENTS)
 **Layout:** Resource page (Canva reusable illustration set)  
 **Visual Style:** Flat Cartoon Illustration  
-**Illustration Theme:** Dinosaurs  
+**Illustration Theme:** Gaming  
 
 #### Elements (30)
 Each is a complete standalone illustration or scene matching this theme, not a fragment.
 
-1. **Friendly green long-neck Brontosaurus** — smiling herbivore dinosaur standing calmly beside tall fern
-2. **Cute orange baby T-Rex waving** — happy little dinosaur smiling cheerfully with tiny arms
-3. **Three-horned Triceratops eating leaves** — gentle blue-green dinosaur munching fresh prehistoric plants
-4. **Plated Stegosaurus walking calmly** — purple-and-teal dinosaur showing bright back plates
-5. **Flying green Pterodactyl soaring sky** — wide-winged reptile gliding smoothly past soft clouds
-6. **Spotted baby dinosaur hatching egg** — cute little dino peeking happily from cracked shell
-7. **Armored Ankylosaurus with club tail** — friendly tan dinosaur walking steadily over mossy rocks
-8. **Crested orange Parasaurolophus standing** — gentle duck-billed dino calling out beside river
-9. **Swimming blue Plesiosaur in ocean** — friendly long-necked water dinosaur gliding over waves
-10. **Nest of three speckled dino eggs** — warm mossy nest holding safe unhatched dinosaur eggs
-11. **Smiling cartoon dinosaur reading book** — cute green dino wearing glasses holding big book
-12. **Baby dino wearing birthday party hat** — cheerful little dinosaur celebrating beside frosted cake
-13. **Prehistoric smoking volcano mountain** — tall rocky volcano puffing gentle warm gray smoke
-14. **Giant tropical prehistoric fern leaves** — lush ancient palm fronds framing green jungle ground
-15. **Clean fossil dinosaur bone skeleton** — museum white fossil bones resting on sandy rock
-16. **Spiral shell fossil embedded in stone** — neat ancient ammonite swirl preserved cleanly on rock
-17. **Large dinosaur three-toed footprint** — clear muddy track printed deeply in soft earth
-18. **Playful baby Velociraptor running happily** — cute striped small dino chasing fluttering dragonfly
-19. **Two baby dinosaurs playing together** — green and yellow dinos rolling gently in grass
-20. **Dinosaur holding tiny red balloon** — sweet pastel dino smiling brightly at floating balloon
-21. **Sail-backed orange Spinosaurus by river** — colorful finned dinosaur wading gently in shallow water
-22. **Museum glass display of dino skull** — clean exhibit hall frame showing friendly fossil skull
-23. **Cute dino watering small green sprout** — helpful blue dinosaur holding yellow watering can
-24. **Sleepy dinosaur napping on grassy hill** — tired green long-neck resting peacefully under moon
-25. **Dino riding tiny colorful skateboard** — cool cartoon T-Rex balancing happily on park board
-26. **Explorer kid holding magnifier by fossil** — curious child inspecting spiral rock track outdoors
-27. **Prehistoric palm tree with coconuts** — tall curved ancient tree shading sunny jungle trail
-28. **Dino peeking curiously behind big rock** — shy little yellow dinosaur smiling playfully out
-29. **Smiling dino holding warm coffee cup** — cozy cartoon dinosaur waking up happily at dawn
-30. **Three dinosaurs marching in single line** — happy dino friends walking together across green valley
+1. **Pastel pink wireless controller with stars** — cute custom gamepad decorated neatly with tiny sparkles
+2. **Transparent purple retro handheld game boy** — nostalgic see-through pocket console glowing cleanly
+3. **Wireless gaming earbuds inside glowing case** — sleek compact black earbuds lit with green LED stripe
+4. **Coin slot arcade dance rhythm pad** — bright four-arrow glowing floor mat ready for dancing
+5. **Laptop gaming rig with cooling stand** — sleek dark laptop glowing softly beside mechanical pad
+6. **Classic wooden domino tiles lined upright** — ivory-and-black dotted dominoes curving smoothly in row
+7. **Plush beanbag gaming seat beside lamp** — comfy oversized navy lounger angled toward TV screen
+8. **Clean VR headset charging on stand** — modern white goggles resting smoothly on wooden dock
+9. **Bright red dice pair rolling sixes** — two classic white-dotted cubes bouncing lightly
+10. **Wooden checkers pieces stacked into king** — red and black round wooden discs lined cleanly
+11. **Pixel golden star power-up icon floating** — bright cute retro star glowing warmly with eyes
+12. **Three silver arcade achievement trophy stars** — shiny digital badges sparkling cleanly in neat row
+13. **Boy cheering high-five wearing headset** — happy teen gamer celebrating co-op victory cleanly
+14. **Two girls sharing portable console screen** — smiling friends sitting side by side playing puzzle
+15. **Arcade basketball hoop home cabinet unit** — mini indoor orange ball machine glowing cleanly
+16. **Colorful wooden meeple board game figures** — four cute yellow, blue, red, and green tokens standing
+17. **White curved classic arcade trackball controller** — smooth rolling sphere nestled cleanly in control box
+18. **Leaderboard screen showing top three scores** — bright digital scoreboard gleaming cleanly with gold star
+19. **Blue portable console inside padded case** — zippered travel pouch holding clean screen and cards
+20. **Tall iced energy smoothie beside headset** — cold berry drink sitting neatly on desk coaster
+21. **Shiny gold key opening pixel lock** — cute retro quest key hovering cleanly beside padlock
+22. **Retro pixel level-up banner waving** — bright colorful game ribbon framed with tiny sparkles
+23. **Streaming ring light behind desk microphone** — clean creator desk setup lit warmly for game stream
+24. **Wall shelf holding collectible plushies games** — tidy bedroom shelf showing cute toys and controllers
+25. **Parent and child racing mario-style game** — smiling duo leaning sideways holding steering wheels
+26. **Green stamina leaf elixir bottle icon** — cute round bottle glowing brightly for adventure boost
+27. **Pixel treasure map parchment scroll** — dotted adventure island route leading toward golden X
+28. **Neon purple arcade sign glowing softly** — retro glowing badge reading play cleanly in dark
+29. **Mechanical switch keycaps arranged by color** — pastel rainbow keyboard keys resting cleanly on mat
+30. **Clock ticking cleanly for speedrun timer** — bright digital stopwatch flashing zero-zero finish
 
 #### Composition Notes
 - Full standalone character, object, and scene illustrations ready for any slide
@@ -187,4 +187,4 @@ Each is a complete standalone illustration or scene matching this theme, not a f
 - Good mix of single items, friendly characters, objects, and simple scenes
 
 #### Reference Prompt
-Flat cartoon illustration set of dinosaurs — friendly green long-neck brontosaurus, cute orange baby t-rex waving, three-horned triceratops eating leaves, plated stegosaurus walking calmly, flying green pterodactyl soaring sky, spotted baby dinosaur hatching egg, armored ankylosaurus with club tail, crested orange parasaurolophus standing, and related standalone elements. Bright modern color palette of warm orange, navy blue, sunny yellow, soft teal, and cream white. Rounded friendly cartoon shapes, clean simple shapes, smooth flat color fills without heavy texture. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.
+Flat cartoon illustration set of gaming — pastel pink wireless controller with stars, transparent purple retro handheld game boy, wireless gaming earbuds inside glowing case, coin slot arcade dance rhythm pad, laptop gaming rig with cooling stand, classic wooden domino tiles lined upright, plush beanbag gaming seat beside lamp, clean vr headset charging on stand, and related standalone elements. Bright modern color palette of warm orange, navy blue, sunny yellow, soft teal, and cream white. Rounded friendly cartoon shapes, clean simple shapes, smooth flat color fills without heavy texture. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.

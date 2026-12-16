@@ -145,41 +145,41 @@
 ### PAGE 11 - RESOURCE PAGE (ILLUSTRATION ELEMENTS)
 **Layout:** Resource page (Canva reusable illustration set)  
 **Visual Style:** Flat Cartoon Illustration  
-**Illustration Theme:** Magical Fantasy  
+**Illustration Theme:** Birthday Party  
 
 #### Elements (30)
 Each is a complete standalone illustration or scene matching this theme, not a fragment.
 
-1. **Pointed blue wizard hat with stars** — tall curved velvet hat decorated with golden moon and stars
-2. **Sparkling wooden fairy magic wand** — slender wand tipped cleanly with glowing golden star
-3. **Cute friendly baby green dragon** — smiling little winged dragon puffing tiny warm sparks
-4. **White unicorn with rainbow flowing mane** — graceful magical horse standing beneath bright stars
-5. **Tall fairytale castle with pink flags** — dreamy stone tower castle framed by fluffy clouds
-6. **Swirling crystal ball on brass stand** — glowing lavender fortune sphere shining with tiny stars
-7. **Glowing pink heart potion bottle** — round glass flask tied with cork and golden sparkles
-8. **Old leather-bound magic spell book** — open glowing book floating golden rune sparkles upward
-9. **Delicate butterfly fairy wings pair** — shimmering pastel translucent wings catching soft light
-10. **Cute smiling witch cat wearing hat** — black kitten sitting calmly wearing tiny pointed hat
-11. **Wooden flying broomstick with ribbon** — classic swept twig broom floating gently above grass
-12. **Glowing golden fairy lantern jar** — clear mason jar filled softly with tiny sparkling lights
-13. **Enchanted glowing forest mushroom house** — cute red-capped toadstool cottage with tiny wood door
-14. **Bright rainbow bridge over puffy clouds** — colorful arc glowing softly across dreamy pastel sky
-15. **Silver magic key with winged handle** — ornate antique key sprouting tiny delicate feather wings
-16. **Cute wizard owl carrying sealed scroll** — wise snowy owl holding rolled parchment in beak
-17. **Ancient gnarled glowing wishing tree** — wide fantasy oak tree hanging glowing paper lanterns
-18. **Golden crown studded with pastel gems** — shiny royal tiara sparkling brightly on velvet cushion
-19. **Shining silver crescent moon staff** — long wizard staff cradling glowing floating crystal
-20. **Friendly little blue goblin waving** — cute cheerful forest creature holding glowing lantern
-21. **Dreamy flying Pegasus winged horse** — white winged steed soaring gracefully above clouds
-22. **Golden hourglass with swirling star sand** — ornate magic timer holding sparkling purple dust
-23. **Magical floating tea cup pouring glow** — delicate floral porcelain cup levitating over saucer
-24. **Treasure chest glowing with bright gems** — wooden fantasy chest filled with rubies and sapphires
-25. **Cute mermaid sitting on moonlit rock** — smiling sea maiden waving gently beside singing fish
-26. **Compass pointing toward golden star** — ornate magical pocket compass glowing warmly
-27. **Potted singing magical flower sprout** — cheerful glowing pink blossom smiling in clay pot
-28. **Warm glowing Phoenix feather quill** — bright orange-gold feather pen dipping in star ink
-29. **Elf archer holding wooden leaf bow** — smiling woodland sprite standing gently beside deer
-30. **Starry night cape billowing with moons** — flowing midnight cloak patterned cleanly with gold stars
+1. **Three-tier birthday cake with candles** — frosted pink cream cake glowing with lit colorful candles
+2. **Bunch of floating colorful helium balloons** — five shiny red, blue, yellow, and pink balloons tied
+3. **Wrapped square gift box with bow** — striped pastel present topped with big curly ribbon
+4. **Colorful cone party hat with pom** — polka-dot birthday hat topped with fluffy yellow pom-pom
+5. **Cupcake topped with swirl and cherry** — sweet frosted muffin glowing with single striped candle
+6. **Triangle bunting party banner flags** — cheerful festive flags hanging cleanly across top arc
+7. **Bright confetti popper bursting stars** — golden party cannon shooting colorful ribbons and stars
+8. **Colorful rainbow pinata hanging on string** — cute star-shaped festive pinata beside wooden stick
+9. **Two kids wearing party hats cheering** — boy and girl smiling brightly beside birthday cake
+10. **Glass punch bowl with ladle and cups** — clear party bowl filled with bright orange fruit punch
+11. **Open birthday greeting card with heart** — pastel folded card decorated with balloon sketch
+12. **Plate of sliced frosted birthday cake** — triangle cake wedge resting neatly beside dessert fork
+13. **Tabletop tower of pastel donuts** — stacked pink and chocolate donuts topped with sprinkles
+14. **Box of colorful party favor bags** — striped goodie bags tied cleanly with curly ribbons
+15. **Camera snapping smiling group selfie** — happy friends posing together wearing funny glasses
+16. **Ice cream sundae bowl with wafer** — three colorful scoops topped with whipped cream and cherry
+17. **Stack of wrapped birthday gifts** — three colorful boxes stacked neatly under ribbon bow
+18. **Glowing yellow star sparkler wand** — bright hand sparkler shooting golden party stars
+19. **Festive paper noisemaker party blower** — rolled colorful horn uncurling cleanly with confetti
+20. **Tray of frosted star sugar cookies** — sweet decorated cookies arranged cleanly on pink plate
+21. **Funny oversized heart party sunglasses** — bright pink novelty glasses lying beside confetti
+22. **Warm glowing string fairy lights** — curved strand of cozy golden bulbs brightening room
+23. **Boy blowing out cake candles happily** — smiling birthday kid leaning forward with eyes shining
+24. **Girl opening giant red gift box** — excited birthday girl lifting lid with joyful surprise
+25. **Wooden table set with party plates** — colorful paper plates, striped napkins, and cups ready
+26. **Big shiny number one gold balloon** — metallic foil balloon floating cheerfully on ribbon
+27. **Pizza box opened for party friends** — cheesy party pizza cut into neat slices for guests
+28. **Balloon dog twisted cleanly in pink** — cute playful party balloon animal standing upright
+29. **Bowl of salty pretzels and popcorn** — snack party bowl overflowing for movie celebration
+30. **Banner sign saying happy party day** — cheerful arched ribbon sign surrounded by tiny stars
 
 #### Composition Notes
 - Full standalone character, object, and scene illustrations ready for any slide
@@ -187,4 +187,4 @@ Each is a complete standalone illustration or scene matching this theme, not a f
 - Good mix of single items, friendly characters, objects, and simple scenes
 
 #### Reference Prompt
-Flat cartoon illustration set of magical fantasy — pointed blue wizard hat with stars, sparkling wooden fairy magic wand, cute friendly baby green dragon, white unicorn with rainbow flowing mane, tall fairytale castle with pink flags, swirling crystal ball on brass stand, glowing pink heart potion bottle, old leather-bound magic spell book, and related standalone elements. Bright modern color palette of warm orange, navy blue, sunny yellow, soft teal, and cream white. Rounded friendly cartoon shapes, clean simple shapes, smooth flat color fills without heavy texture. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.
+Flat cartoon illustration set of birthday party — three-tier birthday cake with candles, bunch of floating colorful helium balloons, wrapped square gift box with bow, colorful cone party hat with pom, cupcake topped with swirl and cherry, triangle bunting party banner flags, bright confetti popper bursting stars, colorful rainbow pinata hanging on string, and related standalone elements. Bright modern color palette of warm orange, navy blue, sunny yellow, soft teal, and cream white. Rounded friendly cartoon shapes, clean simple shapes, smooth flat color fills without heavy texture. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.

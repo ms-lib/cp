@@ -145,41 +145,41 @@
 ### PAGE 11 - RESOURCE PAGE (ILLUSTRATION ELEMENTS)
 **Layout:** Resource page (Canva reusable illustration set)  
 **Visual Style:** Flat Cartoon Illustration  
-**Illustration Theme:** Doctor & Medical Equipment  
+**Illustration Theme:** Library & Reading  
 
 #### Elements (30)
 Each is a complete standalone illustration or scene matching this theme, not a fragment.
 
-1. **Smiling female doctor waving hello** — friendly doctor in white coat with stethoscope
-2. **Male doctor holding health clipboard** — smiling physician pointing at clean medical checklist
-3. **Doctor checking teddy bear patient** — caring doctor listening kindly with stethoscope
-4. **Doctor holding digital health tablet** — physician smiling beside heart icon on tablet
-5. **Silver medical chest stethoscope** — classic curved stethoscope with round chest piece
-6. **Digital white clinical thermometer** — clean thermometer displaying safe green check reading
-7. **White first-aid carry box with cross** — sturdy medical kit marked with bright red cross
-8. **Pair of crossed adhesive bandages** — two clean peach bandage strips crossed neatly
-9. **Bottle of sunny yellow vitamins** — clear jar filled with cheerful round health tablets
-10. **Glass dropper bottle beside spoon** — small amber liquid medicine jar with rubber dropper
-11. **Folded blue ear-loop face mask** — clean protective clinic mask with soft pleats
-12. **Blood pressure cuff and dial gauge** — arm wrap connected smoothly to round pressure meter
-13. **Wooden medical clipboard and pen** — tidy patient chart clipped neatly beside blue pen
-14. **Clean optical table microscope** — white medical microscope standing on flat lab base
-15. **Wooden rack of three test tubes** — clear sample tubes resting upright in stand
-16. **Bright white ambulance rescue van** — helpful medical van marked with clean red stripe
-17. **Cozy clinic checkup examination bed** — tidy white hospital bed with folded blue blanket
-18. **Wall eye-vision letter test chart** — simple white chart showing large E letter lines
-19. **Small bedside heart monitor screen** — digital clinic screen displaying steady green wave
-20. **Capped checkup syringe and cotton** — clean plastic syringe resting beside soft cotton pad
-21. **Doctor triangular reflex hammer** — classic rubber checkup hammer with shiny silver handle
-22. **Handheld clinic ear otoscope light** — compact diagnostic tool with bright yellow tip
-23. **Light blue rolling clinic wheelchair** — foldable medical chair with clean black wheels
-24. **Measuring cup and syrup spoon** — clear liquid medicine cup resting beside plastic spoon
-25. **Pair of light blue clinic gloves** — two protective medical gloves lying flat side by side
-26. **Pressed white doctor coat on hanger** — clean medical lab coat with pocket clip pen
-27. **Pair of silver walking crutches** — lightweight adjustable support crutches with soft pads
-28. **Shiny red apple inside stethoscope** — healthy orchard apple framed gently by doctor tube
-29. **Blue reusable cooling ice bag** — soft fabric clinic compress tied neatly at top
-30. **Medical file folder with heart tab** — tidy blue health folder labeled with red heart
+1. **Curved wooden library reading arch shelf** — cozy arched bookcase framed warmly with trailing ferns
+2. **Girl sitting cross-legged reading novel** — happy student smiling deeply inside tall storybooks
+3. **Boy holding stack of five novels** — cheerful reader balancing colorful spines carefully
+4. **Vintage brass desk lamp over diary** — warm glowing lamp lighting handwritten reading notes
+5. **Wooden table stacked with study books** — tidy library workspace holding open book and highlighter
+6. **Two friends whispering beside bookshelf row** — classmates pointing quietly at colorful book cover
+7. **Cat sleeping peacefully atop open dictionary** — cozy orange kitten curled softly across pages
+8. **Pair of gold round spectacles resting** — classic reading glasses folded neatly beside leather bookmark
+9. **Laminated barcode book sticker on cover** — clean library stamp pocket tucked inside front page
+10. **Cozy window seat piled with pillows** — sunny cushioned reading nook overlooking leafy garden
+11. **Boy typing research paper library desk** — focused student surrounded neatly by stacked encyclopedias
+12. **Spiral book-club review journal open** — clean notebook listing five bright yellow star ratings
+13. **Rolling wooden stool beside high shelves** — tidy library step stool waiting calmly near novels
+14. **Girl picking purple book from shelf** — smiling student reaching cheerfully toward high row
+15. **Wooden tray sorting returned storybooks** — neat library check-in box holding three colorful books
+16. **Warm steaming tea cup on saucer** — cozy ceramic mug resting beside tiny ribbon bookmark
+17. **Potted cactus brightening quiet study desk** — cute green succulent sitting beside stack of magazines
+18. **Banner sign reading quiet study zone** — clean pastel wooden sign hanging calmly above desk
+19. **Two kids reading on soft beanbags** — boy and girl relaxing peacefully with comic books
+20. **Canvas book tote packed with magazines** — sturdy shoulder bag carrying crisp reading journals
+21. **Antique hourglass timer resting beside globe** — brass sand glass sitting next to small desk globe
+22. **Open pop-up castle picture book** — colorful folded paper castle rising cleanly from pages
+23. **Wooden reading stand holding thick atlas** — angled desk holder keeping large map book open
+24. **Girl carrying backpack entering brick library** — smiling student walking calmly up stone library steps
+25. **Colorful alphabet divider blocks on shelf** — bright wooden letters A through Z organizing books
+26. **Pressed maple leaf taped inside book** — warm orange autumn leaf resting as natural bookmark
+27. **Headphones resting atop closed audiobook player** — sleek wireless headphones lying calmly beside novel
+28. **Folded tartan wool throw over armchair** — cozy plaid reading chair waiting beside floor lamp
+29. **Hand stamping return date ink pad** — librarian hand stamping neat blue date inside cover
+30. **Group of students forming reading circle** — four friends sitting calmly holding open books together
 
 #### Composition Notes
 - Full standalone character, object, and scene illustrations ready for any slide
@@ -187,4 +187,4 @@ Each is a complete standalone illustration or scene matching this theme, not a f
 - Good mix of single items, friendly characters, objects, and simple scenes
 
 #### Reference Prompt
-Flat cartoon illustration set of doctor & medical equipment — smiling female doctor waving hello, male doctor holding health clipboard, doctor checking teddy bear patient, doctor holding digital health tablet, silver medical chest stethoscope, digital white clinical thermometer, white first-aid carry box with cross, pair of crossed adhesive bandages, and related standalone elements. Bright modern color palette of warm orange, navy blue, sunny yellow, soft teal, and cream white. Rounded friendly cartoon shapes, clean simple shapes, smooth flat color fills without heavy texture. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.
+Flat cartoon illustration set of library & reading — curved wooden library reading arch shelf, girl sitting cross-legged reading novel, boy holding stack of five novels, vintage brass desk lamp over diary, wooden table stacked with study books, two friends whispering beside bookshelf row, cat sleeping peacefully atop open dictionary, pair of gold round spectacles resting, and related standalone elements. Bright modern color palette of warm orange, navy blue, sunny yellow, soft teal, and cream white. Rounded friendly cartoon shapes, clean simple shapes, smooth flat color fills without heavy texture. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.

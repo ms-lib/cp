@@ -145,41 +145,41 @@
 ### PAGE 11 - RESOURCE PAGE (ILLUSTRATION ELEMENTS)
 **Layout:** Resource page (Canva reusable illustration set)  
 **Visual Style:** Flat Cartoon Illustration  
-**Illustration Theme:** Fashion  
+**Illustration Theme:** Sea Life  
 
 #### Elements (30)
 Each is a complete standalone illustration or scene matching this theme, not a fragment.
 
-1. **Classic blue denim jacket on hanger** — tailored indigo jacket with neat metal button pockets
-2. **Flowing yellow floral summer dress** — breezy sleeveless dress decorated with tiny white daisies
-3. **Pair of crisp white canvas sneakers** — clean everyday lace-up shoes angled neatly forward
-4. **Stylish leather crossbody shoulder bag** — tan structured handbag featuring shiny gold buckle
-5. **Cozy oversized cream knit sweater** — soft ribbed wool pullover folded neatly on shelf
-6. **Dark tortoiseshell cat-eye sunglasses** — stylish retro frames gleaming gently in daylight
-7. **Classic pleated plaid school skirt** — neat navy-and-red tartan skirt hanging cleanly
-8. **Warm striped woven winter scarf** — cozy fringed knit scarf draped softly beside mittens
-9. **Wide-brimmed tan felt sun hat** — chic rounded hat trimmed cleanly with black ribbon
-10. **Tailored beige double-breasted trench coat** — classic belted coat hanging upright on wood hanger
-11. **High-waisted straight-leg blue jeans** — clean folded everyday denim pants on shelf
-12. **Pair of shiny black ankle boots** — sleek leather boots with sturdy low wooden heels
-13. **Silk patterned neck scarf square** — colorful paisley scarf knotted cleanly for handbag
-14. **Crisp white button-down cotton shirt** — pressed collared shirt hanging cleanly beside tie
-15. **Leather waist belt with gold buckle** — coiled brown belt punched cleanly with neat holes
-16. **Pair of dangling pearl gold earrings** — delicate round white pearls on simple gold hooks
-17. **Classic wristwatch with tan strap** — clean round gold watch face showing tidy hands
-18. **Soft pastel pink canvas tote bag** — roomy everyday shoulder bag holding magazine and scarf
-19. **Cozy patterned wool winter socks** — two warm striped socks tucked neatly together
-20. **Boy wearing cool layered hoodie outfit** — stylish young model standing casually in sneakers
-21. **Girl posing in striped blazer set** — confident young woman carrying neat tan handbag
-22. **Wooden boutique clothing display rack** — tidy garment rail holding colorful hanging outfits
-23. **Tailor tape measure and sewing mannequin** — studio dress form wrapped neatly with yellow tape
-24. **Pair of cozy fuzzy home slippers** — soft cream slip-on house shoes resting side by side
-25. **Baseball cap in crisp forest green** — clean curved cotton cap ready for sunny walk
-26. **Sleek black leather backpack purse** — compact everyday commuter bag with gold zippers
-27. **Soft pleated coral evening maxi dress** — graceful long dress hanging neatly on brass hanger
-28. **Striped nautical long-sleeve Breton top** — classic navy-and-white cotton shirt folded flat
-29. **Pair of sporty retro high-top sneakers** — bold red-and-white canvas shoes with crisp laces
-30. **Jewelry stand holding rings and necklace** — wooden vanity tree displaying delicate gold chains
+1. **Sea turtle peeking over coral ledge** — friendly olive turtle smiling calmly in clear reef
+2. **Narwhal unicorn whale waving spiral tusk** — cute arctic whale smiling brightly beside ice floe
+3. **Fluffy orange lionfish fanning striped fins** — ornate reef fish gliding gracefully through calm blue
+4. **Pod of four dolphins riding wake** — cheerful ocean dolphins swimming together in sunny sea
+5. **Smiling green octopus holding four shells** — busy cheerful octopus juggling colorful beach shells
+6. **Red cushion starfish clinging rock edge** — bright five-arm star resting calmly on wet stone
+7. **Ghost crab peeking from sandy burrow** — tiny beige crab looking curiously out of sand hole
+8. **Orange sea nettle jellyfish drifting slowly** — trailing amber ocean jelly glowing softly underwater
+9. **Leafy sea dragon blending with kelp** — ornate green seahorse cousin floating beside fronds
+10. **Staghorn pink coral branching upward** — delicate reef home sheltering tiny blue damselfish
+11. **Harbor seal pup napping on beach** — fluffy white baby seal resting peacefully on sand
+12. **Spotted eagle ray soaring deep blue** — sleek black-and-white ray gliding effortlessly with wings
+13. **Spiral purple auger shells scattered sand** — three slender pointed shells resting by foam tide
+14. **Friendly leopard shark swimming sandy bottom** — gentle spotted shark gliding calmly over clear floor
+15. **Pair of shiny yellow submarine koi** — bright golden sea fish circling playfully together
+16. **Mermaid purse egg case beside seaweed** — curled brown sea cradle tucked safely in kelp
+17. **Round porcupine pufferfish smiling sweetly** — cute tiny ocean fish swimming past pink sponge
+18. **Coastal sandpiper running along wet shoreline** — tiny long-billed shorebird stepping beside gentle foam
+19. **Sea cucumber resting calmly on sand** — spotted ocean floor friend beside colorful pebble
+20. **Coral banded red-and-white striped shrimp** — delicate long-whiskered shrimp standing on reef rock
+21. **Submarine yellow porthole looking at whale** — round brass window framing friendly passing blue whale
+22. **Playful beluga white whale smiling** — cute rounded arctic whale blowing gentle water ring
+23. **Calm ocean sunset reflecting pink ripples** — golden sun dipping gently into smooth wide sea
+24. **Scallop ribbed fan shell wide open** — cheerful pastel pink seashell resting calmly on sand
+25. **Blue Moorish idol fish streaming fin** — black, white, and yellow reef fish swimming calmly
+26. **Sea otter cracking small shell happily** — smiling otter holding smooth flat pebble on tummy
+27. **Tidepool anemone waving soft pink tentacles** — blooming underwater sea flower swaying calmly in pool
+28. **Flying fish leaping cleanly over waves** — silvery ocean glider spreading clear fins in sunshine
+29. **Tern seabird diving toward clear bay** — sleek coastal bird swooping cleanly above blue water
+30. **Ancient barnacle-covered wooden ship anchor** — heavy iron ocean anchor resting calmly beside coral
 
 #### Composition Notes
 - Full standalone character, object, and scene illustrations ready for any slide
@@ -187,4 +187,4 @@ Each is a complete standalone illustration or scene matching this theme, not a f
 - Good mix of single items, friendly characters, objects, and simple scenes
 
 #### Reference Prompt
-Flat cartoon illustration set of fashion — classic blue denim jacket on hanger, flowing yellow floral summer dress, pair of crisp white canvas sneakers, stylish leather crossbody shoulder bag, cozy oversized cream knit sweater, dark tortoiseshell cat-eye sunglasses, classic pleated plaid school skirt, warm striped woven winter scarf, and related standalone elements. Bright modern color palette of warm orange, navy blue, sunny yellow, soft teal, and cream white. Rounded friendly cartoon shapes, clean simple shapes, smooth flat color fills without heavy texture. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.
+Flat cartoon illustration set of sea life — sea turtle peeking over coral ledge, narwhal unicorn whale waving spiral tusk, fluffy orange lionfish fanning striped fins, pod of four dolphins riding wake, smiling green octopus holding four shells, red cushion starfish clinging rock edge, ghost crab peeking from sandy burrow, orange sea nettle jellyfish drifting slowly, and related standalone elements. Bright modern color palette of warm orange, navy blue, sunny yellow, soft teal, and cream white. Rounded friendly cartoon shapes, clean simple shapes, smooth flat color fills without heavy texture. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.

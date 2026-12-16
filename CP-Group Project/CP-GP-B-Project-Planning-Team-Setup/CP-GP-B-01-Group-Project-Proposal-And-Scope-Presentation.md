@@ -145,41 +145,41 @@
 ### PAGE 11 - RESOURCE PAGE (ILLUSTRATION ELEMENTS)
 **Layout:** Resource page (Canva reusable illustration set)  
 **Visual Style:** Hand-Drawn Brush Illustration  
-**Illustration Theme:** Foods  
+**Illustration Theme:** Flowers  
 
 #### Elements (30)
 Each is a complete standalone illustration or scene matching this theme, not a fragment.
 
-1. **Cheesy pepperoni pizza slice** — golden melted slice topped with red pepperoni and basil
-2. **Stacked cheeseburger with fresh lettuce** — sesame bun filled with burger, cheese, and tomato
-3. **Steaming Japanese ramen noodle bowl** — rich warm broth topped with egg, nori, and chopsticks
-4. **Wooden plate of fresh sushi rolls** — salmon nigiri and cucumber rolls beside chopsticks
-5. **Three fluffy golden breakfast pancakes** — warm stack topped with melting butter and syrup
-6. **Crispy folded beef taco plate** — hard corn shell packed with greens, cheese, and salsa
-7. **Colorful wooden vegetable salad bowl** — fresh greens, tomatoes, cucumber, and avocado slices
-8. **Warm bowl of creamy tomato soup** — ceramic bowl garnished with swirl and toasted croutons
-9. **Red paper cup of French fries** — crisp golden potato strips stacked neatly upright
-10. **Plate of twirled spaghetti meatballs** — warm pasta topped with red sauce and basil leaf
-11. **Cute bento box with rice bear** — tidy lunch box holding rice ball, egg, and veggies
-12. **Cut toasted club sandwich halves** — three-layer sandwich stacked with egg, cheese, and greens
-13. **Warm white rice with fried egg** — steamed bowl topped with sunny egg and sesame
-14. **Plate of five crispy dumplings** — golden pan-fried gyoza beside tiny dipping sauce
-15. **Warm hot dog bun with mustard** — grilled sausage tucked cleanly inside soft golden bun
-16. **Bowl of green guacamole and chips** — crisp triangle corn chips circling fresh dip
-17. **Crispy golden fried chicken leg** — warm savory drumstick resting beside bright lemon wedge
-18. **Melted grilled cheese toast halves** — golden toasted sandwich pulled gently apart
-19. **Creamy yellow macaroni bowl** — comforting warm pasta served inside sky-blue dish
-20. **Waffle cone with two ice cream scoops** — pink berry and vanilla scoops on crisp cone
-21. **Slice of rich chocolate cake** — dark frosted cake slice topped with red berry
-22. **Warm plate of golden curry rice** — fluffy white rice beside thick vegetable curry
-23. **Striped cup of buttery popcorn** — red-and-white movie bag overflowing with fluffy kernels
-24. **Fresh rice paper spring rolls** — clear wraps stuffed neatly with shrimp and mint
-25. **Warm baked cheesy lasagna square** — layered pasta slice garnished with fresh parsley
-26. **Breakfast plate of eggs and toast** — sunny fried eggs beside crispy golden bread
-27. **Yogurt bowl with honey and granola** — crunchy oats topped with blueberries and sliced strawberries
-28. **Two skewers of grilled food satay** — wooden sticks holding colorful roasted bites
-29. **Soft warm pretzel with cheese dip** — baked salted knot beside small cup of melted dip
-30. **Tray of toasted herb garlic bread** — sliced crusty baguette brushed with butter and parsley
+1. **Tall sunny yellow sunflower** — bright big sunflower with brown center and green leaves
+2. **Three pink tulips tied with ribbon** — fresh spring bouquet wrapped neatly in kraft paper
+3. **Classic red garden rose stem** — blooming crimson rose with crisp green leaves
+4. **Cheerful white daisy flower bunch** — fresh wild daisies with sunny yellow centers
+5. **Tied purple lavender sprig bundle** — fragrant violet stems wrapped cleanly with twine
+6. **Pink cherry blossom branch** — delicate five-petal blooms along curved brown twig
+7. **Floating pink lotus on green leaf** — calm water flower resting smoothly on wide pad
+8. **Cream trumpet lily on green stem** — graceful white lily with golden stamen glowing
+9. **Soft blue hydrangea cluster** — full fluffy round bloom of tiny sky-blue petals
+10. **Fluffy pink garden peony bloom** — layered soft petals opening brightly in sunshine
+11. **Bright orange marigold blossom** — ruffled golden flower growing in terracotta pot
+12. **White jasmine vine blossoms** — star-shaped tiny white blooms with deep green leaves
+13. **Purple orchid in white ceramic pot** — elegant indoor bloom tied cleanly to wood stake
+14. **Yellow spring daffodil trumpet** — bright golden flower blooming beside green blades
+15. **Red meadow poppy flower swaying** — soft scarlet petals with dark center in breeze
+16. **White dandelion puff ball** — fluffy round seed head floating tiny wishes away
+17. **Curved bluebell forest flower stem** — arched green stem hanging tiny blue bell blooms
+18. **Colorful purple and yellow pansies** — trio of velvet garden flower faces blooming
+19. **Glass mason jar of wildflowers** — clear jar packed brightly with colorful meadow blooms
+20. **Watering pot pouring on flowerbed** — yellow garden can nourishing blooming sunny daisies
+21. **Woven circular daisy flower crown** — braided wreath of tiny pink buds and white petals
+22. **Sunny yellow buttercup flower patch** — glossy golden petals blooming cleanly in spring grass
+23. **Pink carnation in glass bud vase** — ruffled blossom standing upright on wooden table
+24. **Rustic flower shop wooden cart** — two-wheel cart displaying buckets of fresh cut blooms
+25. **Pressed daisy paper bookmark** — clear book ribbon decorated with flat dried flowers
+26. **Hanging ceramic pot of pearls** — green trailing plant overflowing cleanly down planter
+27. **Clover patch with four-leaf bloom** — fresh bright green clovers growing in mossy soil
+28. **Bouquet of mixed yellow and coral blooms** — cheerful wrapped floral bunch tied with ribbon
+29. **Tiny chamomile flowers on wooden tray** — dainty white blossoms gathered gently for tea
+30. **Window box overflowing with geraniums** — red and pink blooms thriving on sunny sill
 
 #### Composition Notes
 - Full standalone character, object, and scene illustrations ready for any slide
@@ -187,4 +187,4 @@ Each is a complete standalone illustration or scene matching this theme, not a f
 - Good mix of single items, friendly characters, objects, and simple scenes
 
 #### Reference Prompt
-Hand-drawn brush illustration set of foods — cheesy pepperoni pizza slice, stacked cheeseburger with fresh lettuce, steaming japanese ramen noodle bowl, wooden plate of fresh sushi rolls, three fluffy golden breakfast pancakes, crispy folded beef taco plate, colorful wooden vegetable salad bowl, warm bowl of creamy tomato soup, and related standalone elements. Warm organic color palette of dark charcoal ink, sage green, mustard yellow, warm coral, and soft cream. Expressive hand-drawn brush linework with playful casual shapes and light flat color fills. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.
+Hand-drawn brush illustration set of flowers — tall sunny yellow sunflower, three pink tulips tied with ribbon, classic red garden rose stem, cheerful white daisy flower bunch, tied purple lavender sprig bundle, pink cherry blossom branch, floating pink lotus on green leaf, cream trumpet lily on green stem, and related standalone elements. Warm organic color palette of dark charcoal ink, sage green, mustard yellow, warm coral, and soft cream. Expressive hand-drawn brush linework with playful casual shapes and light flat color fills. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.

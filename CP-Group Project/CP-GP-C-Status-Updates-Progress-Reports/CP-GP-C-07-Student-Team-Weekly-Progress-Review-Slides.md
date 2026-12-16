@@ -145,41 +145,41 @@
 ### PAGE 11 - RESOURCE PAGE (ILLUSTRATION ELEMENTS)
 **Layout:** Resource page (Canva reusable illustration set)  
 **Visual Style:** Hand-Drawn Brush Illustration  
-**Illustration Theme:** Gym  
+**Illustration Theme:** Travel  
 
 #### Elements (30)
 Each is a complete standalone illustration or scene matching this theme, not a fragment.
 
-1. **Girl lifting colorful bar weights** — happy athlete pressing light barbell overhead smoothly
-2. **Boy doing bicep curl with dumbbell** — smiling gym member lifting blue metal hand weight
-3. **Modern indoor treadmill running machine** — sleek black cardio treadmill ready beside water flask
-4. **Heavy iron gym kettlebell weight** — matte black round kettlebell with sturdy wide handle
-5. **Row of chrome dumbbells on rack** — neat three-tier weight rack lined cleanly by size
-6. **Rolled foam yoga mat and towel** — teal fitness mat resting beside clean cotton sweat towel
-7. **Indoor stationary exercise spin bike** — sleek black cycling bike fitted with front display
-8. **Large blue inflatable stability gym ball** — bouncy workout ball resting calmly on studio floor
-9. **Wooden plyometric jump exercise box** — sturdy gym step box marked neatly with height numbers
-10. **Pair of padded weightlifting gym gloves** — black fingerless training grips lying flat side by side
-11. **Heavy braided black gym battle ropes** — thick coiled fitness ropes ready along studio turf
-12. **Shaker bottle filled with protein shake** — sleek black gym mixer flask beside orange scoop
-13. **Pull-up steel doorway fitness bar** — sturdy black workout bar mounted neatly with foam grips
-14. **Girl stretching happily in yoga plank** — calm fitness trainer holding strong steady plank pose
-15. **Boy skipping fast with jump rope** — energetic athlete jumping smoothly in athletic sneakers
-16. **Canvas navy gym duffle locker bag** — packed workout bag holding water bottle and towel
-17. **Wall-mounted digital gym timer clock** — bright red LED round timer counting workout intervals
-18. **Pair of colorful squat weight plates** — red and blue round rubber bumper plates leaning neatly
-19. **Soft blue foam muscle roller cylinder** — textured recovery roller resting on wooden gym floor
-20. **Colorful stretchy fabric resistance bands** — three pastel exercise loop bands stacked cleanly
-21. **Digital body scale showing green check** — clean glass bathroom fitness scale on tiled floor
-22. **Rowing machine set cleanly on floor** — sleek indoor rower ready for full-body cardio
-23. **Boy wiping brow with clean towel** — smiling athlete holding water bottle after workout
-24. **Healthy grilled chicken salad meal box** — tidy gym prep container packed with greens and grains
-25. **Locker room bench with padlock key** — clean wooden bench beside numbered metal gym lockers
-26. **Wireless sport earbuds in charge case** — sleek sweat-proof workout earphones resting cleanly open
-27. **Punching heavy gym bag hanging straight** — sturdy black boxing bag suspended from ceiling hook
-28. **Step aerobics bench riser platform** — pastel teal step deck resting solidly on rubber feet
-29. **Wooden gymnastic rings hanging down** — pair of smooth hanging gym rings on nylon straps
-30. **Girl cheering high-five after workout** — happy friends smiling together holding gym bottles
+1. **Mint green vintage leather travel trunk** — classic buckled suitcase covered with cheerful country patches
+2. **Globe wrapped with dotted flight path** — blue-and-green Earth circled smoothly by tiny plane
+3. **Two airplane boarding passes sticking out** — red passport book holding bright paper flight tickets
+4. **Hand holding smartphone showing travel map** — screen displaying clear green route toward hotel pin
+5. **Folded city guide book and sunglasses** — pocket travel guide resting neatly beside dark shades
+6. **Coconut drink under bright striped parasol** — cozy seaside sand chair beside gentle turquoise wave
+7. **Postcard showing colorful sunny mountain tram** — stamped travel card framed cleanly with jagged border
+8. **White canvas sun visor beside sunscreen** — summer beach accessories packed neatly in straw tote
+9. **Wooden luggage tag showing smiling sun** — bright yellow bag tag fastened cleanly on handle
+10. **Sightseeing river ferry gliding past bridge** — double-deck white tour boat passing arched city bridge
+11. **Cable car climbing green alpine slope** — red mountain tram gliding smoothly over pine trees
+12. **Tropical island palm trees and hammock** — peaceful sandy islet framed gently by clear ocean
+13. **Window seat view from moving train** — cozy rail table with coffee passing green hills
+14. **Leather travel journal with tucked ticket** — brown notebook holding train stub and brass pen
+15. **Pair of comfy suede walking sneakers** — tidy travel shoes resting beside rolled cotton socks
+16. **Neck travel pillow shaped soft U** — plush pastel blue cushion resting beside sleep mask
+17. **Map compass needle resting north clearly** — shiny brass pocket compass lying flat on chart
+18. **Girl waving cheerfully from train window** — smiling traveler leaning happily with wind in hair
+19. **Boy carrying big backpack checking map** — curious explorer looking calmly down open street map
+20. **Family packing suitcases into car trunk** — parents and kids smiling beside open yellow car
+21. **Colorful hot air balloons over desert** — three bright balloons floating softly at warm sunrise
+22. **Vintage brass hotel room key number** — classic diamond tag hanging neatly on key ring
+23. **Currency coins and folded paper bills** — tidy travel wallet holding colorful banknotes and coins
+24. **Rolling red carry-on beside waiting bench** — sleek airport suitcase parked calmly at terminal gate
+25. **Iconic red phone booth beside clock** — charming London street corner framed by soft clouds
+26. **Colorful wooden Dutch windmills in row** — cheerful green countryside mills beside blooming tulips
+27. **Traditional Japanese red wooden temple gate** — peaceful torii arch framed softly by pink blossoms
+28. **Whitewashed coastal houses overlooking sea** — sunny Mediterranean island rooftops beside blue dome
+29. **Airport luggage carousel carrying bright bags** — colorful suitcases moving smoothly along arrival belt
+30. **Smiling friends clinking iced drinks abroad** — two travelers relaxing at sunny outdoor plaza cafe
 
 #### Composition Notes
 - Full standalone character, object, and scene illustrations ready for any slide
@@ -187,4 +187,4 @@ Each is a complete standalone illustration or scene matching this theme, not a f
 - Good mix of single items, friendly characters, objects, and simple scenes
 
 #### Reference Prompt
-Hand-drawn brush illustration set of gym — girl lifting colorful bar weights, boy doing bicep curl with dumbbell, modern indoor treadmill running machine, heavy iron gym kettlebell weight, row of chrome dumbbells on rack, rolled foam yoga mat and towel, indoor stationary exercise spin bike, large blue inflatable stability gym ball, and related standalone elements. Warm organic color palette of dark charcoal ink, sage green, mustard yellow, warm coral, and soft cream. Expressive hand-drawn brush linework with playful casual shapes and light flat color fills. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.
+Hand-drawn brush illustration set of travel — mint green vintage leather travel trunk, globe wrapped with dotted flight path, two airplane boarding passes sticking out, hand holding smartphone showing travel map, folded city guide book and sunglasses, coconut drink under bright striped parasol, postcard showing colorful sunny mountain tram, white canvas sun visor beside sunscreen, and related standalone elements. Warm organic color palette of dark charcoal ink, sage green, mustard yellow, warm coral, and soft cream. Expressive hand-drawn brush linework with playful casual shapes and light flat color fills. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.

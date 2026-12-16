@@ -145,41 +145,41 @@
 ### PAGE 11 - RESOURCE PAGE (ILLUSTRATION ELEMENTS)
 **Layout:** Resource page (Canva reusable illustration set)  
 **Visual Style:** Hand-Drawn Brush Illustration  
-**Illustration Theme:** Birthday Party  
+**Illustration Theme:** Music  
 
 #### Elements (30)
 Each is a complete standalone illustration or scene matching this theme, not a fragment.
 
-1. **Three-tier birthday cake with candles** — frosted pink cream cake glowing with lit colorful candles
-2. **Bunch of floating colorful helium balloons** — five shiny red, blue, yellow, and pink balloons tied
-3. **Wrapped square gift box with bow** — striped pastel present topped with big curly ribbon
-4. **Colorful cone party hat with pom** — polka-dot birthday hat topped with fluffy yellow pom-pom
-5. **Cupcake topped with swirl and cherry** — sweet frosted muffin glowing with single striped candle
-6. **Triangle bunting party banner flags** — cheerful festive flags hanging cleanly across top arc
-7. **Bright confetti popper bursting stars** — golden party cannon shooting colorful ribbons and stars
-8. **Colorful rainbow pinata hanging on string** — cute star-shaped festive pinata beside wooden stick
-9. **Two kids wearing party hats cheering** — boy and girl smiling brightly beside birthday cake
-10. **Glass punch bowl with ladle and cups** — clear party bowl filled with bright orange fruit punch
-11. **Open birthday greeting card with heart** — pastel folded card decorated with balloon sketch
-12. **Plate of sliced frosted birthday cake** — triangle cake wedge resting neatly beside dessert fork
-13. **Tabletop tower of pastel donuts** — stacked pink and chocolate donuts topped with sprinkles
-14. **Box of colorful party favor bags** — striped goodie bags tied cleanly with curly ribbons
-15. **Camera snapping smiling group selfie** — happy friends posing together wearing funny glasses
-16. **Ice cream sundae bowl with wafer** — three colorful scoops topped with whipped cream and cherry
-17. **Stack of wrapped birthday gifts** — three colorful boxes stacked neatly under ribbon bow
-18. **Glowing yellow star sparkler wand** — bright hand sparkler shooting golden party stars
-19. **Festive paper noisemaker party blower** — rolled colorful horn uncurling cleanly with confetti
-20. **Tray of frosted star sugar cookies** — sweet decorated cookies arranged cleanly on pink plate
-21. **Funny oversized heart party sunglasses** — bright pink novelty glasses lying beside confetti
-22. **Warm glowing string fairy lights** — curved strand of cozy golden bulbs brightening room
-23. **Boy blowing out cake candles happily** — smiling birthday kid leaning forward with eyes shining
-24. **Girl opening giant red gift box** — excited birthday girl lifting lid with joyful surprise
-25. **Wooden table set with party plates** — colorful paper plates, striped napkins, and cups ready
-26. **Big shiny number one gold balloon** — metallic foil balloon floating cheerfully on ribbon
-27. **Pizza box opened for party friends** — cheesy party pizza cut into neat slices for guests
-28. **Balloon dog twisted cleanly in pink** — cute playful party balloon animal standing upright
-29. **Bowl of salty pretzels and popcorn** — snack party bowl overflowing for movie celebration
-30. **Banner sign saying happy party day** — cheerful arched ribbon sign surrounded by tiny stars
+1. **Smiling guitar character plucking happy tune** — cute wooden acoustic buddy strumming cheerfully
+2. **Grand piano bench beside sheet stack** — cushioned black bench stacked neatly with music books
+3. **Wireless white earbuds inside charge case** — sleek pocket headphones resting cleanly open
+4. **Retro chrome ribbon microphone on stand** — classic vintage stage mic glowing with warm notes
+5. **Twelve-string acoustic guitar sunburst body** — warm brown instrument gleaming neatly in spotlight
+6. **Single tall wooden African djembe drum** — carved goblet hand drum decorated with warm stripes
+7. **Shiny silver concert alto saxophone** — sleek curved brass horn resting gently on stand
+8. **Wooden viola beside dark rosin block** — warm stringed instrument resting next to bow hair
+9. **Colorful vinyl LP discs fanned cleanly** — red, yellow, and teal records peeking from paper sleeves
+10. **Wooden alto recorder classroom flute** — classic school wind instrument resting beside songbook
+11. **Retro boombox stereo radio playing** — colorful 90s portable player bouncing with music notes
+12. **Tiny mandolin pear-shaped folk guitar** — classic sunburst instrument resting beside wooden pick
+13. **Spiral blank music composition notebook** — open manuscript pad covered with handwritten notes
+14. **Girl playing violin calmly standing** — focused young musician drawing bow smoothly across strings
+15. **Boy playing electronic drum pad kit** — happy student tapping brightly lit rubber drum pads
+16. **Metal folding music sheet travel stand** — lightweight black stand holding colorful song folder
+17. **Wooden glockenspiel with shiny silver bars** — clean tabletop chime instrument beside two mallets
+18. **Brass hand bell choir set lined** — four polished musical bells arranged by size
+19. **Silver pocket harmonica mouth organ** — classic shiny blues harmonica gleaming cleanly
+20. **Guitar capo clamp resting beside strap** — sleek black spring capo clipped beside woven strap
+21. **Bamboo wooden kalimba thumb piano** — cute carved soundbox fitted neatly with metal tines
+22. **Stack of colorful guitar songbooks** — four thick chord notebooks lying neatly on stool
+23. **Neon pink headphones sign glowing warmly** — clean bright graphic emblem framed with stars
+24. **Ribbon banner reading feel the music** — playful waving flag surrounded by eighth notes
+25. **Smartphone streaming music via wireless speaker** — clean phone resting calmly beside pulsing round speaker
+26. **Brass bugle horn tied with red cord** — classic curved scouting horn shining brightly
+27. **Wooden marimba concert bars on frame** — wide warm wooden keys lined cleanly above resonators
+28. **Treble and bass clef heart emblem** — two curving musical symbols joining cleanly in heart
+29. **School choir kids holding open folders** — three smiling students singing joyfully together
+30. **Street drummer playing bucket rhythm beat** — energetic young musician tapping bright plastic buckets
 
 #### Composition Notes
 - Full standalone character, object, and scene illustrations ready for any slide
@@ -187,4 +187,4 @@ Each is a complete standalone illustration or scene matching this theme, not a f
 - Good mix of single items, friendly characters, objects, and simple scenes
 
 #### Reference Prompt
-Hand-drawn brush illustration set of birthday party — three-tier birthday cake with candles, bunch of floating colorful helium balloons, wrapped square gift box with bow, colorful cone party hat with pom, cupcake topped with swirl and cherry, triangle bunting party banner flags, bright confetti popper bursting stars, colorful rainbow pinata hanging on string, and related standalone elements. Warm organic color palette of dark charcoal ink, sage green, mustard yellow, warm coral, and soft cream. Expressive hand-drawn brush linework with playful casual shapes and light flat color fills. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.
+Hand-drawn brush illustration set of music — smiling guitar character plucking happy tune, grand piano bench beside sheet stack, wireless white earbuds inside charge case, retro chrome ribbon microphone on stand, twelve-string acoustic guitar sunburst body, single tall wooden african djembe drum, shiny silver concert alto saxophone, wooden viola beside dark rosin block, and related standalone elements. Warm organic color palette of dark charcoal ink, sage green, mustard yellow, warm coral, and soft cream. Expressive hand-drawn brush linework with playful casual shapes and light flat color fills. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.

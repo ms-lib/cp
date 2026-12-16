@@ -145,41 +145,41 @@
 ### PAGE 11 - RESOURCE PAGE (ILLUSTRATION ELEMENTS)
 **Layout:** Resource page (Canva reusable illustration set)  
 **Visual Style:** Flat Cartoon Illustration  
-**Illustration Theme:** Animals  
+**Illustration Theme:** Astronaut  
 
 #### Elements (30)
 Each is a complete standalone illustration or scene matching this theme, not a fragment.
 
-1. **Sitting orange tabby kitten** — cute striped cat tilting head with curled tail
-2. **Happy golden puppy with blue collar** — friendly dog sitting calmly wagging fluffy tail
-3. **Chubby panda chewing green bamboo** — black and white bear sitting happily with bamboo
-4. **Clever red fox curled softly** — woodland fox with fluffy white-tipped tail smiling
-5. **Fluffy white bunny holding carrot** — sweet long-eared rabbit nibbling orange carrot
-6. **Sleepy gray koala hugging branch** — round koala resting peacefully on green tree limb
-7. **Friendly brown bear waving paw** — smiling forest bear standing calmly on green grass
-8. **Playful baby lion cub sitting** — cute yellow cub with fluffy orange mane smiling
-9. **Emperor penguin sliding on belly** — cute black-and-white bird waving tiny flippers
-10. **Wise brown owl perched at night** — big-eyed owl resting calmly under crescent moon
-11. **Green frog sitting on lily pad** — smiling pond frog next to soft pink flower
-12. **Yellow baby duckling swimming gently** — tiny duck paddling peacefully through blue ripples
-13. **Tall spotted giraffe reaching leaves** — friendly long-necked giraffe munching green treetop
-14. **Baby gray elephant spraying water** — happy little elephant lifting trunk with water drops
-15. **Playful striped orange tiger cub** — cute tiger peeking happily out of tall grass
-16. **Fluffy white sheep on green hill** — gentle woolly lamb smiling softly in meadow
-17. **Tiny hedgehog carrying red apple** — cute prickly woodland friend walking with apple
-18. **Squirrel holding big brown acorn** — fluffy-tailed squirrel sitting upright on wooden log
-19. **Pink piglet smiling happily** — cute curly-tailed piglet waving little trotters
-20. **Spotted dairy cow eating clover** — gentle black-and-white cow standing in sunny field
-21. **Colorful macaw parrot on swing** — bright red and blue bird smiling on perch
-22. **Brown sea otter floating on back** — playful otter balancing smooth seashell on tummy
-23. **Gentle white swan gliding on pond** — graceful bird curving long neck over calm water
-24. **Happy brown horse running freely** — strong friendly horse galloping across green meadow
-25. **Cute striped black-and-white zebra** — friendly zebra standing tall flicking tail calmly
-26. **Smiling baby turtle peeking out** — green box turtle poking head from patterned shell
-27. **Little deer fawn in flower meadow** — spotted young deer standing gently beside daisies
-28. **Fluffy red squirrel peeking from tree** — cute woodland squirrel looking out of oak hollow
-29. **Sleepy orange cat curled in basket** — cozy kitten napping peacefully on soft blanket
-30. **Tiny yellow canary singing on branch** — cheerful songbird perched on spring twig
+1. **Two astronauts waving in spacewalk orbit** — happy pair floating tethered beside glowing blue Earth
+2. **Retro silver rocket standing on launchpad** — sleek tall spacecraft surrounded by gentle steam clouds
+3. **Astronaut helmet resting on moon rock** — shiny gold-visored helmet reflecting bright distant rocket
+4. **Astronaut inspecting craters with moon scoop** — curious explorer collecting gray lunar pebble gently
+5. **Full smiling yellow sun waving rays** — bright happy sun gleaming warmly beside tiny clouds
+6. **Ice-blue Uranus planet tilted sideways ring** — cool pale cyan sphere circled neatly by thin ring
+7. **Hubble-style deep space telescope orbiting** — sleek silver observatory tube spreading bright solar panels
+8. **White lunar buggy driving moon dust** — open astronaut rover kicking tiny dust trails behind
+9. **Space capsule splashing softly into sea** — white cone spacecraft descending under three bright parachutes
+10. **Astronaut hugging tiny Saturn ring toy** — playful space explorer smiling warmly beside ringed planet
+11. **Astronaut jumping happily in low gravity** — excited explorer bouncing high above pale gray moon
+12. **Dual-booster rocket ascending through sky** — clean white space craft rising past fluffy orange clouds
+13. **Kid looking into yellow backyard telescope** — curious child smiling warmly aiming scope at stars
+14. **Bright orange fiery shooting meteor trail** — fast glowing space rock zooming past crescent moon
+15. **Half-lit crescent planet Jupiter striped** — giant warm striped planet showing tiny red spot
+16. **Astronaut eating floating strawberries cabin** — smiling explorer catching drifting red berries playfully
+17. **Astronaut holding glowing star map tablet** — careful navigator checking starry route on sleek screen
+18. **Three colorful planets orbiting bright sun** — clean solar system rings traced cleanly with dotted paths
+19. **Astronaut fixing solar panel outside station** — busy space engineer tightening bolt with shiny wrench
+20. **Deep indigo galaxy spiral swirling stars** — glowing cosmic pinwheel shining softly in dark void
+21. **Moon phases strip from new to full** — eight tidy lunar circles showing waxing and waning light
+22. **Silver astronaut suit hanging cleanly locker** — puffy white space suit ready beside sturdy boots
+23. **Astronaut reading floating science manual** — relaxed explorer reclining gently inside starry cabin
+24. **Two moons orbiting orange desert planet** — warm glowing Mars sphere floating calmly beside rocks
+25. **Astronaut sketching stars inside cabin notebook** — focused explorer peeking cleanly out round window
+26. **Radio dish antenna listening to stars** — giant white ground dish angled gracefully toward sky
+27. **Observatory rooftop rotating brass dome night** — cozy brick astronomy tower glowing under Milky Way
+28. **Astronaut dog wearing clear space bubble** — cute golden pup floating happily in tiny spacesuit
+29. **Shooting comet curving behind ringed planet** — bright icy star arching cleanly over golden rings
+30. **Group of three astronauts celebrating landing** — happy team raising arms together on sandy moon
 
 #### Composition Notes
 - Full standalone character, object, and scene illustrations ready for any slide
@@ -187,4 +187,4 @@ Each is a complete standalone illustration or scene matching this theme, not a f
 - Good mix of single items, friendly characters, objects, and simple scenes
 
 #### Reference Prompt
-Flat cartoon illustration set of animals — sitting orange tabby kitten, happy golden puppy with blue collar, chubby panda chewing green bamboo, clever red fox curled softly, fluffy white bunny holding carrot, sleepy gray koala hugging branch, friendly brown bear waving paw, playful baby lion cub sitting, and related standalone elements. Bright modern color palette of warm orange, navy blue, sunny yellow, soft teal, and cream white. Rounded friendly cartoon shapes, clean simple shapes, smooth flat color fills without heavy texture. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.
+Flat cartoon illustration set of astronaut — two astronauts waving in spacewalk orbit, retro silver rocket standing on launchpad, astronaut helmet resting on moon rock, astronaut inspecting craters with moon scoop, full smiling yellow sun waving rays, ice-blue uranus planet tilted sideways ring, hubble-style deep space telescope orbiting, white lunar buggy driving moon dust, and related standalone elements. Bright modern color palette of warm orange, navy blue, sunny yellow, soft teal, and cream white. Rounded friendly cartoon shapes, clean simple shapes, smooth flat color fills without heavy texture. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.

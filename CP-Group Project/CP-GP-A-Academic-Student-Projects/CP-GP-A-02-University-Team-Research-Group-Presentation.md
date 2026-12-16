@@ -150,36 +150,36 @@
 #### Elements (30)
 Each is a complete standalone illustration or scene matching this theme, not a fragment.
 
-1. **Smiling girl student holding textbooks** — cheerful student carrying colorful notebooks and backpack
-2. **Boy student typing on study laptop** — focused student working cleanly on library table
-3. **Two students discussing group project** — partners pointing together at bright notebook mind map
-4. **Girl student raising hand in class** — eager student smiling warmly from wooden classroom desk
-5. **Boy student reading thick library book** — curious student sitting calmly on cozy floor cushion
-6. **Three students celebrating project win** — happy classmates high-fiving beside poster display
-7. **Girl student writing notes with highlighter** — organized student marking yellow lines in spiral pad
-8. **Boy student riding bike to campus** — smiling student carrying backpack along sunny bike path
-9. **Students studying together over coffee** — four friends gathered cleanly around library desk
-10. **Girl student presenting with chart board** — confident speaker pointing cleanly at growth bar graph
-11. **Boy student checking microscope slide** — curious science student wearing protective lab goggles
-12. **Girl student organizing locker notebooks** — tidy student placing books cleanly inside blue locker
-13. **Two students sharing music headphones** — smiling classmates sitting on campus bench listening
-14. **Boy student packing canvas school bag** — organized student zipping backpack with pencil case
-15. **Girl student painting poster in studio** — creative student holding bright brush beside project board
-16. **Students eating healthy lunch at table** — friends opening bento boxes and reusable bottles together
-17. **Boy student solving equation on board** — happy student holding chalk standing at green board
-18. **Girl student searching library bookshelves** — reader reaching cleanly toward colorful stacked novels
-19. **Two students walking with umbrellas** — friends chatting happily walking across rainy campus
-20. **Graduate student tossing cap upward** — proud student smiling brightly in black gown
-21. **Boy student taking notes on tablet** — focused learner sketching cleanly with digital stylus
-22. **Girl student watering school garden bed** — caring student holding yellow can outdoors after class
-23. **Students playing guitar on campus lawn** — friends sitting under shady oak tree singing songs
-24. **Boy student carrying stack of folders** — helpful classmate delivering neat papers to teacher
-25. **Girl student tying running track shoes** — active student preparing cleanly for afternoon gym
-26. **Two students smiling holding science globe** — partners inspecting colorful world map together
-27. **Boy student resting tired chin on desk** — thoughtful student pondering clever math puzzle calmly
-28. **Girl student waving goodbye at gate** — cheerful student heading home carrying cloth tote
-29. **Students taking group photo in yard** — four smiling friends posing happily with backpacks
-30. **Boy and girl holding gold trophy** — proud team smiling broadly after school contest
+1. **Two students studying together at library** — boy and girl sharing open textbook beside glowing lamp
+2. **Girl student riding scooter to school** — smiling student wearing helmet cruising sunny bike path
+3. **Boy student raising hand in classroom** — eager student smiling brightly beside wooden desk
+4. **Girl student reading novel under oak** — relaxed reader sitting peacefully on grassy park lawn
+5. **Boy student sketching design on whiteboard** — creative student drawing neat flowchart with blue marker
+6. **Three classmates clapping after team talk** — happy students cheering warmly beside chart display
+7. **Girl student pouring water on bean sprout** — curious biology student logging notes in spiral pad
+8. **Boy student carrying canvas gym backpack** — smiling student holding water flask and soccer ball
+9. **Students eating healthy sandwiches outdoors** — boy and girl sitting on sunny wooden school bench
+10. **Girl student adjusting telescope in lab** — focused student peering excitedly toward night sky
+11. **Boy student typing essay on laptop** — studious young man sipping tea at tidy desk
+12. **Girl student organizing colorful flashcard deck** — tidy learner sorting bright study notes on table
+13. **Two students building cardboard model house** — partners smiling while taping roof pieces neatly
+14. **Boy student checking out library novels** — happy reader carrying four stacked books calmly
+15. **Girl student wearing headphones coding cleanly** — focused learner smiling softly at glowing laptop
+16. **Students sorting clean paper in classroom** — two helpful friends placing old sheets in bin
+17. **Boy student measuring tall plant height** — curious kid holding wooden ruler beside sunny pot
+18. **Girl student smiling holding art portfolio** — creative student carrying bright painted sunset poster
+19. **Two students walking home sharing snacks** — smiling friends eating crisp apples along leafy sidewalk
+20. **Boy and girl tossing graduation caps** — happy graduates cheering proudly under sunny blue sky
+21. **Girl student taking notes on yellow pad** — focused student holding pink highlighter over textbook
+22. **Boy student playing trumpet in school band** — smiling young musician reading sheet music stand
+23. **Two students testing clean water samples** — partners wearing safety goggles inspecting glass jars
+24. **Girl student cheering crossing track finish** — active student smiling brightly raising both arms
+25. **Boy student helping classmate carry folders** — kind friend balancing neat blue binders happily
+26. **Students painting school garden wooden bench** — two kids brushing cheerful yellow paint together
+27. **Girl student looking through hallway magnifying** — curious learner inspecting butterfly display cleanly
+28. **Boy student waving from open locker** — friendly student grabbing green notebook before class
+29. **Four students standing in friendly circle** — diverse teammates stacking hands together before project
+30. **Girl and boy waving happily at bell** — smiling students stepping outside sunny brick school
 
 #### Composition Notes
 - Full standalone character, object, and scene illustrations ready for any slide
@@ -187,4 +187,4 @@ Each is a complete standalone illustration or scene matching this theme, not a f
 - Good mix of single items, friendly characters, objects, and simple scenes
 
 #### Reference Prompt
-Flat cartoon illustration set of students — smiling girl student holding textbooks, boy student typing on study laptop, two students discussing group project, girl student raising hand in class, boy student reading thick library book, three students celebrating project win, girl student writing notes with highlighter, boy student riding bike to campus, and related standalone elements. Bright modern color palette of warm orange, navy blue, sunny yellow, soft teal, and cream white. Rounded friendly cartoon shapes, clean simple shapes, smooth flat color fills without heavy texture. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.
+Flat cartoon illustration set of students — two students studying together at library, girl student riding scooter to school, boy student raising hand in classroom, girl student reading novel under oak, boy student sketching design on whiteboard, three classmates clapping after team talk, girl student pouring water on bean sprout, boy student carrying canvas gym backpack, and related standalone elements. Bright modern color palette of warm orange, navy blue, sunny yellow, soft teal, and cream white. Rounded friendly cartoon shapes, clean simple shapes, smooth flat color fills without heavy texture. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.

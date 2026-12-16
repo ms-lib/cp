@@ -150,36 +150,36 @@
 #### Elements (30)
 Each is a complete standalone illustration or scene matching this theme, not a fragment.
 
-1. **Sharpened yellow wooden pencil** — classic pencil topped with pink eraser and silver band
-2. **Open spiral lined study notebook** — clean white notebook resting flat beside blue pen
-3. **Yellow square sticky note pad** — stacked memo notes with slightly curled corner
-4. **Orange-handle sharp craft scissors** — clean metal blades slightly open ready for paper
-5. **Natural wooden twelve-inch ruler** — straight ruler marked cleanly with black measurement ticks
-6. **Trio of pastel highlighter pens** — pink, yellow, and mint markers uncapped neatly
-7. **Black metal spring binder clips** — three sturdy clips holding tidy stack of paper
-8. **Two-tone pink and blue eraser** — clean rubber school eraser beside pencil curls
-9. **Blue desktop metal paper stapler** — compact stapler resting beside tiny silver staple strip
-10. **Purple twist-up craft glue stick** — clean glue tube uncapped beside cut paper stars
-11. **Teal canvas student backpack** — tidy zippered bag ready for daily school supplies
-12. **Pastel desk cup full of pens** — ceramic holder packed with rulers, brushes, and pens
-13. **Colorful plastic paperclip chain** — red, yellow, green, and blue clips linked neatly
-14. **Bright tabbed binder index dividers** — colorful folder sheets organized cleanly in stack
-15. **Classic silver fountain ink pen** — sleek writing pen resting gracefully on open page
-16. **White plastic correction tape roller** — tidy tape mouse dispenser fixing ink mistakes cleanly
-17. **Blue three-ring hardbound study binder** — clean upright binder sitting neatly on shelf
-18. **Silver wedge pencil sharpener** — classic metal sharpener next to curled wood shaving
-19. **Pair of fine-tip black markers** — two slim drafting pens ready for neat outlining
-20. **Mint green desk tape dispenser** — compact tape holder with clean serrated edge
-21. **Clear box of colorful thumbtacks** — small desk tray holding bright bulletin board pins
-22. **Framed cork board with pinned notes** — brown cork wall board holding neat reminder cards
-23. **White envelope sealed with heart** — clean paper letter tucked neatly inside pastel envelope
-24. **Metal compass and clear protractor** — geometry drawing tools resting on graph sheet
-25. **Small pocket spiral memo notebook** — handy shirt-pocket pad tied with dark elastic band
-26. **Wooden stamp with green checkmark** — desk approval stamp hovering over checklist paper
-27. **Striped fabric zippered pencil pouch** — neat cloth stationery bag holding pens and eraser
-28. **Fanned stack of pastel craft paper** — square rainbow sheets arranged neatly on desk
-29. **Wooden flip desktop date calendar** — clean desk stand showing Monday morning card
-30. **Blue click mechanical pencil** — sleek drawing pencil beside small spare lead tube
+1. **Two sharpened pencils crossed in X** — yellow wooden pencils resting calmly over blank sheet
+2. **Open sketch diary filled with doodles** — spiral white pages covered with tiny stars and arrows
+3. **Heart-shaped pink sticky note stack** — cute desktop memo pad glued cleanly at top
+4. **Craft pinking zigzag cutting scissors** — teal-handle decorative shears beside scalloped paper edge
+5. **Clear flexible plastic thirty-cm ruler** — see-through study ruler resting over math homework
+6. **Dual-tip brush calligraphy marker pair** — pastel lavender and mint pens uncapped side by side
+7. **Colorful binder clips lined by size** — four neat metal clips clipped onto blue index folder
+8. **Cute fruit-shaped novelty school erasers** — tiny strawberry, watermelon, and banana erasers grouped
+9. **Mini pink pocket travel stapler** — cute compact stapler resting beside tiny staple box
+10. **Double-sided roller glue tape mouse** — handy pink dispenser gliding smooth adhesive line
+11. **Mustard yellow minimalist canvas rucksack** — trendy boxy student backpack with buckled front flap
+12. **Mason jar filled with colored chalk** — clear jar holding pastel chalk sticks beside duster
+13. **Silver metal clipboard holding graph sheet** — sleek clip board displaying clean geometry triangle sketch
+14. **Set of kraft brown manila folders** — three neat tabbed paper folders stacked diagonally
+15. **Glass fountain ink bottle with nib pen** — teal ink jar sitting gracefully beside dip pen
+16. **Correction pen bottle with fine tip** — slim white liquid paper bottle beside dry check
+17. **Soft pastel spiral planner with stickers** — open weekly spread decorated with colorful star stickers
+18. **Cute panda-shaped plastic pencil sharpener** — playful desk sharpener smiling beside yellow pencil
+19. **Watercolor brush pens fanned cleanly** — six bright translucent pens filled with liquid tint
+20. **Set of patterned glitter washi tapes** — three sparkling craft tape rolls stacked in pyramid
+21. **Colorful map pins stuck in globe** — bright round thumbtacks marking sunny travel spots
+22. **Desktop wire letter holder tray** — minimalist gold mesh tray holding crisp white cards
+23. **Stack of pastel thank-you gift tags** — die-cut paper labels threaded neatly with baker twine
+24. **Clear plastic protractor over angle sketch** — half-circle geometry tool measuring neat acute triangle
+25. **Tiny sticky note flag on book** — pastel arrow marker peeking cleanly out of textbook
+26. **Rolling date number stamp tool** — adjustable metal wheel stamp set for morning date
+27. **Roll-up canvas brush and pencil wrap** — tied cotton cloth organizer packed neatly with pens
+28. **Box of colorful paper reinforcement rings** — white hole-punch sticker pack beside three-ring binder
+29. **Hanging pocket wall organizer chart** — clear classroom sleeve rack holding colorful flashcards
+30. **Desk lamp shining on tidy stationery set** — warm lamp illuminating notebook, ruler, and pen cup
 
 #### Composition Notes
 - Full standalone character, object, and scene illustrations ready for any slide
@@ -187,4 +187,4 @@ Each is a complete standalone illustration or scene matching this theme, not a f
 - Good mix of single items, friendly characters, objects, and simple scenes
 
 #### Reference Prompt
-Hand-drawn brush illustration set of stationery — sharpened yellow wooden pencil, open spiral lined study notebook, yellow square sticky note pad, orange-handle sharp craft scissors, natural wooden twelve-inch ruler, trio of pastel highlighter pens, black metal spring binder clips, two-tone pink and blue eraser, and related standalone elements. Warm organic color palette of dark charcoal ink, sage green, mustard yellow, warm coral, and soft cream. Expressive hand-drawn brush linework with playful casual shapes and light flat color fills. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.
+Hand-drawn brush illustration set of stationery — two sharpened pencils crossed in x, open sketch diary filled with doodles, heart-shaped pink sticky note stack, craft pinking zigzag cutting scissors, clear flexible plastic thirty-cm ruler, dual-tip brush calligraphy marker pair, colorful binder clips lined by size, cute fruit-shaped novelty school erasers, and related standalone elements. Warm organic color palette of dark charcoal ink, sage green, mustard yellow, warm coral, and soft cream. Expressive hand-drawn brush linework with playful casual shapes and light flat color fills. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.

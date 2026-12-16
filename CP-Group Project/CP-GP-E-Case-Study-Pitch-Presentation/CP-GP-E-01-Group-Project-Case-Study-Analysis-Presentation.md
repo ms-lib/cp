@@ -145,41 +145,41 @@
 ### PAGE 11 - RESOURCE PAGE (ILLUSTRATION ELEMENTS)
 **Layout:** Resource page (Canva reusable illustration set)  
 **Visual Style:** Hand-Drawn Brush Illustration  
-**Illustration Theme:** Gym  
+**Illustration Theme:** Star Character With Many Poses  
 
 #### Elements (30)
 Each is a complete standalone illustration or scene matching this theme, not a fragment.
 
-1. **Girl lifting colorful bar weights** — happy athlete pressing light barbell overhead smoothly
-2. **Boy doing bicep curl with dumbbell** — smiling gym member lifting blue metal hand weight
-3. **Modern indoor treadmill running machine** — sleek black cardio treadmill ready beside water flask
-4. **Heavy iron gym kettlebell weight** — matte black round kettlebell with sturdy wide handle
-5. **Row of chrome dumbbells on rack** — neat three-tier weight rack lined cleanly by size
-6. **Rolled foam yoga mat and towel** — teal fitness mat resting beside clean cotton sweat towel
-7. **Indoor stationary exercise spin bike** — sleek black cycling bike fitted with front display
-8. **Large blue inflatable stability gym ball** — bouncy workout ball resting calmly on studio floor
-9. **Wooden plyometric jump exercise box** — sturdy gym step box marked neatly with height numbers
-10. **Pair of padded weightlifting gym gloves** — black fingerless training grips lying flat side by side
-11. **Heavy braided black gym battle ropes** — thick coiled fitness ropes ready along studio turf
-12. **Shaker bottle filled with protein shake** — sleek black gym mixer flask beside orange scoop
-13. **Pull-up steel doorway fitness bar** — sturdy black workout bar mounted neatly with foam grips
-14. **Girl stretching happily in yoga plank** — calm fitness trainer holding strong steady plank pose
-15. **Boy skipping fast with jump rope** — energetic athlete jumping smoothly in athletic sneakers
-16. **Canvas navy gym duffle locker bag** — packed workout bag holding water bottle and towel
-17. **Wall-mounted digital gym timer clock** — bright red LED round timer counting workout intervals
-18. **Pair of colorful squat weight plates** — red and blue round rubber bumper plates leaning neatly
-19. **Soft blue foam muscle roller cylinder** — textured recovery roller resting on wooden gym floor
-20. **Colorful stretchy fabric resistance bands** — three pastel exercise loop bands stacked cleanly
-21. **Digital body scale showing green check** — clean glass bathroom fitness scale on tiled floor
-22. **Rowing machine set cleanly on floor** — sleek indoor rower ready for full-body cardio
-23. **Boy wiping brow with clean towel** — smiling athlete holding water bottle after workout
-24. **Healthy grilled chicken salad meal box** — tidy gym prep container packed with greens and grains
-25. **Locker room bench with padlock key** — clean wooden bench beside numbered metal gym lockers
-26. **Wireless sport earbuds in charge case** — sleek sweat-proof workout earphones resting cleanly open
-27. **Punching heavy gym bag hanging straight** — sturdy black boxing bag suspended from ceiling hook
-28. **Step aerobics bench riser platform** — pastel teal step deck resting solidly on rubber feet
-29. **Wooden gymnastic rings hanging down** — pair of smooth hanging gym rings on nylon straps
-30. **Girl cheering high-five after workout** — happy friends smiling together holding gym bottles
+1. **Star character popping out of gift box** — surprised golden star jumping from ribbon-tied box
+2. **Star buddy surfing smooth turquoise wave** — cool star balancing cheerfully on bright red surfboard
+3. **Star character holding steaming cocoa mug** — cozy star wearing knitted beanie sipping warm drink
+4. **Star buddy sweeping leaves with broom** — helpful star tidying autumn porch calmly smiling
+5. **Star character holding glowing flashlight beam** — curious explorer star lighting dark forest trail
+6. **Star buddy flying red diamond kite** — happy star running joyfully across windy green meadow
+7. **Star character writing notes on chalkboard** — teacher star drawing simple sun and flower diagram
+8. **Star buddy eating healthy green salad bowl** — cheerful star holding fork beside fresh veggie bowl
+9. **Star character juggling three shiny apples** — playful star tossing crisp fruit cleanly overhead
+10. **Star buddy wearing snorkel and swim fins** — adventurous star waving underwater beside tiny fish
+11. **Star character sitting cross-legged meditating** — calm golden star breathing peacefully with closed eyes
+12. **Star buddy holding cardboard megaphone smiling** — proud announcer star waving green team pennant
+13. **Star character packing colorful travel suitcase** — ready star folding bright shirts into open luggage
+14. **Star buddy fixing toy robot with wrench** — clever star tightening tiny bolt calmly smiling
+15. **Star character splashing in backyard pool** — happy star floating comfortably on pink donut ring
+16. **Star buddy holding fresh bunch of daisies** — sweet star offering cheerful flowers with warm smile
+17. **Star character playing video game controller** — focused star leaning forward on cozy beanbag chair
+18. **Star buddy riding yellow school bus** — smiling star waving happily out of bus window
+19. **Star character building tall wooden blocks** — playful star stacking colorful blocks on soft rug
+20. **Star buddy holding umbrella over kitten** — kind star sheltering tiny orange cat from raindrops
+21. **Star character wearing white chef toque** — proud star tossing crisp golden pancake in skillet
+22. **Star buddy checking shiny pocket stopwatch** — punctual star pointing cleanly at tidy schedule card
+23. **Star character sailing tiny wooden boat** — happy star waving captain hat over blue ripples
+24. **Star buddy sliding down playground slide** — joyful star throwing arms open wide smiling
+25. **Star character peeking from behind door** — shy cute star greeting friends with gentle wave
+26. **Star buddy holding open treasure map** — adventurous star wearing explorer hat pointing ahead
+27. **Star character knitting warm striped scarf** — cozy star sitting peacefully with yarn balls nearby
+28. **Star buddy balancing stack of pancakes** — hungry star holding syrup bottle grinning happily
+29. **Star character holding glowing lantern night** — calm star lighting stone pathway under starry sky
+30. **Two star buddies shaking hands warmly** — friendly golden stars celebrating fair teamwork together
 
 #### Composition Notes
 - Full standalone character, object, and scene illustrations ready for any slide
@@ -187,4 +187,4 @@ Each is a complete standalone illustration or scene matching this theme, not a f
 - Good mix of single items, friendly characters, objects, and simple scenes
 
 #### Reference Prompt
-Hand-drawn brush illustration set of gym — girl lifting colorful bar weights, boy doing bicep curl with dumbbell, modern indoor treadmill running machine, heavy iron gym kettlebell weight, row of chrome dumbbells on rack, rolled foam yoga mat and towel, indoor stationary exercise spin bike, large blue inflatable stability gym ball, and related standalone elements. Warm organic color palette of dark charcoal ink, sage green, mustard yellow, warm coral, and soft cream. Expressive hand-drawn brush linework with playful casual shapes and light flat color fills. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.
+Hand-drawn brush illustration set of star character with many poses — star character popping out of gift box, star buddy surfing smooth turquoise wave, star character holding steaming cocoa mug, star buddy sweeping leaves with broom, star character holding glowing flashlight beam, star buddy flying red diamond kite, star character writing notes on chalkboard, star buddy eating healthy green salad bowl, and related standalone elements. Warm organic color palette of dark charcoal ink, sage green, mustard yellow, warm coral, and soft cream. Expressive hand-drawn brush linework with playful casual shapes and light flat color fills. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.

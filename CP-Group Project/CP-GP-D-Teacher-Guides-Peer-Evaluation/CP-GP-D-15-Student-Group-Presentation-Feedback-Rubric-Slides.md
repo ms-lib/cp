@@ -145,41 +145,41 @@
 ### PAGE 11 - RESOURCE PAGE (ILLUSTRATION ELEMENTS)
 **Layout:** Resource page (Canva reusable illustration set)  
 **Visual Style:** Hand-Drawn Brush Illustration  
-**Illustration Theme:** Gaming  
+**Illustration Theme:** Animals  
 
 #### Elements (30)
 Each is a complete standalone illustration or scene matching this theme, not a fragment.
 
-1. **Modern black wireless game controller** — ergonomic console gamepad showing bright colored buttons
-2. **Retro handheld pixel pocket console** — cute pastel portable game boy displaying smiling star
-3. **Glowing RGB gaming over-ear headset** — sleek mic headset glowing neatly with teal accents
-4. **Classic arcade cabinet machine glowing** — colorful coin-op arcade unit showing joystick and screen
-5. **Gaming desktop monitor and keyboard** — clean desk setup with glowing mechanical keyboard and mouse
-6. **Sleek white modern home game console** — tall curved console standing neatly beside matching controller
-7. **Cozy ergonomic gaming desk chair** — sporty black-and-orange padded chair ready for long play
-8. **Shiny white virtual reality headset** — sleek VR goggles resting neatly beside motion controllers
-9. **Set of colorful polyhedral tabletop dice** — bright red and purple gaming dice scattered cleanly
-10. **Classic wooden chess king and pawn** — carved white and dark game pieces on checkered square
-11. **Pixelated red video game heart icon** — retro square-block heart glowing brightly for extra life
-12. **Shiny gold pixelated game coin** — floating retro arcade coin spinning brightly in air
-13. **Boy wearing headset playing controller** — happy gamer leaning forward smiling warmly at screen
-14. **Girl playing cozy handheld console** — smiling player relaxing on beanbag holding portable game
-15. **Blue racing steering wheel controller** — sim racing wheel and pedals set cleanly on stand
-16. **Tabletop board game card and tokens** — colorful game path board with wooden player pieces
-17. **Retro green monochrome arcade joystick** — classic single-stick controller with bright red top ball
-18. **Golden pixelated winner trophy cup** — shiny digital achievement cup sparkling cleanly
-19. **Handheld Nintendo-style dual-joypad console** — wide screen console framed with red and blue grips
-20. **Snack bowl and soda beside controller** — bowl of salty popcorn ready next to game pad
-21. **Pixel treasure chest opening coins** — cute wooden game chest overflowing cleanly with gems
-22. **Glowing neon speech bubble saying GG** — bright game chat icon floating playfully with stars
-23. **Portable external SSD game drive** — sleek black pocket storage unit beside USB cable
-24. **Colorful stacked game cartridge set** — three retro plastic game carts resting neatly upright
-25. **Two friends sitting on couch gaming** — happy duo holding wireless controllers cheering together
-26. **Blue mana potion game flask icon** — cute round glass bottle glowing softly with blue elixir
-27. **Pixel shield and wooden board badge** — clean retro game crest icon decorated with gold star
-28. **Glowing neon play button controller badge** — round gaming emblem combining joystick and star
-29. **Cat sleeping peacefully on game desk** — cozy orange kitten curled beside mechanical keyboard
-30. **Stopwatch speedrun timer icon glowing** — sleek digital timer counting fast personal record
+1. **Black tuxedo cat sleeping on bookshelf** — cozy cat curled tightly atop colorful stacked books
+2. **Fluffy poodle dog wearing red bandana** — cheerful curly pup sitting proudly on front porch
+3. **Panda hugging bright green bamboo stalk** — smiling bear climbing cheerfully up thick leafy stem
+4. **Sleeping red fox curled under pine** — cozy woodland fox wrapping fluffy tail over nose
+5. **White rabbit hopping across flower patch** — happy bunny leaping high over yellow buttercups
+6. **Koala munching fresh eucalyptus leaf sprig** — calm gray koala chewing green leaves slowly
+7. **Polar bear cub sliding on snowbank** — cute fluffy white cub playing happily in crisp snow
+8. **Lion cub chasing yellow butterfly gently** — playful small cat batting paws at fluttering insect
+9. **Emperor penguin wearing warm striped scarf** — cute chilly penguin standing cheerfully beside snowman
+10. **Baby owlet peeking from tree hollow** — fluffy round owl chick blinking big golden eyes
+11. **Frog wearing tiny leaf rain umbrella** — cute green frog staying dry beside pond droplets
+12. **Duckling splashing happily in mud puddle** — cheerful yellow duck flapping tiny wings in rain
+13. **Giraffe bending long neck to drink** — spotted tall giraffe sipping calmly from clear pool
+14. **Baby elephant splashing joyfully in puddle** — playful gray calf spraying water over sunny grass
+15. **Two friendly tigers walking side by side** — striped forest cats strolling calmly through bamboo grove
+16. **Fluffy alpaca smiling with long neck** — cute cream llama wearing colorful woven tassel collar
+17. **Hedgehog curled tightly into spiky ball** — cozy little creature resting safely among autumn leaves
+18. **Chipmunk stuffing cheeks with tiny nuts** — cute striped ground squirrel sitting near walnut shells
+19. **Three little piglets sleeping on straw** — cozy pink baby pigs napping peacefully together
+20. **Goat kid standing proudly on hay bale** — playful white baby goat wagging short tail happily
+21. **Toucan bird with bright orange beak** — colorful rainforest bird perched calmly on tropical limb
+22. **Sea otter holding small crab friend** — happy brown otter waving from calm blue bay
+23. **Flamingo standing gracefully on one leg** — bright pink bird balanced peacefully in shallow lagoon
+24. **Brown donkey wearing flower wreath crown** — gentle smiling farm donkey standing in sunny pasture
+25. **Kangaroo carrying cute joey in pouch** — friendly brown mama hopping smoothly across grassy plain
+26. **Slow green sloth hanging upside down** — smiling sleepy sloth hugging mossy tree branch
+27. **Woodpecker tapping rhythmic oak tree trunk** — spotted red-headed bird perched vertically on bark
+28. **Cute beaver carrying wooden twig dam** — busy brown beaver paddling smoothly across forest pond
+29. **Orange goldfish blowing tiny water bubbles** — bright round fish swimming happily in clear pond
+30. **Spotted Dalmatian puppy waving front paw** — cheerful black-and-white dog sitting calmly by hydrant
 
 #### Composition Notes
 - Full standalone character, object, and scene illustrations ready for any slide
@@ -187,4 +187,4 @@ Each is a complete standalone illustration or scene matching this theme, not a f
 - Good mix of single items, friendly characters, objects, and simple scenes
 
 #### Reference Prompt
-Hand-drawn brush illustration set of gaming — modern black wireless game controller, retro handheld pixel pocket console, glowing rgb gaming over-ear headset, classic arcade cabinet machine glowing, gaming desktop monitor and keyboard, sleek white modern home game console, cozy ergonomic gaming desk chair, shiny white virtual reality headset, and related standalone elements. Warm organic color palette of dark charcoal ink, sage green, mustard yellow, warm coral, and soft cream. Expressive hand-drawn brush linework with playful casual shapes and light flat color fills. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.
+Hand-drawn brush illustration set of animals — black tuxedo cat sleeping on bookshelf, fluffy poodle dog wearing red bandana, panda hugging bright green bamboo stalk, sleeping red fox curled under pine, white rabbit hopping across flower patch, koala munching fresh eucalyptus leaf sprig, polar bear cub sliding on snowbank, lion cub chasing yellow butterfly gently, and related standalone elements. Warm organic color palette of dark charcoal ink, sage green, mustard yellow, warm coral, and soft cream. Expressive hand-drawn brush linework with playful casual shapes and light flat color fills. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.

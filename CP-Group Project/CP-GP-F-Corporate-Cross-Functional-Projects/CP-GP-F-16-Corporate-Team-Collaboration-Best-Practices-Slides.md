@@ -145,41 +145,41 @@
 ### PAGE 11 - RESOURCE PAGE (ILLUSTRATION ELEMENTS)
 **Layout:** Resource page (Canva reusable illustration set)  
 **Visual Style:** Hand-Drawn Brush Illustration  
-**Illustration Theme:** Baby & Nursery  
+**Illustration Theme:** Travel  
 
 #### Elements (30)
 Each is a complete standalone illustration or scene matching this theme, not a fragment.
 
-1. **White wooden baby crib with mobile** — cozy nursery bed hung gently with dangling clouds
-2. **Cute yellow plastic rubber bath ducky** — smiling squeaky duck floating cleanly in bubble bath
-3. **Pastel striped wooden stacking rings** — classic colorful ring pyramid toy standing upright
-4. **Clear baby feeding milk bottle** — warm formula bottle marked cleanly with ounce ticks
-5. **Soft pastel silicone baby pacifier** — cute rounded soother resting beside embroidered bib
-6. **Cozy striped cotton baby onesie** — tiny short-sleeve infant romper hanging on small hanger
-7. **Plush brown teddy bear smiling** — soft stuffed bear wearing neat satin ribbon bow
-8. **Four-wheel mint green baby stroller** — modern folding pushchair shaded by clean curved canopy
-9. **Wooden rocking horse toy in nursery** — classic painted toy pony resting gently on curved rails
-10. **Colorful alphabet wooden toy blocks** — three pastel wooden cubes showing clean A, B, C letters
-11. **Soft quilted cotton baby bib** — pastel bear-printed feeding bib with snap strap
-12. **Cute pink pastel baby rattle shaker** — smooth ring rattle holding tiny colorful beads inside
-13. **Warm folded knit baby booties pair** — tiny cream knitted socks topped with fluffy pom-poms
-14. **White wooden nursery changing table** — tidy dresser topped with soft pad and diapers
-15. **Soft pastel cloud mobile hanging** — hanging felt clouds, moon, and stars swaying gently
-16. **Wooden baby high dining chair** — clean seat fitted with pastel tray and bowl
-17. **Warm baby food jar and soft spoon** — tiny apple puree jar beside rubber-tipped feeding spoon
-18. **Soft pastel hooded bear bath towel** — fluffy cotton towel folded neatly with cute ears
-19. **Baby sleeping peacefully on cloud pillow** — sweet infant napping calmly under warm knitted blanket
-20. **Stack of clean folded white diapers** — tidy nursery pile beside gentle baby wipe box
-21. **Wooden xylophone musical nursery toy** — colorful rainbow bars resting beside safe round mallet
-22. **Tiny round baby brush and comb** — soft natural bristle brush resting beside smooth comb
-23. **Board picture book with smiling sun** — thick sturdy baby book open on cozy nursery rug
-24. **Cute glowing star nursery night lamp** — warm dim bedside light comforting peaceful bedtime
-25. **Woven cotton nursery toy storage basket** — round rope basket overflowing softly with plush toys
-26. **Smiling baby crawling on colorful playmat** — happy infant reaching playfully toward soft fabric ball
-27. **Soft pastel knitted baby beanie hat** — cozy ribbed cap topped cleanly with fluffy yarn puff
-28. **Tiny yellow push-along wooden duck** — classic pull-cord toddler toy on smooth wooden wheels
-29. **Cozy pastel armchair for feeding** — comfortable rocking nursery chair beside soft footstool
-30. **Hanging wall bunting of pastel stars** — delicate felt garland brightening soft cream nursery wall
+1. **Two stacked pastel suitcases with ribbon** — pink and cream rolling bags waiting neatly by door
+2. **Paper airplane flying out of passport** — playful folded jet soaring from stamped blue booklet
+3. **Luggage scale weighing packed travel bag** — handy digital hook checking suitcase weight cleanly
+4. **Retro polaroid photos spread beside map** — three instant snapshots clipped neatly onto paper route
+5. **Leather camera bag with extra lens** — padded messenger case holding black camera and strap
+6. **Beach towel spread beside colorful snorkel** — striped summer mat resting next to mask and fins
+7. **Stamped airmail postcard with tiny plane** — vintage striped blue-and-red letter ready to send
+8. **Foldable travel umbrella beside rain boots** — compact teal pocket umbrella ready for sudden showers
+9. **Clear travel toiletry pouch with mini bottles** — zipped TSA bag holding neat shampoo and toothbrush
+10. **Blue double-decker boat cruising harbor bay** — happy tourists waving from sunny top deck railing
+11. **Wooden chalet cabin in snowy Alps** — cozy mountain lodge glowing warmly beneath stars
+12. **Lighthouse standing tall on rocky cliff** — striped red-and-white coastal beacon overlooking ocean
+13. **Bunk train sleeper compartment window view** — cozy overnight rail cabin gliding past starry pines
+14. **Digital tablet displaying clean flight schedule** — screen showing green on-time departure gate icon
+15. **Woven market straw bag with postcards** — sunny summer tote packed with sun hat and novel
+16. **Reusable collapsible silicone water bottle** — handy clip flask fastened cleanly to travel daypack
+17. **Signpost pointing mileage to world cities** — tall wooden post showing colorful painted distance arrows
+18. **Boy snapping sunrise photo from mountain** — traveler holding camera cleanly on rocky lookout
+19. **Girl rolling yellow suitcase through airport** — cheerful traveler holding iced coffee and boarding pass
+20. **Two friends riding rental bikes abroad** — smiling travelers cycling calmly past sunny harbor stalls
+21. **Hot air balloon basket tied cleanly** — wicker passenger basket glowing softly under burner flame
+22. **Door hanger sign saying exploring today** — cute yellow hotel knob card decorated with sun
+23. **Foreign phrasebook pocket dictionary notebook** — neat colorful booklet resting beside yellow highlighter
+24. **Trolley cart piled high with trunks** — classic brass airport hotel cart ready in lobby
+25. **Golden Gate style red suspension bridge** — tall red steel towers spanning calm blue bay
+26. **Ancient stone pyramid under bright sun** — warm golden sand dunes beside friendly resting camel
+27. **Colorful canal houses lined by river** — narrow pastel gables reflecting softly in calm water
+28. **Snowy mountain gondola over pine woods** — bright yellow ski cabin gliding smoothly up slope
+29. **Glass snow globe showing tropical palm** — tiny sandy beach scene inside clear souvenir dome
+30. **Boarding gate arch welcoming smiling travelers** — clean airport sign pointing happily toward bright plane
 
 #### Composition Notes
 - Full standalone character, object, and scene illustrations ready for any slide
@@ -187,4 +187,4 @@ Each is a complete standalone illustration or scene matching this theme, not a f
 - Good mix of single items, friendly characters, objects, and simple scenes
 
 #### Reference Prompt
-Hand-drawn brush illustration set of baby & nursery — white wooden baby crib with mobile, cute yellow plastic rubber bath ducky, pastel striped wooden stacking rings, clear baby feeding milk bottle, soft pastel silicone baby pacifier, cozy striped cotton baby onesie, plush brown teddy bear smiling, four-wheel mint green baby stroller, and related standalone elements. Warm organic color palette of dark charcoal ink, sage green, mustard yellow, warm coral, and soft cream. Expressive hand-drawn brush linework with playful casual shapes and light flat color fills. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.
+Hand-drawn brush illustration set of travel — two stacked pastel suitcases with ribbon, paper airplane flying out of passport, luggage scale weighing packed travel bag, retro polaroid photos spread beside map, leather camera bag with extra lens, beach towel spread beside colorful snorkel, stamped airmail postcard with tiny plane, foldable travel umbrella beside rain boots, and related standalone elements. Warm organic color palette of dark charcoal ink, sage green, mustard yellow, warm coral, and soft cream. Expressive hand-drawn brush linework with playful casual shapes and light flat color fills. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.

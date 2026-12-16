@@ -145,41 +145,41 @@
 ### PAGE 11 - RESOURCE PAGE (ILLUSTRATION ELEMENTS)
 **Layout:** Resource page (Canva reusable illustration set)  
 **Visual Style:** Flat Cartoon Illustration  
-**Illustration Theme:** Sea Life  
+**Illustration Theme:** Picnic  
 
 #### Elements (30)
 Each is a complete standalone illustration or scene matching this theme, not a fragment.
 
-1. **Gentle olive sea turtle swimming** — graceful turtle gliding smoothly over sandy ocean floor
-2. **Two blue humpback whales gliding** — big mother whale and tiny calf swimming cleanly together
-3. **Orange clownfish peeking from coral** — bright striped fish hiding playfully in pink sea anemone
-4. **Three gray dolphins leaping waves** — joyful dolphins arcing cleanly above sparkling blue water
-5. **Purple friendly octopus waving arms** — cute spotted octopus floating calmly beside seashells
-6. **Bright orange five-arm starfish** — textured sea star resting peacefully on clean rock
-7. **Smiling red beach crab walking** — cute crab scuttling sideways past spiral shell
-8. **Translucent pink moon jellyfish floating** — graceful ocean jelly drifting smoothly with soft ribbons
-9. **Tiny yellow seahorse holding kelp** — cute sea horse curling tail around green seaweed
-10. **Colorful coral reef underwater garden** — branching corals sheltering tiny bright tropical fish
-11. **Playful brown harbor seal waving** — cute spotted seal balancing gently on coastal rock
-12. **Flat blue spotted manta ray gliding** — graceful wide sea ray flying through clear water
-13. **Pink spiral conch seashell and pearl** — smooth ocean shell sitting beside tiny shiny white pearl
-14. **Friendly blue hammerhead shark swimming** — sleek ocean shark gliding calmly across deep water
-15. **School of tiny silver fish swimming** — five little shiny fish moving together in wave
-16. **Green swaying underwater kelp forest** — tall golden-green sea fronds dancing in calm current
-17. **Spiky round yellow pufferfish inflated** — cute surprised ocean fish floating with tiny fins
-18. **White seagull perched on harbor post** — coastal seabird watching calm blue waves cheerfully
-19. **Green sea grass meadow underwater** — lush ocean floor grass sheltering tiny striped fish
-20. **Red spiky lobster walking ocean floor** — clean coastal lobster stepping past mossy seabed stone
-21. **Snorkeler floating gently above reef** — swimmer watching colorful fish through clear blue mask
-22. **Plump walrus resting on cool rock** — friendly whiskered sea animal sunning near waves
-23. **Glowing blue bioluminescent wave swirl** — sparkling night ocean ripples glowing softly
-24. **Tiny hermit crab inside striped shell** — cute little crab peeking cautiously from snail home
-25. **Bright yellow angel fish swimming** — flat striped reef fish gliding beside sea fan
-26. **Two sea otters holding paws afloat** — happy brown otters drifting together in kelp bed
-27. **Rocky tidal pool with shells** — clear shallow beach pool holding starfish and anemones
-28. **Blue swordfish leaping cleanly up** — sleek fast ocean fish arcing smoothly above water
-29. **Pelican gliding low over turquoise bay** — wide-winged coastal bird skimming peacefully over waves
-30. **Sunken wooden chest beside coral** — cute cartoon treasure box surrounded by curious fish
+1. **Warm mustard plaid blanket on hill** — cozy fringed outdoor quilt spread smoothly over wildflowers
+2. **Canvas insulated picnic tote bag open** — clean teal carry bag holding bottles and food containers
+3. **Wrapped brown parchment paper sandwich halves** — deli wraps tied cleanly with red-and-white butcher twine
+4. **Boy playing ukulele under oak tree** — happy picnicker strumming chords beside resting puppy
+5. **Cup of cubed pineapple and kiwi** — chilled bright yellow and green fruit cup outdoors
+6. **Pitcher of sparkling pink berry punch** — tall glass jug dotted with floating raspberries and ice
+7. **Paper cone of sweet blueberry yogurt** — cool swirled treat resting beside waffle biscuit
+8. **Baguette slices topped with tomato basil** — fresh bruschetta rounds arranged cleanly on wood board
+9. **Canvas beverage sleeve holding cold soda** — pastel striped drink wrap standing beside open cooler
+10. **Grandparents smiling with kids at picnic** — multi-generation family enjoying sunny lunch together
+11. **Basket of warm glazed cinnamon rolls** — sweet swirled bakery treats tucked in soft cloth
+12. **Box of colorful French pastel macarons** — open ribbon box displaying six dainty picnic cookies
+13. **Bluetooth speaker playing tunes on mat** — compact blue speaker pulsing gently with music notes
+14. **Pop-up shade canopy over park grass** — breezy open-sided white tent shading lunch table cleanly
+15. **Clear bento box filled with sushi** — colorful maki rolls and edamame packed for park
+16. **Polaroid camera resting beside sunglasses** — instant film camera sitting on striped picnic towel
+17. **White bunny sniffing dandelion near blanket** — cute wild rabbit peeking softly from tall clover
+18. **Boy flying yellow dragon kite outdoors** — happy kid holding spool watching kite soar high
+19. **Bowl of crunchy trail mix nuts** — healthy mix of almonds, pretzels, and dried cranberries
+20. **Two enamel mugs clinking warm cocoa** — speckled outdoor cups cheering gently over crisp air
+21. **Vintage silver spoon beside honey jar** — tiny sweet jar resting neatly next to tea cup
+22. **Fresh sliced mango halves on platter** — bright golden fruit cheeks ready beside bamboo forks
+23. **Orange butterfly landing on picnic hat** — pretty monarch resting gently on woven straw brim
+24. **Two striped sling beach chairs open** — comfy wooden folding seats angled calmly toward lake
+25. **Binoculars and bird book on mat** — outdoor explorer tools resting cleanly beside apple
+26. **Mason jar solar lanterns glowing dusk** — three glowing glass jars lighting cozy evening blanket
+27. **Tin box holding homemade fudge brownies** — neatly cut chocolate squares resting on wax paper
+28. **Friends clinking cold melon cups together** — three hands cheering chilled cups in warm sunshine
+29. **Tray of fresh spring rolls dipping** — colorful rice wraps resting beside small peanut sauce
+30. **Bicycle with picnic basket strapped front** — classic green bike packed neatly for park lunch
 
 #### Composition Notes
 - Full standalone character, object, and scene illustrations ready for any slide
@@ -187,4 +187,4 @@ Each is a complete standalone illustration or scene matching this theme, not a f
 - Good mix of single items, friendly characters, objects, and simple scenes
 
 #### Reference Prompt
-Flat cartoon illustration set of sea life — gentle olive sea turtle swimming, two blue humpback whales gliding, orange clownfish peeking from coral, three gray dolphins leaping waves, purple friendly octopus waving arms, bright orange five-arm starfish, smiling red beach crab walking, translucent pink moon jellyfish floating, and related standalone elements. Bright modern color palette of warm orange, navy blue, sunny yellow, soft teal, and cream white. Rounded friendly cartoon shapes, clean simple shapes, smooth flat color fills without heavy texture. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.
+Flat cartoon illustration set of picnic — warm mustard plaid blanket on hill, canvas insulated picnic tote bag open, wrapped brown parchment paper sandwich halves, boy playing ukulele under oak tree, cup of cubed pineapple and kiwi, pitcher of sparkling pink berry punch, paper cone of sweet blueberry yogurt, baguette slices topped with tomato basil, and related standalone elements. Bright modern color palette of warm orange, navy blue, sunny yellow, soft teal, and cream white. Rounded friendly cartoon shapes, clean simple shapes, smooth flat color fills without heavy texture. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.

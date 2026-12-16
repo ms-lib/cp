@@ -145,41 +145,41 @@
 ### PAGE 11 - RESOURCE PAGE (ILLUSTRATION ELEMENTS)
 **Layout:** Resource page (Canva reusable illustration set)  
 **Visual Style:** Hand-Drawn Brush Illustration  
-**Illustration Theme:** Animals  
+**Illustration Theme:** Library & Reading  
 
 #### Elements (30)
 Each is a complete standalone illustration or scene matching this theme, not a fragment.
 
-1. **Sitting orange tabby kitten** — cute striped cat tilting head with curled tail
-2. **Happy golden puppy with blue collar** — friendly dog sitting calmly wagging fluffy tail
-3. **Chubby panda chewing green bamboo** — black and white bear sitting happily with bamboo
-4. **Clever red fox curled softly** — woodland fox with fluffy white-tipped tail smiling
-5. **Fluffy white bunny holding carrot** — sweet long-eared rabbit nibbling orange carrot
-6. **Sleepy gray koala hugging branch** — round koala resting peacefully on green tree limb
-7. **Friendly brown bear waving paw** — smiling forest bear standing calmly on green grass
-8. **Playful baby lion cub sitting** — cute yellow cub with fluffy orange mane smiling
-9. **Emperor penguin sliding on belly** — cute black-and-white bird waving tiny flippers
-10. **Wise brown owl perched at night** — big-eyed owl resting calmly under crescent moon
-11. **Green frog sitting on lily pad** — smiling pond frog next to soft pink flower
-12. **Yellow baby duckling swimming gently** — tiny duck paddling peacefully through blue ripples
-13. **Tall spotted giraffe reaching leaves** — friendly long-necked giraffe munching green treetop
-14. **Baby gray elephant spraying water** — happy little elephant lifting trunk with water drops
-15. **Playful striped orange tiger cub** — cute tiger peeking happily out of tall grass
-16. **Fluffy white sheep on green hill** — gentle woolly lamb smiling softly in meadow
-17. **Tiny hedgehog carrying red apple** — cute prickly woodland friend walking with apple
-18. **Squirrel holding big brown acorn** — fluffy-tailed squirrel sitting upright on wooden log
-19. **Pink piglet smiling happily** — cute curly-tailed piglet waving little trotters
-20. **Spotted dairy cow eating clover** — gentle black-and-white cow standing in sunny field
-21. **Colorful macaw parrot on swing** — bright red and blue bird smiling on perch
-22. **Brown sea otter floating on back** — playful otter balancing smooth seashell on tummy
-23. **Gentle white swan gliding on pond** — graceful bird curving long neck over calm water
-24. **Happy brown horse running freely** — strong friendly horse galloping across green meadow
-25. **Cute striped black-and-white zebra** — friendly zebra standing tall flicking tail calmly
-26. **Smiling baby turtle peeking out** — green box turtle poking head from patterned shell
-27. **Little deer fawn in flower meadow** — spotted young deer standing gently beside daisies
-28. **Fluffy red squirrel peeking from tree** — cute woodland squirrel looking out of oak hollow
-29. **Sleepy orange cat curled in basket** — cozy kitten napping peacefully on soft blanket
-30. **Tiny yellow canary singing on branch** — cheerful songbird perched on spring twig
+1. **Tall wooden bookshelf packed with books** — neat three-shelf bookcase holding colorful hardcover spines
+2. **Open hardcover storybook with bookmark** — bright open novel marked cleanly with red ribbon
+3. **Stack of five colorful library books** — blue, yellow, red, green, and orange books piled neatly
+4. **Girl reading calmly in cozy armchair** — smiling student relaxing with open book and glasses
+5. **Boy sitting on floor reading book** — curious reader perched cheerfully on soft round cushion
+6. **Round wire-frame reading glasses case** — classic reading glasses resting beside cloth case
+7. **Warm green banker library desk lamp** — cozy brass study lamp shining softly over reading table
+8. **Laminated student library borrower card** — neat pastel card stamped with tidy due-date box
+9. **Rolling wooden library book cart** — two-tier book trolley filled neatly with returned novels
+10. **Pressed flower ribbon paper bookmark** — pretty decorated paper bookmark tucked inside book pages
+11. **Quiet reading corner beanbag pillow** — comfy teal beanbag chair sitting beside small lamp
+12. **Open thick illustrated encyclopedia book** — large study volume showing clean map and leaf diagrams
+13. **Two classmates whispering at study table** — friends sharing notes quietly beside stacked books
+14. **Wooden bookends holding upright novels** — pair of cute owl bookends framing neat book row
+15. **Cozy mug of tea beside open novel** — warm ceramic cup resting calmly beside afternoon book
+16. **Library return drop slot wooden box** — tidy wooden counter box receiving returned storybooks
+17. **Tall wooden library rolling step stool** — sturdy round library stool resting near high shelf
+18. **Girl carrying four borrowed library books** — happy reader hugging tall colorful book stack
+19. **Spiral reading log notebook and pen** — tidy journal tracking favorite books read this month
+20. **Vintage pocket magnifying glass on page** — brass reading lens lying gently across small print
+21. **Stack of colorful comic graphic novels** — bright thin books stacked playfully on library table
+22. **Desktop globe beside dictionary stand** — blue classroom world globe next to thick dictionary
+23. **Potted green fern on library windowsill** — sunny leafy plant brightening quiet reading nook
+24. **Wall poster reading opens new worlds** — colorful framed banner hanging cleanly over shelves
+25. **Laptop and headphones at study carrel** — quiet library desk setup for online book research
+26. **Wooden tray of alphabet index cards** — retro library card box organized neatly with tabs
+27. **Two kids sharing giant picture book** — siblings sitting side by side pointing at illustrations
+28. **Canvas library tote bag with books** — sturdy cotton book bag stuffed cleanly with novels
+29. **Soft knit blanket folded on reading bench** — warm plaid throw resting beside sunny window seat
+30. **Librarian scanning barcode on book** — friendly helper checking out books with happy smile
 
 #### Composition Notes
 - Full standalone character, object, and scene illustrations ready for any slide
@@ -187,4 +187,4 @@ Each is a complete standalone illustration or scene matching this theme, not a f
 - Good mix of single items, friendly characters, objects, and simple scenes
 
 #### Reference Prompt
-Hand-drawn brush illustration set of animals — sitting orange tabby kitten, happy golden puppy with blue collar, chubby panda chewing green bamboo, clever red fox curled softly, fluffy white bunny holding carrot, sleepy gray koala hugging branch, friendly brown bear waving paw, playful baby lion cub sitting, and related standalone elements. Warm organic color palette of dark charcoal ink, sage green, mustard yellow, warm coral, and soft cream. Expressive hand-drawn brush linework with playful casual shapes and light flat color fills. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.
+Hand-drawn brush illustration set of library & reading — tall wooden bookshelf packed with books, open hardcover storybook with bookmark, stack of five colorful library books, girl reading calmly in cozy armchair, boy sitting on floor reading book, round wire-frame reading glasses case, warm green banker library desk lamp, laminated student library borrower card, and related standalone elements. Warm organic color palette of dark charcoal ink, sage green, mustard yellow, warm coral, and soft cream. Expressive hand-drawn brush linework with playful casual shapes and light flat color fills. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.

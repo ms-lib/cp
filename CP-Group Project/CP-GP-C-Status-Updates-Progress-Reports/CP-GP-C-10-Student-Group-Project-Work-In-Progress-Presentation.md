@@ -145,41 +145,41 @@
 ### PAGE 11 - RESOURCE PAGE (ILLUSTRATION ELEMENTS)
 **Layout:** Resource page (Canva reusable illustration set)  
 **Visual Style:** Hand-Drawn Brush Illustration  
-**Illustration Theme:** Wedding  
+**Illustration Theme:** Birthday Party  
 
 #### Elements (30)
 Each is a complete standalone illustration or scene matching this theme, not a fragment.
 
-1. **Happy bride and groom holding hands** — smiling couple standing together in white gown and suit
-2. **Pair of shiny gold wedding rings** — two interlocked golden bands sparkling softly together
-3. **Floral wooden wedding arch with roses** — graceful ceremony arch draped with white and pink blooms
-4. **Three-tier white frosted wedding cake** — elegant floral cake topped cleanly with tiny gold topper
-5. **Hand-tied white rose bridal bouquet** — fresh white roses and eucalyptus wrapped in satin ribbon
-6. **Two champagne flutes toasting cheers** — crystal celebration glasses clinking softly with tiny bubbles
-7. **Folded cream wedding invitation envelope** — elegant card sealed neatly with wax gold stamp
-8. **Classic vintage white wedding car** — decorated getaway car trailing tin cans and ribbon
-9. **Two flying white peace doves** — graceful pair of birds carrying olive twig ribbon
-10. **Warm glowing fairy-light reception tent** — cozy outdoor canopy lit softly for evening dinner
-11. **Boutonniere white rose for suit lapel** — tiny fresh flower pinned neatly with satin tie
-12. **Wooden welcome wedding easel sign** — floral painted board greeting guests to celebration
-13. **Cute flower girl scattering petals** — smiling little girl tossing pink rose petals from basket
-14. **Ring bearer carrying velvet ring pillow** — proud little boy holding white satin cushion carefully
-15. **Couple dancing happily under warm lights** — bride and groom twirling gracefully on wooden floor
-16. **Two white ceramic wedding mugs** — matching bride and groom cups resting on saucer
-17. **Velvet ring box opened cleanly** — tiny emerald velvet case revealing sparkling diamond ring
-18. **Round guest table with floral centerpiece** — clean white linen dining table set with golden plates
-19. **Bride holding bouquet smiling warmly** — radiant bride posing happily in flowing lace veil
-20. **Groom adjusting neat black bow tie** — smiling groom wearing crisp suit and rose lapel
-21. **Wooden seating chart frame with cards** — tidy reception board listing colorful table assignments
-22. **Warm sparklers glowing during send-off** — guests holding golden sparklers over happy walking couple
-23. **Vintage polaroid camera snapping memories** — pastel instant camera beside smiling couple snapshot
-24. **Small boxed wedding favor candies** — tied pastel ribbon gift boxes stacked neatly for guests
-25. **Cozy outdoor garden aisle with petals** — white runner lined neatly with blooming flower jars
-26. **Pair of white pearl wedding shoes** — delicate satin bridal heels resting beside lace veil
-27. **Gold calligraphy place card on napkin** — folded cream dining napkin topped with name card
-28. **Heart-shaped red confetti shower** — tiny paper hearts floating gently over happy celebration
-29. **Cute cake topper silhouette of couple** — sweet golden heart topper resting on whipped cream
-30. **Newlywed couple driving away waving** — happy pair smiling inside decorated vintage car
+1. **Single-tier chocolate cake with berries** — rich dark frosted cake topped with fresh strawberries
+2. **Heart-shaped shiny pink helium balloon** — floating metallic pastel balloon tied with gold ribbon
+3. **Tall cylinder gift box with ribbon** — polka-dot round present topped neatly with big bow
+4. **Paper crown party hat in bright gold** — festive zig-zag cardboard crown decorated with stars
+5. **Tray of six colorful frosted cupcakes** — pastel iced treats topped with rainbow candy sprinkles
+6. **Star-shaped paper garland hanging vertically** — colorful yellow and pink stars strung cleanly down
+7. **Pinwheel spinner fluttering in garden** — bright rainbow paper pinwheel spinning cheerfully in breeze
+8. **Donut wall display board for guests** — wooden stand pegs holding eight glazed party donuts
+9. **Girl wearing gold paper crown smiling** — happy birthday kid holding wrapped pink gift box
+10. **Glass dispenser jar of fruit punch** — clear spigot drink jar filled with citrus slices
+11. **Handwritten envelope marked happy day** — bright striped envelope sealed with red wax heart
+12. **Wedge of rainbow layered birthday cake** — six-color cake slice resting cleanly on pastel plate
+13. **Candy jar overflowing with jelly beans** — clear glass apothecary jar packed with colorful sweets
+14. **Two striped paper goodie bags tied** — mint and peach favor bags topped with curly ribbons
+15. **Instant polaroid camera printing party shot** — pastel camera ejecting smiling birthday cake photo
+16. **Two tall soda floats with cherry** — chilled diner glasses topped with bright vanilla scoops
+17. **Wheelbarrow full of wrapped colorful gifts** — playful gift cart overflowing cleanly with ribbon boxes
+18. **Number candle glowing atop mini cake** — cheerful striped candle burning brightly on cupcake
+19. **Box of colorful twisted party balloons** — playful balloons tied cleanly into crown and flower
+20. **Cookie jar filled with iced star cookies** — clear treat jar packed with bright decorated biscuits
+21. **Bright party whistle and confetti pile** — rolled colorful horn beside scattered paper stars
+22. **Outdoor picnic table strung with flags** — sunny backyard party setup ready with cups and cake
+23. **Kids playing musical chairs happily** — three friends laughing calmly around wooden chairs
+24. **Boy holding giant stack of presents** — smiling kid peeking warmly above colorful ribbon boxes
+25. **Basket of striped paper party straws** — pastel polka-dot straws packed upright in clear cup
+26. **Giant star gold foil balloon floating** — shiny metallic star hovering cheerfully on white string
+27. **Box of warm cheesy breadsticks for party** — shared snack box beside warm red marinara cup
+28. **Cute balloon giraffe twisted in yellow** — playful long-necked party balloon standing cleanly
+29. **Bowl of bright pastel gummy bears** — clear treat dish filled with sweet colorful gummies
+30. **Hands clinking festive sparkling juice cups** — cheerful toast with bright orange juice and bubbles
 
 #### Composition Notes
 - Full standalone character, object, and scene illustrations ready for any slide
@@ -187,4 +187,4 @@ Each is a complete standalone illustration or scene matching this theme, not a f
 - Good mix of single items, friendly characters, objects, and simple scenes
 
 #### Reference Prompt
-Hand-drawn brush illustration set of wedding — happy bride and groom holding hands, pair of shiny gold wedding rings, floral wooden wedding arch with roses, three-tier white frosted wedding cake, hand-tied white rose bridal bouquet, two champagne flutes toasting cheers, folded cream wedding invitation envelope, classic vintage white wedding car, and related standalone elements. Warm organic color palette of dark charcoal ink, sage green, mustard yellow, warm coral, and soft cream. Expressive hand-drawn brush linework with playful casual shapes and light flat color fills. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.
+Hand-drawn brush illustration set of birthday party — single-tier chocolate cake with berries, heart-shaped shiny pink helium balloon, tall cylinder gift box with ribbon, paper crown party hat in bright gold, tray of six colorful frosted cupcakes, star-shaped paper garland hanging vertically, pinwheel spinner fluttering in garden, donut wall display board for guests, and related standalone elements. Warm organic color palette of dark charcoal ink, sage green, mustard yellow, warm coral, and soft cream. Expressive hand-drawn brush linework with playful casual shapes and light flat color fills. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.

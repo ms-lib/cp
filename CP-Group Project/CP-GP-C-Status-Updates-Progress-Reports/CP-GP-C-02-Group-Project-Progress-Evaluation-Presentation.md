@@ -145,41 +145,41 @@
 ### PAGE 11 - RESOURCE PAGE (ILLUSTRATION ELEMENTS)
 **Layout:** Resource page (Canva reusable illustration set)  
 **Visual Style:** Flat Cartoon Illustration  
-**Illustration Theme:** Dinosaurs  
+**Illustration Theme:** Music  
 
 #### Elements (30)
 Each is a complete standalone illustration or scene matching this theme, not a fragment.
 
-1. **Friendly green long-neck Brontosaurus** — smiling herbivore dinosaur standing calmly beside tall fern
-2. **Cute orange baby T-Rex waving** — happy little dinosaur smiling cheerfully with tiny arms
-3. **Three-horned Triceratops eating leaves** — gentle blue-green dinosaur munching fresh prehistoric plants
-4. **Plated Stegosaurus walking calmly** — purple-and-teal dinosaur showing bright back plates
-5. **Flying green Pterodactyl soaring sky** — wide-winged reptile gliding smoothly past soft clouds
-6. **Spotted baby dinosaur hatching egg** — cute little dino peeking happily from cracked shell
-7. **Armored Ankylosaurus with club tail** — friendly tan dinosaur walking steadily over mossy rocks
-8. **Crested orange Parasaurolophus standing** — gentle duck-billed dino calling out beside river
-9. **Swimming blue Plesiosaur in ocean** — friendly long-necked water dinosaur gliding over waves
-10. **Nest of three speckled dino eggs** — warm mossy nest holding safe unhatched dinosaur eggs
-11. **Smiling cartoon dinosaur reading book** — cute green dino wearing glasses holding big book
-12. **Baby dino wearing birthday party hat** — cheerful little dinosaur celebrating beside frosted cake
-13. **Prehistoric smoking volcano mountain** — tall rocky volcano puffing gentle warm gray smoke
-14. **Giant tropical prehistoric fern leaves** — lush ancient palm fronds framing green jungle ground
-15. **Clean fossil dinosaur bone skeleton** — museum white fossil bones resting on sandy rock
-16. **Spiral shell fossil embedded in stone** — neat ancient ammonite swirl preserved cleanly on rock
-17. **Large dinosaur three-toed footprint** — clear muddy track printed deeply in soft earth
-18. **Playful baby Velociraptor running happily** — cute striped small dino chasing fluttering dragonfly
-19. **Two baby dinosaurs playing together** — green and yellow dinos rolling gently in grass
-20. **Dinosaur holding tiny red balloon** — sweet pastel dino smiling brightly at floating balloon
-21. **Sail-backed orange Spinosaurus by river** — colorful finned dinosaur wading gently in shallow water
-22. **Museum glass display of dino skull** — clean exhibit hall frame showing friendly fossil skull
-23. **Cute dino watering small green sprout** — helpful blue dinosaur holding yellow watering can
-24. **Sleepy dinosaur napping on grassy hill** — tired green long-neck resting peacefully under moon
-25. **Dino riding tiny colorful skateboard** — cool cartoon T-Rex balancing happily on park board
-26. **Explorer kid holding magnifier by fossil** — curious child inspecting spiral rock track outdoors
-27. **Prehistoric palm tree with coconuts** — tall curved ancient tree shading sunny jungle trail
-28. **Dino peeking curiously behind big rock** — shy little yellow dinosaur smiling playfully out
-29. **Smiling dino holding warm coffee cup** — cozy cartoon dinosaur waking up happily at dawn
-30. **Three dinosaurs marching in single line** — happy dino friends walking together across green valley
+1. **Classic wooden acoustic folk guitar** — warm brown six-string guitar resting upright cleanly
+2. **Bright yellow and black grand piano** — opened concert piano showing crisp black-and-white keys
+3. **Pair of pastel wireless headphones** — over-ear music headphones bouncing gently with notes
+4. **Shiny silver stage singing microphone** — classic handheld mic trailing cheerful floating music notes
+5. **Red and white rock electric guitar** — sleek double-cut guitar beside small practice amp
+6. **Full acoustic drum kit with cymbals** — snare, bass drum, and shiny brass cymbals arranged neatly
+7. **Golden brass concert jazz saxophone** — curved shiny sax gleaming smoothly with pearl keys
+8. **Warm brown violin with wooden bow** — classic orchestral fiddle resting diagonally across bow
+9. **Spinning black vinyl record turntable** — retro wooden player spinning classic LP disc cleanly
+10. **Bright brass marching band trumpet** — shiny three-valve horn gleaming with crisp music notes
+11. **Portable blue wireless Bluetooth speaker** — compact rounded speaker pulsing cleanly with rhythm waves
+12. **Wooden ukulele with bright floral stripe** — small four-string island guitar ready for sunny strumming
+13. **Sheet music book on metal stand** — open songbook displaying crisp treble clef and notes
+14. **Cheerful girl singing into microphone** — smiling singer wearing headphones holding silver mic
+15. **Boy strumming wooden acoustic guitar** — happy young musician sitting on stool playing chords
+16. **Colorful cassette tape with ribbon** — retro plastic music tape labeled neatly with marker
+17. **Wooden xylophone with pair of mallets** — rainbow rainbow-bar percussion toy resting beside sticks
+18. **Classic wooden tambourine with jingles** — round hand drum edged neatly with shiny silver discs
+19. **Long shiny silver concert flute** — slender woodwind instrument resting horizontally on velvet
+20. **Wooden triangle metronome ticking steady** — classic brass-pendulum tempo keeper on piano top
+21. **Bright red accordion squeeze box** — playful pleated folk instrument with ivory piano keys
+22. **Pair of wooden percussion maracas** — striped colorful shaker gourds dancing with music notes
+23. **Two-tone black studio mixer console** — neat soundboard showing tidy sliding fader knobs
+24. **Golden concert harp with taut strings** — tall carved wooden frame glowing cleanly with strings
+25. **Smartphone playing green music playlist** — clean phone screen showing play button and notes
+26. **Bright brass French horn coil** — smooth circular orchestral horn gleaming brightly
+27. **Pair of crisp wooden drumsticks** — crossed hickory sticks resting over small snare drum
+28. **Floating eighth and quarter music notes** — playful black and colored notes dancing in curve
+29. **Street busker playing lively cello** — smiling cellist sitting outdoors beside open instrument case
+30. **Cozy vinyl record stack in sleeve** — three colorful album jackets peeking out neatly
 
 #### Composition Notes
 - Full standalone character, object, and scene illustrations ready for any slide
@@ -187,4 +187,4 @@ Each is a complete standalone illustration or scene matching this theme, not a f
 - Good mix of single items, friendly characters, objects, and simple scenes
 
 #### Reference Prompt
-Flat cartoon illustration set of dinosaurs — friendly green long-neck brontosaurus, cute orange baby t-rex waving, three-horned triceratops eating leaves, plated stegosaurus walking calmly, flying green pterodactyl soaring sky, spotted baby dinosaur hatching egg, armored ankylosaurus with club tail, crested orange parasaurolophus standing, and related standalone elements. Bright modern color palette of warm orange, navy blue, sunny yellow, soft teal, and cream white. Rounded friendly cartoon shapes, clean simple shapes, smooth flat color fills without heavy texture. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.
+Flat cartoon illustration set of music — classic wooden acoustic folk guitar, bright yellow and black grand piano, pair of pastel wireless headphones, shiny silver stage singing microphone, red and white rock electric guitar, full acoustic drum kit with cymbals, golden brass concert jazz saxophone, warm brown violin with wooden bow, and related standalone elements. Bright modern color palette of warm orange, navy blue, sunny yellow, soft teal, and cream white. Rounded friendly cartoon shapes, clean simple shapes, smooth flat color fills without heavy texture. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.

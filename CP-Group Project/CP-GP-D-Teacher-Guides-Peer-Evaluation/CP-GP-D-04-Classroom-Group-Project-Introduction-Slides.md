@@ -145,41 +145,41 @@
 ### PAGE 11 - RESOURCE PAGE (ILLUSTRATION ELEMENTS)
 **Layout:** Resource page (Canva reusable illustration set)  
 **Visual Style:** Hand-Drawn Brush Illustration  
-**Illustration Theme:** Camping  
+**Illustration Theme:** Coffee Shop  
 
 #### Elements (30)
 Each is a complete standalone illustration or scene matching this theme, not a fragment.
 
-1. **Cozy orange triangular camping tent** — pitched dome tent glowing warmly beneath starry sky
-2. **Crackling campfire on ring of stones** — warm yellow logs burning calmly with tiny sparks
-3. **Roasting marshmallows on wooden sticks** — two sweet white marshmallows toasting gently over fire
-4. **Tall pine forest under crescent moon** — deep green evergreen trees framing peaceful night hills
-5. **Cozy rolled sleeping bag and pillow** — bright blue plaid camping roll tied with leather straps
-6. **Sturdy green hiking travel backpack** — packed outdoor rucksack strapped cleanly with rolled mat
-7. **Glowing yellow hanging camp lantern** — classic metal oil lantern casting warm golden light
-8. **Blue enamel tin camp coffee mug** — speckled metal mug steaming gently beside log
-9. **Brass pocket hiking compass tool** — open gold-trimmed directional compass pointing clearly north
-10. **Wooden hiking signpost on mountain trail** — rustic trail arrow guiding walkers toward scenic lake
-11. **Black field binoculars on leather strap** — handy birdwatching glasses resting on tree stump
-12. **Folded blue canvas camping chair** — lightweight outdoor chair sitting cleanly beside cooler
-13. **Silver camping cooking pot over tripod** — camp kettle hanging cleanly above warm glowing embers
-14. **Wooden kayak paddle beside red canoe** — clean river canoe resting gently on pebbled shore
-15. **Pair of sturdy brown hiking boots** — laced outdoor trail boots beside coiled climbing rope
-16. **Insulated red outdoor picnic cooler** — sturdy ice chest keeping fresh snacks cold at camp
-17. **Warm cozy flannel plaid camp shirt** — red-and-black folded wool shirt beside knit beanie
-18. **Swiss multi-tool pocket camper gadget** — handy folded red camp tool showing corkscrew and saw
-19. **Open paper forest trail map** — folded green park map marked with red dotted route
-20. **Two hikers walking along sunny ridge** — friends carrying backpacks waving happily on mountain trail
-21. **Cozy tree-strung striped camp hammock** — colorful fabric hammock hanging calmly between two pines
-22. **Retro yellow camper van by lake** — parked adventure van beside awning and camp table
-23. **Friendly acoustic guitar by campfire** — wooden guitar leaning gently against mossy forest log
-24. **Stainless insulated travel water canteen** — sturdy green hiker flask clipped cleanly with carabiner
-25. **Owl sitting calmly above camp tent** — round woodland owl watching quietly from pine branch
-26. **Clear starry Milky Way night sky** — bright stars twinkling peacefully over quiet mountain peaks
-27. **Wooden picnic table under tall trees** — park bench set with metal plates and thermos
-28. **Small red first-aid pouch for trail** — zipped outdoor kit clipped neatly to backpack strap
-29. **Pair of wooden trekking hiking poles** — adjustable walking sticks planted cleanly beside trail stone
-30. **Cozy mug of hot soup by fire** — warm camp dinner held gratefully in wool mittens
+1. **Pastel mint latte mug with tulip** — warm ceramic coffee cup resting beside small metal spoon
+2. **Iced vanilla latte in ribbed glass** — chilled layered espresso drink topped with cold foam
+3. **Biodegradable hot cup sleeve and lid** — kraft takeaway cup stamped cleanly with green leaf
+4. **Barista smiling holding espresso pitcher** — friendly cafe worker wearing brown canvas apron
+5. **Two-group chrome cafe espresso maker** — shiny silver machine steaming two warm cups simultaneously
+6. **Matcha strawberry layered iced latte** — pink berry puree, cold milk, and bright green matcha
+7. **Three colorful specialty coffee bean bags** — pastel pink, teal, and gold roast pouches lined neatly
+8. **Glass Chemex carafe with wooden collar** — hourglass coffee brewer tied neatly with leather strip
+9. **Sunny sidewalk cafe table with flowers** — two iron chairs framing steaming mugs and tiny vase
+10. **Hanging wooden coffee cup shop sign** — retro bracket sign showing steaming mug silhouette
+11. **Boy reading novel beside espresso cup** — relaxed customer smiling comfortably in soft armchair
+12. **Friends cheering reusable cafe travel mugs** — two happy regulars clinking stainless cups together
+13. **Dome stand holding almond butter croissants** — clear bakery display cover protecting golden cafe treats
+14. **Electric temperature kettle on wood counter** — sleek matte black gooseneck kettle heating calmly
+15. **Glass hopper burr coffee bean grinder** — sleek dark grinder dispensing fresh grounds smoothly
+16. **Corner bookshelf inside cozy coffee shop** — wooden wall shelves packed with books and hanging ferns
+17. **Warm mug of spiced pumpkin latte** — tall glass mug topped cleanly with whipped cream
+18. **Cafe pastry tongs beside warm scone** — silver tongs resting next to cranberry cream scone
+19. **Wooden knock box beside espresso tamper** — clean metal-and-wood espresso tool station on counter
+20. **Cortado glass holding espresso and milk** — small fluted cafe glass beside shiny tasting spoon
+21. **Tiered cafe display showing berry muffins** — warm counter shelf stacked neatly with baked treats
+22. **Open cozy cafe doorway welcoming guests** — striped awning shop entrance framed by potted olive trees
+23. **Ceramic pour-over cone resting on mug** — fluted white coffee dripper blooming warm grounds
+24. **Heart shaped from roasted coffee beans** — rich dark coffee beans arranged neatly in heart
+25. **Stopwatch and digital scale brewing coffee** — barista measuring steady pour-over bloom cleanly
+26. **Window counter bar stools with laptops** — two quiet cafe seats overlooking sunny tree street
+27. **Cardboard drink carrier with four lattes** — neat takeaway tray ready for morning office run
+28. **Canned nitro cold brew coffee sleek** — matte black chilled cafe can sweating cool droplets
+29. **Wooden tray of honey, sugar, napkins** — neat cafe condiment station resting cleanly on counter
+30. **Warm neon coffee cup sign glowing** — cozy window light glowing brightly against evening sky
 
 #### Composition Notes
 - Full standalone character, object, and scene illustrations ready for any slide
@@ -187,4 +187,4 @@ Each is a complete standalone illustration or scene matching this theme, not a f
 - Good mix of single items, friendly characters, objects, and simple scenes
 
 #### Reference Prompt
-Hand-drawn brush illustration set of camping — cozy orange triangular camping tent, crackling campfire on ring of stones, roasting marshmallows on wooden sticks, tall pine forest under crescent moon, cozy rolled sleeping bag and pillow, sturdy green hiking travel backpack, glowing yellow hanging camp lantern, blue enamel tin camp coffee mug, and related standalone elements. Warm organic color palette of dark charcoal ink, sage green, mustard yellow, warm coral, and soft cream. Expressive hand-drawn brush linework with playful casual shapes and light flat color fills. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.
+Hand-drawn brush illustration set of coffee shop — pastel mint latte mug with tulip, iced vanilla latte in ribbed glass, biodegradable hot cup sleeve and lid, barista smiling holding espresso pitcher, two-group chrome cafe espresso maker, matcha strawberry layered iced latte, three colorful specialty coffee bean bags, glass chemex carafe with wooden collar, and related standalone elements. Warm organic color palette of dark charcoal ink, sage green, mustard yellow, warm coral, and soft cream. Expressive hand-drawn brush linework with playful casual shapes and light flat color fills. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.

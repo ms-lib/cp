@@ -145,41 +145,41 @@
 ### PAGE 11 - RESOURCE PAGE (ILLUSTRATION ELEMENTS)
 **Layout:** Resource page (Canva reusable illustration set)  
 **Visual Style:** Flat Cartoon Illustration  
-**Illustration Theme:** Birthday Party  
+**Illustration Theme:** Transportations  
 
 #### Elements (30)
 Each is a complete standalone illustration or scene matching this theme, not a fragment.
 
-1. **Three-tier birthday cake with candles** — frosted pink cream cake glowing with lit colorful candles
-2. **Bunch of floating colorful helium balloons** — five shiny red, blue, yellow, and pink balloons tied
-3. **Wrapped square gift box with bow** — striped pastel present topped with big curly ribbon
-4. **Colorful cone party hat with pom** — polka-dot birthday hat topped with fluffy yellow pom-pom
-5. **Cupcake topped with swirl and cherry** — sweet frosted muffin glowing with single striped candle
-6. **Triangle bunting party banner flags** — cheerful festive flags hanging cleanly across top arc
-7. **Bright confetti popper bursting stars** — golden party cannon shooting colorful ribbons and stars
-8. **Colorful rainbow pinata hanging on string** — cute star-shaped festive pinata beside wooden stick
-9. **Two kids wearing party hats cheering** — boy and girl smiling brightly beside birthday cake
-10. **Glass punch bowl with ladle and cups** — clear party bowl filled with bright orange fruit punch
-11. **Open birthday greeting card with heart** — pastel folded card decorated with balloon sketch
-12. **Plate of sliced frosted birthday cake** — triangle cake wedge resting neatly beside dessert fork
-13. **Tabletop tower of pastel donuts** — stacked pink and chocolate donuts topped with sprinkles
-14. **Box of colorful party favor bags** — striped goodie bags tied cleanly with curly ribbons
-15. **Camera snapping smiling group selfie** — happy friends posing together wearing funny glasses
-16. **Ice cream sundae bowl with wafer** — three colorful scoops topped with whipped cream and cherry
-17. **Stack of wrapped birthday gifts** — three colorful boxes stacked neatly under ribbon bow
-18. **Glowing yellow star sparkler wand** — bright hand sparkler shooting golden party stars
-19. **Festive paper noisemaker party blower** — rolled colorful horn uncurling cleanly with confetti
-20. **Tray of frosted star sugar cookies** — sweet decorated cookies arranged cleanly on pink plate
-21. **Funny oversized heart party sunglasses** — bright pink novelty glasses lying beside confetti
-22. **Warm glowing string fairy lights** — curved strand of cozy golden bulbs brightening room
-23. **Boy blowing out cake candles happily** — smiling birthday kid leaning forward with eyes shining
-24. **Girl opening giant red gift box** — excited birthday girl lifting lid with joyful surprise
-25. **Wooden table set with party plates** — colorful paper plates, striped napkins, and cups ready
-26. **Big shiny number one gold balloon** — metallic foil balloon floating cheerfully on ribbon
-27. **Pizza box opened for party friends** — cheesy party pizza cut into neat slices for guests
-28. **Balloon dog twisted cleanly in pink** — cute playful party balloon animal standing upright
-29. **Bowl of salty pretzels and popcorn** — snack party bowl overflowing for movie celebration
-30. **Banner sign saying happy party day** — cheerful arched ribbon sign surrounded by tiny stars
+1. **Blue city bus stopping at curb** — sleek low-floor commuter bus opening doors cleanly
+2. **Red vintage steam locomotive train chugging** — classic railway engine puffing cute white steam clouds
+3. **Yellow folding compact electric scooter** — slim commuter scooter parked neatly by office rack
+4. **Boy riding bright red mountain bike** — smiling cyclist pedaling briskly along sunny park trail
+5. **Green delivery cargo bike with box** — friendly courier riding zero-emission bike down street
+6. **Silver modern family hybrid sedan** — clean four-door city car cruising calmly along road
+7. **Small yellow propeller bush airplane** — cheerful single-engine plane flying over green hills
+8. **Red-and-white tall lighthouse beside sailboat** — peaceful coastal harbor guiding small white boat
+9. **Modern tram sliding down tree avenue** — sleek blue streetcar passing leafy city apartment blocks
+10. **Yellow heavy dump truck at site** — sturdy construction truck carrying neat pile of sand
+11. **Colorful striped parachute gliding softly** — bright rainbow canopy drifting calmly through blue sky
+12. **Blue city police patrol cruiser car** — friendly neighborhood safety car glowing soft light bar
+13. **Bright green monorail gliding overhead** — elevated sleek train traveling cleanly above city park
+14. **White luxury yacht sailing calm bay** — sleek ocean pleasure boat gliding over sparkling waves
+15. **Orange street sweeper cleaning city curb** — helpful municipal truck brushing autumn leaves cleanly
+16. **Small red inflatable rescue boat** — sturdy motor dinghy bobbing cleanly beside harbor dock
+17. **Blue electric charging station beside car** — tidy compact car plugged cleanly into glowing charger
+18. **Brown wooden covered wagon vintage sketch** — classic pioneer cart pulled gently down dirt trail
+19. **Two kids riding tandem bicycle together** — smiling friends pedaling twin-seat bike down avenue
+20. **Blue sightseeing helicopter flying low** — smooth tour chopper gliding over sunny coastal bay
+21. **Girl riding pink skateboard with helmet** — happy skater cruising cleanly along smooth park path
+22. **White tiny teardrop travel trailer** — cute rounded camping trailer hitched behind blue car
+23. **Green combine harvester in wheat field** — big tidy farm machine cutting golden autumn grain
+24. **Red-and-white coastal rescue hovercraft** — sleek harbor craft skimming fast over shallow tide
+25. **Yellow airport baggage cart train** — cute open tractor pulling three colorful suitcase carts
+26. **Wooden horse-drawn park carriage** — charming two-horse buggy rolling down shady park path
+27. **Directional highway road sign green** — clear overhead green gantry pointing cleanly toward town
+28. **Curved asphalt bridge spanning blue river** — clean concrete arch bridge carrying tiny green cars
+29. **Glass gondola lift climbing snowy peak** — bright red ski cable car hanging neatly on wire
+30. **Inflatable yellow banana boat on waves** — playful coastal water ride skimming over calm water
 
 #### Composition Notes
 - Full standalone character, object, and scene illustrations ready for any slide
@@ -187,4 +187,4 @@ Each is a complete standalone illustration or scene matching this theme, not a f
 - Good mix of single items, friendly characters, objects, and simple scenes
 
 #### Reference Prompt
-Flat cartoon illustration set of birthday party — three-tier birthday cake with candles, bunch of floating colorful helium balloons, wrapped square gift box with bow, colorful cone party hat with pom, cupcake topped with swirl and cherry, triangle bunting party banner flags, bright confetti popper bursting stars, colorful rainbow pinata hanging on string, and related standalone elements. Bright modern color palette of warm orange, navy blue, sunny yellow, soft teal, and cream white. Rounded friendly cartoon shapes, clean simple shapes, smooth flat color fills without heavy texture. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.
+Flat cartoon illustration set of transportations — blue city bus stopping at curb, red vintage steam locomotive train chugging, yellow folding compact electric scooter, boy riding bright red mountain bike, green delivery cargo bike with box, silver modern family hybrid sedan, small yellow propeller bush airplane, red-and-white tall lighthouse beside sailboat, and related standalone elements. Bright modern color palette of warm orange, navy blue, sunny yellow, soft teal, and cream white. Rounded friendly cartoon shapes, clean simple shapes, smooth flat color fills without heavy texture. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.

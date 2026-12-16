@@ -145,41 +145,41 @@
 ### PAGE 11 - RESOURCE PAGE (ILLUSTRATION ELEMENTS)
 **Layout:** Resource page (Canva reusable illustration set)  
 **Visual Style:** Hand-Drawn Brush Illustration  
-**Illustration Theme:** Star Character With Many Poses  
+**Illustration Theme:** Foods  
 
 #### Elements (30)
 Each is a complete standalone illustration or scene matching this theme, not a fragment.
 
-1. **Smiling star waving hello** — cute yellow star character raising one hand warmly
-2. **Star character giving double thumbs up** — happy golden star cheering with bright grin
-3. **Star buddy jumping joyfully in air** — excited star character leaping with sparkles around
-4. **Star character reading open book** — cute star wearing glasses holding colorful storybook
-5. **Star buddy typing on silver laptop** — focused star character working calmly at desk
-6. **Star character holding winner trophy** — proud smiling star lifting shiny gold cup
-7. **Sleepy star wearing cozy nightcap** — gentle yellow star yawning on fluffy white cloud
-8. **Star character holding idea lightbulb** — clever star snapping fingers beside glowing yellow bulb
-9. **Star buddy waving tiny green flag** — cheerful star character marching forward happily
-10. **Star character hugging red heart** — sweet golden star holding big bright heart
-11. **Star buddy wearing cool sunglasses** — confident star character posing calmly with arms crossed
-12. **Star character holding wooden pencil** — creative star sketching notes on tall paper pad
-13. **Star buddy riding small red scooter** — playful star wearing safety helmet zipping forward
-14. **Star character sipping warm coffee mug** — relaxed star smiling calmly beside steaming cup
-15. **Star buddy listening on headphones** — happy star swaying smoothly to favorite music
-16. **Star character watering green sprout** — caring star pouring water onto tiny potted plant
-17. **Star buddy pointing at presentation chart** — teacher star gesturing cleanly toward rising graph
-18. **Star character cheering with megaphone** — energetic star calling out happy team message
-19. **Star buddy snapping photo with camera** — traveler star holding black retro camera smiling
-20. **Star character carrying school backpack** — ready star student walking cheerfully toward class
-21. **Star buddy balancing on one foot** — playful star stretching cheerfully in morning exercise
-22. **Star character peeking behind checklist** — cute star holding giant paper list with green ticks
-23. **Star buddy painting on canvas easel** — artist star holding brush and colorful palette
-24. **Star character wearing graduation cap** — proud graduate star holding rolled ribbon diploma
-25. **Star buddy juggling three colorful balls** — talented star entertaining friends with big smile
-26. **Star character winking with peace sign** — friendly star tilting gently in playful greeting pose
-27. **Star buddy holding umbrella in rain** — dry smiling star standing beneath yellow umbrella
-28. **Star character baking tray of cookies** — chef star wearing tiny white hat holding treats
-29. **Star buddy floating with colorful balloons** — happy star drifting up holding three party balloons
-30. **Two star buddies high-fiving together** — pair of cheerful stars clapping hands in celebration
+1. **Smiling pizza slice mascot waving happily** — cute cheesy wedge giving cheerful thumbs up
+2. **Double veggie burger with avocado slices** — tall seeded bun stuffed with beans, greens, and sprouts
+3. **Cold soba noodle dipping bowl set** — neat bamboo mat holding chilled noodles beside cup
+4. **Cute triangle rice ball onigiri wrapped** — white sushi rice triangle wrapped in crisp black seaweed
+5. **Stack of blueberry crepes rolled neatly** — thin folded French crepes topped with powdered sugar
+6. **Warm folded cheese quesadilla wedges** — toasted tortilla triangles beside fresh green salsa
+7. **Colorful rainbow grain poke harvest bowl** — salmon, edamame, mango, and rice arranged cleanly
+8. **Creamy orange pumpkin soup with seeds** — warm autumn bowl swirled gently with cream and herbs
+9. **Plate of golden crispy tater tots** — tiny crunchy potato bites resting beside dipping cup
+10. **Bowl of cheesy baked ravioli pasta** — pillow-shaped pasta smothered warmly in red marinara
+11. **Two-tier colorful kids bento lunchbox** — neat box holding fruit stars, sandwiches, and pretzels
+12. **Open bagel sandwich with cream cheese** — toasted sesame bagel topped cleanly with cucumber slices
+13. **Steaming clay pot of fried rice** — savory egg rice tossed brightly with peas and carrots
+14. **Bowl of fluffy dumplings in broth** — steaming soup filled gently with wontons and bok choy
+15. **Corn dog dipped cleanly in mustard** — golden fried snack resting upright on wooden stick
+16. **Fresh crunchy taco salad crisp bowl** — edible tortilla shell filled with black beans and corn
+17. **Plate of sweet honey glazed wings** — crispy chicken bites garnished neatly with sesame seeds
+18. **Toasted peanut butter banana bread slice** — thick toast topped cleanly with banana coins and honey
+19. **Ceramic bowl of warm cheddar mac** — bubbling golden pasta topped cleanly with crisp crumbs
+20. **Two waffle ice cream cones clinking** — mint chip and chocolate scoops held cheerfully together
+21. **Slice of sunny lemon cheesecake pie** — creamy cake wedge resting smoothly on porcelain dish
+22. **Warm plate of falafel pita wrap** — soft flatbread stuffed with chickpea balls and veggies
+23. **Bag of crisp kettle potato chips** — crunched colorful foil chip bag spilling golden chips
+24. **Plate of golden potato samosas** — three crisp triangle pastries beside cool mint yogurt
+25. **Cast iron skillet of cornbread wedges** — warm golden sliced bread resting with melting butter
+26. **Omelet folded cleanly with cheddar herbs** — fluffy yellow folded egg beside cherry tomatoes
+27. **Glass jar of overnight berry oats** — layered breakfast jar topped with sliced almonds
+28. **Steaming bowl of rich chicken porridge** — warm soothing congee topped with ginger and egg
+29. **Platter of colorful fruit spring rolls** — fresh wraps filled with mango, mint, and strawberries
+30. **Cozy wooden dinner table full spread** — happy family sharing soup, salad, bread, and pasta
 
 #### Composition Notes
 - Full standalone character, object, and scene illustrations ready for any slide
@@ -187,4 +187,4 @@ Each is a complete standalone illustration or scene matching this theme, not a f
 - Good mix of single items, friendly characters, objects, and simple scenes
 
 #### Reference Prompt
-Hand-drawn brush illustration set of star character with many poses — smiling star waving hello, star character giving double thumbs up, star buddy jumping joyfully in air, star character reading open book, star buddy typing on silver laptop, star character holding winner trophy, sleepy star wearing cozy nightcap, star character holding idea lightbulb, and related standalone elements. Warm organic color palette of dark charcoal ink, sage green, mustard yellow, warm coral, and soft cream. Expressive hand-drawn brush linework with playful casual shapes and light flat color fills. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.
+Hand-drawn brush illustration set of foods — smiling pizza slice mascot waving happily, double veggie burger with avocado slices, cold soba noodle dipping bowl set, cute triangle rice ball onigiri wrapped, stack of blueberry crepes rolled neatly, warm folded cheese quesadilla wedges, colorful rainbow grain poke harvest bowl, creamy orange pumpkin soup with seeds, and related standalone elements. Warm organic color palette of dark charcoal ink, sage green, mustard yellow, warm coral, and soft cream. Expressive hand-drawn brush linework with playful casual shapes and light flat color fills. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.

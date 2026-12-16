@@ -145,41 +145,41 @@
 ### PAGE 11 - RESOURCE PAGE (ILLUSTRATION ELEMENTS)
 **Layout:** Resource page (Canva reusable illustration set)  
 **Visual Style:** Flat Cartoon Illustration  
-**Illustration Theme:** Astronaut  
+**Illustration Theme:** Science & Laboratory  
 
 #### Elements (30)
 Each is a complete standalone illustration or scene matching this theme, not a fragment.
 
-1. **Astronaut floating happily in zero gravity** — smiling explorer in white suit waving gently in space
-2. **Red-and-white rocket blasting upward** — sleek upright rocket shooting bright orange flame stars
-3. **White astronaut helmet with gold visor** — round protective helmet reflecting colorful distant stars
-4. **Astronaut planting small flag on moon** — proud space explorer standing neatly beside lunar crater
-5. **Yellow crescent moon with glowing stars** — smiling moon curve surrounded by tiny twinkling stars
-6. **Striped Saturn planet inside wide rings** — golden ringed planet tilted calmly in dark sky
-7. **Orbiting space satellite with blue panels** — silver satellite spreading wide solar wings cleanly
-8. **Six-wheel Mars exploration rover** — small orange-and-white robot rolling over dusty red rock
-9. **Large modular white space station** — orbiting science hub floating calmly high above Earth
-10. **Astronaut holding glowing blue planet** — explorer cradling tiny Earth globe gently with gloved hands
-11. **Two astronauts high-fiving on moon** — happy space teammates celebrating safely in helmets
-12. **White winged space shuttle taking off** — reusable spacecraft climbing smoothly toward starry sky
-13. **Blue tripod telescope aimed at stars** — classic backyard sky scope angled toward full moon
-14. **Icy blue comet streaking past planets** — fast bright comet trailing sparkling frozen dust
-15. **Round cratered gray full moon** — pale moon surface marked gently with smooth craters
-16. **Friendly astronaut sipping space pouch** — smiling explorer floating inside cabin with juice pack
-17. **Astronaut snapping photo with space camera** — floating photographer aiming black camera toward Earth
-18. **Glowing yellow sun with orbital lines** — bright warm star surrounded cleanly by circling planets
-19. **Tethered astronaut doing spacewalk repair** — careful explorer floating safely clipped to spacecraft line
-20. **Colorful purple swirling space nebula** — soft starry cosmic cloud shining gently in dark sky
-21. **Blue-and-green half-lit Earth from orbit** — peaceful home planet glowing brightly in starry dark
-22. **Space mission embroidered round badge** — blue patch showing white rocket orbiting golden stars
-23. **Astronaut sleeping inside floating bag** — cozy explorer strapped calmly to cabin sleeping sack
-24. **Red dusty planet Mars with tiny moons** — warm rust sphere floating peacefully in starry space
-25. **Rocket blueprint pad with geometry tools** — technical sketch showing fin lines and fuel nose
-26. **Lunar rover parked beside radar dish** — tidy moon buggy transmitting clean signal waves home
-27. **Observatory white dome opening at night** — hilltop astronomy dome revealing starry Milky Way sky
-28. **Astronaut waving from round shuttle window** — smiling explorer peeking happily out of cabin porthole
-29. **Constellation stars linked by thin lines** — seven bright stars forming clear Dipper night pattern
-30. **Astronaut floating beside happy alien** — friendly explorer greeting cute green alien in saucer
+1. **Girl scientist pouring green liquid carefully** — student transferring clear sample into tall measuring tube
+2. **Boy scientist weighing crystals on scale** — smiling young researcher checking digital bench balance
+3. **Two students testing sunny solar mini fan** — partners wiring blue solar panel under bright lamp
+4. **Desk lab microscope with glowing lamp** — white student microscope angled calmly toward glass slide
+5. **Five glass test tubes bubbling softly** — rainbow sample tubes arranged cleanly on metal stand
+6. **Tilted glass flask swirling blue liquid** — conical lab beaker mixing clear droplets gently
+7. **Clear beaker holding floating green leaf** — glass measuring cup soaking sunlit plant stem
+8. **Lab safety face shield beside goggles** — clear protective visor resting neatly on clean bench
+9. **Bar magnet attracting shiny steel filings** — north-south red and blue magnet surrounded by patterns
+10. **Three stacked clear glass petri dishes** — shallow lab trays showing neat green moss samples
+11. **Classic double-pan brass balance scale** — vintage lab scale balancing metal weights evenly
+12. **Round pocket magnifier over green leaf** — hand lens zooming clearly onto tiny plant veins
+13. **Student building solar system planet model** — colorful painted foam spheres hung neatly on rings
+14. **Open tablet showing clean lab bar chart** — digital bench screen graphing steady temperature rise
+15. **Two batteries wired to spinning propeller** — simple clean copper circuit turning bright blue blades
+16. **Graduated pipette dropper filling petri dish** — careful glass tube placing tiny purple test drop
+17. **Clean white ceramic crucible with lid** — small lab heating cup resting beside metal tongs
+18. **Litmus paper turning bright sky blue** — clean strip dipping gently into clear glass beaker
+19. **Wind turbine mini science classroom kit** — white tabletop fan model lighting tiny red LED
+20. **Baking soda balloon inflating on bottle** — clear glass bottle lifting bright yellow party balloon
+21. **Digital probe thermometer inside warm beaker** — sleek sensor checking clean water temperature clearly
+22. **Clipped lab apron hanging beside coat** — blue protective apron resting neatly on wall hook
+23. **Flashlight shining beam through glass prism** — clean white beam splitting cleanly into bright rainbow
+24. **Glass jar containing colorful density layers** — honey, soap, water, and oil stacked neatly in jar
+25. **Gloved hand holding labeled sample bottle** — blue protective glove checking clean amber glass vial
+26. **Bunsen burner heating round glass flask** — metal stand holding boiling blue liquid safely
+27. **Anemometer spinning wind cups on stick** — simple school weather tool measuring breeze speed
+28. **Potato battery lighting tiny digital clock** — two fresh potatoes wired cleanly with copper strips
+29. **Wooden tray holding polished mineral rocks** — six colorful labeled crystals arranged neatly by shade
+30. **Team holding blue first-place science ribbon** — smiling boy and girl cheering beside lab display
 
 #### Composition Notes
 - Full standalone character, object, and scene illustrations ready for any slide
@@ -187,4 +187,4 @@ Each is a complete standalone illustration or scene matching this theme, not a f
 - Good mix of single items, friendly characters, objects, and simple scenes
 
 #### Reference Prompt
-Flat cartoon illustration set of astronaut — astronaut floating happily in zero gravity, red-and-white rocket blasting upward, white astronaut helmet with gold visor, astronaut planting small flag on moon, yellow crescent moon with glowing stars, striped saturn planet inside wide rings, orbiting space satellite with blue panels, six-wheel mars exploration rover, and related standalone elements. Bright modern color palette of warm orange, navy blue, sunny yellow, soft teal, and cream white. Rounded friendly cartoon shapes, clean simple shapes, smooth flat color fills without heavy texture. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.
+Flat cartoon illustration set of science & laboratory — girl scientist pouring green liquid carefully, boy scientist weighing crystals on scale, two students testing sunny solar mini fan, desk lab microscope with glowing lamp, five glass test tubes bubbling softly, tilted glass flask swirling blue liquid, clear beaker holding floating green leaf, lab safety face shield beside goggles, and related standalone elements. Bright modern color palette of warm orange, navy blue, sunny yellow, soft teal, and cream white. Rounded friendly cartoon shapes, clean simple shapes, smooth flat color fills without heavy texture. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.

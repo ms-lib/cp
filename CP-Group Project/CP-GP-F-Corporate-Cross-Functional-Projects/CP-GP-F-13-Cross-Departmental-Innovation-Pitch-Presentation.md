@@ -145,41 +145,41 @@
 ### PAGE 11 - RESOURCE PAGE (ILLUSTRATION ELEMENTS)
 **Layout:** Resource page (Canva reusable illustration set)  
 **Visual Style:** Flat Cartoon Illustration  
-**Illustration Theme:** Office Activities  
+**Illustration Theme:** Magical Fantasy  
 
 #### Elements (30)
 Each is a complete standalone illustration or scene matching this theme, not a fragment.
 
-1. **Woman typing calmly on desk laptop** — smiling office worker sitting cleanly at wooden desk
-2. **Two colleagues reviewing paper report** — coworkers pointing happily at rising bar chart
-3. **Team brainstorming around glass whiteboard** — three coworkers sticking bright yellow notes on board
-4. **Man presenting growth slides on screen** — confident speaker standing beside projector bar graph
-5. **Online laptop video call meeting** — open laptop showing four smiling remote teammates on screen
-6. **Tidy wooden desk with plant and coffee** — organized office workspace with notebook, mug, and lamp
-7. **Employee pouring morning break coffee** — smiling coworker filling ceramic mug at office pot
-8. **Stacked neat office document folders** — colorful labeled ring binders arranged on steel shelf
-9. **Sticky notes clustered on office wall** — pink, yellow, and mint idea cards pinned in grid
-10. **Two coworkers shaking hands warmly** — friendly partners smiling after completing team goal
-11. **Office worker carrying box of files** — helpful teammate moving tidy paper box down hall
-12. **Printer tray printing clean color charts** — compact white office printer feeding fresh summary pages
-13. **Person writing schedule in desk planner** — hand holding pen marking clean weekly meeting slots
-14. **Coworkers chatting over lunch break** — two friends sharing sandwiches and tea in lounge
-15. **Tidy desk tray of pens and stapler** — clean wire organizer holding scissors, clips, and pens
-16. **Clock showing nine o'clock work start** — clean minimalist office wall clock above filing cabinet
-17. **Employee watering desk lucky bamboo** — caring coworker misting small potted plant by monitor
-18. **Tablet displaying clean project timeline** — hand holding sleek tablet showing green task bars
-19. **Stack of envelopes in office inbox** — neat wire mail tray holding stamped business letters
-20. **Worker walking happily with briefcase** — smiling commuter carrying coffee cup and leather bag
-21. **Round conference table with four chairs** — bright clean meeting room set with notebooks and water
-22. **Two teammates high-fiving by desk** — excited coworkers celebrating big finished project launch
-23. **Paper shredder standing neatly beside bin** — tidy gray office unit recycling old scratch paper
-24. **Desk calendar showing clean deadline circle** — open stand calendar marked neatly with green star
-25. **Employee wearing headphones focusing calmly** — young worker listening to quiet music while coding
-26. **Cardboard package box taped for mail** — tidy parcel box addressed cleanly for courier pickup
-27. **Checklist clipboard with bright green ticks** — neat task list confirming completed weekly milestones
-28. **Comfortable mesh rolling office chair** — clean ergonomic black desk chair resting beside drawer
-29. **Office microwave warming quick lunch** — tidy breakroom counter beside coffee maker and bowls
-30. **Team waving cheerfully from doorway** — group of four coworkers smiling warmly at end of day
+1. **Two matching wizard hats side by side** — blue starry hat and coral striped hat resting
+2. **Moon-topped golden wand glowing softly** — crescent scepter radiating peaceful silver light beams
+3. **Sleepy green baby dragon curled egg** — cozy little winged dragon napping beside cracked shell
+4. **Unicorn sliding happily down pastel rainbow** — joyful white horse gliding cheerfully into fluffy clouds
+5. **Treehouse castle wrapped around giant oak** — magical wooden bridge linking cozy tower bedrooms
+6. **Glass snow globe holding tiny dragon** — ornate brass base dome swirling gold magic glitter
+7. **Heart-shaped bottle of shimmering pink starlight** — delicate glass flask tied neatly with satin ribbon
+8. **Stack of four ancient leather grimoires** — thick golden-edged spell books glowing softly together
+9. **Pair of fairy boots made from leaves** — tiny green curled woodland shoes with golden laces
+10. **Black fluffy kitten sleeping in cauldron** — cozy wizard pet napping peacefully in iron pot
+11. **Glowing lantern boat drifting starry river** — delicate paper boat carrying tiny warm flame light
+12. **Ornate golden sundial surrounded by blooms** — ancient garden stone dial catching bright rainbow rays
+13. **Cute mushroom cottage with chimney smoke** — cozy red-capped forest home puffing tiny heart smoke
+14. **Tea party set with floating teacups** — colorful porcelain teapot pouring tea midair into cups
+15. **Crystal pocket watch showing moon phases** — antique silver timepiece displaying crescent and full moon
+16. **Friendly cloud spirit holding yellow umbrella** — cute fluffy sky character smiling softly in rain
+17. **Golden harp playing sparkling music notes** — floating fantasy instrument surrounded by glowing light
+18. **Potted glowing bioluminescent fern sprout** — radiant teal woodland plant shining inside terracotta pot
+19. **Winged messenger dove carrying sealed scroll** — graceful white bird flying cleanly past bright moon
+20. **Jeweled golden goblet glowing warm light** — ornate royal cup sparkling gently on linen cloth
+21. **Starry night spiral staircase climbing clouds** — dreamy golden steps winding gracefully toward moon
+22. **Cute rock golem holding tiny daisy** — friendly mossy stone giant smiling gently at flower
+23. **Enchanted fountain spraying pastel star drops** — carved white stone fountain sparkling brightly in garden
+24. **Glowing phoenix bird rising golden feathers** — majestic orange-and-gold firebird spreading bright wings
+25. **Magical sleigh pulled cleanly by sparkles** — ornate wooden sled gliding smoothly across night stars
+26. **Wizard satchel packed with scroll potions** — leather messenger bag brimming with colorful vials
+27. **Crown woven from glowing autumn leaves** — golden woodland circlet dotted with tiny berry lights
+28. **Smiling moon spirit waving from crescent** — gentle glowing figure resting comfortably in starry sky
+29. **Book portal opening toward sunny meadow** — open hardcover book showing real butterflies flying out
+30. **Two young wizards clinking glowing wands** — smiling boy and girl casting bright cheerful stars
 
 #### Composition Notes
 - Full standalone character, object, and scene illustrations ready for any slide
@@ -187,4 +187,4 @@ Each is a complete standalone illustration or scene matching this theme, not a f
 - Good mix of single items, friendly characters, objects, and simple scenes
 
 #### Reference Prompt
-Flat cartoon illustration set of office activities — woman typing calmly on desk laptop, two colleagues reviewing paper report, team brainstorming around glass whiteboard, man presenting growth slides on screen, online laptop video call meeting, tidy wooden desk with plant and coffee, employee pouring morning break coffee, stacked neat office document folders, and related standalone elements. Bright modern color palette of warm orange, navy blue, sunny yellow, soft teal, and cream white. Rounded friendly cartoon shapes, clean simple shapes, smooth flat color fills without heavy texture. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.
+Flat cartoon illustration set of magical fantasy — two matching wizard hats side by side, moon-topped golden wand glowing softly, sleepy green baby dragon curled egg, unicorn sliding happily down pastel rainbow, treehouse castle wrapped around giant oak, glass snow globe holding tiny dragon, heart-shaped bottle of shimmering pink starlight, stack of four ancient leather grimoires, and related standalone elements. Bright modern color palette of warm orange, navy blue, sunny yellow, soft teal, and cream white. Rounded friendly cartoon shapes, clean simple shapes, smooth flat color fills without heavy texture. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.

@@ -145,41 +145,41 @@
 ### PAGE 11 - RESOURCE PAGE (ILLUSTRATION ELEMENTS)
 **Layout:** Resource page (Canva reusable illustration set)  
 **Visual Style:** Flat Cartoon Illustration  
-**Illustration Theme:** Foods  
+**Illustration Theme:** Home Activities  
 
 #### Elements (30)
 Each is a complete standalone illustration or scene matching this theme, not a fragment.
 
-1. **Cheesy pepperoni pizza slice** — golden melted slice topped with red pepperoni and basil
-2. **Stacked cheeseburger with fresh lettuce** — sesame bun filled with burger, cheese, and tomato
-3. **Steaming Japanese ramen noodle bowl** — rich warm broth topped with egg, nori, and chopsticks
-4. **Wooden plate of fresh sushi rolls** — salmon nigiri and cucumber rolls beside chopsticks
-5. **Three fluffy golden breakfast pancakes** — warm stack topped with melting butter and syrup
-6. **Crispy folded beef taco plate** — hard corn shell packed with greens, cheese, and salsa
-7. **Colorful wooden vegetable salad bowl** — fresh greens, tomatoes, cucumber, and avocado slices
-8. **Warm bowl of creamy tomato soup** — ceramic bowl garnished with swirl and toasted croutons
-9. **Red paper cup of French fries** — crisp golden potato strips stacked neatly upright
-10. **Plate of twirled spaghetti meatballs** — warm pasta topped with red sauce and basil leaf
-11. **Cute bento box with rice bear** — tidy lunch box holding rice ball, egg, and veggies
-12. **Cut toasted club sandwich halves** — three-layer sandwich stacked with egg, cheese, and greens
-13. **Warm white rice with fried egg** — steamed bowl topped with sunny egg and sesame
-14. **Plate of five crispy dumplings** — golden pan-fried gyoza beside tiny dipping sauce
-15. **Warm hot dog bun with mustard** — grilled sausage tucked cleanly inside soft golden bun
-16. **Bowl of green guacamole and chips** — crisp triangle corn chips circling fresh dip
-17. **Crispy golden fried chicken leg** — warm savory drumstick resting beside bright lemon wedge
-18. **Melted grilled cheese toast halves** — golden toasted sandwich pulled gently apart
-19. **Creamy yellow macaroni bowl** — comforting warm pasta served inside sky-blue dish
-20. **Waffle cone with two ice cream scoops** — pink berry and vanilla scoops on crisp cone
-21. **Slice of rich chocolate cake** — dark frosted cake slice topped with red berry
-22. **Warm plate of golden curry rice** — fluffy white rice beside thick vegetable curry
-23. **Striped cup of buttery popcorn** — red-and-white movie bag overflowing with fluffy kernels
-24. **Fresh rice paper spring rolls** — clear wraps stuffed neatly with shrimp and mint
-25. **Warm baked cheesy lasagna square** — layered pasta slice garnished with fresh parsley
-26. **Breakfast plate of eggs and toast** — sunny fried eggs beside crispy golden bread
-27. **Yogurt bowl with honey and granola** — crunchy oats topped with blueberries and sliced strawberries
-28. **Two skewers of grilled food satay** — wooden sticks holding colorful roasted bites
-29. **Soft warm pretzel with cheese dip** — baked salted knot beside small cup of melted dip
-30. **Tray of toasted herb garlic bread** — sliced crusty baguette brushed with butter and parsley
+1. **Boy reading comic book in beanbag** — relaxed kid smiling comfortably surrounded by soft pillows
+2. **Mom and child making fresh smoothies** — happy duo adding strawberries into kitchen blender
+3. **Girl misting hanging living-room pothos plant** — caring homeowner holding green glass spray bottle
+4. **Woman vacuuming living-room rug cleanly** — smiling parent guiding sleek cordless vacuum calmly
+5. **Man hanging crisp shirts inside closet** — tidy homeowner spacing colorful clothes evenly on rod
+6. **Kids decorating frosted cookies at counter** — two siblings sprinkling rainbow candy atop biscuits
+7. **Girl playing keyboard piano in bedroom** — happy student practicing cheerful song beside window
+8. **Couple watching cozy movie eating popcorn** — two friends relaxing on sofa beneath soft quilt
+9. **Boy building colorful plastic brick castle** — creative kid smiling happily on living-room carpet
+10. **Woman painting bedroom wall soft sage** — smiling homeowner brushing fresh paint with roller
+11. **Cat chasing yarn beside knitting basket** — playful orange kitten batting blue wool ball
+12. **Man brewing morning coffee pour-over carafe** — calm morning kitchen scene with sunny window light
+13. **Girl brushing fluffy golden dog outdoors** — caring kid combing happy pup on sunny porch
+14. **Kids setting plates on dinner table** — helpful siblings placing forks and napkins neatly
+15. **Man trimming fresh flowers into jar** — smiling homeowner arranging sunny daisies on island
+16. **Girl sorting colorful toys into bins** — tidy kid placing plush bear cleanly inside basket
+17. **Family having tea on sunny veranda** — parents and kids chatting happily beside potted herbs
+18. **Boy stretching calmly on bedroom mat** — relaxed teen doing morning yoga stretch peacefully
+19. **Woman steaming wrinkles off linen dress** — neat handheld steamer refreshing garment on hanger
+20. **Kids making shadow puppets flashlight wall** — two laughing siblings projecting bunny shadow cleanly
+21. **Boy writing daily journal by lamp** — thoughtful student writing calmly at wooden desk
+22. **Girl filling water bowl for kitten** — kind kid kneeling softly beside happy tabby cat
+23. **Parents and kids doing jigsaw puzzle** — family fitting colorful mountain puzzle pieces together
+24. **Man loading clean dishes into rack** — smiling parent drying shiny ceramic dinner plates
+25. **Family planting backyard herbs in boxes** — parents and kids tending basil and mint together
+26. **Woman crocheting cozy colorful blanket sofa** — relaxed maker holding wooden hook and soft yarn
+27. **Kids camping inside living-room blanket fort** — two happy children reading stories with glowing lantern
+28. **Boy rinsing glass jars for recycling** — helpful kid placing clean bottles neatly in crate
+29. **Woman shaking fresh rug outside porch** — sunny morning chores beside blooming flower pots
+30. **Family brushing teeth together morning mirror** — smiling parents and kids holding colorful toothbrushes
 
 #### Composition Notes
 - Full standalone character, object, and scene illustrations ready for any slide
@@ -187,4 +187,4 @@ Each is a complete standalone illustration or scene matching this theme, not a f
 - Good mix of single items, friendly characters, objects, and simple scenes
 
 #### Reference Prompt
-Flat cartoon illustration set of foods — cheesy pepperoni pizza slice, stacked cheeseburger with fresh lettuce, steaming japanese ramen noodle bowl, wooden plate of fresh sushi rolls, three fluffy golden breakfast pancakes, crispy folded beef taco plate, colorful wooden vegetable salad bowl, warm bowl of creamy tomato soup, and related standalone elements. Bright modern color palette of warm orange, navy blue, sunny yellow, soft teal, and cream white. Rounded friendly cartoon shapes, clean simple shapes, smooth flat color fills without heavy texture. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.
+Flat cartoon illustration set of home activities — boy reading comic book in beanbag, mom and child making fresh smoothies, girl misting hanging living-room pothos plant, woman vacuuming living-room rug cleanly, man hanging crisp shirts inside closet, kids decorating frosted cookies at counter, girl playing keyboard piano in bedroom, couple watching cozy movie eating popcorn, and related standalone elements. Bright modern color palette of warm orange, navy blue, sunny yellow, soft teal, and cream white. Rounded friendly cartoon shapes, clean simple shapes, smooth flat color fills without heavy texture. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.

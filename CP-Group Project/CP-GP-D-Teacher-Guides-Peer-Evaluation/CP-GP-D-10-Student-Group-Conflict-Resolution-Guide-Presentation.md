@@ -145,41 +145,41 @@
 ### PAGE 11 - RESOURCE PAGE (ILLUSTRATION ELEMENTS)
 **Layout:** Resource page (Canva reusable illustration set)  
 **Visual Style:** Hand-Drawn Brush Illustration  
-**Illustration Theme:** Sea Life  
+**Illustration Theme:** Library & Reading  
 
 #### Elements (30)
 Each is a complete standalone illustration or scene matching this theme, not a fragment.
 
-1. **Gentle olive sea turtle swimming** — graceful turtle gliding smoothly over sandy ocean floor
-2. **Two blue humpback whales gliding** — big mother whale and tiny calf swimming cleanly together
-3. **Orange clownfish peeking from coral** — bright striped fish hiding playfully in pink sea anemone
-4. **Three gray dolphins leaping waves** — joyful dolphins arcing cleanly above sparkling blue water
-5. **Purple friendly octopus waving arms** — cute spotted octopus floating calmly beside seashells
-6. **Bright orange five-arm starfish** — textured sea star resting peacefully on clean rock
-7. **Smiling red beach crab walking** — cute crab scuttling sideways past spiral shell
-8. **Translucent pink moon jellyfish floating** — graceful ocean jelly drifting smoothly with soft ribbons
-9. **Tiny yellow seahorse holding kelp** — cute sea horse curling tail around green seaweed
-10. **Colorful coral reef underwater garden** — branching corals sheltering tiny bright tropical fish
-11. **Playful brown harbor seal waving** — cute spotted seal balancing gently on coastal rock
-12. **Flat blue spotted manta ray gliding** — graceful wide sea ray flying through clear water
-13. **Pink spiral conch seashell and pearl** — smooth ocean shell sitting beside tiny shiny white pearl
-14. **Friendly blue hammerhead shark swimming** — sleek ocean shark gliding calmly across deep water
-15. **School of tiny silver fish swimming** — five little shiny fish moving together in wave
-16. **Green swaying underwater kelp forest** — tall golden-green sea fronds dancing in calm current
-17. **Spiky round yellow pufferfish inflated** — cute surprised ocean fish floating with tiny fins
-18. **White seagull perched on harbor post** — coastal seabird watching calm blue waves cheerfully
-19. **Green sea grass meadow underwater** — lush ocean floor grass sheltering tiny striped fish
-20. **Red spiky lobster walking ocean floor** — clean coastal lobster stepping past mossy seabed stone
-21. **Snorkeler floating gently above reef** — swimmer watching colorful fish through clear blue mask
-22. **Plump walrus resting on cool rock** — friendly whiskered sea animal sunning near waves
-23. **Glowing blue bioluminescent wave swirl** — sparkling night ocean ripples glowing softly
-24. **Tiny hermit crab inside striped shell** — cute little crab peeking cautiously from snail home
-25. **Bright yellow angel fish swimming** — flat striped reef fish gliding beside sea fan
-26. **Two sea otters holding paws afloat** — happy brown otters drifting together in kelp bed
-27. **Rocky tidal pool with shells** — clear shallow beach pool holding starfish and anemones
-28. **Blue swordfish leaping cleanly up** — sleek fast ocean fish arcing smoothly above water
-29. **Pelican gliding low over turquoise bay** — wide-winged coastal bird skimming peacefully over waves
-30. **Sunken wooden chest beside coral** — cute cartoon treasure box surrounded by curious fish
+1. **Two tall bookcases framing sunny window** — cozy library corner bathed warmly in afternoon light
+2. **Boy reading flashlight book under blanket** — curious kid smiling brightly inside cozy tent
+3. **Girl resting chin reading thick mystery** — focused reader leaning comfortably over oak desk
+4. **Green shaded library desk lamp glowing** — classic glass study lamp shining over stack of books
+5. **Wooden bookends shaped like sleeping cats** — cute carved wooden holders framing neat paperbacks
+6. **Tiny reading mouse peeking from book** — sweet cartoon mouse wearing glasses holding ribbon
+7. **Open comic book showing bright stars** — colorful illustrated spread resting flat on carpet
+8. **Library card inside sewn felt sleeve** — tidy pastel holder protecting student borrower pass
+9. **Boy pushing wooden trolley full novels** — helpful student wheeling neat stacks down aisle
+10. **Trio of decorative fabric tassel bookmarks** — pastel braided ribbons hanging neatly out of books
+11. **Comfy leather reading recliner beside shelf** — warm brown armchair resting next to coffee table
+12. **Open dictionary showing clean butterfly sketch** — thick study reference book beside brass magnifier
+13. **Girl typing notes beside library books** — organized student sitting calmly at study carrel
+14. **Stack of colorful kids picture books** — five cheerful hardcovers tied cleanly with ribbon
+15. **Warm cocoa mug sitting on stack** — cozy ceramic cup resting gently atop coaster
+16. **Library drop box standing outside door** — tidy teal outdoor bin receiving returned books
+17. **Ladder leaning gently against tall bookcase** — warm wooden rolling ladder reaching top shelf
+18. **Two siblings sharing tablet e-book bedtime** — kids smiling warmly under starry quilt together
+19. **Notebook page titled books to read** — clean checklist marked with green ticks beside pen
+20. **Brass paperweight holding open music book** — shiny smooth stone resting gently on crisp paper
+21. **Basket overflowing with rolled comic magazines** — woven floor basket keeping reading nook tidy
+22. **Wooden globe spinning beside stack atlas** — vintage-toned classroom globe resting neatly on desk
+23. **Trailing green ivy hanging over shelves** — lush indoor vine softening tall wooden library wall
+24. **Poster reading dream big read more** — framed colorful illustration hanging beside cozy lamp
+25. **Desktop monitor displaying library book search** — clean catalog screen showing green available badge
+26. **File drawer holding tidy catalog cards** — classic wooden drawer cracked open neatly
+27. **Child hugging big favorite animal encyclopedia** — happy kid smiling proudly holding thick colorful book
+28. **Striped canvas bag bursting with novels** — cheerful beach-style tote packed for summer reading
+29. **Plush round floor pillow stack reading** — three colorful velvet cushions piled in sunny corner
+30. **Friendly librarian handing smiling kid book** — kind helper passing colorful storybook over desk
 
 #### Composition Notes
 - Full standalone character, object, and scene illustrations ready for any slide
@@ -187,4 +187,4 @@ Each is a complete standalone illustration or scene matching this theme, not a f
 - Good mix of single items, friendly characters, objects, and simple scenes
 
 #### Reference Prompt
-Hand-drawn brush illustration set of sea life — gentle olive sea turtle swimming, two blue humpback whales gliding, orange clownfish peeking from coral, three gray dolphins leaping waves, purple friendly octopus waving arms, bright orange five-arm starfish, smiling red beach crab walking, translucent pink moon jellyfish floating, and related standalone elements. Warm organic color palette of dark charcoal ink, sage green, mustard yellow, warm coral, and soft cream. Expressive hand-drawn brush linework with playful casual shapes and light flat color fills. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.
+Hand-drawn brush illustration set of library & reading — two tall bookcases framing sunny window, boy reading flashlight book under blanket, girl resting chin reading thick mystery, green shaded library desk lamp glowing, wooden bookends shaped like sleeping cats, tiny reading mouse peeking from book, open comic book showing bright stars, library card inside sewn felt sleeve, and related standalone elements. Warm organic color palette of dark charcoal ink, sage green, mustard yellow, warm coral, and soft cream. Expressive hand-drawn brush linework with playful casual shapes and light flat color fills. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.

@@ -145,41 +145,41 @@
 ### PAGE 11 - RESOURCE PAGE (ILLUSTRATION ELEMENTS)
 **Layout:** Resource page (Canva reusable illustration set)  
 **Visual Style:** Flat Cartoon Illustration  
-**Illustration Theme:** Coffee Shop  
+**Illustration Theme:** Camping  
 
 #### Elements (30)
 Each is a complete standalone illustration or scene matching this theme, not a fragment.
 
-1. **Steaming latte mug with foam heart** — warm porcelain cup sitting cleanly on matching saucer
-2. **Tall iced coffee glass with milk swirl** — clear cup showing espresso, cold milk, and ice
-3. **Kraft takeaway paper coffee cup** — clean sleeved hot cup topped with neat sip lid
-4. **Barista pouring milk art behind bar** — smiling cafe worker wearing green striped apron
-5. **Shiny chrome espresso machine with cups** — cafe coffee maker steaming cleanly beside stacked mugs
-6. **Green iced matcha latte in clear cup** — layered bright green tea over fresh milk and ice
-7. **Paper coffee bag of roasted beans** — warm brown coffee pouch stamped with bean badge
-8. **Glass pour-over dripper coffee carafe** — sleek glass server brewing warm black filter coffee
-9. **Cozy wooden bistro table for two** — round cafe table set with mugs and croissant
-10. **Chalkboard coffee menu stand outside** — wooden street sign showing steaming cup and prices
-11. **Two friends chatting over coffee cups** — happy customers laughing together at sunny cafe table
-12. **Girl typing on laptop at cafe corner** — freelancer working calmly beside iced latte glass
-13. **Glass display jar of choc cookies** — clear counter jar filled with crisp bakery cookies
-14. **Stainless gooseneck hot water kettle** — sleek pour-over kettle steaming softly over dripper
-15. **Coffee grinder filled with dark beans** — compact counter grinder crushing fresh roasted beans
-16. **Cozy window seat with cafe plants** — sunny wooden bench lined with green potted ferns
-17. **Warm mug of frothy spiced chai latte** — ceramic cup dusted softly with golden spice powder
-18. **Barista carrying wooden serving tray** — friendly server holding two lattes and muffin plate
-19. **Chrome portafilter packed with coffee** — espresso handle resting neatly beside wooden tamper
-20. **Tiny espresso shot cup on saucer** — classic white demitasse cup beside tiny silver spoon
-21. **Cafe pastry case displaying fresh tarts** — clear glass counter case showing croissants and scones
-22. **Cute awning storefront of cozy cafe** — striped green awning framing warm coffee shop window
-23. **Reusable travel tumbler filled at bar** — barista pouring warm coffee into customer steel mug
-24. **Golden coffee beans scattered cleanly** — handful of rich roasted brown beans with tiny leaf
-25. **Digital coffee scale weighing dripper** — clean black barista scale sitting under glass carafe
-26. **Cozy armchair with book and latte** — relaxed cafe reading nook beside warm floor lamp
-27. **Tray of four colorful takeaway drinks** — cardboard carrier holding iced coffee, matcha, and tea
-28. **Cold brew glass bottle with label** — amber glass cafe bottle chilled beside ice cubes
-29. **Wooden sugar jar and spoon on table** — neat cafe table caddy holding sugar and napkins
-30. **Warm string lights over cafe patio** — outdoor sidewalk tables glowing warmly at evening dusk
+1. **Blue dome family tent with awning** — spacious pitched tent glowing warmly in forest clearing
+2. **Two campers sitting around evening fire** — friends toasting cups happily beside crackling wood logs
+3. **Cast iron skillet cooking breakfast outdoors** — warm pan sizzling eggs and bacon over camp grate
+4. **Snow-capped mountain peaks beside pine lake** — clear alpine lake reflecting crisp white morning peaks
+5. **Warm mummy-style yellow sleeping bag** — cozy insulated bag unrolled neatly on camp pad
+6. **Daypack backpack with side water bottle** — compact orange trail bag resting on mossy boulder
+7. **Modern LED collapsible camp lantern** — bright white rechargeable lantern glowing cleanly on table
+8. **Stainless camp kettle steaming on burner** — compact silver kettle boiling water on mini stove
+9. **Open topographic contour trail map** — detailed outdoor map lying cleanly beneath red compass
+10. **Two hikers high-fiving at summit sign** — proud friends smiling warmly beside mountain top marker
+11. **Pair of leather binoculars on tree log** — birdwatching glasses sitting next to pocket nature guide
+12. **Portable folding aluminum camp table** — tidy travel table holding lantern, mugs, and plates
+13. **Thermos pouring hot tea into enamel cup** — warm outdoor break beside fallen autumn maple leaves
+14. **Two red kayaks pulled onto shore** — clean colorful river boats resting quietly on sand
+15. **Wool hiking socks hanging dry on line** — warm striped socks fluttering gently between pine trees
+16. **Packed waterproof dry bag roll-top** — bright yellow sealed river bag clipped cleanly shut
+17. **Knit winter beanie and wool mittens** — cozy outdoor cold-weather gear resting beside scarf
+18. **Pocket headlamp strap glowing bright beam** — compact elastic trail light shining calmly into dusk
+19. **Sturdy wooden walking staff with leather** — carved hiking stick leaning neatly against trail rock
+20. **Friendly dog resting outside orange tent** — happy golden pup lying calmly on plaid camp mat
+21. **Blue quilted camp blanket on grass** — warm outdoor throw spread smoothly beneath shady tree
+22. **Tiny teardrop caravan parked in pines** — cute retro camper lit warmly with fairy lights
+23. **Harmonicas and wooden flutes by campfire** — small musical camp instruments resting on tree stump
+24. **Two enamel bowls stacked beside sporks** — lightweight speckled camp dishes ready for dinner
+25. **Squirrel watching quietly from high branch** — curious woodland friend peeking down at camp tent
+26. **Bright full moon shining over pine ridge** — silvery moonlight illuminating quiet mountain valley
+27. **Wooden bridge crossing rocky forest stream** — simple plank footbridge spanning clear cold creek
+28. **Yellow whistle and safety mirror pouch** — tiny outdoor safety clip fastened cleanly to pack
+29. **Clean bear-safe hard food canister** — sturdy blue camp jar packed neatly with trail mix
+30. **Kids roasting sweet corn over embers** — two smiling campers turning golden cobs on sticks
 
 #### Composition Notes
 - Full standalone character, object, and scene illustrations ready for any slide
@@ -187,4 +187,4 @@ Each is a complete standalone illustration or scene matching this theme, not a f
 - Good mix of single items, friendly characters, objects, and simple scenes
 
 #### Reference Prompt
-Flat cartoon illustration set of coffee shop — steaming latte mug with foam heart, tall iced coffee glass with milk swirl, kraft takeaway paper coffee cup, barista pouring milk art behind bar, shiny chrome espresso machine with cups, green iced matcha latte in clear cup, paper coffee bag of roasted beans, glass pour-over dripper coffee carafe, and related standalone elements. Bright modern color palette of warm orange, navy blue, sunny yellow, soft teal, and cream white. Rounded friendly cartoon shapes, clean simple shapes, smooth flat color fills without heavy texture. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.
+Flat cartoon illustration set of camping — blue dome family tent with awning, two campers sitting around evening fire, cast iron skillet cooking breakfast outdoors, snow-capped mountain peaks beside pine lake, warm mummy-style yellow sleeping bag, daypack backpack with side water bottle, modern led collapsible camp lantern, stainless camp kettle steaming on burner, and related standalone elements. Bright modern color palette of warm orange, navy blue, sunny yellow, soft teal, and cream white. Rounded friendly cartoon shapes, clean simple shapes, smooth flat color fills without heavy texture. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.

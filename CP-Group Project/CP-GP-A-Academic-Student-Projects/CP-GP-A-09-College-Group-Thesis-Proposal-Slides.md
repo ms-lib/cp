@@ -145,41 +145,41 @@
 ### PAGE 11 - RESOURCE PAGE (ILLUSTRATION ELEMENTS)
 **Layout:** Resource page (Canva reusable illustration set)  
 **Visual Style:** Flat Cartoon Illustration  
-**Illustration Theme:** Star Character With Many Poses  
+**Illustration Theme:** Fruit  
 
 #### Elements (30)
 Each is a complete standalone illustration or scene matching this theme, not a fragment.
 
-1. **Smiling star waving hello** — cute yellow star character raising one hand warmly
-2. **Star character giving double thumbs up** — happy golden star cheering with bright grin
-3. **Star buddy jumping joyfully in air** — excited star character leaping with sparkles around
-4. **Star character reading open book** — cute star wearing glasses holding colorful storybook
-5. **Star buddy typing on silver laptop** — focused star character working calmly at desk
-6. **Star character holding winner trophy** — proud smiling star lifting shiny gold cup
-7. **Sleepy star wearing cozy nightcap** — gentle yellow star yawning on fluffy white cloud
-8. **Star character holding idea lightbulb** — clever star snapping fingers beside glowing yellow bulb
-9. **Star buddy waving tiny green flag** — cheerful star character marching forward happily
-10. **Star character hugging red heart** — sweet golden star holding big bright heart
-11. **Star buddy wearing cool sunglasses** — confident star character posing calmly with arms crossed
-12. **Star character holding wooden pencil** — creative star sketching notes on tall paper pad
-13. **Star buddy riding small red scooter** — playful star wearing safety helmet zipping forward
-14. **Star character sipping warm coffee mug** — relaxed star smiling calmly beside steaming cup
-15. **Star buddy listening on headphones** — happy star swaying smoothly to favorite music
-16. **Star character watering green sprout** — caring star pouring water onto tiny potted plant
-17. **Star buddy pointing at presentation chart** — teacher star gesturing cleanly toward rising graph
-18. **Star character cheering with megaphone** — energetic star calling out happy team message
-19. **Star buddy snapping photo with camera** — traveler star holding black retro camera smiling
-20. **Star character carrying school backpack** — ready star student walking cheerfully toward class
-21. **Star buddy balancing on one foot** — playful star stretching cheerfully in morning exercise
-22. **Star character peeking behind checklist** — cute star holding giant paper list with green ticks
-23. **Star buddy painting on canvas easel** — artist star holding brush and colorful palette
-24. **Star character wearing graduation cap** — proud graduate star holding rolled ribbon diploma
-25. **Star buddy juggling three colorful balls** — talented star entertaining friends with big smile
-26. **Star character winking with peace sign** — friendly star tilting gently in playful greeting pose
-27. **Star buddy holding umbrella in rain** — dry smiling star standing beneath yellow umbrella
-28. **Star character baking tray of cookies** — chef star wearing tiny white hat holding treats
-29. **Star buddy floating with colorful balloons** — happy star drifting up holding three party balloons
-30. **Two star buddies high-fiving together** — pair of cheerful stars clapping hands in celebration
+1. **Two green Granny Smith apples** — pair of crisp tart green apples with tiny stems
+2. **Peeled yellow banana half open** — fresh sweet banana with peel folded neatly down
+3. **Bowl of halved red strawberries** — ceramic dish filled with juicy cut strawberry halves
+4. **Watermelon round slice with bite** — big circular melon slice showing bright red center
+5. **Cubed golden mango on small fork** — diced sweet mango pieces served on neat plate
+6. **Sliced pineapple rings on bright plate** — three round golden pineapple rings stacked neatly
+7. **Bunch of crisp pale green grapes** — seedless green grapes hanging cleanly from vine
+8. **Glass pitcher beside sliced oranges** — fresh citrus halves arranged next to wooden squeezer
+9. **Single bright cherry with double leaf** — glossy dark red cherry hanging from curved stem
+10. **Bowl of mashed green avocado dip** — fresh creamy avocado halves next to tortilla triangle
+11. **Sliced pink peach wedges on napkin** — juicy summer fruit slices arranged cleanly in circle
+12. **Blueberry muffin beside fresh berries** — handful of plump berries scattered beside small cup
+13. **Whole fuzzy kiwi next to spoon** — brown kiwi standing upright beside metal fruit spoon
+14. **Halved green pear showing tiny seeds** — crisp orchard pear cut cleanly down center line
+15. **Two lemon halves with citrus press** — bright yellow lemons resting beside wooden hand reamer
+16. **Bowl of sweet orange papaya cubes** — fresh diced tropical fruit resting with wooden fork
+17. **Whole bright pink dragon fruit** — vivid magenta tropical fruit topped with green tips
+18. **Glass cup of ruby pomegranate seeds** — shiny red fruit jewels scooped cleanly into dish
+19. **Whole green coconut shell cut open** — trimmed tropical coconut showing fresh white rim
+20. **Two dark purple plums on twig** — plump orchard plums attached cleanly to leafy branch
+21. **Halved orange apricot showing pit** — split sweet stone fruit resting beside whole apricot
+22. **Melon baller scooping honeydew spheres** — round pale green melon balls piled in ceramic cup
+23. **Wooden punnet of mixed summer berries** — small market box holding raspberries, blueberries, and blackberries
+24. **Whole green lime beside sliced wheel** — bright zesty citrus fruit resting beside juicy wedge
+25. **Peeled sweet white lychee pair** — two translucent fruits resting beside bumpy pink shells
+26. **Whole yellow ridged starfruit standing** — five-edged tropical fruit leaning gently beside green leaf
+27. **Pair of fresh figs on wooden board** — purple figs resting beside tiny honey drizzler stick
+28. **Blackberry tartlet with mint leaf** — mini fruit pastry topped cleanly with dark berries
+29. **Cantaloupe melon cubes on skewer** — bright orange melon bites threaded onto bamboo stick
+30. **Wooden fruit stand crate of apples** — tidy market box overflowing with crisp orchard harvest
 
 #### Composition Notes
 - Full standalone character, object, and scene illustrations ready for any slide
@@ -187,4 +187,4 @@ Each is a complete standalone illustration or scene matching this theme, not a f
 - Good mix of single items, friendly characters, objects, and simple scenes
 
 #### Reference Prompt
-Flat cartoon illustration set of star character with many poses — smiling star waving hello, star character giving double thumbs up, star buddy jumping joyfully in air, star character reading open book, star buddy typing on silver laptop, star character holding winner trophy, sleepy star wearing cozy nightcap, star character holding idea lightbulb, and related standalone elements. Bright modern color palette of warm orange, navy blue, sunny yellow, soft teal, and cream white. Rounded friendly cartoon shapes, clean simple shapes, smooth flat color fills without heavy texture. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.
+Flat cartoon illustration set of fruit — two green granny smith apples, peeled yellow banana half open, bowl of halved red strawberries, watermelon round slice with bite, cubed golden mango on small fork, sliced pineapple rings on bright plate, bunch of crisp pale green grapes, glass pitcher beside sliced oranges, and related standalone elements. Bright modern color palette of warm orange, navy blue, sunny yellow, soft teal, and cream white. Rounded friendly cartoon shapes, clean simple shapes, smooth flat color fills without heavy texture. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.

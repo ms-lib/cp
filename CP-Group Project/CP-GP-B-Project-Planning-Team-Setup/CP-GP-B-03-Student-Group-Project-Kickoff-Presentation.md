@@ -145,41 +145,41 @@
 ### PAGE 11 - RESOURCE PAGE (ILLUSTRATION ELEMENTS)
 **Layout:** Resource page (Canva reusable illustration set)  
 **Visual Style:** Flat Cartoon Illustration  
-**Illustration Theme:** Beverages  
+**Illustration Theme:** Star Character With Many Poses  
 
 #### Elements (30)
 Each is a complete standalone illustration or scene matching this theme, not a fragment.
 
-1. **Tall brown sugar boba milk tea** — clear cup holding chewy pearls, milk, and wide straw
-2. **Swirled iced caramel coffee glass** — espresso and cold milk layered over sparkling ice cubes
-3. **Bright green iced matcha latte** — clear glass showing green tea layered over fresh milk
-4. **Warm white cappuccino mug on saucer** — hot coffee cup topped with soft milk foam heart
-5. **Fresh glass of sunny orange juice** — tall chilled glass topped with orange wheel and mint
-6. **Pink strawberry berry smoothie cup** — creamy fruit blend topped with fresh red berry
-7. **Sparkling cold yellow lemonade glass** — refreshing drink filled with lemon slices and ice
-8. **Warm mug of cocoa with marshmallows** — cozy brown cup overflowing with fluffy white puffs
-9. **Retro glass striped soda bottle** — classic fizzy bottle covered with cool water droplets
-10. **Young green coconut with bamboo straw** — fresh cut tropical coconut ready for cool sipping
-11. **Blue carton of fresh cold milk** — clean grocery milk box beside full white glass
-12. **Clear teapot pouring warm herbal tea** — round glass pot filling tiny ceramic cup cleanly
-13. **Tall banana blueberry shake glass** — chilled smoothie topped with cream swirl and berries
-14. **Sparkling lime mint cooler drink** — tall glass packed with crushed ice and green mint
-15. **Kraft takeaway hot coffee cup** — clean sleeved paper cup with neat white sip lid
-16. **Glass bottle of cold apple cider** — amber orchard bottle beside clear glass with apple
-17. **Pink frozen watermelon slushie cup** — chilled summer drink topped with tiny paper umbrella
-18. **Tall crystal pitcher of cucumber water** — clear glass jug filled with green cucumber wheels
-19. **Warm ginger honey lemon tea mug** — steaming yellow ceramic mug beside wooden honey spoon
-20. **Pastel canned peach sparkling water** — chilled aluminum drink can beaded with cool droplets
-21. **Golden mango yogurt lassi glass** — creamy fruit drink topped with tiny crushed green nuts
-22. **Tall diner root beer ice float** — dark fizzy soda topped with cold vanilla scoop
-23. **Purple blueberry lavender iced fizz** — chilled glass garnished with berry sprig and ice
-24. **Mini white yogurt drink bottle** — cute small probiotic bottle with shiny red foil top
-25. **Orange apple juice box with straw** — colorful kids drink carton ready for lunchbox
-26. **Silver camping thermos pouring tea** — insulated flask filling warm steel cup outdoors
-27. **Tall chocolate milkshake with cherry** — creamy diner glass topped with whipped swirl
-28. **Clear bottle of green veggie juice** — fresh green apple and kale drink bottle
-29. **Tiny ceramic espresso coffee cup** — bold dark coffee shot resting beside silver spoon
-30. **Wooden tray carrying four fruit drinks** — colorful smoothie quartet ready for happy friends
+1. **Star character sitting reading newspaper** — cute golden star holding morning paper wearing glasses
+2. **Star buddy dancing to upbeat rhythm** — happy star swaying arms cheerfully beside floating notes
+3. **Star character riding bright blue bike** — active star pedaling cleanly along leafy park path
+4. **Star buddy baking frosted pink cupcake** — chef star piping sweet swirl wearing tidy apron
+5. **Star character holding sparkling magic wand** — playful fairy star waving bright golden starlight trail
+6. **Star buddy lifting two blue dumbbells** — sporty star exercising cheerfully wearing white headband
+7. **Star character planting tiny oak sapling** — eco star kneeling gently holding small garden trowel
+8. **Star buddy holding umbrella in wind** — determined star leaning forward with coat fluttering
+9. **Star character taking selfie on smartphone** — smiling star raising phone happily with peace sign
+10. **Star buddy sleeping inside cozy hammock** — relaxed star napping calmly between two palm trees
+11. **Star character carrying stack of books** — helpful star walking briskly balancing four thick novels
+12. **Star buddy waving from tiny yellow car** — happy traveler star steering smiling down road
+13. **Star character drinking boba milk tea** — cheerful star sipping sweet cup with wide straw
+14. **Star buddy playing wooden acoustic guitar** — musical star sitting calmly on stool strumming chords
+15. **Star character holding paper globe map** — curious star pointing cleanly at sunny vacation island
+16. **Star buddy celebrating with confetti popper** — excited star jumping happily under colorful stars
+17. **Star character wearing bright red cape** — superhero star flying upward proudly with fist raised
+18. **Star buddy watering colorful garden tulips** — gentle star holding yellow can beside blooming flowers
+19. **Star character sitting at school desk** — focused star raising hand eagerly to answer teacher
+20. **Star buddy peeking over blank banner** — friendly star holding wide white sign smiling warmly
+21. **Star character jogging with cute puppy** — active star holding blue leash running through park
+22. **Star buddy eating slice of pepperoni pizza** — happy star holding cheesy wedge with eyes shining
+23. **Star character holding giant paint roller** — creative star brushing bright teal stripe cleanly
+24. **Star buddy wearing warm cozy winter scarf** — smiling star catching white snowflakes in mittens
+25. **Star character looking through brass telescope** — curious star gazing upward toward glowing crescent moon
+26. **Star buddy typing calmly on desk tablet** — clever star sketching bright colorful chart smoothly
+27. **Star character hugging fluffy brown teddy** — sweet star holding cozy bear before bedtime sleep
+28. **Star buddy kicking soccer ball cleanly** — athletic star running happily across green turf
+29. **Star character blowing out birthday candle** — happy star leaning gently over single frosted cupcake
+30. **Three star buddies standing arm in arm** — cheerful trio smiling together in friendly celebration
 
 #### Composition Notes
 - Full standalone character, object, and scene illustrations ready for any slide
@@ -187,4 +187,4 @@ Each is a complete standalone illustration or scene matching this theme, not a f
 - Good mix of single items, friendly characters, objects, and simple scenes
 
 #### Reference Prompt
-Flat cartoon illustration set of beverages — tall brown sugar boba milk tea, swirled iced caramel coffee glass, bright green iced matcha latte, warm white cappuccino mug on saucer, fresh glass of sunny orange juice, pink strawberry berry smoothie cup, sparkling cold yellow lemonade glass, warm mug of cocoa with marshmallows, and related standalone elements. Bright modern color palette of warm orange, navy blue, sunny yellow, soft teal, and cream white. Rounded friendly cartoon shapes, clean simple shapes, smooth flat color fills without heavy texture. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.
+Flat cartoon illustration set of star character with many poses — star character sitting reading newspaper, star buddy dancing to upbeat rhythm, star character riding bright blue bike, star buddy baking frosted pink cupcake, star character holding sparkling magic wand, star buddy lifting two blue dumbbells, star character planting tiny oak sapling, star buddy holding umbrella in wind, and related standalone elements. Bright modern color palette of warm orange, navy blue, sunny yellow, soft teal, and cream white. Rounded friendly cartoon shapes, clean simple shapes, smooth flat color fills without heavy texture. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.

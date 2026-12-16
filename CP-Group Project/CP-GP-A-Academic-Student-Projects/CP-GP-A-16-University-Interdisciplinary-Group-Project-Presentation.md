@@ -145,41 +145,41 @@
 ### PAGE 11 - RESOURCE PAGE (ILLUSTRATION ELEMENTS)
 **Layout:** Resource page (Canva reusable illustration set)  
 **Visual Style:** Hand-Drawn Brush Illustration  
-**Illustration Theme:** Doctor & Medical Equipment  
+**Illustration Theme:** Star Character With Many Poses  
 
 #### Elements (30)
 Each is a complete standalone illustration or scene matching this theme, not a fragment.
 
-1. **Smiling female doctor waving hello** — friendly doctor in white coat with stethoscope
-2. **Male doctor holding health clipboard** — smiling physician pointing at clean medical checklist
-3. **Doctor checking teddy bear patient** — caring doctor listening kindly with stethoscope
-4. **Doctor holding digital health tablet** — physician smiling beside heart icon on tablet
-5. **Silver medical chest stethoscope** — classic curved stethoscope with round chest piece
-6. **Digital white clinical thermometer** — clean thermometer displaying safe green check reading
-7. **White first-aid carry box with cross** — sturdy medical kit marked with bright red cross
-8. **Pair of crossed adhesive bandages** — two clean peach bandage strips crossed neatly
-9. **Bottle of sunny yellow vitamins** — clear jar filled with cheerful round health tablets
-10. **Glass dropper bottle beside spoon** — small amber liquid medicine jar with rubber dropper
-11. **Folded blue ear-loop face mask** — clean protective clinic mask with soft pleats
-12. **Blood pressure cuff and dial gauge** — arm wrap connected smoothly to round pressure meter
-13. **Wooden medical clipboard and pen** — tidy patient chart clipped neatly beside blue pen
-14. **Clean optical table microscope** — white medical microscope standing on flat lab base
-15. **Wooden rack of three test tubes** — clear sample tubes resting upright in stand
-16. **Bright white ambulance rescue van** — helpful medical van marked with clean red stripe
-17. **Cozy clinic checkup examination bed** — tidy white hospital bed with folded blue blanket
-18. **Wall eye-vision letter test chart** — simple white chart showing large E letter lines
-19. **Small bedside heart monitor screen** — digital clinic screen displaying steady green wave
-20. **Capped checkup syringe and cotton** — clean plastic syringe resting beside soft cotton pad
-21. **Doctor triangular reflex hammer** — classic rubber checkup hammer with shiny silver handle
-22. **Handheld clinic ear otoscope light** — compact diagnostic tool with bright yellow tip
-23. **Light blue rolling clinic wheelchair** — foldable medical chair with clean black wheels
-24. **Measuring cup and syrup spoon** — clear liquid medicine cup resting beside plastic spoon
-25. **Pair of light blue clinic gloves** — two protective medical gloves lying flat side by side
-26. **Pressed white doctor coat on hanger** — clean medical lab coat with pocket clip pen
-27. **Pair of silver walking crutches** — lightweight adjustable support crutches with soft pads
-28. **Shiny red apple inside stethoscope** — healthy orchard apple framed gently by doctor tube
-29. **Blue reusable cooling ice bag** — soft fabric clinic compress tied neatly at top
-30. **Medical file folder with heart tab** — tidy blue health folder labeled with red heart
+1. **Smiling star waving hello** — cute yellow star character raising one hand warmly
+2. **Star character giving double thumbs up** — happy golden star cheering with bright grin
+3. **Star buddy jumping joyfully in air** — excited star character leaping with sparkles around
+4. **Star character reading open book** — cute star wearing glasses holding colorful storybook
+5. **Star buddy typing on silver laptop** — focused star character working calmly at desk
+6. **Star character holding winner trophy** — proud smiling star lifting shiny gold cup
+7. **Sleepy star wearing cozy nightcap** — gentle yellow star yawning on fluffy white cloud
+8. **Star character holding idea lightbulb** — clever star snapping fingers beside glowing yellow bulb
+9. **Star buddy waving tiny green flag** — cheerful star character marching forward happily
+10. **Star character hugging red heart** — sweet golden star holding big bright heart
+11. **Star buddy wearing cool sunglasses** — confident star character posing calmly with arms crossed
+12. **Star character holding wooden pencil** — creative star sketching notes on tall paper pad
+13. **Star buddy riding small red scooter** — playful star wearing safety helmet zipping forward
+14. **Star character sipping warm coffee mug** — relaxed star smiling calmly beside steaming cup
+15. **Star buddy listening on headphones** — happy star swaying smoothly to favorite music
+16. **Star character watering green sprout** — caring star pouring water onto tiny potted plant
+17. **Star buddy pointing at presentation chart** — teacher star gesturing cleanly toward rising graph
+18. **Star character cheering with megaphone** — energetic star calling out happy team message
+19. **Star buddy snapping photo with camera** — traveler star holding black retro camera smiling
+20. **Star character carrying school backpack** — ready star student walking cheerfully toward class
+21. **Star buddy balancing on one foot** — playful star stretching cheerfully in morning exercise
+22. **Star character peeking behind checklist** — cute star holding giant paper list with green ticks
+23. **Star buddy painting on canvas easel** — artist star holding brush and colorful palette
+24. **Star character wearing graduation cap** — proud graduate star holding rolled ribbon diploma
+25. **Star buddy juggling three colorful balls** — talented star entertaining friends with big smile
+26. **Star character winking with peace sign** — friendly star tilting gently in playful greeting pose
+27. **Star buddy holding umbrella in rain** — dry smiling star standing beneath yellow umbrella
+28. **Star character baking tray of cookies** — chef star wearing tiny white hat holding treats
+29. **Star buddy floating with colorful balloons** — happy star drifting up holding three party balloons
+30. **Two star buddies high-fiving together** — pair of cheerful stars clapping hands in celebration
 
 #### Composition Notes
 - Full standalone character, object, and scene illustrations ready for any slide
@@ -187,4 +187,4 @@ Each is a complete standalone illustration or scene matching this theme, not a f
 - Good mix of single items, friendly characters, objects, and simple scenes
 
 #### Reference Prompt
-Hand-drawn brush illustration set of doctor & medical equipment — smiling female doctor waving hello, male doctor holding health clipboard, doctor checking teddy bear patient, doctor holding digital health tablet, silver medical chest stethoscope, digital white clinical thermometer, white first-aid carry box with cross, pair of crossed adhesive bandages, and related standalone elements. Warm organic color palette of dark charcoal ink, sage green, mustard yellow, warm coral, and soft cream. Expressive hand-drawn brush linework with playful casual shapes and light flat color fills. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.
+Hand-drawn brush illustration set of star character with many poses — smiling star waving hello, star character giving double thumbs up, star buddy jumping joyfully in air, star character reading open book, star buddy typing on silver laptop, star character holding winner trophy, sleepy star wearing cozy nightcap, star character holding idea lightbulb, and related standalone elements. Warm organic color palette of dark charcoal ink, sage green, mustard yellow, warm coral, and soft cream. Expressive hand-drawn brush linework with playful casual shapes and light flat color fills. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.

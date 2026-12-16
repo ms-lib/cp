@@ -145,41 +145,41 @@
 ### PAGE 11 - RESOURCE PAGE (ILLUSTRATION ELEMENTS)
 **Layout:** Resource page (Canva reusable illustration set)  
 **Visual Style:** Flat Cartoon Illustration  
-**Illustration Theme:** Beverages  
+**Illustration Theme:** Beauty & Skincare  
 
 #### Elements (30)
 Each is a complete standalone illustration or scene matching this theme, not a fragment.
 
-1. **Tall brown sugar boba milk tea** — clear cup holding chewy pearls, milk, and wide straw
-2. **Swirled iced caramel coffee glass** — espresso and cold milk layered over sparkling ice cubes
-3. **Bright green iced matcha latte** — clear glass showing green tea layered over fresh milk
-4. **Warm white cappuccino mug on saucer** — hot coffee cup topped with soft milk foam heart
-5. **Fresh glass of sunny orange juice** — tall chilled glass topped with orange wheel and mint
-6. **Pink strawberry berry smoothie cup** — creamy fruit blend topped with fresh red berry
-7. **Sparkling cold yellow lemonade glass** — refreshing drink filled with lemon slices and ice
-8. **Warm mug of cocoa with marshmallows** — cozy brown cup overflowing with fluffy white puffs
-9. **Retro glass striped soda bottle** — classic fizzy bottle covered with cool water droplets
-10. **Young green coconut with bamboo straw** — fresh cut tropical coconut ready for cool sipping
-11. **Blue carton of fresh cold milk** — clean grocery milk box beside full white glass
-12. **Clear teapot pouring warm herbal tea** — round glass pot filling tiny ceramic cup cleanly
-13. **Tall banana blueberry shake glass** — chilled smoothie topped with cream swirl and berries
-14. **Sparkling lime mint cooler drink** — tall glass packed with crushed ice and green mint
-15. **Kraft takeaway hot coffee cup** — clean sleeved paper cup with neat white sip lid
-16. **Glass bottle of cold apple cider** — amber orchard bottle beside clear glass with apple
-17. **Pink frozen watermelon slushie cup** — chilled summer drink topped with tiny paper umbrella
-18. **Tall crystal pitcher of cucumber water** — clear glass jug filled with green cucumber wheels
-19. **Warm ginger honey lemon tea mug** — steaming yellow ceramic mug beside wooden honey spoon
-20. **Pastel canned peach sparkling water** — chilled aluminum drink can beaded with cool droplets
-21. **Golden mango yogurt lassi glass** — creamy fruit drink topped with tiny crushed green nuts
-22. **Tall diner root beer ice float** — dark fizzy soda topped with cold vanilla scoop
-23. **Purple blueberry lavender iced fizz** — chilled glass garnished with berry sprig and ice
-24. **Mini white yogurt drink bottle** — cute small probiotic bottle with shiny red foil top
-25. **Orange apple juice box with straw** — colorful kids drink carton ready for lunchbox
-26. **Silver camping thermos pouring tea** — insulated flask filling warm steel cup outdoors
-27. **Tall chocolate milkshake with cherry** — creamy diner glass topped with whipped swirl
-28. **Clear bottle of green veggie juice** — fresh green apple and kale drink bottle
-29. **Tiny ceramic espresso coffee cup** — bold dark coffee shot resting beside silver spoon
-30. **Wooden tray carrying four fruit drinks** — colorful smoothie quartet ready for happy friends
+1. **Matte coral lip crayon pencil sharpened** — chubby rose beauty pencil resting cleanly beside cap
+2. **Retractable kabuki gold powder brush** — compact travel blush brush standing upright cleanly
+3. **Two-sided vintage oval brass hand mirror** — delicate antique desk mirror gleaming softly on cloth
+4. **Nine-pan rainbow glitter eye palette** — bright colorful square pans arranged neatly in tray
+5. **Tall crystal perfume atomizer with bulb** — vintage glass fragrance bottle with pink squeeze pump
+6. **Clear brow gel tube with tiny wand** — neat transparent tube holding slim grooming spoolie
+7. **Glass nail file beside pastel bottle** — sleek pink crystal nail buffer resting on towel
+8. **Foam facial cleanser bottle pumping bubbles** — happy bottle topped with soft fluffy white soap foam
+9. **Round tin pot of mint lip salve** — cute vintage metal tin opened showing smooth balm
+10. **Two heart-shaped velvet makeup puffs** — soft pink powder triangles resting neatly side by side
+11. **Amber bottle of nourishing hair oil** — dropper glass bottle beside shiny golden argan drop
+12. **Soft waffle cotton spa bath wrap** — folded cream spa towel tied cleanly with ribbon
+13. **Spray bottle of lavender sleep mist** — deep purple glass bottle beside fragrant flower sprig
+14. **Refillable bamboo jar of rice powder** — eco wooden beauty jar opened cleanly with puff
+15. **Tinted BB cream squeeze bottle upright** — sleek beige skincare tube resting neatly by sponge
+16. **Tiny angled brow brush and pomade pot** — small glass jar beside slim dual-ended brush
+17. **Cooling ice globe facial massage pair** — two pastel blue glass spheres resting smoothly on tray
+18. **Stick sunscreen bar in bright yellow tube** — handy swipe sun protection stick beside tiny sun
+19. **Aromatherapy wooden reed diffuser glass** — amber scent bottle holding five slender wooden sticks
+20. **Green clay detox mask jar with brush** — earthy sage jar beside flat silicone applicator
+21. **Bath bomb fizzing pastel pink bubbles** — round fragrant bath sphere floating softly with petals
+22. **Velvet hair claw clip in tortoiseshell** — trendy curved hair accessory resting neatly flat
+23. **Shimmering body oil bottle with gold flecks** — clear square glass flask sparkling softly in sun
+24. **Foldable silicone brush cleaning pad mat** — cute pink textured mat rinsing makeup brushes cleanly
+25. **Soft microfiber makeup removing cloth** — folded peach towel resting beside clean water glass
+26. **Cream highlighter stick twisted neatly open** — sleek silver tube showing pearly champagne glow
+27. **Organized wooden drawer of skincare bottles** — neat open vanity shelf sorted cleanly by height
+28. **Soothing aloe vera gel squeeze tube** — fresh clear-green bottle beside spiky aloe leaf
+29. **Cute sleeping cat eye mask silk** — pastel satin bedtime mask decorated with tiny lashes
+30. **Two friends doing clay masks smiling** — happy pair wearing spa headbands laughing together
 
 #### Composition Notes
 - Full standalone character, object, and scene illustrations ready for any slide
@@ -187,4 +187,4 @@ Each is a complete standalone illustration or scene matching this theme, not a f
 - Good mix of single items, friendly characters, objects, and simple scenes
 
 #### Reference Prompt
-Flat cartoon illustration set of beverages — tall brown sugar boba milk tea, swirled iced caramel coffee glass, bright green iced matcha latte, warm white cappuccino mug on saucer, fresh glass of sunny orange juice, pink strawberry berry smoothie cup, sparkling cold yellow lemonade glass, warm mug of cocoa with marshmallows, and related standalone elements. Bright modern color palette of warm orange, navy blue, sunny yellow, soft teal, and cream white. Rounded friendly cartoon shapes, clean simple shapes, smooth flat color fills without heavy texture. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.
+Flat cartoon illustration set of beauty & skincare — matte coral lip crayon pencil sharpened, retractable kabuki gold powder brush, two-sided vintage oval brass hand mirror, nine-pan rainbow glitter eye palette, tall crystal perfume atomizer with bulb, clear brow gel tube with tiny wand, glass nail file beside pastel bottle, foam facial cleanser bottle pumping bubbles, and related standalone elements. Bright modern color palette of warm orange, navy blue, sunny yellow, soft teal, and cream white. Rounded friendly cartoon shapes, clean simple shapes, smooth flat color fills without heavy texture. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.

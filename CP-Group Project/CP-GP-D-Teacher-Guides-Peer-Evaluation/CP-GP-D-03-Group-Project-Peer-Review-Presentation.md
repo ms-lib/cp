@@ -145,41 +145,41 @@
 ### PAGE 11 - RESOURCE PAGE (ILLUSTRATION ELEMENTS)
 **Layout:** Resource page (Canva reusable illustration set)  
 **Visual Style:** Hand-Drawn Brush Illustration  
-**Illustration Theme:** Vegetables  
+**Illustration Theme:** Bakery & Pastry  
 
 #### Elements (30)
 Each is a complete standalone illustration or scene matching this theme, not a fragment.
 
-1. **Crisp orange carrots with green tops** — three fresh crunchy garden carrots tied together
-2. **Bright green tree-like broccoli head** — fluffy green florets sitting atop thick crisp stalk
-3. **Shiny purple plump garden eggplant** — smooth glossy aubergine topped with green stem cap
-4. **Round juicy red vine tomato** — bright red tomato resting beside tiny green stem
-5. **Golden yellow corn cob with husks** — sweet yellow kernels peeking cleanly out of green leaves
-6. **Crisp red and yellow bell peppers** — two shiny sweet peppers sitting side by side
-7. **Leafy green fresh romaine lettuce** — crisp layered salad greens tied gently at base
-8. **Earthy brown potatoes and sweet yam** — three smooth hearty tubers resting on linen cloth
-9. **Warm orange autumn round pumpkin** — ribbed orange squash topped with curly green vine
-10. **Layers of purple red garden onion** — round glossy purple onion beside sliced crisp ring
-11. **Fresh white head of garlic cloves** — plump garlic bulb resting beside two peeled cloves
-12. **Green bumpy crisp garden cucumber** — long dark-green cucumber beside two fresh round slices
-13. **Bunch of crisp green celery stalks** — tall crunchy stalks topped with bright leafy tips
-14. **Smooth purple-and-white round radish** — two bright crisp garden radishes with green leaves
-15. **Green snap peas in open pod** — split bright pea pod showing five tidy round peas
-16. **Creamy white head of cauliflower** — fluffy white florets cradled by soft green leaves
-17. **Bright red fiery chili pepper pair** — two glossy curved red peppers with slender green stems
-18. **Earthy round brown garden mushrooms** — three cute button mushrooms dusted lightly with soil
-19. **Deep red earthy beetroot with leaves** — plump round beet topped with tall red-veined stems
-20. **Bundle of crisp green asparagus spears** — six slender green stalks tied neatly with hemp string
-21. **Fresh green spinach leaf bunch** — tender dark-green leaves gathered cleanly in bundle
-22. **Long green courgette zucchini squash** — smooth dark-green squash resting beside yellow bloom
-23. **Pale green tall leek stalks** — two crisp layered leeks freshly washed from garden
-24. **Green curly kale cabbage leaf** — crisp ruffled superfood leaves bursting from thick stem
-25. **Bright red striped rhubarb stalks** — tall ruby stalks topped with neat green fan leaves
-26. **Orange slices of sweet butternut squash** — halved golden squash showing neat curved seed hollow
-27. **Crisp green bok choy cabbage** — tidy Chinese cabbage head with bright white stems
-28. **Woven harvest basket of fresh veggies** — garden basket packed with carrots, peppers, and greens
-29. **Fresh artichoke bud with layered leaves** — round green garden artichoke standing upright cleanly
-30. **Wooden cutting board with chopped greens** — clean board holding sliced cucumber, tomatoes, and herbs
+1. **Two warm butter croissants on napkin** — flaky golden French pastries resting beside butter dish
+2. **Box of six assorted glazed donuts** — open white bakery box showing chocolate, pink, and maple
+3. **Braided golden challah bread loaf** — shiny egg-washed woven bread sprinkled with sesame seeds
+4. **Glass cloche covering pastel macarons** — round cake stand displaying stacked mint and pink treats
+5. **Chocolate chip muffin breaking steamy top** — warm baked muffin showing rich melted cocoa chips
+6. **Tray of four sticky pecan buns** — caramel-glazed sweet rolls cooling cleanly on pan
+7. **Two soft pretzels dipped white icing** — warm twisted bakery knots resting beside dipping cup
+8. **Tall chocolate ganache cake slice** — three-layer rich cake wedge topped with dark curl
+9. **Round lemon curd meringue pie** — toasted white peak pie resting in fluted ceramic dish
+10. **Woven wicker basket of crusty rolls** — six fresh dinner rolls tucked neatly inside cloth
+11. **Vanilla cream puff choux swan pastry** — delicate dusted pastry shell brimming with sweet cream
+12. **Wire cooling rack of sugar cookies** — fresh baked round cookies resting cleanly on metal rack
+13. **Girl baker dusting flour over dough** — smiling young chef holding sieve over wooden board
+14. **Boy baker carrying tall wedding-style tier** — cheerful pastry kid carefully balancing three-layer cake
+15. **Mixed berry lattice tart in tin** — golden flaky pie crust brimming with dark blueberries
+16. **Stack of fluffy French toast slices** — golden battered bread dusted neatly with cinnamon sugar
+17. **Birthday cake shaped like smiling bear** — cute frosted round cake decorated cleanly with chocolate ears
+18. **Stainless dough scraper and pastry wheel** — handy fluted pasta cutter beside wooden bench knife
+19. **Pastel cake turntable spinning smoothly** — white stand rotating frosted cake beside icing spatula
+20. **Kraft paper bag bursting with croissants** — tall brown bakery sack topped with warm pastries
+21. **Basket of warm crusty garlic knots** — herb-brushed twisted bread bites served with sauce
+22. **Small glazed orange pound cake loaf** — sliced golden loaf drizzled cleanly with citrus glaze
+23. **Crisp layered mille-feuille cream slice** — flaky Napoleon pastry dusted cleanly with white sugar
+24. **Wooden sign showing open bakery hours** — cute rolling-pin shaped shop plaque hanging cleanly
+25. **Electric handheld mixer beating cream** — pastel yellow mixer whipping bowl of fluffy frosting
+26. **Chocolate babka twisted bread loaf sliced** — swirled rich pastry showing ribbons of dark cocoa
+27. **Colorful cake pops arranged upright stand** — four pastel dipped pops decorated with rainbow sprinkles
+28. **Glass jar of sparkling rainbow sprinkles** — clear baking shelf bottle filled with cheerful candy bits
+29. **Baked pear almond galette rustic pie** — folded free-form pastry crust topped with sliced fruit
+30. **Warm oven window glowing inside bakery** — golden loaves rising happily behind clean glass door
 
 #### Composition Notes
 - Full standalone character, object, and scene illustrations ready for any slide
@@ -187,4 +187,4 @@ Each is a complete standalone illustration or scene matching this theme, not a f
 - Good mix of single items, friendly characters, objects, and simple scenes
 
 #### Reference Prompt
-Hand-drawn brush illustration set of vegetables — crisp orange carrots with green tops, bright green tree-like broccoli head, shiny purple plump garden eggplant, round juicy red vine tomato, golden yellow corn cob with husks, crisp red and yellow bell peppers, leafy green fresh romaine lettuce, earthy brown potatoes and sweet yam, and related standalone elements. Warm organic color palette of dark charcoal ink, sage green, mustard yellow, warm coral, and soft cream. Expressive hand-drawn brush linework with playful casual shapes and light flat color fills. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.
+Hand-drawn brush illustration set of bakery & pastry — two warm butter croissants on napkin, box of six assorted glazed donuts, braided golden challah bread loaf, glass cloche covering pastel macarons, chocolate chip muffin breaking steamy top, tray of four sticky pecan buns, two soft pretzels dipped white icing, tall chocolate ganache cake slice, and related standalone elements. Warm organic color palette of dark charcoal ink, sage green, mustard yellow, warm coral, and soft cream. Expressive hand-drawn brush linework with playful casual shapes and light flat color fills. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.

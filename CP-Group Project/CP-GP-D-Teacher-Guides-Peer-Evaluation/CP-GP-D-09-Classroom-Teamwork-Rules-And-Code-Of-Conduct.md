@@ -145,41 +145,41 @@
 ### PAGE 11 - RESOURCE PAGE (ILLUSTRATION ELEMENTS)
 **Layout:** Resource page (Canva reusable illustration set)  
 **Visual Style:** Hand-Drawn Brush Illustration  
-**Illustration Theme:** Fashion  
+**Illustration Theme:** Magical Fantasy  
 
 #### Elements (30)
 Each is a complete standalone illustration or scene matching this theme, not a fragment.
 
-1. **Classic blue denim jacket on hanger** — tailored indigo jacket with neat metal button pockets
-2. **Flowing yellow floral summer dress** — breezy sleeveless dress decorated with tiny white daisies
-3. **Pair of crisp white canvas sneakers** — clean everyday lace-up shoes angled neatly forward
-4. **Stylish leather crossbody shoulder bag** — tan structured handbag featuring shiny gold buckle
-5. **Cozy oversized cream knit sweater** — soft ribbed wool pullover folded neatly on shelf
-6. **Dark tortoiseshell cat-eye sunglasses** — stylish retro frames gleaming gently in daylight
-7. **Classic pleated plaid school skirt** — neat navy-and-red tartan skirt hanging cleanly
-8. **Warm striped woven winter scarf** — cozy fringed knit scarf draped softly beside mittens
-9. **Wide-brimmed tan felt sun hat** — chic rounded hat trimmed cleanly with black ribbon
-10. **Tailored beige double-breasted trench coat** — classic belted coat hanging upright on wood hanger
-11. **High-waisted straight-leg blue jeans** — clean folded everyday denim pants on shelf
-12. **Pair of shiny black ankle boots** — sleek leather boots with sturdy low wooden heels
-13. **Silk patterned neck scarf square** — colorful paisley scarf knotted cleanly for handbag
-14. **Crisp white button-down cotton shirt** — pressed collared shirt hanging cleanly beside tie
-15. **Leather waist belt with gold buckle** — coiled brown belt punched cleanly with neat holes
-16. **Pair of dangling pearl gold earrings** — delicate round white pearls on simple gold hooks
-17. **Classic wristwatch with tan strap** — clean round gold watch face showing tidy hands
-18. **Soft pastel pink canvas tote bag** — roomy everyday shoulder bag holding magazine and scarf
-19. **Cozy patterned wool winter socks** — two warm striped socks tucked neatly together
-20. **Boy wearing cool layered hoodie outfit** — stylish young model standing casually in sneakers
-21. **Girl posing in striped blazer set** — confident young woman carrying neat tan handbag
-22. **Wooden boutique clothing display rack** — tidy garment rail holding colorful hanging outfits
-23. **Tailor tape measure and sewing mannequin** — studio dress form wrapped neatly with yellow tape
-24. **Pair of cozy fuzzy home slippers** — soft cream slip-on house shoes resting side by side
-25. **Baseball cap in crisp forest green** — clean curved cotton cap ready for sunny walk
-26. **Sleek black leather backpack purse** — compact everyday commuter bag with gold zippers
-27. **Soft pleated coral evening maxi dress** — graceful long dress hanging neatly on brass hanger
-28. **Striped nautical long-sleeve Breton top** — classic navy-and-white cotton shirt folded flat
-29. **Pair of sporty retro high-top sneakers** — bold red-and-white canvas shoes with crisp laces
-30. **Jewelry stand holding rings and necklace** — wooden vanity tree displaying delicate gold chains
+1. **Pointed blue wizard hat with stars** — tall curved velvet hat decorated with golden moon and stars
+2. **Sparkling wooden fairy magic wand** — slender wand tipped cleanly with glowing golden star
+3. **Cute friendly baby green dragon** — smiling little winged dragon puffing tiny warm sparks
+4. **White unicorn with rainbow flowing mane** — graceful magical horse standing beneath bright stars
+5. **Tall fairytale castle with pink flags** — dreamy stone tower castle framed by fluffy clouds
+6. **Swirling crystal ball on brass stand** — glowing lavender fortune sphere shining with tiny stars
+7. **Glowing pink heart potion bottle** — round glass flask tied with cork and golden sparkles
+8. **Old leather-bound magic spell book** — open glowing book floating golden rune sparkles upward
+9. **Delicate butterfly fairy wings pair** — shimmering pastel translucent wings catching soft light
+10. **Cute smiling witch cat wearing hat** — black kitten sitting calmly wearing tiny pointed hat
+11. **Wooden flying broomstick with ribbon** — classic swept twig broom floating gently above grass
+12. **Glowing golden fairy lantern jar** — clear mason jar filled softly with tiny sparkling lights
+13. **Enchanted glowing forest mushroom house** — cute red-capped toadstool cottage with tiny wood door
+14. **Bright rainbow bridge over puffy clouds** — colorful arc glowing softly across dreamy pastel sky
+15. **Silver magic key with winged handle** — ornate antique key sprouting tiny delicate feather wings
+16. **Cute wizard owl carrying sealed scroll** — wise snowy owl holding rolled parchment in beak
+17. **Ancient gnarled glowing wishing tree** — wide fantasy oak tree hanging glowing paper lanterns
+18. **Golden crown studded with pastel gems** — shiny royal tiara sparkling brightly on velvet cushion
+19. **Shining silver crescent moon staff** — long wizard staff cradling glowing floating crystal
+20. **Friendly little blue goblin waving** — cute cheerful forest creature holding glowing lantern
+21. **Dreamy flying Pegasus winged horse** — white winged steed soaring gracefully above clouds
+22. **Golden hourglass with swirling star sand** — ornate magic timer holding sparkling purple dust
+23. **Magical floating tea cup pouring glow** — delicate floral porcelain cup levitating over saucer
+24. **Treasure chest glowing with bright gems** — wooden fantasy chest filled with rubies and sapphires
+25. **Cute mermaid sitting on moonlit rock** — smiling sea maiden waving gently beside singing fish
+26. **Compass pointing toward golden star** — ornate magical pocket compass glowing warmly
+27. **Potted singing magical flower sprout** — cheerful glowing pink blossom smiling in clay pot
+28. **Warm glowing Phoenix feather quill** — bright orange-gold feather pen dipping in star ink
+29. **Elf archer holding wooden leaf bow** — smiling woodland sprite standing gently beside deer
+30. **Starry night cape billowing with moons** — flowing midnight cloak patterned cleanly with gold stars
 
 #### Composition Notes
 - Full standalone character, object, and scene illustrations ready for any slide
@@ -187,4 +187,4 @@ Each is a complete standalone illustration or scene matching this theme, not a f
 - Good mix of single items, friendly characters, objects, and simple scenes
 
 #### Reference Prompt
-Hand-drawn brush illustration set of fashion — classic blue denim jacket on hanger, flowing yellow floral summer dress, pair of crisp white canvas sneakers, stylish leather crossbody shoulder bag, cozy oversized cream knit sweater, dark tortoiseshell cat-eye sunglasses, classic pleated plaid school skirt, warm striped woven winter scarf, and related standalone elements. Warm organic color palette of dark charcoal ink, sage green, mustard yellow, warm coral, and soft cream. Expressive hand-drawn brush linework with playful casual shapes and light flat color fills. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.
+Hand-drawn brush illustration set of magical fantasy — pointed blue wizard hat with stars, sparkling wooden fairy magic wand, cute friendly baby green dragon, white unicorn with rainbow flowing mane, tall fairytale castle with pink flags, swirling crystal ball on brass stand, glowing pink heart potion bottle, old leather-bound magic spell book, and related standalone elements. Warm organic color palette of dark charcoal ink, sage green, mustard yellow, warm coral, and soft cream. Expressive hand-drawn brush linework with playful casual shapes and light flat color fills. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.

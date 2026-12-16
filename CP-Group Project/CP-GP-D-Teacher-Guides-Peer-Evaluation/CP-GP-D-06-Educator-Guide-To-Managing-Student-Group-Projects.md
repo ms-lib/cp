@@ -145,41 +145,41 @@
 ### PAGE 11 - RESOURCE PAGE (ILLUSTRATION ELEMENTS)
 **Layout:** Resource page (Canva reusable illustration set)  
 **Visual Style:** Hand-Drawn Brush Illustration  
-**Illustration Theme:** Travel  
+**Illustration Theme:** Dinosaurs  
 
 #### Elements (30)
 Each is a complete standalone illustration or scene matching this theme, not a fragment.
 
-1. **Rolling pastel hard-shell travel suitcase** — tidy wheeled luggage topped with colorful destination stickers
-2. **White passenger plane circling Earth globe** — clean jet flying smoothly around blue-and-green planet
-3. **Blue passport book with boarding pass** — open passport beside stamped ticket ready at gate
-4. **Retro black travel film camera** — handy camera dangling from colorful woven neck strap
-5. **Opened paper city tourist map** — folded street map marked cleanly with red location pin
-6. **Sunny beach palm tree and lounge chair** — striped umbrella shading cozy seaside chair beside waves
-7. **Classic yellow London or city landmark tower** — cute travel postcard showing famous clock and clouds
-8. **Woven wide straw beach sun hat** — summer travel hat resting beside dark sunglasses
-9. **Colorful adventure travel stickers collage** — heart, compass, mountain, and stamp badges grouped cleanly
-10. **Red double-decker city tour bus** — open-top sightseeing bus cruising past sunny buildings
-11. **Snowy mountain peaks with hiking flag** — tall alpine ridge shining clearly under crisp blue sky
-12. **Blue ocean cruise ship gliding calmly** — sunny white vacation liner sailing smoothly over waves
-13. **Yellow adventure camper road-trip van** — cozy van parked beside pine woods and mountain road
-14. **Hanging leather luggage tag with name** — neat brown suitcase tag fastened cleanly with buckle
-15. **Pair of bright red flip-flops and towel** — beach sandals resting neatly on striped summer towel
-16. **Silver insulated travel coffee flask** — sturdy flask packed beside snacks for train trip
-17. **Directional wooden signpost pointing cities** — four colorful arrows pointing north, south, east, west
-18. **Couple snapping selfie on vacation bridge** — happy travelers smiling warmly with mountain view behind
-19. **Boy rolling blue carry-on suitcase** — smiling traveler walking briskly carrying passport ticket
-20. **Girl looking at scenic city postcard** — cheerful tourist holding colorful mountain postcard happily
-21. **Yellow hot air balloon over valley** — bright balloon drifting gently above colorful sunrise hills
-22. **Cozy hotel keycard and bell desk** — shiny brass hotel service bell beside room key fob
-23. **Train ticket stub and pocket compass** — paper rail pass resting neatly beside brass compass
-24. **Canvas adventure backpack with sleeping roll** — packed explorer bag ready for weekend city train
-25. **Eiffel-inspired iron tower landmark sketch** — charming tall Paris tower framed by soft white clouds
-26. **Venetian wooden gondola on calm canal** — striped oar boat gliding smoothly past pastel houses
-27. **Red cable tram climbing coastal street** — cute vintage streetcar moving down sunny hill track
-28. **Clear glass snow globe travel souvenir** — tiny miniature mountain town glowing inside glass dome
-29. **Passport stamp ink badges collection** — round blue and red arrival stamps arranged cleanly
-30. **Sunset window view from airplane seat** — rounded plane window showing warm orange clouds below
+1. **Two long-neck dinos eating treetop leaves** — friendly green and blue brontos smiling in tall pines
+2. **T-Rex wearing oversized round reading glasses** — cute tiny-armed orange dino holding colorful storybook
+3. **Baby Triceratops splashing through clear puddle** — playful horned little dino kicking clean water drops
+4. **Stegosaurus balancing round red apple back** — gentle plated dino smiling calmly with big eyes
+5. **Two Pterodactyls gliding past sunset clouds** — graceful flying reptiles soaring calmly over peaks
+6. **Cracked speckled egg showing tiny tail** — mystery yellow dinosaur egg wobbling playfully on moss
+7. **Armored dino curling gently beside rock** — cute smiling Ankylosaurus resting calmly in sunbeams
+8. **Parasaurolophus blowing joyful horn trumpet notes** — musical crested dino singing cheerfully beside ferns
+9. **Baby Plesiosaur peeking over blue waves** — friendly sea dino waving flippered fin happily
+10. **Nest of four hatching spotted eggs** — cozy leaf nest cracking open with tiny noses peeking
+11. **Dinosaur wearing tiny blue backpack** — ready green dino walking cheerfully toward school
+12. **Dinosaur holding big shiny star balloon** — happy little dino smiling brightly at party
+13. **Twin volcanoes steaming gently behind palms** — distant rocky peaks under bright sunny clouds
+14. **Lush green cycad palm jungle clump** — ancient spiky ferns growing beside smooth river stones
+15. **Museum guard beside tall dino skeleton** — clean white bone exhibit mounted neatly on hall stand
+16. **Fossil leaf print inside flat stone** — crisp ancient fern imprint preserved cleanly in rock
+17. **Three dino footprints leading toward river** — clean muddy tracks winding softly across sandy bank
+18. **Playful Raptor chasing orange butterfly** — agile spotted dino leaping happily over meadow flowers
+19. **Three baby dinos sharing berry pile** — cheerful colorful little dinos munching red berries
+20. **Dinosaur holding yellow beach umbrella** — cute blue dino staying cool under sunny parasol
+21. **Spinosaurus swimming happily down clear river** — sail-backed dinosaur paddling calmly beside reeds
+22. **Kid holding magnifying lens over bone** — curious young explorer inspecting fossil tooth carefully
+23. **Friendly dino painting rainbow with tail** — creative purple dino dipping tip into paint pot
+24. **Cozy dino wrapped in plaid blanket** — sleepy cute T-Rex holding warm chamomile tea mug
+25. **Dino riding bright red bicycle cleanly** — cheerful green dino wearing blue safety helmet smiling
+26. **Toy wooden dinosaur rolling on wheels** — cute painted green pull-along dino toy on rug
+27. **Tall waterfall pouring down dino canyon** — sparkling blue cascade beside mossy prehistoric boulders
+28. **Dino holding cardboard sign saying roar** — playful baby dino grinning behind cute hand-lettered card
+29. **Cute dino wearing yellow rain boots** — happy orange dino jumping cleanly over blue puddle
+30. **Group of dinos cheering around campfire** — four tiny dino buddies toasting marshmallows together
 
 #### Composition Notes
 - Full standalone character, object, and scene illustrations ready for any slide
@@ -187,4 +187,4 @@ Each is a complete standalone illustration or scene matching this theme, not a f
 - Good mix of single items, friendly characters, objects, and simple scenes
 
 #### Reference Prompt
-Hand-drawn brush illustration set of travel — rolling pastel hard-shell travel suitcase, white passenger plane circling earth globe, blue passport book with boarding pass, retro black travel film camera, opened paper city tourist map, sunny beach palm tree and lounge chair, classic yellow london or city landmark tower, woven wide straw beach sun hat, and related standalone elements. Warm organic color palette of dark charcoal ink, sage green, mustard yellow, warm coral, and soft cream. Expressive hand-drawn brush linework with playful casual shapes and light flat color fills. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.
+Hand-drawn brush illustration set of dinosaurs — two long-neck dinos eating treetop leaves, t-rex wearing oversized round reading glasses, baby triceratops splashing through clear puddle, stegosaurus balancing round red apple back, two pterodactyls gliding past sunset clouds, cracked speckled egg showing tiny tail, armored dino curling gently beside rock, parasaurolophus blowing joyful horn trumpet notes, and related standalone elements. Warm organic color palette of dark charcoal ink, sage green, mustard yellow, warm coral, and soft cream. Expressive hand-drawn brush linework with playful casual shapes and light flat color fills. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.

@@ -145,41 +145,41 @@
 ### PAGE 11 - RESOURCE PAGE (ILLUSTRATION ELEMENTS)
 **Layout:** Resource page (Canva reusable illustration set)  
 **Visual Style:** Hand-Drawn Brush Illustration  
-**Illustration Theme:** Office Activities  
+**Illustration Theme:** Music  
 
 #### Elements (30)
 Each is a complete standalone illustration or scene matching this theme, not a fragment.
 
-1. **Woman typing calmly on desk laptop** — smiling office worker sitting cleanly at wooden desk
-2. **Two colleagues reviewing paper report** — coworkers pointing happily at rising bar chart
-3. **Team brainstorming around glass whiteboard** — three coworkers sticking bright yellow notes on board
-4. **Man presenting growth slides on screen** — confident speaker standing beside projector bar graph
-5. **Online laptop video call meeting** — open laptop showing four smiling remote teammates on screen
-6. **Tidy wooden desk with plant and coffee** — organized office workspace with notebook, mug, and lamp
-7. **Employee pouring morning break coffee** — smiling coworker filling ceramic mug at office pot
-8. **Stacked neat office document folders** — colorful labeled ring binders arranged on steel shelf
-9. **Sticky notes clustered on office wall** — pink, yellow, and mint idea cards pinned in grid
-10. **Two coworkers shaking hands warmly** — friendly partners smiling after completing team goal
-11. **Office worker carrying box of files** — helpful teammate moving tidy paper box down hall
-12. **Printer tray printing clean color charts** — compact white office printer feeding fresh summary pages
-13. **Person writing schedule in desk planner** — hand holding pen marking clean weekly meeting slots
-14. **Coworkers chatting over lunch break** — two friends sharing sandwiches and tea in lounge
-15. **Tidy desk tray of pens and stapler** — clean wire organizer holding scissors, clips, and pens
-16. **Clock showing nine o'clock work start** — clean minimalist office wall clock above filing cabinet
-17. **Employee watering desk lucky bamboo** — caring coworker misting small potted plant by monitor
-18. **Tablet displaying clean project timeline** — hand holding sleek tablet showing green task bars
-19. **Stack of envelopes in office inbox** — neat wire mail tray holding stamped business letters
-20. **Worker walking happily with briefcase** — smiling commuter carrying coffee cup and leather bag
-21. **Round conference table with four chairs** — bright clean meeting room set with notebooks and water
-22. **Two teammates high-fiving by desk** — excited coworkers celebrating big finished project launch
-23. **Paper shredder standing neatly beside bin** — tidy gray office unit recycling old scratch paper
-24. **Desk calendar showing clean deadline circle** — open stand calendar marked neatly with green star
-25. **Employee wearing headphones focusing calmly** — young worker listening to quiet music while coding
-26. **Cardboard package box taped for mail** — tidy parcel box addressed cleanly for courier pickup
-27. **Checklist clipboard with bright green ticks** — neat task list confirming completed weekly milestones
-28. **Comfortable mesh rolling office chair** — clean ergonomic black desk chair resting beside drawer
-29. **Office microwave warming quick lunch** — tidy breakroom counter beside coffee maker and bowls
-30. **Team waving cheerfully from doorway** — group of four coworkers smiling warmly at end of day
+1. **Classic electric bass guitar standing upright** — sleek sunburst four-string bass beside small amp
+2. **Digital keyboard synthesizer with colorful pads** — modern 61-key piano glowing brightly with control knobs
+3. **Wired studio monitor headphones on stand** — sleek black over-ear headphones resting on wood stand
+4. **Condenser studio microphone with pop shield** — podcasting silver mic mounted cleanly on desk arm
+5. **Two acoustic guitars leaning side by side** — classic and folk wooden guitars resting calmly
+6. **Wooden bongo drums pair on floor** — two joined hand drums ready for lively island beat
+7. **Shiny brass concert trombone slide** — long gleaming brass horn tilted cleanly in light
+8. **Cello instrument resting with endpin out** — tall warm brown orchestral cello leaning beside bow
+9. **DJ dual turntable mixing deck controller** — sleek modern mixer glowing with bright jog wheels
+10. **Silver French clarinet with black body** — woodwind instrument gleaming neatly with silver keys
+11. **Tall floor-standing wooden hi-fi speakers** — pair of retro speakers pulsing warmly with sound waves
+12. **Blue five-string acoustic folk banjo** — round patterned drum-body guitar ready for strumming
+13. **Wooden conductor baton over open score** — slender wand resting cleanly across orchestral pages
+14. **Boy wearing headphones mixing on laptop** — happy young producer tapping rhythm cleanly on pad
+15. **Girl playing bright grand piano happily** — smiling student sitting on bench pressing ivory keys
+16. **Open guitar hard-shell plush lined case** — velvet-lined black case cradling sunny wooden guitar
+17. **Bright colorful boomwhacker music tubes** — set of rainbow plastic percussion pipes lined neatly
+18. **Handheld wooden castanets clacking pair** — tied polished Spanish hand clappers dancing with notes
+19. **Shiny golden concert tuba horn** — big warm brass bass horn gleaming softly
+20. **Electric digital pocket clip guitar tuner** — small black tuner clipping neatly onto headstock
+21. **Wooden pan flute pipes tied cleanly** — seven graduated bamboo pipes bound neatly with twine
+22. **Glass jar filled with colorful picks** — clear desk jar packed with bright triangle guitar picks
+23. **Music studio wall foam acoustic panel** — clean charcoal sound tiles framing framed album art
+24. **Gold music treble clef wall sculpture** — graceful curved musical note gleaming cleanly
+25. **MP3 portable music player with earbuds** — retro teal pocket player trailing neat white earphones
+26. **Bright shiny crash cymbal on stand** — gleaming brass percussion disc angled cleanly beside drum
+27. **Pair of wooden claves rhythm sticks** — smooth hardwood bars clicking crisp steady tempo
+28. **Colorful music staff waving rainbow notes** — graceful five-line ribbon flowing with cheerful notes
+29. **Two kids singing duet holding microphones** — boy and girl harmonizing happily on stage together
+30. **Cozy listening corner with turntable rug** — retro player spinning LP beside potted fern
 
 #### Composition Notes
 - Full standalone character, object, and scene illustrations ready for any slide
@@ -187,4 +187,4 @@ Each is a complete standalone illustration or scene matching this theme, not a f
 - Good mix of single items, friendly characters, objects, and simple scenes
 
 #### Reference Prompt
-Hand-drawn brush illustration set of office activities — woman typing calmly on desk laptop, two colleagues reviewing paper report, team brainstorming around glass whiteboard, man presenting growth slides on screen, online laptop video call meeting, tidy wooden desk with plant and coffee, employee pouring morning break coffee, stacked neat office document folders, and related standalone elements. Warm organic color palette of dark charcoal ink, sage green, mustard yellow, warm coral, and soft cream. Expressive hand-drawn brush linework with playful casual shapes and light flat color fills. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.
+Hand-drawn brush illustration set of music — classic electric bass guitar standing upright, digital keyboard synthesizer with colorful pads, wired studio monitor headphones on stand, condenser studio microphone with pop shield, two acoustic guitars leaning side by side, wooden bongo drums pair on floor, shiny brass concert trombone slide, cello instrument resting with endpin out, and related standalone elements. Warm organic color palette of dark charcoal ink, sage green, mustard yellow, warm coral, and soft cream. Expressive hand-drawn brush linework with playful casual shapes and light flat color fills. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.

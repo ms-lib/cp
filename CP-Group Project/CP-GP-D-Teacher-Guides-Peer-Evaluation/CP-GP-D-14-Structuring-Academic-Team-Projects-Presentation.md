@@ -145,41 +145,41 @@
 ### PAGE 11 - RESOURCE PAGE (ILLUSTRATION ELEMENTS)
 **Layout:** Resource page (Canva reusable illustration set)  
 **Visual Style:** Hand-Drawn Brush Illustration  
-**Illustration Theme:** Dinosaurs  
+**Illustration Theme:** Fruit  
 
 #### Elements (30)
 Each is a complete standalone illustration or scene matching this theme, not a fragment.
 
-1. **Friendly green long-neck Brontosaurus** — smiling herbivore dinosaur standing calmly beside tall fern
-2. **Cute orange baby T-Rex waving** — happy little dinosaur smiling cheerfully with tiny arms
-3. **Three-horned Triceratops eating leaves** — gentle blue-green dinosaur munching fresh prehistoric plants
-4. **Plated Stegosaurus walking calmly** — purple-and-teal dinosaur showing bright back plates
-5. **Flying green Pterodactyl soaring sky** — wide-winged reptile gliding smoothly past soft clouds
-6. **Spotted baby dinosaur hatching egg** — cute little dino peeking happily from cracked shell
-7. **Armored Ankylosaurus with club tail** — friendly tan dinosaur walking steadily over mossy rocks
-8. **Crested orange Parasaurolophus standing** — gentle duck-billed dino calling out beside river
-9. **Swimming blue Plesiosaur in ocean** — friendly long-necked water dinosaur gliding over waves
-10. **Nest of three speckled dino eggs** — warm mossy nest holding safe unhatched dinosaur eggs
-11. **Smiling cartoon dinosaur reading book** — cute green dino wearing glasses holding big book
-12. **Baby dino wearing birthday party hat** — cheerful little dinosaur celebrating beside frosted cake
-13. **Prehistoric smoking volcano mountain** — tall rocky volcano puffing gentle warm gray smoke
-14. **Giant tropical prehistoric fern leaves** — lush ancient palm fronds framing green jungle ground
-15. **Clean fossil dinosaur bone skeleton** — museum white fossil bones resting on sandy rock
-16. **Spiral shell fossil embedded in stone** — neat ancient ammonite swirl preserved cleanly on rock
-17. **Large dinosaur three-toed footprint** — clear muddy track printed deeply in soft earth
-18. **Playful baby Velociraptor running happily** — cute striped small dino chasing fluttering dragonfly
-19. **Two baby dinosaurs playing together** — green and yellow dinos rolling gently in grass
-20. **Dinosaur holding tiny red balloon** — sweet pastel dino smiling brightly at floating balloon
-21. **Sail-backed orange Spinosaurus by river** — colorful finned dinosaur wading gently in shallow water
-22. **Museum glass display of dino skull** — clean exhibit hall frame showing friendly fossil skull
-23. **Cute dino watering small green sprout** — helpful blue dinosaur holding yellow watering can
-24. **Sleepy dinosaur napping on grassy hill** — tired green long-neck resting peacefully under moon
-25. **Dino riding tiny colorful skateboard** — cool cartoon T-Rex balancing happily on park board
-26. **Explorer kid holding magnifier by fossil** — curious child inspecting spiral rock track outdoors
-27. **Prehistoric palm tree with coconuts** — tall curved ancient tree shading sunny jungle trail
-28. **Dino peeking curiously behind big rock** — shy little yellow dinosaur smiling playfully out
-29. **Smiling dino holding warm coffee cup** — cozy cartoon dinosaur waking up happily at dawn
-30. **Three dinosaurs marching in single line** — happy dino friends walking together across green valley
+1. **Smiling red apple character waving** — cute cheerful apple buddy raising tiny hand happily
+2. **Single curved banana standing upright** — bright yellow banana resting smoothly on sunny cloth
+3. **Chocolate-dipped red strawberry treat** — plump sweet berry dipped cleanly in dark chocolate
+4. **Square watermelon cubes in blue bowl** — chilled seedless red melon bites ready with toothpicks
+5. **Sliced mango cheeks scored in grid** — golden tropical fruit opened cleanly in crisscross pattern
+6. **Smiling pineapple wearing cool sunglasses** — playful golden pineapple posing happily in sun
+7. **Purple and green grapes in colander** — washed bunches of grapes draining cleanly in strainer
+8. **Peeled mandarin orange segments fanned** — sweet juicy citrus wedges arranged neatly in flower
+9. **Cherries topping whipped cream sundae** — twin shiny red cherries resting atop sweet cup
+10. **Slice of whole-grain avocado toast** — toasted bread topped neatly with creamy green slices
+11. **Woven basket overflowing with ripe peaches** — summer orchard basket filled with fuzzy warm fruit
+12. **Blueberry pancakes topped with syrup** — fluffy breakfast stack dotted cleanly with blue berries
+13. **Sliced kiwi wheels stacked in jar** — bright green patterned fruit slices packed in clear jar
+14. **Spiced poached pear on dessert plate** — warm golden orchard pear resting beside cinnamon stick
+15. **Frozen yellow lemon ice popsicles** — two tart citrus popsicles resting on wooden sticks
+16. **Fresh papaya boat filled with yogurt** — halved orange fruit topped cleanly with white yogurt
+17. **Pink dragon fruit smoothie bowl** — bright magenta bowl garnished with seeds and kiwi
+18. **Pomegranate halved beside wooden spoon** — ruby fruit ready for tapping bright seeds into bowl
+19. **Shredded white coconut in wooden cup** — fresh grated coconut flakes beside brown shell half
+20. **Sliced purple plum tart on dish** — baked golden fruit tart topped with plum circles
+21. **Drying apricot halves on linen tray** — golden dried fruits arranged neatly beside fresh sprig
+22. **Green honeydew wedge with mint leaves** — chilled crisp melon slice resting on pastel plate
+23. **Raspberry jam jar tied with gingham** — clear glass preserve jar filled with red berries
+24. **Sparkling limeade pitcher with green wheels** — clear glass jug chilled with lime slices and ice
+25. **Rambutan cluster still on leafy twig** — three bright hairy red fruits attached to green stem
+26. **Starfruit floating in chilled water cup** — clear glass showing floating golden star fruit slices
+27. **Open fig drizzled with golden honey** — split purple fruit gleaming softly on small saucer
+28. **Small ceramic bowl of washed blackberries** — dark juicy berries sparkling beside tiny green leaf
+29. **Whole round netted cantaloupe melon** — tan textured melon halved gently beside small spoon
+30. **Colorful fruit skewers on party platter** — rainbow melon, berry, and grape sticks lined neatly
 
 #### Composition Notes
 - Full standalone character, object, and scene illustrations ready for any slide
@@ -187,4 +187,4 @@ Each is a complete standalone illustration or scene matching this theme, not a f
 - Good mix of single items, friendly characters, objects, and simple scenes
 
 #### Reference Prompt
-Hand-drawn brush illustration set of dinosaurs — friendly green long-neck brontosaurus, cute orange baby t-rex waving, three-horned triceratops eating leaves, plated stegosaurus walking calmly, flying green pterodactyl soaring sky, spotted baby dinosaur hatching egg, armored ankylosaurus with club tail, crested orange parasaurolophus standing, and related standalone elements. Warm organic color palette of dark charcoal ink, sage green, mustard yellow, warm coral, and soft cream. Expressive hand-drawn brush linework with playful casual shapes and light flat color fills. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.
+Hand-drawn brush illustration set of fruit — smiling red apple character waving, single curved banana standing upright, chocolate-dipped red strawberry treat, square watermelon cubes in blue bowl, sliced mango cheeks scored in grid, smiling pineapple wearing cool sunglasses, purple and green grapes in colander, peeled mandarin orange segments fanned, and related standalone elements. Warm organic color palette of dark charcoal ink, sage green, mustard yellow, warm coral, and soft cream. Expressive hand-drawn brush linework with playful casual shapes and light flat color fills. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.

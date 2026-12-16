@@ -145,41 +145,41 @@
 ### PAGE 11 - RESOURCE PAGE (ILLUSTRATION ELEMENTS)
 **Layout:** Resource page (Canva reusable illustration set)  
 **Visual Style:** Hand-Drawn Brush Illustration  
-**Illustration Theme:** Picnic  
+**Illustration Theme:** Astronaut  
 
 #### Elements (30)
 Each is a complete standalone illustration or scene matching this theme, not a fragment.
 
-1. **Red-and-white checkered picnic blanket** — folded woven cloth spread neatly across sunny green grass
-2. **Classic brown wicker hamper basket** — opened picnic basket showing baguette, apples, and napkins
-3. **Plate of cut triangle club sandwiches** — fresh bread sandwiches packed neatly for outdoor lunch
-4. **Two friends sitting happily on blanket** — boy and girl sharing snacks under sunny park tree
-5. **Juicy red watermelon slices on plate** — cool summer melon wedges resting beside paper napkins
-6. **Glass jar of chilled yellow lemonade** — mason jar pitcher pouring cold drink into cup
-7. **Wooden bowl of fresh red strawberries** — sweet summer berries beside tiny ceramic cream bowl
-8. **Green bottle and cheese wedge board** — wooden serving tray holding crackers, grapes, and cheese
-9. **Portable red outdoor ice cooler** — sturdy beverage chest chilling cans beside picnic mat
-10. **Family laughing together at park picnic** — parents and kids sharing lunch on sunny lawn
-11. **Warm golden baguette loaves in cloth** — crusty bakery bread wrapped neatly in linen towel
-12. **Paper plates stacked with cupcakes** — pastel dessert cupcakes topped with sweet frosting
-13. **Acoustic wooden guitar leaning by tree** — friendly guitar resting gently on checkered corner
-14. **Striped fabric sun umbrella on grass** — wide colorful parasol shading picnic snacks from sun
-15. **Pair of cute mason jar salads** — layered colorful veggie jars packed cleanly for lunch
-16. **Woven wide sun hat beside sunglasses** — summer straw hat resting calmly on picnic edge
-17. **Smiling puppy sitting beside picnic mat** — happy dog looking eagerly at wooden snack tray
-18. **Red kite flying high above park** — diamond kite dancing cheerfully in clear sunny breeze
-19. **Bowl of crispy potato chips and dip** — crunchy snacks set out cleanly for park friends
-20. **Plastic-free reusable bamboo dinner plates** — stack of neat pastel plates with wooden forks
-21. **Silver thermos flask beside tea cups** — insulated bottle pouring warm drink onto tiny saucers
-22. **Fresh bunch of purple grapes in bowl** — sweet washed grapes ready beside crisp green apples
-23. **Cute squirrel peeking near park tree** — curious little squirrel watching picnic from oak trunk
-24. **Folded blue canvas picnic camp chair** — comfortable outdoor folding seat resting beside basket
-25. **Open hardcover novel and reading glasses** — cozy afternoon book resting quietly on warm quilt
-26. **Paper lantern string hung between trees** — cheerful festive lights stretching gently above meadow
-27. **Tray of homemade chocolate chip cookies** — warm golden cookies piled neatly on tin plate
-28. **Two cyclists resting at park picnic** — bikers sipping cool water beside parked bicycles
-29. **Basket of crunchy carrots and hummus** — fresh veggie dip snacks packed cleanly for sharing
-30. **Warm sunset picnic basket packed cleanly** — closed wicker hamper beside lantern as dusk settles
+1. **Astronaut floating happily in zero gravity** — smiling explorer in white suit waving gently in space
+2. **Red-and-white rocket blasting upward** — sleek upright rocket shooting bright orange flame stars
+3. **White astronaut helmet with gold visor** — round protective helmet reflecting colorful distant stars
+4. **Astronaut planting small flag on moon** — proud space explorer standing neatly beside lunar crater
+5. **Yellow crescent moon with glowing stars** — smiling moon curve surrounded by tiny twinkling stars
+6. **Striped Saturn planet inside wide rings** — golden ringed planet tilted calmly in dark sky
+7. **Orbiting space satellite with blue panels** — silver satellite spreading wide solar wings cleanly
+8. **Six-wheel Mars exploration rover** — small orange-and-white robot rolling over dusty red rock
+9. **Large modular white space station** — orbiting science hub floating calmly high above Earth
+10. **Astronaut holding glowing blue planet** — explorer cradling tiny Earth globe gently with gloved hands
+11. **Two astronauts high-fiving on moon** — happy space teammates celebrating safely in helmets
+12. **White winged space shuttle taking off** — reusable spacecraft climbing smoothly toward starry sky
+13. **Blue tripod telescope aimed at stars** — classic backyard sky scope angled toward full moon
+14. **Icy blue comet streaking past planets** — fast bright comet trailing sparkling frozen dust
+15. **Round cratered gray full moon** — pale moon surface marked gently with smooth craters
+16. **Friendly astronaut sipping space pouch** — smiling explorer floating inside cabin with juice pack
+17. **Astronaut snapping photo with space camera** — floating photographer aiming black camera toward Earth
+18. **Glowing yellow sun with orbital lines** — bright warm star surrounded cleanly by circling planets
+19. **Tethered astronaut doing spacewalk repair** — careful explorer floating safely clipped to spacecraft line
+20. **Colorful purple swirling space nebula** — soft starry cosmic cloud shining gently in dark sky
+21. **Blue-and-green half-lit Earth from orbit** — peaceful home planet glowing brightly in starry dark
+22. **Space mission embroidered round badge** — blue patch showing white rocket orbiting golden stars
+23. **Astronaut sleeping inside floating bag** — cozy explorer strapped calmly to cabin sleeping sack
+24. **Red dusty planet Mars with tiny moons** — warm rust sphere floating peacefully in starry space
+25. **Rocket blueprint pad with geometry tools** — technical sketch showing fin lines and fuel nose
+26. **Lunar rover parked beside radar dish** — tidy moon buggy transmitting clean signal waves home
+27. **Observatory white dome opening at night** — hilltop astronomy dome revealing starry Milky Way sky
+28. **Astronaut waving from round shuttle window** — smiling explorer peeking happily out of cabin porthole
+29. **Constellation stars linked by thin lines** — seven bright stars forming clear Dipper night pattern
+30. **Astronaut floating beside happy alien** — friendly explorer greeting cute green alien in saucer
 
 #### Composition Notes
 - Full standalone character, object, and scene illustrations ready for any slide
@@ -187,4 +187,4 @@ Each is a complete standalone illustration or scene matching this theme, not a f
 - Good mix of single items, friendly characters, objects, and simple scenes
 
 #### Reference Prompt
-Hand-drawn brush illustration set of picnic — red-and-white checkered picnic blanket, classic brown wicker hamper basket, plate of cut triangle club sandwiches, two friends sitting happily on blanket, juicy red watermelon slices on plate, glass jar of chilled yellow lemonade, wooden bowl of fresh red strawberries, green bottle and cheese wedge board, and related standalone elements. Warm organic color palette of dark charcoal ink, sage green, mustard yellow, warm coral, and soft cream. Expressive hand-drawn brush linework with playful casual shapes and light flat color fills. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.
+Hand-drawn brush illustration set of astronaut — astronaut floating happily in zero gravity, red-and-white rocket blasting upward, white astronaut helmet with gold visor, astronaut planting small flag on moon, yellow crescent moon with glowing stars, striped saturn planet inside wide rings, orbiting space satellite with blue panels, six-wheel mars exploration rover, and related standalone elements. Warm organic color palette of dark charcoal ink, sage green, mustard yellow, warm coral, and soft cream. Expressive hand-drawn brush linework with playful casual shapes and light flat color fills. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.

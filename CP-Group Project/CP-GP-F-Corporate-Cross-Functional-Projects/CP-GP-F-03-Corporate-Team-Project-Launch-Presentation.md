@@ -145,41 +145,41 @@
 ### PAGE 11 - RESOURCE PAGE (ILLUSTRATION ELEMENTS)
 **Layout:** Resource page (Canva reusable illustration set)  
 **Visual Style:** Flat Cartoon Illustration  
-**Illustration Theme:** Travel  
+**Illustration Theme:** Fashion  
 
 #### Elements (30)
 Each is a complete standalone illustration or scene matching this theme, not a fragment.
 
-1. **Rolling pastel hard-shell travel suitcase** — tidy wheeled luggage topped with colorful destination stickers
-2. **White passenger plane circling Earth globe** — clean jet flying smoothly around blue-and-green planet
-3. **Blue passport book with boarding pass** — open passport beside stamped ticket ready at gate
-4. **Retro black travel film camera** — handy camera dangling from colorful woven neck strap
-5. **Opened paper city tourist map** — folded street map marked cleanly with red location pin
-6. **Sunny beach palm tree and lounge chair** — striped umbrella shading cozy seaside chair beside waves
-7. **Classic yellow London or city landmark tower** — cute travel postcard showing famous clock and clouds
-8. **Woven wide straw beach sun hat** — summer travel hat resting beside dark sunglasses
-9. **Colorful adventure travel stickers collage** — heart, compass, mountain, and stamp badges grouped cleanly
-10. **Red double-decker city tour bus** — open-top sightseeing bus cruising past sunny buildings
-11. **Snowy mountain peaks with hiking flag** — tall alpine ridge shining clearly under crisp blue sky
-12. **Blue ocean cruise ship gliding calmly** — sunny white vacation liner sailing smoothly over waves
-13. **Yellow adventure camper road-trip van** — cozy van parked beside pine woods and mountain road
-14. **Hanging leather luggage tag with name** — neat brown suitcase tag fastened cleanly with buckle
-15. **Pair of bright red flip-flops and towel** — beach sandals resting neatly on striped summer towel
-16. **Silver insulated travel coffee flask** — sturdy flask packed beside snacks for train trip
-17. **Directional wooden signpost pointing cities** — four colorful arrows pointing north, south, east, west
-18. **Couple snapping selfie on vacation bridge** — happy travelers smiling warmly with mountain view behind
-19. **Boy rolling blue carry-on suitcase** — smiling traveler walking briskly carrying passport ticket
-20. **Girl looking at scenic city postcard** — cheerful tourist holding colorful mountain postcard happily
-21. **Yellow hot air balloon over valley** — bright balloon drifting gently above colorful sunrise hills
-22. **Cozy hotel keycard and bell desk** — shiny brass hotel service bell beside room key fob
-23. **Train ticket stub and pocket compass** — paper rail pass resting neatly beside brass compass
-24. **Canvas adventure backpack with sleeping roll** — packed explorer bag ready for weekend city train
-25. **Eiffel-inspired iron tower landmark sketch** — charming tall Paris tower framed by soft white clouds
-26. **Venetian wooden gondola on calm canal** — striped oar boat gliding smoothly past pastel houses
-27. **Red cable tram climbing coastal street** — cute vintage streetcar moving down sunny hill track
-28. **Clear glass snow globe travel souvenir** — tiny miniature mountain town glowing inside glass dome
-29. **Passport stamp ink badges collection** — round blue and red arrival stamps arranged cleanly
-30. **Sunset window view from airplane seat** — rounded plane window showing warm orange clouds below
+1. **Oversized teal fleece zip pullover** — cozy plush quarter-zip jacket hanging cleanly
+2. **Denim button-front A-line skirt** — classic blue jean skirt with neat side pockets
+3. **Pair of colorful retro running sneakers** — pastel mint, coral, and cream sporty shoes
+4. **Sleek black crescent moon shoulder bag** — minimalist modern purse hanging neatly by strap
+5. **Soft pastel pink cashmere turtleneck** — warm folded knit sweater stacked beside wool scarf
+6. **Bright white oval sunglasses frames** — retro sunny shades gleaming cleanly on linen towel
+7. **Quilted sage green diamond vest** — lightweight sleeveless layering vest hung on peg
+8. **Warm wool beret hat in classic red** — chic Parisian felt hat tilted gently beside scarf
+9. **Wide linen sun visor cap with bow** — breezy vacation hat tied cleanly at back
+10. **Cozy plaid flannel overshirt jacket** — warm red-and-navy brushed cotton shirt open neatly
+11. **Comfortable gray cotton jogger sweatpants** — relaxed lounge pants resting beside white sneakers
+12. **Pair of classic brown Chelsea boots** — sleek ankle boots showing tidy elastic side panels
+13. **Beaded colorful summer daisy necklace** — playful handmade pearl and flower beaded choker
+14. **Puff-sleeve white cotton summer blouse** — breezy crisp top hanging cleanly on wood hanger
+15. **Canvas D-ring webbing casual belt** — striped olive utility belt coiled neatly flat
+16. **Mismatched cute star and moon earrings** — playful gold celestial studs resting on small tray
+17. **Classic striped nylon strap field watch** — clean round watch resting neatly beside compass
+18. **Clear vinyl stadium bag with pouch** — transparent trendy carryall holding lip balm and phone
+19. **Ruffled lace-trim ankle cotton socks** — sweet cream socks folded neatly side by side
+20. **Girl twirling in sunny yellow sundress** — smiling woman spinning happily wearing straw sun hat
+21. **Boy styling striped tee with backpack** — cheerful student wearing glasses and clean canvas shoes
+22. **Full-length wooden arched floor mirror** — clean oak bedroom mirror leaning gently against wall
+23. **Wooden sewing box with colorful spools** — tidy craft kit holding thread, buttons, and shears
+24. **Soft bunny-shaped fluffy winter earmuffs** — cute plush ear warmers resting beside knit mittens
+25. **Crocheted colorful granny-square bucket hat** — handmade bright floral yarn hat resting cleanly
+26. **Mini structured top-handle leather satchel** — cute mustard yellow purse with tiny brass clasp
+27. **Tailored navy linen summer shorts set** — crisp matching shorts and short-sleeve shirt folded
+28. **Classic polka-dot chiffon scarf tie** — playful navy-and-white silk ribbon knotted smoothly
+29. **Pair of crisp white leather tennis shoes** — minimalist low-top sneakers with clean green heel tab
+30. **Wall peg rack holding hat and bag** — neat wooden entryway hooks displaying coat and scarf
 
 #### Composition Notes
 - Full standalone character, object, and scene illustrations ready for any slide
@@ -187,4 +187,4 @@ Each is a complete standalone illustration or scene matching this theme, not a f
 - Good mix of single items, friendly characters, objects, and simple scenes
 
 #### Reference Prompt
-Flat cartoon illustration set of travel — rolling pastel hard-shell travel suitcase, white passenger plane circling earth globe, blue passport book with boarding pass, retro black travel film camera, opened paper city tourist map, sunny beach palm tree and lounge chair, classic yellow london or city landmark tower, woven wide straw beach sun hat, and related standalone elements. Bright modern color palette of warm orange, navy blue, sunny yellow, soft teal, and cream white. Rounded friendly cartoon shapes, clean simple shapes, smooth flat color fills without heavy texture. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.
+Flat cartoon illustration set of fashion — oversized teal fleece zip pullover, denim button-front a-line skirt, pair of colorful retro running sneakers, sleek black crescent moon shoulder bag, soft pastel pink cashmere turtleneck, bright white oval sunglasses frames, quilted sage green diamond vest, warm wool beret hat in classic red, and related standalone elements. Bright modern color palette of warm orange, navy blue, sunny yellow, soft teal, and cream white. Rounded friendly cartoon shapes, clean simple shapes, smooth flat color fills without heavy texture. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.

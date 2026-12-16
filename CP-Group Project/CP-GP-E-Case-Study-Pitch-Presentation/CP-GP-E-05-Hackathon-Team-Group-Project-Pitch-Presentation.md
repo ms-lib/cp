@@ -145,41 +145,41 @@
 ### PAGE 11 - RESOURCE PAGE (ILLUSTRATION ELEMENTS)
 **Layout:** Resource page (Canva reusable illustration set)  
 **Visual Style:** Hand-Drawn Brush Illustration  
-**Illustration Theme:** Home Activities  
+**Illustration Theme:** Doctor & Medical Equipment  
 
 #### Elements (30)
 Each is a complete standalone illustration or scene matching this theme, not a fragment.
 
-1. **Girl reading book in cozy armchair** — smiling person relaxing under warm lamp beside cat
-2. **Family cooking dinner together in kitchen** — parents and kids chopping veggies at wooden counter
-3. **Boy watering indoor potted houseplants** — helpful kid holding yellow watering can by window
-4. **Man sweeping living room floor cleanly** — smiling homeowner holding wooden broom by tidy rug
-5. **Mom folding warm fresh laundry stack** — clean folded towels and shirts resting in wicker basket
-6. **Girl baking chocolate cookies in oven** — happy home baker sliding cookie tray cleanly inside
-7. **Boy playing guitar on soft bedroom rug** — relaxed kid strumming acoustic guitar beside pillows
-8. **Family watching movie together on sofa** — parents and kids sharing big popcorn bowl smiling
-9. **Girl painting watercolors at dining table** — creative kid enjoying quiet afternoon art corner
-10. **Man fixing loose kitchen cabinet hinge** — handy parent holding yellow screwdriver smiling calmly
-11. **Two kids building wooden block tower** — children sitting cheerfully on soft rug stacking blocks
-12. **Girl drinking warm tea by rainy window** — cozy reader watching soft raindrops holding ceramic mug
-13. **Boy bathing happy puppy in tub** — smiling kid washing fluffy dog covered in soap bubbles
-14. **Family eating pancake breakfast at table** — parents and kids cheering orange juice glasses together
-15. **Woman arranging fresh flowers in vase** — smiling homeowner placing yellow tulips on counter
-16. **Boy organizing books on wooden shelf** — tidy kid stacking colorful novels neatly by color
-17. **Couple enjoying morning coffee on balcony** — two people chatting happily beside potted herbs
-18. **Girl practicing yoga stretches on mat** — calm woman doing morning stretch in sunny room
-19. **Man ironing crisp cotton shirt on board** — neat steam iron pressing white collared shirt smoothly
-20. **Kids drawing chalkboard doodles in room** — two siblings smiling while coloring tiny house stars
-21. **Girl journaling peacefully at wooden desk** — young woman writing daily notes beside glowing candle
-22. **Boy feeding orange tabby cat bowl** — caring kid pouring dry kibble into cute ceramic dish
-23. **Family playing evening board game** — parents and kids rolling dice happily around rug
-24. **Woman wiping clean sunny kitchen counter** — smiling parent dusting dining table with cotton cloth
-25. **Man grilling veggies on backyard patio** — happy dad flipping colorful skewers on small grill
-26. **Girl sewing button onto cozy sweater** — patient maker stitching neat wooden button with thread
-27. **Boy napping peacefully inside blanket fort** — cozy kid reading flashlight book under sheet tent
-28. **Family sorting recycling bins by door** — parents and kids placing glass jars cleanly in bin
-29. **Woman hanging white sheets in backyard** — fresh clean laundry fluttering gently in sunny breeze
-30. **Kids brushing teeth side by side** — two smiling siblings standing neatly by bathroom sink
+1. **Two doctors discussing patient chart tablet** — male and female physicians smiling beside digital board
+2. **Doctor examining cute puppy with stethoscope** — friendly vet doctor checking happy golden dog calmly
+3. **Pediatrician giving sticker to smiling kid** — kind doctor handing bright gold star to cheerful child
+4. **Doctor washing hands at clean sink** — physician scrubbing cleanly with foamy soap bubbles
+5. **Stethoscope hanging neatly on office hook** — silver medical tube draped cleanly over wooden peg
+6. **Forehead infrared thermometer scanning gently** — sleek white contactless thermometer showing happy green light
+7. **Canvas backpack emergency medical care kit** — bright red rescue pack marked cleanly with white cross
+8. **Roll of white medical gauze wrap** — soft breathable cotton bandage roll beside blunt scissors
+9. **Small tray of colorful gummy vitamins** — cheerful fruit-shaped wellness gummies in clean glass bowl
+10. **Clean glass medicine bottle with spoon** — amber syrup bottle resting beside metal measuring spoon
+11. **Blue disposable clinic shoe covers pair** — two neat protective booties resting cleanly side by side
+12. **Tall standing clinic blood pressure gauge** — rolling hospital meter beside coiled arm cuff
+13. **Tablet displaying healthy patient heart graph** — clean medical screen showing steady green pulse line
+14. **Box of glass microscope glass slides** — tidy plastic lab box holding neat square cover slips
+15. **Glowing green health shield checkmark** — clean protection emblem combining medical cross and shield
+16. **Friendly hospital building with red cross** — bright modern clinic building framed by green trees
+17. **Adjustable hospital bed pillow raised neatly** — cozy sunlit recovery bed topped with soft checkered quilt
+18. **Snellen letter wall chart beside glasses** — clean vision test board sitting next to round glasses
+19. **Small digital step and heart smartwatch** — sleek wrist health band showing 100 pulse icon
+20. **Pack of clean cotton alcohol prep pads** — tidy white square clinic wipes stacked beside bowl
+21. **White coat pocket holding penlight and pad** — close-up neat medical pocket packed with clinic tools
+22. **Clinic waiting room toy cube corner** — cheerful colorful bead maze beside neat wooden chairs
+23. **Soft elastic ankle compression wrap** — clean beige support bandage fastened smoothly with clip
+24. **Glass beaker of clear clinic mouthwash** — clean green mint rinse beside small paper cup
+25. **Pair of blunt stainless medical scissors** — rounded-tip bandage shears lying flat beside tape
+26. **Smiling doctor waving from ambulance door** — friendly paramedic holding medical kit ready to help
+27. **Tall rolling IV stand holding drip bag** — sleek silver clinic pole standing quietly beside chair
+28. **Bright sunny window in clean clinic room** — fresh indoor potted plant brightening peaceful health room
+29. **Doctor writing neat prescription note pad** — hand holding blue pen over clean white memo sheet
+30. **Family cheering healthy checkup green badge** — parents and kids smiling warmly holding apple and star
 
 #### Composition Notes
 - Full standalone character, object, and scene illustrations ready for any slide
@@ -187,4 +187,4 @@ Each is a complete standalone illustration or scene matching this theme, not a f
 - Good mix of single items, friendly characters, objects, and simple scenes
 
 #### Reference Prompt
-Hand-drawn brush illustration set of home activities — girl reading book in cozy armchair, family cooking dinner together in kitchen, boy watering indoor potted houseplants, man sweeping living room floor cleanly, mom folding warm fresh laundry stack, girl baking chocolate cookies in oven, boy playing guitar on soft bedroom rug, family watching movie together on sofa, and related standalone elements. Warm organic color palette of dark charcoal ink, sage green, mustard yellow, warm coral, and soft cream. Expressive hand-drawn brush linework with playful casual shapes and light flat color fills. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.
+Hand-drawn brush illustration set of doctor & medical equipment — two doctors discussing patient chart tablet, doctor examining cute puppy with stethoscope, pediatrician giving sticker to smiling kid, doctor washing hands at clean sink, stethoscope hanging neatly on office hook, forehead infrared thermometer scanning gently, canvas backpack emergency medical care kit, roll of white medical gauze wrap, and related standalone elements. Warm organic color palette of dark charcoal ink, sage green, mustard yellow, warm coral, and soft cream. Expressive hand-drawn brush linework with playful casual shapes and light flat color fills. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.

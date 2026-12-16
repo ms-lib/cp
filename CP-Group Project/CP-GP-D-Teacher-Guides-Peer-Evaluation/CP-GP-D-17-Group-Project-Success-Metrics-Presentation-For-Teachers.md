@@ -145,41 +145,41 @@
 ### PAGE 11 - RESOURCE PAGE (ILLUSTRATION ELEMENTS)
 **Layout:** Resource page (Canva reusable illustration set)  
 **Visual Style:** Flat Cartoon Illustration  
-**Illustration Theme:** Magical Fantasy  
+**Illustration Theme:** School Activity  
 
 #### Elements (30)
 Each is a complete standalone illustration or scene matching this theme, not a fragment.
 
-1. **Pointed blue wizard hat with stars** — tall curved velvet hat decorated with golden moon and stars
-2. **Sparkling wooden fairy magic wand** — slender wand tipped cleanly with glowing golden star
-3. **Cute friendly baby green dragon** — smiling little winged dragon puffing tiny warm sparks
-4. **White unicorn with rainbow flowing mane** — graceful magical horse standing beneath bright stars
-5. **Tall fairytale castle with pink flags** — dreamy stone tower castle framed by fluffy clouds
-6. **Swirling crystal ball on brass stand** — glowing lavender fortune sphere shining with tiny stars
-7. **Glowing pink heart potion bottle** — round glass flask tied with cork and golden sparkles
-8. **Old leather-bound magic spell book** — open glowing book floating golden rune sparkles upward
-9. **Delicate butterfly fairy wings pair** — shimmering pastel translucent wings catching soft light
-10. **Cute smiling witch cat wearing hat** — black kitten sitting calmly wearing tiny pointed hat
-11. **Wooden flying broomstick with ribbon** — classic swept twig broom floating gently above grass
-12. **Glowing golden fairy lantern jar** — clear mason jar filled softly with tiny sparkling lights
-13. **Enchanted glowing forest mushroom house** — cute red-capped toadstool cottage with tiny wood door
-14. **Bright rainbow bridge over puffy clouds** — colorful arc glowing softly across dreamy pastel sky
-15. **Silver magic key with winged handle** — ornate antique key sprouting tiny delicate feather wings
-16. **Cute wizard owl carrying sealed scroll** — wise snowy owl holding rolled parchment in beak
-17. **Ancient gnarled glowing wishing tree** — wide fantasy oak tree hanging glowing paper lanterns
-18. **Golden crown studded with pastel gems** — shiny royal tiara sparkling brightly on velvet cushion
-19. **Shining silver crescent moon staff** — long wizard staff cradling glowing floating crystal
-20. **Friendly little blue goblin waving** — cute cheerful forest creature holding glowing lantern
-21. **Dreamy flying Pegasus winged horse** — white winged steed soaring gracefully above clouds
-22. **Golden hourglass with swirling star sand** — ornate magic timer holding sparkling purple dust
-23. **Magical floating tea cup pouring glow** — delicate floral porcelain cup levitating over saucer
-24. **Treasure chest glowing with bright gems** — wooden fantasy chest filled with rubies and sapphires
-25. **Cute mermaid sitting on moonlit rock** — smiling sea maiden waving gently beside singing fish
-26. **Compass pointing toward golden star** — ornate magical pocket compass glowing warmly
-27. **Potted singing magical flower sprout** — cheerful glowing pink blossom smiling in clay pot
-28. **Warm glowing Phoenix feather quill** — bright orange-gold feather pen dipping in star ink
-29. **Elf archer holding wooden leaf bow** — smiling woodland sprite standing gently beside deer
-30. **Starry night cape billowing with moons** — flowing midnight cloak patterned cleanly with gold stars
+1. **Two kids sharing umbrella arriving school** — smiling friends shaking raindrops off boots by door
+2. **Boy checking out book with card** — happy student handing novel to friendly school librarian
+3. **Girl presenting bar chart poster board** — confident speaker pointing cleanly at colorful science data
+4. **Partners labeling colorful country map poster** — two kids sticking tiny city flags onto wall map
+5. **Students testing spinning wind pinwheel fan** — curious kids smiling as breeze spins paper blades
+6. **Boy painting papier-mache earth globe green** — creative student brushing blue ocean onto round model
+7. **Girl organizing colored pencils by shade** — tidy student arranging wooden pencils smoothly in tray
+8. **Kids eating crunchy snacks during break** — two friends smiling on sunny wooden picnic bench
+9. **Students clapping happily for guest speaker** — five classmates sitting neatly raising warm applause
+10. **Girl watering classroom windowsill cactus pot** — caring student holding tiny mister beside bright window
+11. **Boy dribbling basketball during PE class** — active student smiling beside orange practice cones
+12. **Two girls practicing dance steps gym** — happy friends swaying cheerfully to portable speaker music
+13. **Students assembling wooden birdhouse kit** — partners hammering tiny nails carefully wearing goggles
+14. **Boy looking through hallway art display** — curious student admiring colorful framed student paintings
+15. **Kids putting sorted cans into bin** — smiling green team students checking clean school recycling
+16. **Girl writing cheerful morning quote board** — friendly student drawing yellow sun beside welcome line
+17. **Two boys playing chess club table** — focused friends pondering wooden pieces quietly together
+18. **Students tending school pumpkin garden patch** — kids kneeling beside big green leaves with trowels
+19. **Girl holding bright green origami frog** — proud student showing neat folded paper craft cleanly
+20. **Boy stacking colorful plastic gym cups** — fast smiling student racing stopwatch during challenge
+21. **Kids reading picture books under tree** — three classmates lounging comfortably on grassy hill
+22. **Teacher handing star sticker to boy** — smiling mentor placing bright sticker onto graded paper
+23. **Two girls baking muffins school fair** — happy bakers decorating cupcakes in striped aprons
+24. **Students waving tiny flags parade day** — cheerful kids marching joyfully with drum and banner
+25. **Boy fixing loose locker book stack** — helpful friend holding heavy backpack for classmate
+26. **Girl sketching butterfly outside nature walk** — curious student drawing orange wing inside field pad
+27. **Partners sharing two-player math tablet quiz** — smiling kids cheering high score on desk screen
+28. **Kids packing donated books in crate** — helpful group neatly stacking novels for community share
+29. **Boy and girl holding science trophy** — proud classmates smiling beside clean blue ribbon
+30. **Smiling class waving from yellow bus** — happy students heading off on sunny museum field trip
 
 #### Composition Notes
 - Full standalone character, object, and scene illustrations ready for any slide
@@ -187,4 +187,4 @@ Each is a complete standalone illustration or scene matching this theme, not a f
 - Good mix of single items, friendly characters, objects, and simple scenes
 
 #### Reference Prompt
-Flat cartoon illustration set of magical fantasy — pointed blue wizard hat with stars, sparkling wooden fairy magic wand, cute friendly baby green dragon, white unicorn with rainbow flowing mane, tall fairytale castle with pink flags, swirling crystal ball on brass stand, glowing pink heart potion bottle, old leather-bound magic spell book, and related standalone elements. Bright modern color palette of warm orange, navy blue, sunny yellow, soft teal, and cream white. Rounded friendly cartoon shapes, clean simple shapes, smooth flat color fills without heavy texture. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.
+Flat cartoon illustration set of school activity — two kids sharing umbrella arriving school, boy checking out book with card, girl presenting bar chart poster board, partners labeling colorful country map poster, students testing spinning wind pinwheel fan, boy painting papier-mache earth globe green, girl organizing colored pencils by shade, kids eating crunchy snacks during break, and related standalone elements. Bright modern color palette of warm orange, navy blue, sunny yellow, soft teal, and cream white. Rounded friendly cartoon shapes, clean simple shapes, smooth flat color fills without heavy texture. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.

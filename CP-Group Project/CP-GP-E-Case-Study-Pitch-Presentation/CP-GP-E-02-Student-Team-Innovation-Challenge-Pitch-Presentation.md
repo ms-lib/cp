@@ -145,41 +145,41 @@
 ### PAGE 11 - RESOURCE PAGE (ILLUSTRATION ELEMENTS)
 **Layout:** Resource page (Canva reusable illustration set)  
 **Visual Style:** Flat Cartoon Illustration  
-**Illustration Theme:** Baby & Nursery  
+**Illustration Theme:** Office Activities  
 
 #### Elements (30)
 Each is a complete standalone illustration or scene matching this theme, not a fragment.
 
-1. **White wooden baby crib with mobile** — cozy nursery bed hung gently with dangling clouds
-2. **Cute yellow plastic rubber bath ducky** — smiling squeaky duck floating cleanly in bubble bath
-3. **Pastel striped wooden stacking rings** — classic colorful ring pyramid toy standing upright
-4. **Clear baby feeding milk bottle** — warm formula bottle marked cleanly with ounce ticks
-5. **Soft pastel silicone baby pacifier** — cute rounded soother resting beside embroidered bib
-6. **Cozy striped cotton baby onesie** — tiny short-sleeve infant romper hanging on small hanger
-7. **Plush brown teddy bear smiling** — soft stuffed bear wearing neat satin ribbon bow
-8. **Four-wheel mint green baby stroller** — modern folding pushchair shaded by clean curved canopy
-9. **Wooden rocking horse toy in nursery** — classic painted toy pony resting gently on curved rails
-10. **Colorful alphabet wooden toy blocks** — three pastel wooden cubes showing clean A, B, C letters
-11. **Soft quilted cotton baby bib** — pastel bear-printed feeding bib with snap strap
-12. **Cute pink pastel baby rattle shaker** — smooth ring rattle holding tiny colorful beads inside
-13. **Warm folded knit baby booties pair** — tiny cream knitted socks topped with fluffy pom-poms
-14. **White wooden nursery changing table** — tidy dresser topped with soft pad and diapers
-15. **Soft pastel cloud mobile hanging** — hanging felt clouds, moon, and stars swaying gently
-16. **Wooden baby high dining chair** — clean seat fitted with pastel tray and bowl
-17. **Warm baby food jar and soft spoon** — tiny apple puree jar beside rubber-tipped feeding spoon
-18. **Soft pastel hooded bear bath towel** — fluffy cotton towel folded neatly with cute ears
-19. **Baby sleeping peacefully on cloud pillow** — sweet infant napping calmly under warm knitted blanket
-20. **Stack of clean folded white diapers** — tidy nursery pile beside gentle baby wipe box
-21. **Wooden xylophone musical nursery toy** — colorful rainbow bars resting beside safe round mallet
-22. **Tiny round baby brush and comb** — soft natural bristle brush resting beside smooth comb
-23. **Board picture book with smiling sun** — thick sturdy baby book open on cozy nursery rug
-24. **Cute glowing star nursery night lamp** — warm dim bedside light comforting peaceful bedtime
-25. **Woven cotton nursery toy storage basket** — round rope basket overflowing softly with plush toys
-26. **Smiling baby crawling on colorful playmat** — happy infant reaching playfully toward soft fabric ball
-27. **Soft pastel knitted baby beanie hat** — cozy ribbed cap topped cleanly with fluffy yarn puff
-28. **Tiny yellow push-along wooden duck** — classic pull-cord toddler toy on smooth wooden wheels
-29. **Cozy pastel armchair for feeding** — comfortable rocking nursery chair beside soft footstool
-30. **Hanging wall bunting of pastel stars** — delicate felt garland brightening soft cream nursery wall
+1. **Man typing focused at standing desk** — smiling coworker working calmly on elevated laptop desk
+2. **Two women comparing charts on tablet** — friendly partners pointing cleanly at bright pie graph
+3. **Four coworkers sitting at oval table** — team sharing notes warmly around sunny meeting room
+4. **Woman pointing at rising sales line** — confident speaker standing neatly beside projector board
+5. **Two teammates smiling during video call** — clean monitor showing friendly remote check-in chat
+6. **Minimalist white desk with dual monitors** — tidy modern setup with plant, lamp, and coffee
+7. **Employee carrying two hot coffee cups** — helpful teammate bringing morning drinks down bright hall
+8. **Rolling wooden filing drawer cabinet open** — clean gray office drawers holding color-coded folders
+9. **Kanban board packed with colored cards** — glass wall schedule organized under doing and done
+10. **Team clinking coffee mugs in lounge** — three coworkers smiling together during quick morning break
+11. **Woman signing neat paper contract folder** — careful hand holding fountain pen over clean page
+12. **Desktop scanner feeding crisp paper receipts** — compact white office unit organizing clean expense slips
+13. **Hand checking off tasks on smartphone** — phone screen displaying tidy green completed to-do list
+14. **Boy eating packed bento at desk** — happy intern enjoying clean healthy lunch near window
+15. **Desk caddy holding scissors, tape, markers** — sleek matte black cup keeping stationery organized cleanly
+16. **Wall clock showing crisp twelve noon** — clean round office clock above sunny indoor fern
+17. **Coworkers watering shared office plant shelf** — two smiling friends tending trailing pothos by window
+18. **Notebook open beside steaming green tea** — tidy handwritten meeting notes next to ceramic mug
+19. **Incoming wooden letter box on desk** — neat oak tray holding stamped envelopes and memos
+20. **Woman walking briskly holding leather portfolio** — smiling team lead carrying iced latte to meeting
+21. **Quiet office phone booth pod inside** — soundproof wooden booth holding comfy stool and laptop
+22. **Three teammates celebrating target bell ring** — happy office crew clapping joyfully beside chart board
+23. **Blue office bin collecting clean paper** — tidy desk-side recycling container filled with folded sheets
+24. **Wall calendar pinned with milestone stars** — clean monthly board showing bright green launch circle
+25. **Man sketching wireframes on digital tablet** — creative designer drawing neat UI boxes with stylus
+26. **Mail cart rolling stacked parcel boxes** — helpful office helper pushing tidy brown boxes along hall
+27. **Open binder showing neat budget pie** — clean printed report folder resting beside brass pen
+28. **Two padded office armchairs beside coffee** — cozy reception corner welcoming visitors calmly
+29. **Water cooler dispenser in bright breakroom** — clean office water station beside tiny stacked cups
+30. **Smiling team posing together holding notebooks** — four diverse coworkers standing proudly in clean attire
 
 #### Composition Notes
 - Full standalone character, object, and scene illustrations ready for any slide
@@ -187,4 +187,4 @@ Each is a complete standalone illustration or scene matching this theme, not a f
 - Good mix of single items, friendly characters, objects, and simple scenes
 
 #### Reference Prompt
-Flat cartoon illustration set of baby & nursery — white wooden baby crib with mobile, cute yellow plastic rubber bath ducky, pastel striped wooden stacking rings, clear baby feeding milk bottle, soft pastel silicone baby pacifier, cozy striped cotton baby onesie, plush brown teddy bear smiling, four-wheel mint green baby stroller, and related standalone elements. Bright modern color palette of warm orange, navy blue, sunny yellow, soft teal, and cream white. Rounded friendly cartoon shapes, clean simple shapes, smooth flat color fills without heavy texture. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.
+Flat cartoon illustration set of office activities — man typing focused at standing desk, two women comparing charts on tablet, four coworkers sitting at oval table, woman pointing at rising sales line, two teammates smiling during video call, minimalist white desk with dual monitors, employee carrying two hot coffee cups, rolling wooden filing drawer cabinet open, and related standalone elements. Bright modern color palette of warm orange, navy blue, sunny yellow, soft teal, and cream white. Rounded friendly cartoon shapes, clean simple shapes, smooth flat color fills without heavy texture. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.

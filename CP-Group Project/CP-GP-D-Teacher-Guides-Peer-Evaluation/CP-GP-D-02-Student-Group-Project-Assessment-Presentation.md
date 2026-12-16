@@ -145,41 +145,41 @@
 ### PAGE 11 - RESOURCE PAGE (ILLUSTRATION ELEMENTS)
 **Layout:** Resource page (Canva reusable illustration set)  
 **Visual Style:** Hand-Drawn Brush Illustration  
-**Illustration Theme:** Beverages  
+**Illustration Theme:** Picnic  
 
 #### Elements (30)
 Each is a complete standalone illustration or scene matching this theme, not a fragment.
 
-1. **Tall brown sugar boba milk tea** — clear cup holding chewy pearls, milk, and wide straw
-2. **Swirled iced caramel coffee glass** — espresso and cold milk layered over sparkling ice cubes
-3. **Bright green iced matcha latte** — clear glass showing green tea layered over fresh milk
-4. **Warm white cappuccino mug on saucer** — hot coffee cup topped with soft milk foam heart
-5. **Fresh glass of sunny orange juice** — tall chilled glass topped with orange wheel and mint
-6. **Pink strawberry berry smoothie cup** — creamy fruit blend topped with fresh red berry
-7. **Sparkling cold yellow lemonade glass** — refreshing drink filled with lemon slices and ice
-8. **Warm mug of cocoa with marshmallows** — cozy brown cup overflowing with fluffy white puffs
-9. **Retro glass striped soda bottle** — classic fizzy bottle covered with cool water droplets
-10. **Young green coconut with bamboo straw** — fresh cut tropical coconut ready for cool sipping
-11. **Blue carton of fresh cold milk** — clean grocery milk box beside full white glass
-12. **Clear teapot pouring warm herbal tea** — round glass pot filling tiny ceramic cup cleanly
-13. **Tall banana blueberry shake glass** — chilled smoothie topped with cream swirl and berries
-14. **Sparkling lime mint cooler drink** — tall glass packed with crushed ice and green mint
-15. **Kraft takeaway hot coffee cup** — clean sleeved paper cup with neat white sip lid
-16. **Glass bottle of cold apple cider** — amber orchard bottle beside clear glass with apple
-17. **Pink frozen watermelon slushie cup** — chilled summer drink topped with tiny paper umbrella
-18. **Tall crystal pitcher of cucumber water** — clear glass jug filled with green cucumber wheels
-19. **Warm ginger honey lemon tea mug** — steaming yellow ceramic mug beside wooden honey spoon
-20. **Pastel canned peach sparkling water** — chilled aluminum drink can beaded with cool droplets
-21. **Golden mango yogurt lassi glass** — creamy fruit drink topped with tiny crushed green nuts
-22. **Tall diner root beer ice float** — dark fizzy soda topped with cold vanilla scoop
-23. **Purple blueberry lavender iced fizz** — chilled glass garnished with berry sprig and ice
-24. **Mini white yogurt drink bottle** — cute small probiotic bottle with shiny red foil top
-25. **Orange apple juice box with straw** — colorful kids drink carton ready for lunchbox
-26. **Silver camping thermos pouring tea** — insulated flask filling warm steel cup outdoors
-27. **Tall chocolate milkshake with cherry** — creamy diner glass topped with whipped swirl
-28. **Clear bottle of green veggie juice** — fresh green apple and kale drink bottle
-29. **Tiny ceramic espresso coffee cup** — bold dark coffee shot resting beside silver spoon
-30. **Wooden tray carrying four fruit drinks** — colorful smoothie quartet ready for happy friends
+1. **Blue-and-white gingham picnic mat folded** — clean striped blanket laid smoothly under sunny shade
+2. **Round wicker basket with gingham liner** — opened picnic hamper peeking cleanly with warm muffins
+3. **Bamboo tray holding fresh croissant sandwiches** — flaky bakery sandwiches tucked with greens and cheese
+4. **Girl reading paperback book on blanket** — relaxed picnicker resting comfortably beside iced tea glass
+5. **Slices of honeydew and cantaloupe melon** — cool pastel green and orange wedges on bamboo dish
+6. **Clear glass jug of mint iced tea** — cold amber drink sparkling beside lemon slices and ice
+7. **Ceramic bowl of sweet red cherries** — fresh washed cherries resting next to gingham cloth
+8. **Wooden board of crackers and grapes** — tidy outdoor snack platter with sliced cheddar cheese
+9. **Pastel mint retro portable drink cooler** — compact metal ice box keeping cold bottles chilled
+10. **Two kids blowing soap bubbles park** — happy siblings chasing floating rainbow bubbles over grass
+11. **Loaf of crusty French bread sliced** — fresh warm bread resting neatly inside linen wrap
+12. **Woven tray of berry fruit tarts** — four sweet custard pastries topped cleanly with berries
+13. **Ukulele lying diagonally across blanket** — small wooden island guitar resting beside sun hat
+14. **Teal polka-dot shade parasol standing open** — wide beach-style umbrella shading snacks calmly in park
+15. **Two glass bottles of apple juice** — chilled orchard drinks resting cleanly beside striped straws
+16. **Bucket hat beside floral canvas bag** — sunny outdoor gear laid cleanly beside grass wildflowers
+17. **Cute fluffy cat napping on corner** — orange tabby curled peacefully on warm quilt edge
+18. **Colorful rainbow windsock swaying tree branch** — bright striped streamer dancing smoothly in summer wind
+19. **Bowl of buttered crunchy popcorn snacks** — cheerful ceramic bowl shared happily outdoors
+20. **Folded pastel cloth napkins with forks** — neat eco dining bundle tied cleanly with hemp string
+21. **Green plaid thermos resting on saucer** — outdoor hot water flask pouring warm tea calmly
+22. **Crisp red and green apples stacked** — five fresh washed apples ready in small wooden bowl
+23. **Two songbirds hopping near bread crumbs** — tiny cute bluebirds peeking cheerfully beside picnic mat
+24. **Low wooden fold-up picnic table** — portable mini table holding plates, cups, and flowers
+25. **Sketchpad and watercolor tin on quilt** — creative outdoor paint set beside glass water jar
+26. **String of bunting flags across lawn** — colorful triangle flags fluttering above park picnic spot
+27. **Plate of soft iced sugar cookies** — bright pastel star biscuits resting neatly on napkin
+28. **Two parked city bikes leaning tree** — mint and blue bicycles resting calmly beside shady oak
+29. **Small ceramic bowl of cherry tomatoes** — bright sweet snack veggies beside fresh basil leaves
+30. **Family packing leftovers into glass boxes** — tidy clean-up team wrapping wicker basket at sunset
 
 #### Composition Notes
 - Full standalone character, object, and scene illustrations ready for any slide
@@ -187,4 +187,4 @@ Each is a complete standalone illustration or scene matching this theme, not a f
 - Good mix of single items, friendly characters, objects, and simple scenes
 
 #### Reference Prompt
-Hand-drawn brush illustration set of beverages — tall brown sugar boba milk tea, swirled iced caramel coffee glass, bright green iced matcha latte, warm white cappuccino mug on saucer, fresh glass of sunny orange juice, pink strawberry berry smoothie cup, sparkling cold yellow lemonade glass, warm mug of cocoa with marshmallows, and related standalone elements. Warm organic color palette of dark charcoal ink, sage green, mustard yellow, warm coral, and soft cream. Expressive hand-drawn brush linework with playful casual shapes and light flat color fills. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.
+Hand-drawn brush illustration set of picnic — blue-and-white gingham picnic mat folded, round wicker basket with gingham liner, bamboo tray holding fresh croissant sandwiches, girl reading paperback book on blanket, slices of honeydew and cantaloupe melon, clear glass jug of mint iced tea, ceramic bowl of sweet red cherries, wooden board of crackers and grapes, and related standalone elements. Warm organic color palette of dark charcoal ink, sage green, mustard yellow, warm coral, and soft cream. Expressive hand-drawn brush linework with playful casual shapes and light flat color fills. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.

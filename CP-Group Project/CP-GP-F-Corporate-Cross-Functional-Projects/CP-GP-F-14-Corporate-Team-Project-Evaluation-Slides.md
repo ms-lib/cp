@@ -145,41 +145,41 @@
 ### PAGE 11 - RESOURCE PAGE (ILLUSTRATION ELEMENTS)
 **Layout:** Resource page (Canva reusable illustration set)  
 **Visual Style:** Flat Cartoon Illustration  
-**Illustration Theme:** Magical Fantasy  
+**Illustration Theme:** Vintage & Stamps  
 
 #### Elements (30)
 Each is a complete standalone illustration or scene matching this theme, not a fragment.
 
-1. **Pointed blue wizard hat with stars** — tall curved velvet hat decorated with golden moon and stars
-2. **Sparkling wooden fairy magic wand** — slender wand tipped cleanly with glowing golden star
-3. **Cute friendly baby green dragon** — smiling little winged dragon puffing tiny warm sparks
-4. **White unicorn with rainbow flowing mane** — graceful magical horse standing beneath bright stars
-5. **Tall fairytale castle with pink flags** — dreamy stone tower castle framed by fluffy clouds
-6. **Swirling crystal ball on brass stand** — glowing lavender fortune sphere shining with tiny stars
-7. **Glowing pink heart potion bottle** — round glass flask tied with cork and golden sparkles
-8. **Old leather-bound magic spell book** — open glowing book floating golden rune sparkles upward
-9. **Delicate butterfly fairy wings pair** — shimmering pastel translucent wings catching soft light
-10. **Cute smiling witch cat wearing hat** — black kitten sitting calmly wearing tiny pointed hat
-11. **Wooden flying broomstick with ribbon** — classic swept twig broom floating gently above grass
-12. **Glowing golden fairy lantern jar** — clear mason jar filled softly with tiny sparkling lights
-13. **Enchanted glowing forest mushroom house** — cute red-capped toadstool cottage with tiny wood door
-14. **Bright rainbow bridge over puffy clouds** — colorful arc glowing softly across dreamy pastel sky
-15. **Silver magic key with winged handle** — ornate antique key sprouting tiny delicate feather wings
-16. **Cute wizard owl carrying sealed scroll** — wise snowy owl holding rolled parchment in beak
-17. **Ancient gnarled glowing wishing tree** — wide fantasy oak tree hanging glowing paper lanterns
-18. **Golden crown studded with pastel gems** — shiny royal tiara sparkling brightly on velvet cushion
-19. **Shining silver crescent moon staff** — long wizard staff cradling glowing floating crystal
-20. **Friendly little blue goblin waving** — cute cheerful forest creature holding glowing lantern
-21. **Dreamy flying Pegasus winged horse** — white winged steed soaring gracefully above clouds
-22. **Golden hourglass with swirling star sand** — ornate magic timer holding sparkling purple dust
-23. **Magical floating tea cup pouring glow** — delicate floral porcelain cup levitating over saucer
-24. **Treasure chest glowing with bright gems** — wooden fantasy chest filled with rubies and sapphires
-25. **Cute mermaid sitting on moonlit rock** — smiling sea maiden waving gently beside singing fish
-26. **Compass pointing toward golden star** — ornate magical pocket compass glowing warmly
-27. **Potted singing magical flower sprout** — cheerful glowing pink blossom smiling in clay pot
-28. **Warm glowing Phoenix feather quill** — bright orange-gold feather pen dipping in star ink
-29. **Elf archer holding wooden leaf bow** — smiling woodland sprite standing gently beside deer
-30. **Starry night cape billowing with moons** — flowing midnight cloak patterned cleanly with gold stars
+1. **Classic red vintage airmail plane stamp** — perforated collectible stamp showing tiny propeller jet
+2. **Postmark stamp sheet of four ocean shells** — vintage grid block of scalloped pastel sea stamps
+3. **Telegram yellow paper envelope stamped** — retro dispatch message folded cleanly with ink mark
+4. **Unrolled ancient cream parchment scroll** — tied paper manuscript ribboned neatly in burgundy
+5. **Mint pastel portable retro typewriter** — compact vintage typing machine showing round white keys
+6. **Vintage wall-mounted wooden crank phone** — antique brass-belled oak box telephone gleaming cleanly
+7. **Suitcase portable retro vinyl turntable** — pastel teal record box opened cleanly beside album
+8. **Roman-numeral antique silver wristwatch** — worn brown leather strap watch beside ticking gears
+9. **Vintage striped train ticket punch stub** — classic paper rail pass clipped neatly by conductor
+10. **Stacked antique hat boxes with straps** — two pastel round vintage luggage boxes tied cleanly
+11. **Retro chrome-trimmed car dashboard radio** — classic teal tabletop transistor radio with tall antenna
+12. **Ring of three antique brass keys** — aged assorted vintage keys strung neatly on ring
+13. **Polaroid vintage rainbow-stripe camera** — classic white instant camera ejecting blank square print
+14. **Fountain ink bottle stamped blue label** — square glass vintage inkwell beside brass dip pen
+15. **Wall-hung antique copper mail slot** — vintage brass house letterbox holding crisp postcard
+16. **Retro film projector casting bright beam** — classic two-reel home cinema projector standing neatly
+17. **Vintage brass hourglass sand timer stand** — turned wood frame cradling warm flowing golden sand
+18. **Penny-farthing classic big-wheel bicycle** — charming antique high-wheel cycle leaning gently
+19. **Trio of vintage green pharmacy jars** — labeled antique apothecary bottles lined neatly on tray
+20. **Pocket silver compass beside old map** — sepia folded treasure chart resting under open lid
+21. **Vintage Eiffel postcard with blue stamp** — aged cream mail card marked with wavy cancellation ink
+22. **Storm brass oil lantern with handle** — classic antique glass-globe lamp glowing softly warm
+23. **Vintage wooden stereoscope photo viewer** — antique twin-lens optical viewer holding sepia card
+24. **Wooden post office stamp roller wheel** — classic ink pad beside rotating metal date stamper
+25. **Leather photo album tied hemp cord** — thick vintage memory book filled with corner-mounted snaps
+26. **Brass nautical spyglass telescope extended** — collapsible vintage explorer scope gleaming warmly
+27. **Red wax stamp seal spoon and melts** — tiny brass melting ladle resting beside wax beads
+28. **Antique silver hand bell on counter** — ornate shop counter bell gleaming cleanly on oak
+29. **Retro mint manual coffee bean grinder** — vintage box mill fitted neatly with brass crank
+30. **Curated wooden shadowbox of vintage stamps** — neat divided display frame holding rare stamps and keys
 
 #### Composition Notes
 - Full standalone character, object, and scene illustrations ready for any slide
@@ -187,4 +187,4 @@ Each is a complete standalone illustration or scene matching this theme, not a f
 - Good mix of single items, friendly characters, objects, and simple scenes
 
 #### Reference Prompt
-Flat cartoon illustration set of magical fantasy — pointed blue wizard hat with stars, sparkling wooden fairy magic wand, cute friendly baby green dragon, white unicorn with rainbow flowing mane, tall fairytale castle with pink flags, swirling crystal ball on brass stand, glowing pink heart potion bottle, old leather-bound magic spell book, and related standalone elements. Bright modern color palette of warm orange, navy blue, sunny yellow, soft teal, and cream white. Rounded friendly cartoon shapes, clean simple shapes, smooth flat color fills without heavy texture. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.
+Flat cartoon illustration set of vintage & stamps — classic red vintage airmail plane stamp, postmark stamp sheet of four ocean shells, telegram yellow paper envelope stamped, unrolled ancient cream parchment scroll, mint pastel portable retro typewriter, vintage wall-mounted wooden crank phone, suitcase portable retro vinyl turntable, roman-numeral antique silver wristwatch, and related standalone elements. Bright modern color palette of warm orange, navy blue, sunny yellow, soft teal, and cream white. Rounded friendly cartoon shapes, clean simple shapes, smooth flat color fills without heavy texture. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.

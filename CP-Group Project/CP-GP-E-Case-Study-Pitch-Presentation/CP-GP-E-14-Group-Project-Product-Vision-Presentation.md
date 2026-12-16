@@ -145,41 +145,41 @@
 ### PAGE 11 - RESOURCE PAGE (ILLUSTRATION ELEMENTS)
 **Layout:** Resource page (Canva reusable illustration set)  
 **Visual Style:** Hand-Drawn Brush Illustration  
-**Illustration Theme:** Transportations  
+**Illustration Theme:** Beverages  
 
 #### Elements (30)
 Each is a complete standalone illustration or scene matching this theme, not a fragment.
 
-1. **Bright yellow school bus driving** — classic kids bus stopping cleanly with round headlights
-2. **Sleek blue city commuter train** — modern passenger train gliding smoothly along straight track
-3. **Cheerful red double-decker bus** — two-story city tour bus rolling down clean avenue
-4. **Mint green bicycle with basket** — classic city bike fitted with cute brown front basket
-5. **Red retro motor scooter parked** — tidy city scooter with round headlight and mirror
-6. **Compact yellow city taxi cab** — friendly neighborhood car topped with clean taxi sign
-7. **White passenger jet climbing sky** — clean commercial airplane flying upward past soft clouds
-8. **Blue-and-white coastal sailboat** — tall canvas sailboat gliding calmly over blue waves
-9. **Orange city underground metro car** — fast subway train stopped neatly by station sign
-10. **Clean white neighborhood delivery van** — tidy box courier van moving smoothly down street
-11. **Colorful striped hot air balloon** — rainbow adventure balloon floating calmly above clouds
-12. **Shiny red fire ladder truck** — rescue truck carrying white extendable side ladder
-13. **Fast aerodynamic high-speed bullet train** — white-and-blue express train gliding smoothly forward
-14. **Large ocean container freighter ship** — blue-and-red cargo vessel stacked neatly with boxes
-15. **Green city streetcar on rails** — clean electric tram rolling past sunny sidewalk lamp
-16. **Small yellow harbor tugboat** — cute sturdy boat puffing tiny white bubble
-17. **Green electric family hatchback car** — clean compact car parked beside green leaf charger
-18. **Red farm pickup truck carrying crates** — sturdy truck loaded cleanly with wooden fruit boxes
-19. **Blue trail mountain bicycle** — sporty sturdy bike resting upright on kickstand
-20. **Orange rescue helicopter in flight** — tidy chopper spinning wide rotor blades above hills
-21. **Blue folding city kick scooter** — lightweight two-wheel scooter ready for sidewalk ride
-22. **Yellow adventure camper travel van** — cozy road-trip van topped with wooden roof rack
-23. **Yellow farm tractor pulling cart** — friendly tractor rolling along grassy country field
-24. **Double-deck white passenger ferry** — calm harbor ferry gliding smoothly across blue bay
-25. **White medical ambulance vehicle** — helpful emergency van marked with clean red cross
-26. **Three-wheel cargo delivery trike** — pedal bike carrying wooden front delivery box
-27. **Green street traffic signal post** — classic corner signal glowing bright green light
-28. **Shaded city bus stop shelter** — tidy glass transit stop beside wooden seating bench
-29. **Red hillside cable tram car** — charming street trolley riding calmly uphill track
-30. **Wooden lakeside rowboat with oars** — cozy small boat resting gently on clear water
+1. **Taro purple boba tea in clear cup** — pastel lavender bubble drink filled with chewy pearls
+2. **Iced oat latte with cinnamon stick** — clear ribbed glass showing smooth milk swirls
+3. **Warm honey chamomile tea glass mug** — golden herbal tea steeping fresh yellow flowers
+4. **Tall glass of sparkling peach iced tea** — cold amber drink filled with fresh peach slices
+5. **Green avocado honey milkshake glass** — creamy pale green drink topped with chocolate drizzle
+6. **Blueberry banana smoothie bowl in cup** — thick cold berry drink served beside striped straw
+7. **Glass carafe of chilled blood orange** — bright red citrus juice resting beside crisp orange wheel
+8. **Steaming mug of peppermint hot chocolate** — warm cocoa topped with cream and striped candy
+9. **Brown glass bottle of ginger beer** — retro cold bottle resting beside fresh ginger root
+10. **Chilled melon ball agua fresca glass** — clear jug pouring pink watermelon drink over ice
+11. **Warm soy milk cup beside sesame bun** — cozy breakfast bowl paired with steamed white glass
+12. **Glass French press brewing dark coffee** — sleek plunger pot filled cleanly with warm coffee
+13. **Cookies and cream blended milkshake glass** — tall frosted cup topped with crunchy cookie crumbs
+14. **Sparkling cranberry mint holiday mocktail** — clear stemmed glass filled with floating berries
+15. **Pastel ceramic travel cup with sleeve** — clean reusable coffee mug wrapped in tan cork
+16. **Pitcher of iced rosemary grapefruit fizz** — tall clear jug sparkling with pink citrus slices
+17. **Tall mango passionfruit smoothie cup** — bright golden tropical drink topped with black seeds
+18. **Stainless sports bottle spraying cool mist** — active teal water bottle resting by gym towel
+19. **Small porcelain teapot with polka dots** — cheerful red spotted kettle pouring warm tea
+20. **Chilled canned coconut water with leaf** — crisp white-and-green beverage can beaded with droplets
+21. **Tall glass of iced Thai orange tea** — bright layered amber tea topped with creamy milk
+22. **Root beer mug frosted with ice foam** — classic heavy diner glass overflowing gently with foam
+23. **Chilled cherry cola glass with ice** — dark sparkling soda topped neatly with red cherry
+24. **Bottle of fresh pressed almond milk** — glass pantry jar beside handful of roasted almonds
+25. **Box of chocolate milk with bendy straw** — brown kids carton standing beside baked chip cookie
+26. **Red checkered picnic thermos and cups** — retro plaid bottle resting beside two plastic lids
+27. **Salted caramel cold brew tall glass** — dark coffee topped cleanly with thick cream cap
+28. **Bright orange carrot ginger juice glass** — fresh healthy veggie juice beside sliced carrot
+29. **Flat white coffee cup on wood board** — warm ceramic cup served neatly beside tiny cookie
+30. **Cozy wooden drink flight of four teas** — four colorful iced herbal teas lined cleanly together
 
 #### Composition Notes
 - Full standalone character, object, and scene illustrations ready for any slide
@@ -187,4 +187,4 @@ Each is a complete standalone illustration or scene matching this theme, not a f
 - Good mix of single items, friendly characters, objects, and simple scenes
 
 #### Reference Prompt
-Hand-drawn brush illustration set of transportations — bright yellow school bus driving, sleek blue city commuter train, cheerful red double-decker bus, mint green bicycle with basket, red retro motor scooter parked, compact yellow city taxi cab, white passenger jet climbing sky, blue-and-white coastal sailboat, and related standalone elements. Warm organic color palette of dark charcoal ink, sage green, mustard yellow, warm coral, and soft cream. Expressive hand-drawn brush linework with playful casual shapes and light flat color fills. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.
+Hand-drawn brush illustration set of beverages — taro purple boba tea in clear cup, iced oat latte with cinnamon stick, warm honey chamomile tea glass mug, tall glass of sparkling peach iced tea, green avocado honey milkshake glass, blueberry banana smoothie bowl in cup, glass carafe of chilled blood orange, steaming mug of peppermint hot chocolate, and related standalone elements. Warm organic color palette of dark charcoal ink, sage green, mustard yellow, warm coral, and soft cream. Expressive hand-drawn brush linework with playful casual shapes and light flat color fills. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.

@@ -145,41 +145,41 @@
 ### PAGE 11 - RESOURCE PAGE (ILLUSTRATION ELEMENTS)
 **Layout:** Resource page (Canva reusable illustration set)  
 **Visual Style:** Flat Cartoon Illustration  
-**Illustration Theme:** Gaming  
+**Illustration Theme:** Office Activities  
 
 #### Elements (30)
 Each is a complete standalone illustration or scene matching this theme, not a fragment.
 
-1. **Modern black wireless game controller** — ergonomic console gamepad showing bright colored buttons
-2. **Retro handheld pixel pocket console** — cute pastel portable game boy displaying smiling star
-3. **Glowing RGB gaming over-ear headset** — sleek mic headset glowing neatly with teal accents
-4. **Classic arcade cabinet machine glowing** — colorful coin-op arcade unit showing joystick and screen
-5. **Gaming desktop monitor and keyboard** — clean desk setup with glowing mechanical keyboard and mouse
-6. **Sleek white modern home game console** — tall curved console standing neatly beside matching controller
-7. **Cozy ergonomic gaming desk chair** — sporty black-and-orange padded chair ready for long play
-8. **Shiny white virtual reality headset** — sleek VR goggles resting neatly beside motion controllers
-9. **Set of colorful polyhedral tabletop dice** — bright red and purple gaming dice scattered cleanly
-10. **Classic wooden chess king and pawn** — carved white and dark game pieces on checkered square
-11. **Pixelated red video game heart icon** — retro square-block heart glowing brightly for extra life
-12. **Shiny gold pixelated game coin** — floating retro arcade coin spinning brightly in air
-13. **Boy wearing headset playing controller** — happy gamer leaning forward smiling warmly at screen
-14. **Girl playing cozy handheld console** — smiling player relaxing on beanbag holding portable game
-15. **Blue racing steering wheel controller** — sim racing wheel and pedals set cleanly on stand
-16. **Tabletop board game card and tokens** — colorful game path board with wooden player pieces
-17. **Retro green monochrome arcade joystick** — classic single-stick controller with bright red top ball
-18. **Golden pixelated winner trophy cup** — shiny digital achievement cup sparkling cleanly
-19. **Handheld Nintendo-style dual-joypad console** — wide screen console framed with red and blue grips
-20. **Snack bowl and soda beside controller** — bowl of salty popcorn ready next to game pad
-21. **Pixel treasure chest opening coins** — cute wooden game chest overflowing cleanly with gems
-22. **Glowing neon speech bubble saying GG** — bright game chat icon floating playfully with stars
-23. **Portable external SSD game drive** — sleek black pocket storage unit beside USB cable
-24. **Colorful stacked game cartridge set** — three retro plastic game carts resting neatly upright
-25. **Two friends sitting on couch gaming** — happy duo holding wireless controllers cheering together
-26. **Blue mana potion game flask icon** — cute round glass bottle glowing softly with blue elixir
-27. **Pixel shield and wooden board badge** — clean retro game crest icon decorated with gold star
-28. **Glowing neon play button controller badge** — round gaming emblem combining joystick and star
-29. **Cat sleeping peacefully on game desk** — cozy orange kitten curled beside mechanical keyboard
-30. **Stopwatch speedrun timer icon glowing** — sleek digital timer counting fast personal record
+1. **Girl presenting creative moodboard pinboard** — smiling designer pinning fabric and color cards cleanly
+2. **Man reviewing financial spreadsheet laptop** — focused analyst sipping coffee beside clean bar graph
+3. **Two colleagues chatting over water cooler** — friendly coworkers laughing calmly during brief break
+4. **Whiteboard sketch showing clean mind map** — bright colorful markers linking neat team ideas
+5. **Headset microphone clipped for remote call** — smiling employee taking clear audio call at desk
+6. **Sunlit corner desk facing green park** — clean oak table holding closed laptop and fern
+7. **Employee stirring tea in lounge kitchen** — cheerful worker relaxing beside clean ceramic kettle
+8. **Vertical wall pocket rack holding files** — five colorful plastic trays sorting active office forms
+9. **Trio of digital dashboard widget cards** — clean floating UI screens displaying rising green arrows
+10. **Coworker handing helpful sticky note pad** — friendly smile passing bright yellow reminder over desk
+11. **Man carrying fresh baked office donuts** — smiling teammate opening pink treat box for Friday
+12. **Compact label maker printing folder tags** — handy black office tool outputting crisp white tape
+13. **Spiral desk planner open to Wednesday** — clean weekly page marked with colorful highlighter ticks
+14. **Two teammates walking outdoors lunch talk** — friends strolling calmly along sunny park path
+15. **Tidy desktop cord organizer holding cables** — clean silicone desk clip keeping USB chargers neat
+16. **Timer hourglass ticking calm focus sprint** — sleek glass sand timer sitting beside silver laptop
+17. **Potted snake plant beside filing cabinet** — tall green upright leaves brightening modern office wall
+18. **Tablet resting upright on aluminum stand** — clean second screen showing shared calendar events
+19. **Stack of colorful sticky message pads** — neat cube of blue, pink, and yellow reminder notes
+20. **Bicycle parked inside clean office lobby** — sleek commuter bike resting neatly beside reception desk
+21. **Conference room speakerphone in table center** — round sleek puck mic surrounded by open notebooks
+22. **Employee hanging coat on wooden stand** — tidy office entryway featuring umbrella and blazer
+23. **Folder stamped cleanly approved in green** — crisp paper report resting neatly beside ink stamp
+24. **Desk lamp glowing softly over late study** — warm modern brass lamp illuminating notebook and mug
+25. **Boy holding coffee cup checking phone** — smiling teammate reading happy team update message
+26. **Delivery courier handing neat office parcel** — friendly worker signing digital tablet at front door
+27. **Whiteboard eraser wiping clean dry markers** — neat felt block beside blue, red, and black pens
+28. **Ergonomic footrest tucked under wooden desk** — clean black tilted support pad beside rolling chair
+29. **Breakroom toaster popping golden toast slices** — cozy kitchen counter beside clean peanut butter jar
+30. **Team cheering around cake celebrating milestone** — happy coworkers gathered warmly around frosted cake
 
 #### Composition Notes
 - Full standalone character, object, and scene illustrations ready for any slide
@@ -187,4 +187,4 @@ Each is a complete standalone illustration or scene matching this theme, not a f
 - Good mix of single items, friendly characters, objects, and simple scenes
 
 #### Reference Prompt
-Flat cartoon illustration set of gaming — modern black wireless game controller, retro handheld pixel pocket console, glowing rgb gaming over-ear headset, classic arcade cabinet machine glowing, gaming desktop monitor and keyboard, sleek white modern home game console, cozy ergonomic gaming desk chair, shiny white virtual reality headset, and related standalone elements. Bright modern color palette of warm orange, navy blue, sunny yellow, soft teal, and cream white. Rounded friendly cartoon shapes, clean simple shapes, smooth flat color fills without heavy texture. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.
+Flat cartoon illustration set of office activities — girl presenting creative moodboard pinboard, man reviewing financial spreadsheet laptop, two colleagues chatting over water cooler, whiteboard sketch showing clean mind map, headset microphone clipped for remote call, sunlit corner desk facing green park, employee stirring tea in lounge kitchen, vertical wall pocket rack holding files, and related standalone elements. Bright modern color palette of warm orange, navy blue, sunny yellow, soft teal, and cream white. Rounded friendly cartoon shapes, clean simple shapes, smooth flat color fills without heavy texture. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.

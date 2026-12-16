@@ -145,41 +145,41 @@
 ### PAGE 11 - RESOURCE PAGE (ILLUSTRATION ELEMENTS)
 **Layout:** Resource page (Canva reusable illustration set)  
 **Visual Style:** Flat Cartoon Illustration  
-**Illustration Theme:** Gaming  
+**Illustration Theme:** Travel  
 
 #### Elements (30)
 Each is a complete standalone illustration or scene matching this theme, not a fragment.
 
-1. **Modern black wireless game controller** — ergonomic console gamepad showing bright colored buttons
-2. **Retro handheld pixel pocket console** — cute pastel portable game boy displaying smiling star
-3. **Glowing RGB gaming over-ear headset** — sleek mic headset glowing neatly with teal accents
-4. **Classic arcade cabinet machine glowing** — colorful coin-op arcade unit showing joystick and screen
-5. **Gaming desktop monitor and keyboard** — clean desk setup with glowing mechanical keyboard and mouse
-6. **Sleek white modern home game console** — tall curved console standing neatly beside matching controller
-7. **Cozy ergonomic gaming desk chair** — sporty black-and-orange padded chair ready for long play
-8. **Shiny white virtual reality headset** — sleek VR goggles resting neatly beside motion controllers
-9. **Set of colorful polyhedral tabletop dice** — bright red and purple gaming dice scattered cleanly
-10. **Classic wooden chess king and pawn** — carved white and dark game pieces on checkered square
-11. **Pixelated red video game heart icon** — retro square-block heart glowing brightly for extra life
-12. **Shiny gold pixelated game coin** — floating retro arcade coin spinning brightly in air
-13. **Boy wearing headset playing controller** — happy gamer leaning forward smiling warmly at screen
-14. **Girl playing cozy handheld console** — smiling player relaxing on beanbag holding portable game
-15. **Blue racing steering wheel controller** — sim racing wheel and pedals set cleanly on stand
-16. **Tabletop board game card and tokens** — colorful game path board with wooden player pieces
-17. **Retro green monochrome arcade joystick** — classic single-stick controller with bright red top ball
-18. **Golden pixelated winner trophy cup** — shiny digital achievement cup sparkling cleanly
-19. **Handheld Nintendo-style dual-joypad console** — wide screen console framed with red and blue grips
-20. **Snack bowl and soda beside controller** — bowl of salty popcorn ready next to game pad
-21. **Pixel treasure chest opening coins** — cute wooden game chest overflowing cleanly with gems
-22. **Glowing neon speech bubble saying GG** — bright game chat icon floating playfully with stars
-23. **Portable external SSD game drive** — sleek black pocket storage unit beside USB cable
-24. **Colorful stacked game cartridge set** — three retro plastic game carts resting neatly upright
-25. **Two friends sitting on couch gaming** — happy duo holding wireless controllers cheering together
-26. **Blue mana potion game flask icon** — cute round glass bottle glowing softly with blue elixir
-27. **Pixel shield and wooden board badge** — clean retro game crest icon decorated with gold star
-28. **Glowing neon play button controller badge** — round gaming emblem combining joystick and star
-29. **Cat sleeping peacefully on game desk** — cozy orange kitten curled beside mechanical keyboard
-30. **Stopwatch speedrun timer icon glowing** — sleek digital timer counting fast personal record
+1. **Rolling pastel hard-shell travel suitcase** — tidy wheeled luggage topped with colorful destination stickers
+2. **White passenger plane circling Earth globe** — clean jet flying smoothly around blue-and-green planet
+3. **Blue passport book with boarding pass** — open passport beside stamped ticket ready at gate
+4. **Retro black travel film camera** — handy camera dangling from colorful woven neck strap
+5. **Opened paper city tourist map** — folded street map marked cleanly with red location pin
+6. **Sunny beach palm tree and lounge chair** — striped umbrella shading cozy seaside chair beside waves
+7. **Classic yellow London or city landmark tower** — cute travel postcard showing famous clock and clouds
+8. **Woven wide straw beach sun hat** — summer travel hat resting beside dark sunglasses
+9. **Colorful adventure travel stickers collage** — heart, compass, mountain, and stamp badges grouped cleanly
+10. **Red double-decker city tour bus** — open-top sightseeing bus cruising past sunny buildings
+11. **Snowy mountain peaks with hiking flag** — tall alpine ridge shining clearly under crisp blue sky
+12. **Blue ocean cruise ship gliding calmly** — sunny white vacation liner sailing smoothly over waves
+13. **Yellow adventure camper road-trip van** — cozy van parked beside pine woods and mountain road
+14. **Hanging leather luggage tag with name** — neat brown suitcase tag fastened cleanly with buckle
+15. **Pair of bright red flip-flops and towel** — beach sandals resting neatly on striped summer towel
+16. **Silver insulated travel coffee flask** — sturdy flask packed beside snacks for train trip
+17. **Directional wooden signpost pointing cities** — four colorful arrows pointing north, south, east, west
+18. **Couple snapping selfie on vacation bridge** — happy travelers smiling warmly with mountain view behind
+19. **Boy rolling blue carry-on suitcase** — smiling traveler walking briskly carrying passport ticket
+20. **Girl looking at scenic city postcard** — cheerful tourist holding colorful mountain postcard happily
+21. **Yellow hot air balloon over valley** — bright balloon drifting gently above colorful sunrise hills
+22. **Cozy hotel keycard and bell desk** — shiny brass hotel service bell beside room key fob
+23. **Train ticket stub and pocket compass** — paper rail pass resting neatly beside brass compass
+24. **Canvas adventure backpack with sleeping roll** — packed explorer bag ready for weekend city train
+25. **Eiffel-inspired iron tower landmark sketch** — charming tall Paris tower framed by soft white clouds
+26. **Venetian wooden gondola on calm canal** — striped oar boat gliding smoothly past pastel houses
+27. **Red cable tram climbing coastal street** — cute vintage streetcar moving down sunny hill track
+28. **Clear glass snow globe travel souvenir** — tiny miniature mountain town glowing inside glass dome
+29. **Passport stamp ink badges collection** — round blue and red arrival stamps arranged cleanly
+30. **Sunset window view from airplane seat** — rounded plane window showing warm orange clouds below
 
 #### Composition Notes
 - Full standalone character, object, and scene illustrations ready for any slide
@@ -187,4 +187,4 @@ Each is a complete standalone illustration or scene matching this theme, not a f
 - Good mix of single items, friendly characters, objects, and simple scenes
 
 #### Reference Prompt
-Flat cartoon illustration set of gaming — modern black wireless game controller, retro handheld pixel pocket console, glowing rgb gaming over-ear headset, classic arcade cabinet machine glowing, gaming desktop monitor and keyboard, sleek white modern home game console, cozy ergonomic gaming desk chair, shiny white virtual reality headset, and related standalone elements. Bright modern color palette of warm orange, navy blue, sunny yellow, soft teal, and cream white. Rounded friendly cartoon shapes, clean simple shapes, smooth flat color fills without heavy texture. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.
+Flat cartoon illustration set of travel — rolling pastel hard-shell travel suitcase, white passenger plane circling earth globe, blue passport book with boarding pass, retro black travel film camera, opened paper city tourist map, sunny beach palm tree and lounge chair, classic yellow london or city landmark tower, woven wide straw beach sun hat, and related standalone elements. Bright modern color palette of warm orange, navy blue, sunny yellow, soft teal, and cream white. Rounded friendly cartoon shapes, clean simple shapes, smooth flat color fills without heavy texture. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.

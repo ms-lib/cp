@@ -145,41 +145,41 @@
 ### PAGE 11 - RESOURCE PAGE (ILLUSTRATION ELEMENTS)
 **Layout:** Resource page (Canva reusable illustration set)  
 **Visual Style:** Flat Cartoon Illustration  
-**Illustration Theme:** Picnic  
+**Illustration Theme:** Bakery & Pastry  
 
 #### Elements (30)
 Each is a complete standalone illustration or scene matching this theme, not a fragment.
 
-1. **Red-and-white checkered picnic blanket** — folded woven cloth spread neatly across sunny green grass
-2. **Classic brown wicker hamper basket** — opened picnic basket showing baguette, apples, and napkins
-3. **Plate of cut triangle club sandwiches** — fresh bread sandwiches packed neatly for outdoor lunch
-4. **Two friends sitting happily on blanket** — boy and girl sharing snacks under sunny park tree
-5. **Juicy red watermelon slices on plate** — cool summer melon wedges resting beside paper napkins
-6. **Glass jar of chilled yellow lemonade** — mason jar pitcher pouring cold drink into cup
-7. **Wooden bowl of fresh red strawberries** — sweet summer berries beside tiny ceramic cream bowl
-8. **Green bottle and cheese wedge board** — wooden serving tray holding crackers, grapes, and cheese
-9. **Portable red outdoor ice cooler** — sturdy beverage chest chilling cans beside picnic mat
-10. **Family laughing together at park picnic** — parents and kids sharing lunch on sunny lawn
-11. **Warm golden baguette loaves in cloth** — crusty bakery bread wrapped neatly in linen towel
-12. **Paper plates stacked with cupcakes** — pastel dessert cupcakes topped with sweet frosting
-13. **Acoustic wooden guitar leaning by tree** — friendly guitar resting gently on checkered corner
-14. **Striped fabric sun umbrella on grass** — wide colorful parasol shading picnic snacks from sun
-15. **Pair of cute mason jar salads** — layered colorful veggie jars packed cleanly for lunch
-16. **Woven wide sun hat beside sunglasses** — summer straw hat resting calmly on picnic edge
-17. **Smiling puppy sitting beside picnic mat** — happy dog looking eagerly at wooden snack tray
-18. **Red kite flying high above park** — diamond kite dancing cheerfully in clear sunny breeze
-19. **Bowl of crispy potato chips and dip** — crunchy snacks set out cleanly for park friends
-20. **Plastic-free reusable bamboo dinner plates** — stack of neat pastel plates with wooden forks
-21. **Silver thermos flask beside tea cups** — insulated bottle pouring warm drink onto tiny saucers
-22. **Fresh bunch of purple grapes in bowl** — sweet washed grapes ready beside crisp green apples
-23. **Cute squirrel peeking near park tree** — curious little squirrel watching picnic from oak trunk
-24. **Folded blue canvas picnic camp chair** — comfortable outdoor folding seat resting beside basket
-25. **Open hardcover novel and reading glasses** — cozy afternoon book resting quietly on warm quilt
-26. **Paper lantern string hung between trees** — cheerful festive lights stretching gently above meadow
-27. **Tray of homemade chocolate chip cookies** — warm golden cookies piled neatly on tin plate
-28. **Two cyclists resting at park picnic** — bikers sipping cool water beside parked bicycles
-29. **Basket of crunchy carrots and hummus** — fresh veggie dip snacks packed cleanly for sharing
-30. **Warm sunset picnic basket packed cleanly** — closed wicker hamper beside lantern as dusk settles
+1. **Chocolate-filled almond croissant dusted powdered** — flaky crescent pastry topped neatly with toasted almonds
+2. **Single Boston cream filled glazed donut** — plump round pastry topped with smooth dark chocolate
+3. **Sliced seed-crusted multigrain sourdough** — hearty bakery loaf showing airy crumb on board
+4. **Tower of twenty pastel macarons cone** — festive party pyramid of pink, mint, and cream cookies
+5. **Banana nut walnut muffin on doily** — warm golden bakery muffin topped cleanly with walnut
+6. **Cardamom knotted sweet Swedish bun** — twisted spiced bakery bun dusted with pearl sugar
+7. **Salted pretzel baguette rolls trio** — shiny dark crust bakery sticks scored neatly diagonally
+8. **Slice of classic red velvet cake** — rich crimson cake wedge frosted neatly in cream cheese
+9. **Pumpkin spice autumn pie with whipped** — golden baked pie wedge topped with fluffy cream dollop
+10. **Paper sleeve holding warm seeded baguette** — crisp golden bread sticking cleanly out of sleeve
+11. **Strawberry frosted cream puff tower** — croquembouche-style pile drizzled lightly with caramel
+12. **Jar of gingerbread man shaped cookies** — clear glass canister packed neatly with smiling biscuits
+13. **Baker checking warm loaf with thermometer** — smiling chef wearing mitts by open rack
+14. **Chef piping delicate roses on cake** — careful hands squeezing soft pink icing bag smoothly
+15. **Apricot pistachio tartlet glistening cleanly** — small golden tart shell topped with bright fruit
+16. **Belgium waffle sticks with dipping syrup** — crisp baked waffle strips resting beside tiny pitcher
+17. **Checkered black-and-white iced cake** — classic two-tone layered sponge cake cut cleanly open
+18. **Silicone baking mat beside piping nozzles** — tidy pastry bag tips arranged neatly beside spatula
+19. **Spinning copper mixing bowl and egg** — shiny round baking bowl resting next to cracked shell
+20. **Striped bakery ribbon box with handle** — cute gable pastry carrier holding four sweet cupcakes
+21. **Golden crusty focaccia topped cherry tomato** — herbed olive-oil bread dotted neatly with rosemary
+22. **Lemon poppyseed bundt ring cake sliced** — fluted round loaf cake drizzled cleanly with icing
+23. **Flaky raspberry puff turnover triangle** — crisp golden pocket pastry dusted lightly with sugar
+24. **Bakery bicycle cart delivering fresh bread** — vintage wooden box bike carrying wicker bread baskets
+25. **Stand mixer kneading smooth white dough** — sleek mint kitchen mixer fitting dough hook cleanly
+26. **Box of swirled marbled brownie squares** — fudgy chocolate dessert tray cut cleanly into nine
+27. **Meringue kisses cookies in clear bag** — pink and white swirled puffs tied with satin ribbon
+28. **Measuring spoons set clipped brass ring** — four shiny copper baking spoons resting by flour cup
+29. **Warm cherry Danish braided coffee pastry** — flaky sweet rectangle topped with glossy red filling
+30. **Cozy cafe window showing fresh cakes** — glass bakery display lit warmly in morning sun
 
 #### Composition Notes
 - Full standalone character, object, and scene illustrations ready for any slide
@@ -187,4 +187,4 @@ Each is a complete standalone illustration or scene matching this theme, not a f
 - Good mix of single items, friendly characters, objects, and simple scenes
 
 #### Reference Prompt
-Flat cartoon illustration set of picnic — red-and-white checkered picnic blanket, classic brown wicker hamper basket, plate of cut triangle club sandwiches, two friends sitting happily on blanket, juicy red watermelon slices on plate, glass jar of chilled yellow lemonade, wooden bowl of fresh red strawberries, green bottle and cheese wedge board, and related standalone elements. Bright modern color palette of warm orange, navy blue, sunny yellow, soft teal, and cream white. Rounded friendly cartoon shapes, clean simple shapes, smooth flat color fills without heavy texture. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.
+Flat cartoon illustration set of bakery & pastry — chocolate-filled almond croissant dusted powdered, single boston cream filled glazed donut, sliced seed-crusted multigrain sourdough, tower of twenty pastel macarons cone, banana nut walnut muffin on doily, cardamom knotted sweet swedish bun, salted pretzel baguette rolls trio, slice of classic red velvet cake, and related standalone elements. Bright modern color palette of warm orange, navy blue, sunny yellow, soft teal, and cream white. Rounded friendly cartoon shapes, clean simple shapes, smooth flat color fills without heavy texture. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.

@@ -145,41 +145,41 @@
 ### PAGE 11 - RESOURCE PAGE (ILLUSTRATION ELEMENTS)
 **Layout:** Resource page (Canva reusable illustration set)  
 **Visual Style:** Flat Cartoon Illustration  
-**Illustration Theme:** Music  
+**Illustration Theme:** Art & Painting  
 
 #### Elements (30)
 Each is a complete standalone illustration or scene matching this theme, not a fragment.
 
-1. **Classic wooden acoustic folk guitar** — warm brown six-string guitar resting upright cleanly
-2. **Bright yellow and black grand piano** — opened concert piano showing crisp black-and-white keys
-3. **Pair of pastel wireless headphones** — over-ear music headphones bouncing gently with notes
-4. **Shiny silver stage singing microphone** — classic handheld mic trailing cheerful floating music notes
-5. **Red and white rock electric guitar** — sleek double-cut guitar beside small practice amp
-6. **Full acoustic drum kit with cymbals** — snare, bass drum, and shiny brass cymbals arranged neatly
-7. **Golden brass concert jazz saxophone** — curved shiny sax gleaming smoothly with pearl keys
-8. **Warm brown violin with wooden bow** — classic orchestral fiddle resting diagonally across bow
-9. **Spinning black vinyl record turntable** — retro wooden player spinning classic LP disc cleanly
-10. **Bright brass marching band trumpet** — shiny three-valve horn gleaming with crisp music notes
-11. **Portable blue wireless Bluetooth speaker** — compact rounded speaker pulsing cleanly with rhythm waves
-12. **Wooden ukulele with bright floral stripe** — small four-string island guitar ready for sunny strumming
-13. **Sheet music book on metal stand** — open songbook displaying crisp treble clef and notes
-14. **Cheerful girl singing into microphone** — smiling singer wearing headphones holding silver mic
-15. **Boy strumming wooden acoustic guitar** — happy young musician sitting on stool playing chords
-16. **Colorful cassette tape with ribbon** — retro plastic music tape labeled neatly with marker
-17. **Wooden xylophone with pair of mallets** — rainbow rainbow-bar percussion toy resting beside sticks
-18. **Classic wooden tambourine with jingles** — round hand drum edged neatly with shiny silver discs
-19. **Long shiny silver concert flute** — slender woodwind instrument resting horizontally on velvet
-20. **Wooden triangle metronome ticking steady** — classic brass-pendulum tempo keeper on piano top
-21. **Bright red accordion squeeze box** — playful pleated folk instrument with ivory piano keys
-22. **Pair of wooden percussion maracas** — striped colorful shaker gourds dancing with music notes
-23. **Two-tone black studio mixer console** — neat soundboard showing tidy sliding fader knobs
-24. **Golden concert harp with taut strings** — tall carved wooden frame glowing cleanly with strings
-25. **Smartphone playing green music playlist** — clean phone screen showing play button and notes
-26. **Bright brass French horn coil** — smooth circular orchestral horn gleaming brightly
-27. **Pair of crisp wooden drumsticks** — crossed hickory sticks resting over small snare drum
-28. **Floating eighth and quarter music notes** — playful black and colored notes dancing in curve
-29. **Street busker playing lively cello** — smiling cellist sitting outdoors beside open instrument case
-30. **Cozy vinyl record stack in sleeve** — three colorful album jackets peeking out neatly
+1. **Boy painting landscape on wooden easel** — smiling young artist brushing blue sky onto canvas
+2. **Ceramic palette holding swirled pastel paints** — white round dish mixing mint, peach, and lavender
+3. **Roll-up canvas pouch holding studio brushes** — tied cotton cloth wrap displaying twelve wooden brushes
+4. **Wooden palette box with twelve oil tubes** — opened studio paint case gleaming neatly with colors
+5. **Three paint buckets overflowing bright colors** — yellow, teal, and coral tins beside wide house brush
+6. **Spiral watercolor pad painted soft sunset** — open textured paper pad beside wet round brush
+7. **Stand carousel holding forty colorful markers** — spinning white art organizer packed neatly with pens
+8. **Set of wooden sculpting clay tools** — five carved wood knives resting beside wet terracotta
+9. **Glass jar swirling pastel watercolor rinse** — clear cup tinted softly pink beside resting brushes
+10. **Girl sculpting clay bowl on wheel** — focused young potter shaping smooth terracotta edges
+11. **Paper collage scissors and bright cutouts** — orange craft shears surrounded by cheerful paper stars
+12. **Striped cotton artist smock covered paint** — playful colorful apron hanging neatly beside easel
+13. **Triangle color mixing wheel chart card** — bright rainbow circle showing primary and secondary shades
+14. **Clipped studio spotlight warming canvas easel** — sleek black metal studio lamp shining cleanly
+15. **Two kids painting big rainbow cardboard** — happy partners brushing wide colorful arc together
+16. **Hand holding stylus sketching cute cat** — digital drawing tablet showing clean orange kitty sketch
+17. **Rubber stamp pad carving floral block** — green carved linocut stamp resting beside ink roller
+18. **Three framed botanical prints on ledge** — minimalist oak picture shelf holding green leaf paintings
+19. **Pastel chalk sticks arranged in rainbow** — twelve soft dry chalks resting neatly in box
+20. **Origami folded paper boat and crane** — cute red boat beside blue folded paper bird
+21. **Wooden desk caddy holding glue and tape** — tidy craft organizer filled with colorful rolls
+22. **Squeezed tube of bright cerulean blue** — rolled metal paint tube beside smooth steel spatula
+23. **Kneaded eraser beside graphite pencil set** — four drawing pencils lined cleanly by lead grade
+24. **Gallery art wall with spotlight frames** — four colorful abstract paintings hanging evenly on wall
+25. **Jar filled with sparkling colorful buttons** — clear craft jar packed cleanly with sewing buttons
+26. **Shoulder strap black art portfolio tube** — cylindrical carrying tube protecting rolled poster prints
+27. **Girl stepping back admiring flower painting** — happy young painter smiling warmly holding brush
+28. **Wooden workbench strewn with colorful crayons** — bright messy studio corner bathed in warm sunlight
+29. **Ceramic vase painted bright geometric stripes** — glazed handmade pot drying calmly on wooden shelf
+30. **Spray bottle misting soft watercolor wash** — clear fine mister beside dripping rainbow paper sheet
 
 #### Composition Notes
 - Full standalone character, object, and scene illustrations ready for any slide
@@ -187,4 +187,4 @@ Each is a complete standalone illustration or scene matching this theme, not a f
 - Good mix of single items, friendly characters, objects, and simple scenes
 
 #### Reference Prompt
-Flat cartoon illustration set of music — classic wooden acoustic folk guitar, bright yellow and black grand piano, pair of pastel wireless headphones, shiny silver stage singing microphone, red and white rock electric guitar, full acoustic drum kit with cymbals, golden brass concert jazz saxophone, warm brown violin with wooden bow, and related standalone elements. Bright modern color palette of warm orange, navy blue, sunny yellow, soft teal, and cream white. Rounded friendly cartoon shapes, clean simple shapes, smooth flat color fills without heavy texture. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.
+Flat cartoon illustration set of art & painting — boy painting landscape on wooden easel, ceramic palette holding swirled pastel paints, roll-up canvas pouch holding studio brushes, wooden palette box with twelve oil tubes, three paint buckets overflowing bright colors, spiral watercolor pad painted soft sunset, stand carousel holding forty colorful markers, set of wooden sculpting clay tools, and related standalone elements. Bright modern color palette of warm orange, navy blue, sunny yellow, soft teal, and cream white. Rounded friendly cartoon shapes, clean simple shapes, smooth flat color fills without heavy texture. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.

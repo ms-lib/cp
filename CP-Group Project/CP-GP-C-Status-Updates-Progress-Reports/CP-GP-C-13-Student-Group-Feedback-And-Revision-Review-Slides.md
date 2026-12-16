@@ -145,41 +145,41 @@
 ### PAGE 11 - RESOURCE PAGE (ILLUSTRATION ELEMENTS)
 **Layout:** Resource page (Canva reusable illustration set)  
 **Visual Style:** Hand-Drawn Brush Illustration  
-**Illustration Theme:** Animals  
+**Illustration Theme:** Fashion  
 
 #### Elements (30)
 Each is a complete standalone illustration or scene matching this theme, not a fragment.
 
-1. **Sitting orange tabby kitten** — cute striped cat tilting head with curled tail
-2. **Happy golden puppy with blue collar** — friendly dog sitting calmly wagging fluffy tail
-3. **Chubby panda chewing green bamboo** — black and white bear sitting happily with bamboo
-4. **Clever red fox curled softly** — woodland fox with fluffy white-tipped tail smiling
-5. **Fluffy white bunny holding carrot** — sweet long-eared rabbit nibbling orange carrot
-6. **Sleepy gray koala hugging branch** — round koala resting peacefully on green tree limb
-7. **Friendly brown bear waving paw** — smiling forest bear standing calmly on green grass
-8. **Playful baby lion cub sitting** — cute yellow cub with fluffy orange mane smiling
-9. **Emperor penguin sliding on belly** — cute black-and-white bird waving tiny flippers
-10. **Wise brown owl perched at night** — big-eyed owl resting calmly under crescent moon
-11. **Green frog sitting on lily pad** — smiling pond frog next to soft pink flower
-12. **Yellow baby duckling swimming gently** — tiny duck paddling peacefully through blue ripples
-13. **Tall spotted giraffe reaching leaves** — friendly long-necked giraffe munching green treetop
-14. **Baby gray elephant spraying water** — happy little elephant lifting trunk with water drops
-15. **Playful striped orange tiger cub** — cute tiger peeking happily out of tall grass
-16. **Fluffy white sheep on green hill** — gentle woolly lamb smiling softly in meadow
-17. **Tiny hedgehog carrying red apple** — cute prickly woodland friend walking with apple
-18. **Squirrel holding big brown acorn** — fluffy-tailed squirrel sitting upright on wooden log
-19. **Pink piglet smiling happily** — cute curly-tailed piglet waving little trotters
-20. **Spotted dairy cow eating clover** — gentle black-and-white cow standing in sunny field
-21. **Colorful macaw parrot on swing** — bright red and blue bird smiling on perch
-22. **Brown sea otter floating on back** — playful otter balancing smooth seashell on tummy
-23. **Gentle white swan gliding on pond** — graceful bird curving long neck over calm water
-24. **Happy brown horse running freely** — strong friendly horse galloping across green meadow
-25. **Cute striped black-and-white zebra** — friendly zebra standing tall flicking tail calmly
-26. **Smiling baby turtle peeking out** — green box turtle poking head from patterned shell
-27. **Little deer fawn in flower meadow** — spotted young deer standing gently beside daisies
-28. **Fluffy red squirrel peeking from tree** — cute woodland squirrel looking out of oak hollow
-29. **Sleepy orange cat curled in basket** — cozy kitten napping peacefully on soft blanket
-30. **Tiny yellow canary singing on branch** — cheerful songbird perched on spring twig
+1. **Classic striped rugby polo shirt folded** — navy-and-yellow collared cotton shirt stacked neatly
+2. **Pastel pleated midi skirt swaying gently** — breezy mint green skirt hanging cleanly on wood hanger
+3. **Pair of shiny yellow rain boots** — cheerful waterproof Wellington boots standing side by side
+4. **Woven straw summer beach tote bag** — roomy natural basket bag tied with striped scarf
+5. **Warm mustard yellow cable knit cardigan** — buttoned chunky sweater hanging calmly on wooden hook
+6. **Round wire-frame clear fashion glasses** — trendy minimalist reading frames resting on velvet case
+7. **Sporty navy varsity bomber jacket** — classic athletic coat trimmed cleanly with white stripes
+8. **Chunky pastel wool beanie winter hat** — cozy ribbed knit cap topped with fluffy yarn puff
+9. **Canvas bucket hat in sunny yellow** — trendy casual sun hat resting beside dark sunglasses
+10. **Tailored checkered gray blazer jacket** — sharp office coat hanging neatly on brass hanger
+11. **Relaxed green corduroy pants folded** — warm textured casual trousers stacked neatly on shelf
+12. **Pair of classic tan suede loafers** — comfortable slip-on everyday shoes angled cleanly
+13. **Delicate gold heart pendant necklace** — shiny fine chain resting neatly on white dish
+14. **Crisp sky-blue chambray button shirt** — casual long-sleeve collar shirt hanging upright
+15. **Woven braided brown leather waist belt** — textured everyday belt coiled smoothly beside buckle
+16. **Small shiny gold hoop earrings pair** — minimalist round earrings resting cleanly side by side
+17. **Smart casual digital leather watch** — sleek square watch face strapped in warm cognac
+18. **Corduroy tote bag with embroidered flower** — soft olive shoulder bag holding folded sketchbook
+19. **Striped cotton athletic crew socks pair** — clean white sport socks trimmed with red bands
+20. **Girl wearing cozy sweater and jeans** — smiling young woman holding coffee in casual boots
+21. **Boy posing in denim jacket sneakers** — relaxed teen smiling wearing clean white hoodie
+22. **Open wooden wardrobe closet showing outfits** — tidy closet hanging shirts, coats, and neat shoes
+23. **Pincushion tomato beside measuring tape** — classic red sewing cushion pierced with pearl pins
+24. **Fluffy shearling lined winter house clogs** — cozy cream indoor slippers resting smoothly together
+25. **Corduroy cap in warm burnt orange** — soft textured baseball hat with curved brim
+26. **Quilted puffer crossbody sling bag** — trendy compact mint belt bag with black strap
+27. **Flowing lavender jumpsuit with waist tie** — breezy one-piece summer outfit hanging neatly
+28. **Color-block windbreaker zip rain jacket** — sporty teal and yellow lightweight coat on hanger
+29. **Classic black and white canvas slip-ons** — checkerboard casual skate shoes angled neatly
+30. **Round velvet jewelry box opened cleanly** — blush pink organizer tray holding rings and pins
 
 #### Composition Notes
 - Full standalone character, object, and scene illustrations ready for any slide
@@ -187,4 +187,4 @@ Each is a complete standalone illustration or scene matching this theme, not a f
 - Good mix of single items, friendly characters, objects, and simple scenes
 
 #### Reference Prompt
-Hand-drawn brush illustration set of animals — sitting orange tabby kitten, happy golden puppy with blue collar, chubby panda chewing green bamboo, clever red fox curled softly, fluffy white bunny holding carrot, sleepy gray koala hugging branch, friendly brown bear waving paw, playful baby lion cub sitting, and related standalone elements. Warm organic color palette of dark charcoal ink, sage green, mustard yellow, warm coral, and soft cream. Expressive hand-drawn brush linework with playful casual shapes and light flat color fills. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.
+Hand-drawn brush illustration set of fashion — classic striped rugby polo shirt folded, pastel pleated midi skirt swaying gently, pair of shiny yellow rain boots, woven straw summer beach tote bag, warm mustard yellow cable knit cardigan, round wire-frame clear fashion glasses, sporty navy varsity bomber jacket, chunky pastel wool beanie winter hat, and related standalone elements. Warm organic color palette of dark charcoal ink, sage green, mustard yellow, warm coral, and soft cream. Expressive hand-drawn brush linework with playful casual shapes and light flat color fills. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.

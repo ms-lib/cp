@@ -145,41 +145,41 @@
 ### PAGE 11 - RESOURCE PAGE (ILLUSTRATION ELEMENTS)
 **Layout:** Resource page (Canva reusable illustration set)  
 **Visual Style:** Hand-Drawn Brush Illustration  
-**Illustration Theme:** Music  
+**Illustration Theme:** Transportations  
 
 #### Elements (30)
 Each is a complete standalone illustration or scene matching this theme, not a fragment.
 
-1. **Classic wooden acoustic folk guitar** — warm brown six-string guitar resting upright cleanly
-2. **Bright yellow and black grand piano** — opened concert piano showing crisp black-and-white keys
-3. **Pair of pastel wireless headphones** — over-ear music headphones bouncing gently with notes
-4. **Shiny silver stage singing microphone** — classic handheld mic trailing cheerful floating music notes
-5. **Red and white rock electric guitar** — sleek double-cut guitar beside small practice amp
-6. **Full acoustic drum kit with cymbals** — snare, bass drum, and shiny brass cymbals arranged neatly
-7. **Golden brass concert jazz saxophone** — curved shiny sax gleaming smoothly with pearl keys
-8. **Warm brown violin with wooden bow** — classic orchestral fiddle resting diagonally across bow
-9. **Spinning black vinyl record turntable** — retro wooden player spinning classic LP disc cleanly
-10. **Bright brass marching band trumpet** — shiny three-valve horn gleaming with crisp music notes
-11. **Portable blue wireless Bluetooth speaker** — compact rounded speaker pulsing cleanly with rhythm waves
-12. **Wooden ukulele with bright floral stripe** — small four-string island guitar ready for sunny strumming
-13. **Sheet music book on metal stand** — open songbook displaying crisp treble clef and notes
-14. **Cheerful girl singing into microphone** — smiling singer wearing headphones holding silver mic
-15. **Boy strumming wooden acoustic guitar** — happy young musician sitting on stool playing chords
-16. **Colorful cassette tape with ribbon** — retro plastic music tape labeled neatly with marker
-17. **Wooden xylophone with pair of mallets** — rainbow rainbow-bar percussion toy resting beside sticks
-18. **Classic wooden tambourine with jingles** — round hand drum edged neatly with shiny silver discs
-19. **Long shiny silver concert flute** — slender woodwind instrument resting horizontally on velvet
-20. **Wooden triangle metronome ticking steady** — classic brass-pendulum tempo keeper on piano top
-21. **Bright red accordion squeeze box** — playful pleated folk instrument with ivory piano keys
-22. **Pair of wooden percussion maracas** — striped colorful shaker gourds dancing with music notes
-23. **Two-tone black studio mixer console** — neat soundboard showing tidy sliding fader knobs
-24. **Golden concert harp with taut strings** — tall carved wooden frame glowing cleanly with strings
-25. **Smartphone playing green music playlist** — clean phone screen showing play button and notes
-26. **Bright brass French horn coil** — smooth circular orchestral horn gleaming brightly
-27. **Pair of crisp wooden drumsticks** — crossed hickory sticks resting over small snare drum
-28. **Floating eighth and quarter music notes** — playful black and colored notes dancing in curve
-29. **Street busker playing lively cello** — smiling cellist sitting outdoors beside open instrument case
-30. **Cozy vinyl record stack in sleeve** — three colorful album jackets peeking out neatly
+1. **Bright yellow school bus driving** — classic kids bus stopping cleanly with round headlights
+2. **Sleek blue city commuter train** — modern passenger train gliding smoothly along straight track
+3. **Cheerful red double-decker bus** — two-story city tour bus rolling down clean avenue
+4. **Mint green bicycle with basket** — classic city bike fitted with cute brown front basket
+5. **Red retro motor scooter parked** — tidy city scooter with round headlight and mirror
+6. **Compact yellow city taxi cab** — friendly neighborhood car topped with clean taxi sign
+7. **White passenger jet climbing sky** — clean commercial airplane flying upward past soft clouds
+8. **Blue-and-white coastal sailboat** — tall canvas sailboat gliding calmly over blue waves
+9. **Orange city underground metro car** — fast subway train stopped neatly by station sign
+10. **Clean white neighborhood delivery van** — tidy box courier van moving smoothly down street
+11. **Colorful striped hot air balloon** — rainbow adventure balloon floating calmly above clouds
+12. **Shiny red fire ladder truck** — rescue truck carrying white extendable side ladder
+13. **Fast aerodynamic high-speed bullet train** — white-and-blue express train gliding smoothly forward
+14. **Large ocean container freighter ship** — blue-and-red cargo vessel stacked neatly with boxes
+15. **Green city streetcar on rails** — clean electric tram rolling past sunny sidewalk lamp
+16. **Small yellow harbor tugboat** — cute sturdy boat puffing tiny white bubble
+17. **Green electric family hatchback car** — clean compact car parked beside green leaf charger
+18. **Red farm pickup truck carrying crates** — sturdy truck loaded cleanly with wooden fruit boxes
+19. **Blue trail mountain bicycle** — sporty sturdy bike resting upright on kickstand
+20. **Orange rescue helicopter in flight** — tidy chopper spinning wide rotor blades above hills
+21. **Blue folding city kick scooter** — lightweight two-wheel scooter ready for sidewalk ride
+22. **Yellow adventure camper travel van** — cozy road-trip van topped with wooden roof rack
+23. **Yellow farm tractor pulling cart** — friendly tractor rolling along grassy country field
+24. **Double-deck white passenger ferry** — calm harbor ferry gliding smoothly across blue bay
+25. **White medical ambulance vehicle** — helpful emergency van marked with clean red cross
+26. **Three-wheel cargo delivery trike** — pedal bike carrying wooden front delivery box
+27. **Green street traffic signal post** — classic corner signal glowing bright green light
+28. **Shaded city bus stop shelter** — tidy glass transit stop beside wooden seating bench
+29. **Red hillside cable tram car** — charming street trolley riding calmly uphill track
+30. **Wooden lakeside rowboat with oars** — cozy small boat resting gently on clear water
 
 #### Composition Notes
 - Full standalone character, object, and scene illustrations ready for any slide
@@ -187,4 +187,4 @@ Each is a complete standalone illustration or scene matching this theme, not a f
 - Good mix of single items, friendly characters, objects, and simple scenes
 
 #### Reference Prompt
-Hand-drawn brush illustration set of music — classic wooden acoustic folk guitar, bright yellow and black grand piano, pair of pastel wireless headphones, shiny silver stage singing microphone, red and white rock electric guitar, full acoustic drum kit with cymbals, golden brass concert jazz saxophone, warm brown violin with wooden bow, and related standalone elements. Warm organic color palette of dark charcoal ink, sage green, mustard yellow, warm coral, and soft cream. Expressive hand-drawn brush linework with playful casual shapes and light flat color fills. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.
+Hand-drawn brush illustration set of transportations — bright yellow school bus driving, sleek blue city commuter train, cheerful red double-decker bus, mint green bicycle with basket, red retro motor scooter parked, compact yellow city taxi cab, white passenger jet climbing sky, blue-and-white coastal sailboat, and related standalone elements. Warm organic color palette of dark charcoal ink, sage green, mustard yellow, warm coral, and soft cream. Expressive hand-drawn brush linework with playful casual shapes and light flat color fills. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.

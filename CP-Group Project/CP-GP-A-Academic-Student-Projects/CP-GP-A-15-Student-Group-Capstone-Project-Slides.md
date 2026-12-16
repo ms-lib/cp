@@ -145,41 +145,41 @@
 ### PAGE 11 - RESOURCE PAGE (ILLUSTRATION ELEMENTS)
 **Layout:** Resource page (Canva reusable illustration set)  
 **Visual Style:** Flat Cartoon Illustration  
-**Illustration Theme:** Sport  
+**Illustration Theme:** Animals  
 
 #### Elements (30)
 Each is a complete standalone illustration or scene matching this theme, not a fragment.
 
-1. **Boy kicking black-and-white soccer ball** — smiling player running smoothly across grassy field
-2. **Girl shooting orange basketball** — happy athlete tossing ball toward netted hoop
-3. **Sprinter crossing red finish tape** — cheerful runner breaking finish ribbon with arms raised
-4. **Swimmer gliding with blue goggles** — athlete swimming cleanly through sparkling pool lane
-5. **Classic black-and-white soccer ball** — round stitched sports ball resting on green turf
-6. **Bright orange basketball** — classic bouncy court ball with crisp black seams
-7. **Yellow tennis ball and blue racket** — clean sport racket beside fuzzy neon tennis ball
-8. **Pair of white shuttlecocks and racket** — feathered badminton birdies beside lightweight racket
-9. **Shiny gold champion trophy cup** — two-handled golden cup standing on dark wood base
-10. **Gold first-place medal on ribbon** — bright star medal hanging from striped blue strap
-11. **Pair of colorful running shoes** — lightweight cushioned sneakers ready for morning track
-12. **Blue metal gym hand weights** — two neat dumbbells resting cleanly side by side
-13. **Referee silver whistle on lanyard** — bright coach whistle hanging from woven neck strap
-14. **Classic round silver stopwatch** — pocket sports timer showing clean start button
-15. **Flip-card tabletop match scoreboard** — red and blue score board showing three to two
-16. **Insulated blue sport water bottle** — squeeze gym flask beside folded cotton sweat towel
-17. **Wooden baseball bat and glove** — brown leather mitt cradling white stitched baseball
-18. **Pair of padded red boxing gloves** — bright training gloves tied neatly together
-19. **Volleyball resting on sunny sand** — white-and-yellow ball beside beach net post
-20. **Bike helmet and cycling jersey** — aerodynamic blue helmet beside sporty cycling shirt
-21. **Red and black ping-pong paddles** — two table tennis bats next to orange ball
-22. **White golf ball on wooden tee** — dimpled golf ball sitting neatly on green grass
-23. **Three bowling pins and blue ball** — standing white pins beside smooth bowling ball
-24. **Navy canvas sports gear bag** — tidy gym carry bag packed with towel and shoes
-25. **Orange plastic training marker cones** — four bright cones lined up for outdoor drills
-26. **Wooden skateboard with colorful stripes** — sleek four-wheel board angled ready for park
-27. **Yellow corner flag on green field** — crisp stadium flag waving gently on turf
-28. **Pink jump rope with wooden handles** — coiled skipping rope ready for warm-up exercise
-29. **Archery round target with arrows** — colorful bullseye target hit cleanly in yellow center
-30. **Smart fitness watch showing steps** — wrist tracker displaying green sneaker step count
+1. **Ginger cat stretching front paws long** — cute striped cat arching back gently on warm rug
+2. **Beagle puppy holding blue rubber ball** — happy spotted dog sitting cleanly with floppy ears
+3. **Two baby pandas rolling in grass** — playful black and white cubs tumbling happily together
+4. **Standing red fox sniffing spring flower** — curious woodland fox leaning gently toward daisy
+5. **Fluffy brown bunny peeking from hat** — cute floppy-eared rabbit smiling shyly with whiskers
+6. **Koala holding baby koala on branch** — sweet gray mother koala hugging tiny joey safely
+7. **Brown bear catching jumping river salmon** — friendly forest bear standing cheerfully in shallow stream
+8. **Roaring little lion cub waving paw** — cute playful yellow cub showing tiny soft teeth
+9. **Two penguins waddling on blue ice** — happy tuxedo birds holding wings side by side
+10. **Snowy white owl flying silently overhead** — graceful feathered owl spreading wide wings at dusk
+11. **Two green frogs leaping across pads** — cheerful pond frogs jumping over floating pink blooms
+12. **Mother duck leading three tiny ducklings** — fluffy yellow chicks paddling neatly in calm single file
+13. **Baby giraffe peeking over green hedge** — cute long-necked calf smiling warmly with tall ears
+14. **Gray elephant waving trunk holding flower** — gentle elephant offering bright daisy with curled trunk
+15. **Sleepy tiger cub napping on branch** — cozy striped cub resting chin peacefully on paws
+16. **Black-faced sheep jumping wooden fence** — fluffy white lamb leaping playfully over green pasture
+17. **Two tiny hedgehogs sharing berry snack** — cute prickly friends nibbling sweet red berries
+18. **Red squirrel climbing down oak bark** — agile woodland squirrel clutching acorn tightly
+19. **Piglet wearing tiny blue sun hat** — happy pink pig smiling brightly in clover field
+20. **Calf standing beside spotted mother cow** — gentle farm cows resting calmly under shady oak
+21. **Yellow cockatoo bird raising crest feathers** — cheerful white parrot perched happily on wooden branch
+22. **River otter peeking out of reed grass** — cute wet brown otter smiling beside clear pebbles
+23. **Pair of white doves flying together** — graceful birds gliding calmly across pale blue sky
+24. **Pony foal trotting beside barn fence** — cute brown young horse kicking heels playfully in grass
+25. **Zebra foal standing beside striped mom** — two friendly black-and-white zebras touching noses warmly
+26. **Green turtle sunning on mossy rock** — happy water turtle stretching neck toward warm sunbeams
+27. **Proud stag deer standing on hilltop** — majestic forest deer looking calmly over pine valley
+28. **Raccoon washing tiny berries by stream** — cute masked woodland animal sitting on flat stone
+29. **Fluffy gray cat batting yarn ball** — playful kitten chasing unwinding pink wool ball
+30. **Bluebird building neat twig nest** — cheerful spring songbird tucking grass into woven cup
 
 #### Composition Notes
 - Full standalone character, object, and scene illustrations ready for any slide
@@ -187,4 +187,4 @@ Each is a complete standalone illustration or scene matching this theme, not a f
 - Good mix of single items, friendly characters, objects, and simple scenes
 
 #### Reference Prompt
-Flat cartoon illustration set of sport — boy kicking black-and-white soccer ball, girl shooting orange basketball, sprinter crossing red finish tape, swimmer gliding with blue goggles, classic black-and-white soccer ball, bright orange basketball, yellow tennis ball and blue racket, pair of white shuttlecocks and racket, and related standalone elements. Bright modern color palette of warm orange, navy blue, sunny yellow, soft teal, and cream white. Rounded friendly cartoon shapes, clean simple shapes, smooth flat color fills without heavy texture. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.
+Flat cartoon illustration set of animals — ginger cat stretching front paws long, beagle puppy holding blue rubber ball, two baby pandas rolling in grass, standing red fox sniffing spring flower, fluffy brown bunny peeking from hat, koala holding baby koala on branch, brown bear catching jumping river salmon, roaring little lion cub waving paw, and related standalone elements. Bright modern color palette of warm orange, navy blue, sunny yellow, soft teal, and cream white. Rounded friendly cartoon shapes, clean simple shapes, smooth flat color fills without heavy texture. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.

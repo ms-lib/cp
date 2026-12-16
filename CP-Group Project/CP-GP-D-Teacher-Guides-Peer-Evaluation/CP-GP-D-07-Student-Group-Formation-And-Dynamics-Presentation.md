@@ -145,41 +145,41 @@
 ### PAGE 11 - RESOURCE PAGE (ILLUSTRATION ELEMENTS)
 **Layout:** Resource page (Canva reusable illustration set)  
 **Visual Style:** Hand-Drawn Brush Illustration  
-**Illustration Theme:** Beauty & Skincare  
+**Illustration Theme:** Gaming  
 
 #### Elements (30)
 Each is a complete standalone illustration or scene matching this theme, not a fragment.
 
-1. **Classic red velvet lipstick tube** — shiny gold case twisted open showing bright crimson tip
-2. **Soft pink powder blush brush** — fluffy wooden makeup brush dusted gently with rose
-3. **Open rose-gold pocket mirror compact** — round vanity mirror showing smooth pressed face powder
-4. **Twelve-shade pastel eyeshadow palette** — open beauty case displaying warm coral and neutral squares
-5. **Crystal glass bow perfume bottle** — pretty pink fragrance bottle topped with shiny gold cap
-6. **Black mascara tube with spiral wand** — sleek lash bottle standing beside neat applicator wand
-7. **Glossy coral nail polish bottle** — square glass bottle resting beside tiny polish drop
-8. **Frosted glass face cream jar** — uncapped skincare moisturizer jar showing smooth white cream
-9. **Shiny pink lip gloss applicator tube** — clear tube showing rosy shimmer gloss inside
-10. **Peach teardrop makeup blending sponge** — soft bouncy beauty sponge sitting upright in holder
-11. **Golden dropper bottle of face serum** — clean glass bottle releasing single glowing serum drop
-12. **Pastel pink heart handheld mirror** — cute vanity mirror resting smoothly on wooden tray
-13. **Rosewater facial hydrating mist spray** — translucent spray bottle emitting cool fine water mist
-14. **Glass jar filled with cotton rounds** — tidy vanity canister holding fluffy white pads
-15. **Set of five matching eye brushes** — neat row of soft cream brushes fanned cleanly
-16. **Silver eyelash curler with pink pad** — curved metal lash press tool lying neatly flat
-17. **Green jade stone facial massage roller** — smooth double-head stone roller for calm morning care
-18. **Tinted yellow morning sunscreen tube** — handy skincare squeeze tube beside tiny sun badge
-19. **Pink silk spa sleep eye mask** — soft fluffy spa headband resting neatly beside mask
-20. **Foil packet hydrating sheet mask** — pastel skincare pouch decorated with soothing green aloe
-21. **Clear bottle of gentle micellar cleanser** — tall clean bottle resting beside fresh damp pad
-22. **Wooden wide-tooth hair detangling comb** — smooth wood comb resting beside satin hair scrunchie
-23. **Cute berry tinted lip balm stick** — pastel fruit lip care tube twisted slightly open
-24. **Quilted lavender travel makeup pouch** — zippered beauty bag holding lipstick and pocket mirror
-25. **Round plush white powder puff** — soft velvet puff resting inside mint beauty box
-26. **Champagne glow highlighter powder pan** — shiny round compact catching bright soft shimmer
-27. **Slanted rose-gold eyebrow tweezers** — precision beauty tweezers lying neatly side by side
-28. **Cream cheek tint pot opened cleanly** — round coral jar showing smooth creamy rose blush
-29. **Hair dryer blowing warm gentle air** — pastel pink salon dryer resting beside round brush
-30. **Clear acrylic tray with skincare set** — organized vanity tray displaying bottle, cream, and perfume
+1. **Modern black wireless game controller** — ergonomic console gamepad showing bright colored buttons
+2. **Retro handheld pixel pocket console** — cute pastel portable game boy displaying smiling star
+3. **Glowing RGB gaming over-ear headset** — sleek mic headset glowing neatly with teal accents
+4. **Classic arcade cabinet machine glowing** — colorful coin-op arcade unit showing joystick and screen
+5. **Gaming desktop monitor and keyboard** — clean desk setup with glowing mechanical keyboard and mouse
+6. **Sleek white modern home game console** — tall curved console standing neatly beside matching controller
+7. **Cozy ergonomic gaming desk chair** — sporty black-and-orange padded chair ready for long play
+8. **Shiny white virtual reality headset** — sleek VR goggles resting neatly beside motion controllers
+9. **Set of colorful polyhedral tabletop dice** — bright red and purple gaming dice scattered cleanly
+10. **Classic wooden chess king and pawn** — carved white and dark game pieces on checkered square
+11. **Pixelated red video game heart icon** — retro square-block heart glowing brightly for extra life
+12. **Shiny gold pixelated game coin** — floating retro arcade coin spinning brightly in air
+13. **Boy wearing headset playing controller** — happy gamer leaning forward smiling warmly at screen
+14. **Girl playing cozy handheld console** — smiling player relaxing on beanbag holding portable game
+15. **Blue racing steering wheel controller** — sim racing wheel and pedals set cleanly on stand
+16. **Tabletop board game card and tokens** — colorful game path board with wooden player pieces
+17. **Retro green monochrome arcade joystick** — classic single-stick controller with bright red top ball
+18. **Golden pixelated winner trophy cup** — shiny digital achievement cup sparkling cleanly
+19. **Handheld Nintendo-style dual-joypad console** — wide screen console framed with red and blue grips
+20. **Snack bowl and soda beside controller** — bowl of salty popcorn ready next to game pad
+21. **Pixel treasure chest opening coins** — cute wooden game chest overflowing cleanly with gems
+22. **Glowing neon speech bubble saying GG** — bright game chat icon floating playfully with stars
+23. **Portable external SSD game drive** — sleek black pocket storage unit beside USB cable
+24. **Colorful stacked game cartridge set** — three retro plastic game carts resting neatly upright
+25. **Two friends sitting on couch gaming** — happy duo holding wireless controllers cheering together
+26. **Blue mana potion game flask icon** — cute round glass bottle glowing softly with blue elixir
+27. **Pixel shield and wooden board badge** — clean retro game crest icon decorated with gold star
+28. **Glowing neon play button controller badge** — round gaming emblem combining joystick and star
+29. **Cat sleeping peacefully on game desk** — cozy orange kitten curled beside mechanical keyboard
+30. **Stopwatch speedrun timer icon glowing** — sleek digital timer counting fast personal record
 
 #### Composition Notes
 - Full standalone character, object, and scene illustrations ready for any slide
@@ -187,4 +187,4 @@ Each is a complete standalone illustration or scene matching this theme, not a f
 - Good mix of single items, friendly characters, objects, and simple scenes
 
 #### Reference Prompt
-Hand-drawn brush illustration set of beauty & skincare — classic red velvet lipstick tube, soft pink powder blush brush, open rose-gold pocket mirror compact, twelve-shade pastel eyeshadow palette, crystal glass bow perfume bottle, black mascara tube with spiral wand, glossy coral nail polish bottle, frosted glass face cream jar, and related standalone elements. Warm organic color palette of dark charcoal ink, sage green, mustard yellow, warm coral, and soft cream. Expressive hand-drawn brush linework with playful casual shapes and light flat color fills. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.
+Hand-drawn brush illustration set of gaming — modern black wireless game controller, retro handheld pixel pocket console, glowing rgb gaming over-ear headset, classic arcade cabinet machine glowing, gaming desktop monitor and keyboard, sleek white modern home game console, cozy ergonomic gaming desk chair, shiny white virtual reality headset, and related standalone elements. Warm organic color palette of dark charcoal ink, sage green, mustard yellow, warm coral, and soft cream. Expressive hand-drawn brush linework with playful casual shapes and light flat color fills. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.

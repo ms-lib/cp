@@ -145,41 +145,41 @@
 ### PAGE 11 - RESOURCE PAGE (ILLUSTRATION ELEMENTS)
 **Layout:** Resource page (Canva reusable illustration set)  
 **Visual Style:** Hand-Drawn Brush Illustration  
-**Illustration Theme:** Bakery & Pastry  
+**Illustration Theme:** Cute Character With Many Poses  
 
 #### Elements (30)
 Each is a complete standalone illustration or scene matching this theme, not a fragment.
 
-1. **Flaky golden crescent butter croissant** — layered baked French pastry resting on small dish
-2. **Frosted pink donut with rainbow sprinkles** — round sweet ring donut glazed brightly on top
-3. **Warm crusty round sourdough loaf** — scored artisan bread dusted lightly with white flour
-4. **Box of four pastel French macarons** — pink, mint, yellow, and lavender cookies lined neatly
-5. **Blueberry muffin in pleated paper cup** — golden dome muffin bursting with juicy blue berries
-6. **Warm swirled cinnamon bun with glaze** — soft sweet roll drizzled neatly with white icing
-7. **Soft golden salted baked pretzel** — twisted bakery knot sprinkled lightly with white salt
-8. **Slice of strawberry cream shortcake** — triangle cake piece layered with fresh red berries
-9. **Warm lattice-crust cherry fruit pie** — golden baked pie dish resting beside dessert server
-10. **Bag of crusty French bread baguettes** — three golden loaves tucked cleanly in paper bag
-11. **Chocolate eclair topped with shiny glaze** — long cream puff bar drizzled cleanly with dark icing
-12. **Stack of crisp chocolate chip cookies** — five warm baked cookies piled neatly on plate
-13. **Baker pulling warm tray from oven** — smiling chef holding baking sheet of fresh rolls
-14. **Pastry chef piping pink cupcake frosting** — friendly baker decorating sweet treat with icing bag
-15. **Strawberry fruit tart with custard glaze** — golden pastry shell filled neatly with bright berries
-16. **Plate of warm golden Belgian waffles** — two crisp square waffles dusted with powdered sugar
-17. **Tall layered rainbow celebration cake** — bright frosted cake topped cleanly with berry crown
-18. **Wooden rolling pin and star cutters** — smooth dough roller beside metal star cookie shapes
-19. **Glass dome cake stand with treats** — clear counter stand protecting freshly frosted cupcakes
-20. **Open pink bakery box tied with string** — sweet pastry box filled neatly with glazed scones
-21. **Tray of warm baked cheese brioche** — fluffy golden pull-apart buns cooling on wire rack
-22. **Lemon meringue tartlet with swirl** — tiny golden pie topped with toasted white peaks
-23. **Crisp sugar-dusted palmier pastry heart** — flaky folded puff cookies resting on doily plate
-24. **Chalkboard bakery menu A-frame sign** — wooden street board sketching warm bread and croissant
-25. **Bowl of whipped vanilla batter and whisk** — mixing bowl beside wire whisk and golden eggs
-26. **Cream-filled cannoli with chocolate chips** — crisp rolled pastry shell dusted with white sugar
-27. **Display rack of colorful glazed donuts** — bakery wall pegs holding six bright ring treats
-28. **Bag of white baking flour and scoop** — kraft paper flour sack beside tidy wooden scoop
-29. **Warm apple strudel slice on plate** — flaky rolled fruit pastry dusted lightly with spice
-30. **Cozy bakery shelf with bread baskets** — wooden counter shelves stacked warmly with loaves
+1. **Cute blob buddy waving hello** — round cheerful orange mascot raising tiny arm happily
+2. **Cute buddy working on white laptop** — focused smiling mascot typing neatly at cozy desk
+3. **Cute character holding giant pencil** — happy buddy carrying oversized yellow pencil across floor
+4. **Cute buddy cheering with arms raised** — excited round character jumping joyfully with sparkles
+5. **Cute character reading open storybook** — sweet mascot wearing round glasses holding colorful book
+6. **Cute buddy holding bright idea bulb** — clever character smiling brightly beside glowing yellow bulb
+7. **Cute character sipping warm coffee cup** — relaxed cozy buddy holding steaming ceramic mug
+8. **Cute buddy giving double thumbs up** — encouraging smiling mascot posing with happy grin
+9. **Cute character peeking over whiteboard** — playful buddy pointing neatly at rising bar graph
+10. **Cute buddy wearing cozy headphones** — happy mascot swaying smoothly to cheerful music notes
+11. **Cute character hugging big red heart** — sweet warm mascot cradling bright heart shape
+12. **Cute buddy napping on fluffy cloud** — sleepy character resting calmly with tiny nightcap
+13. **Cute character riding green bicycle** — happy buddy wearing helmet pedaling down sunny path
+14. **Cute buddy watering green potted plant** — caring mascot pouring water onto fresh garden sprout
+15. **Cute character holding winner trophy** — proud smiling mascot lifting shiny gold cup
+16. **Cute buddy carrying school backpack** — ready mascot walking cheerfully holding stack of books
+17. **Cute character snapping retro camera** — traveler buddy smiling while holding black camera
+18. **Cute buddy baking warm chocolate cookies** — chef mascot wearing tiny white hat holding tray
+19. **Cute character holding bright megaphone** — energetic mascot announcing exciting news with big smile
+20. **Cute buddy stretching in morning yoga** — active character balancing happily on one foot
+21. **Cute character peeking from gift box** — playful mascot popping out of ribbon-tied present
+22. **Cute buddy writing checklist with pen** — organized mascot marking bright green ticks on pad
+23. **Cute character holding yellow umbrella** — dry smiling mascot standing calmly under gentle rain
+24. **Cute buddy painting on tiny canvas** — artist mascot holding wooden palette and teal brush
+25. **Cute character blowing birthday balloon** — happy party mascot holding three floating balloons
+26. **Cute buddy lounging in comfy armchair** — relaxed character sipping tea inside cozy living chair
+27. **Cute character wearing graduation cap** — proud scholar mascot holding rolled ribbon diploma
+28. **Cute buddy running with finish ribbon** — sporty mascot wearing headband crossing finish line
+29. **Cute character waving from cardboard rocket** — imaginative mascot blasting smoothly into starry sky
+30. **Two cute buddies high-fiving together** — pair of cheerful mascots clapping hands in celebration
 
 #### Composition Notes
 - Full standalone character, object, and scene illustrations ready for any slide
@@ -187,4 +187,4 @@ Each is a complete standalone illustration or scene matching this theme, not a f
 - Good mix of single items, friendly characters, objects, and simple scenes
 
 #### Reference Prompt
-Hand-drawn brush illustration set of bakery & pastry — flaky golden crescent butter croissant, frosted pink donut with rainbow sprinkles, warm crusty round sourdough loaf, box of four pastel french macarons, blueberry muffin in pleated paper cup, warm swirled cinnamon bun with glaze, soft golden salted baked pretzel, slice of strawberry cream shortcake, and related standalone elements. Warm organic color palette of dark charcoal ink, sage green, mustard yellow, warm coral, and soft cream. Expressive hand-drawn brush linework with playful casual shapes and light flat color fills. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.
+Hand-drawn brush illustration set of cute character with many poses — cute blob buddy waving hello, cute buddy working on white laptop, cute character holding giant pencil, cute buddy cheering with arms raised, cute character reading open storybook, cute buddy holding bright idea bulb, cute character sipping warm coffee cup, cute buddy giving double thumbs up, and related standalone elements. Warm organic color palette of dark charcoal ink, sage green, mustard yellow, warm coral, and soft cream. Expressive hand-drawn brush linework with playful casual shapes and light flat color fills. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.

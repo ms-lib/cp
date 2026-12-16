@@ -150,36 +150,36 @@
 #### Elements (30)
 Each is a complete standalone illustration or scene matching this theme, not a fragment.
 
-1. **Crisp orange carrots with green tops** — three fresh crunchy garden carrots tied together
-2. **Bright green tree-like broccoli head** — fluffy green florets sitting atop thick crisp stalk
-3. **Shiny purple plump garden eggplant** — smooth glossy aubergine topped with green stem cap
-4. **Round juicy red vine tomato** — bright red tomato resting beside tiny green stem
-5. **Golden yellow corn cob with husks** — sweet yellow kernels peeking cleanly out of green leaves
-6. **Crisp red and yellow bell peppers** — two shiny sweet peppers sitting side by side
-7. **Leafy green fresh romaine lettuce** — crisp layered salad greens tied gently at base
-8. **Earthy brown potatoes and sweet yam** — three smooth hearty tubers resting on linen cloth
-9. **Warm orange autumn round pumpkin** — ribbed orange squash topped with curly green vine
-10. **Layers of purple red garden onion** — round glossy purple onion beside sliced crisp ring
-11. **Fresh white head of garlic cloves** — plump garlic bulb resting beside two peeled cloves
-12. **Green bumpy crisp garden cucumber** — long dark-green cucumber beside two fresh round slices
-13. **Bunch of crisp green celery stalks** — tall crunchy stalks topped with bright leafy tips
-14. **Smooth purple-and-white round radish** — two bright crisp garden radishes with green leaves
-15. **Green snap peas in open pod** — split bright pea pod showing five tidy round peas
-16. **Creamy white head of cauliflower** — fluffy white florets cradled by soft green leaves
-17. **Bright red fiery chili pepper pair** — two glossy curved red peppers with slender green stems
-18. **Earthy round brown garden mushrooms** — three cute button mushrooms dusted lightly with soil
-19. **Deep red earthy beetroot with leaves** — plump round beet topped with tall red-veined stems
-20. **Bundle of crisp green asparagus spears** — six slender green stalks tied neatly with hemp string
-21. **Fresh green spinach leaf bunch** — tender dark-green leaves gathered cleanly in bundle
-22. **Long green courgette zucchini squash** — smooth dark-green squash resting beside yellow bloom
-23. **Pale green tall leek stalks** — two crisp layered leeks freshly washed from garden
-24. **Green curly kale cabbage leaf** — crisp ruffled superfood leaves bursting from thick stem
-25. **Bright red striped rhubarb stalks** — tall ruby stalks topped with neat green fan leaves
-26. **Orange slices of sweet butternut squash** — halved golden squash showing neat curved seed hollow
-27. **Crisp green bok choy cabbage** — tidy Chinese cabbage head with bright white stems
-28. **Woven harvest basket of fresh veggies** — garden basket packed with carrots, peppers, and greens
-29. **Fresh artichoke bud with layered leaves** — round green garden artichoke standing upright cleanly
-30. **Wooden cutting board with chopped greens** — clean board holding sliced cucumber, tomatoes, and herbs
+1. **Smiling orange carrot waving tiny leaf** — cute healthy veggie buddy smiling brightly in garden
+2. **Green broccolini stems tied neatly** — slender tender stalks topped with tiny green buds
+3. **Baby round white-and-purple Asian eggplants** — three cute striped eggplants resting in woven tray
+4. **Sliced beefsteak tomato wheels on plate** — juicy red tomato rounds sprinkled lightly with herbs
+5. **Popcorn kernels beside sweet corn cob** — golden dried kernels next to fresh yellow ear
+6. **Stuffed green bell pepper baked cleanly** — hollowed pepper brimming with colorful rice and beans
+7. **Crisp butterhead lettuce in ceramic bowl** — soft ruffled green leaves sparkling with water drops
+8. **Sliced orange sweet potato baked wedges** — golden roasted yam fries resting on parchment sheet
+9. **Tall pale orange butternut pumpkin squash** — smooth pear-shaped autumn gourd beside leafy stem
+10. **Golden brown yellow cooking onion pair** — two papery whole onions resting beside wooden spoon
+11. **Braided garlic bulb string hanging neatly** — six plump bulbs woven cleanly onto hemp kitchen braid
+12. **Jar of crunchy green pickled cucumbers** — clear glass jar packed tightly with dill pickles
+13. **Fresh green celeriac root beside stalk** — earthy round root veggie topped with crisp leaves
+14. **Pink watermelon radish sliced into wheel** — white-skinned radish revealing bright pink star center
+15. **Snap peas sautéed lightly in pan** — bright glossy green pods sizzling gently in skillet
+16. **Purple heirloom cauliflower head intact** — vibrant violet florets cradled gently by green leaves
+17. **Jalapeno green peppers beside lime** — two glossy mild green chilies sitting near citrus wedge
+18. **Two plump portobello mushroom caps** — large rich brown mushrooms resting cleanly on towel
+19. **Roasted red beet wedges with greens** — bright ruby cubes garnished neatly with goat cheese
+20. **Purple heirloom asparagus stalks tied** — deep violet tender spears wrapped cleanly with string
+21. **Fresh basil, mint, parsley herb bundle** — three fragrant green cooking herbs tied cleanly together
+22. **Round green pattypan flying-saucer squash** — cute scalloped garden summer squash standing cleanly
+23. **Crisp green bamboo shoots in bowl** — fresh pale sliced shoots resting beside wooden chopsticks
+24. **Green Brussels sprouts still on stalk** — tall thick stem packed tightly with tiny mini cabbages
+25. **Yellow wax beans and green beans** — handful of colorful long pods resting in colander
+26. **Curly bright orange spaghetti squash** — oval golden gourd forked lightly into tender strands
+27. **Crisp pale green kohlrabi bulb** — round leafy garden stem sprouting slender arms
+28. **Bowl of mashed golden potatoes steaming** — creamy white-yellow bowl topped with pat of butter
+29. **Cloth market bag brimming with greens** — canvas tote overflowing happily with kale and carrots
+30. **Kids measuring giant garden orange pumpkin** — two smiling students wrapping tape around prize gourd
 
 #### Composition Notes
 - Full standalone character, object, and scene illustrations ready for any slide
@@ -187,4 +187,4 @@ Each is a complete standalone illustration or scene matching this theme, not a f
 - Good mix of single items, friendly characters, objects, and simple scenes
 
 #### Reference Prompt
-Hand-drawn brush illustration set of vegetables — crisp orange carrots with green tops, bright green tree-like broccoli head, shiny purple plump garden eggplant, round juicy red vine tomato, golden yellow corn cob with husks, crisp red and yellow bell peppers, leafy green fresh romaine lettuce, earthy brown potatoes and sweet yam, and related standalone elements. Warm organic color palette of dark charcoal ink, sage green, mustard yellow, warm coral, and soft cream. Expressive hand-drawn brush linework with playful casual shapes and light flat color fills. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.
+Hand-drawn brush illustration set of vegetables — smiling orange carrot waving tiny leaf, green broccolini stems tied neatly, baby round white-and-purple asian eggplants, sliced beefsteak tomato wheels on plate, popcorn kernels beside sweet corn cob, stuffed green bell pepper baked cleanly, crisp butterhead lettuce in ceramic bowl, sliced orange sweet potato baked wedges, and related standalone elements. Warm organic color palette of dark charcoal ink, sage green, mustard yellow, warm coral, and soft cream. Expressive hand-drawn brush linework with playful casual shapes and light flat color fills. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.

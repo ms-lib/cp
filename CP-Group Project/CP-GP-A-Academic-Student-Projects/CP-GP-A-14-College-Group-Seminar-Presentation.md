@@ -145,41 +145,41 @@
 ### PAGE 11 - RESOURCE PAGE (ILLUSTRATION ELEMENTS)
 **Layout:** Resource page (Canva reusable illustration set)  
 **Visual Style:** Hand-Drawn Brush Illustration  
-**Illustration Theme:** School Activity  
+**Illustration Theme:** Animals  
 
 #### Elements (30)
 Each is a complete standalone illustration or scene matching this theme, not a fragment.
 
-1. **Kids raising hands in bright class** — two smiling students eager to answer teacher question
-2. **Group of students reading together** — three classmates sharing books around sunny library table
-3. **Boy giving presentation with chart board** — confident student pointing cleanly at project poster
-4. **Girl writing neatly on green chalkboard** — smiling student holding white chalk writing math sum
-5. **Two kids building volcano science model** — partners carefully adding baking soda in lab apron
-6. **Students painting colorful class mural** — three friends holding brushes painting bright wall canvas
-7. **Kids eating lunch together at cafeteria** — smiling classmates opening colorful bento boxes at table
-8. **Students lining up beside yellow bus** — happy kids wearing backpacks boarding morning school bus
-9. **Girl checking books at school library** — student holding stacked novels by tidy wooden shelves
-10. **Kids planting garden seeds in yard** — classmates pouring water over raised school flower boxes
-11. **Students playing soccer during recess** — energetic kids passing ball on grassy school field
-12. **Two friends studying at laptop desk** — partners taking notes together beside open textbooks
-13. **Kids marching in school music band** — students playing drum, trumpet, and flute cheerfully
-14. **Teacher helping kid with science lens** — kind educator guiding student inspecting leaf sample
-15. **Students putting recycling in green bins** — two classmates sorting paper and bottles cleanly
-16. **Kids sitting on rug for storytime** — young students listening happily while teacher reads
-17. **Girl practicing spelling on tablet** — focused student tapping clean letters on classroom desk
-18. **Two boys sharing art glue and scissors** — helpful friends crafting paper rockets at art table
-19. **Students winning science fair blue ribbon** — proud team smiling beside colorful poster display
-20. **Kids singing together in school choir** — happy children holding music folders singing joyfully
-21. **Boy storing books in hall locker** — tidy student organizing notebooks inside blue school locker
-22. **Girl painting clay bowl in art class** — creative student smiling warmly in splattered apron
-23. **Students stretching in morning gym class** — kids in gym outfits doing cheerful jumping jacks
-24. **Two friends sharing umbrella walking home** — smiling classmates strolling happily under rain clouds
-25. **Kids taking notes during field trip** — students holding clipboards looking at museum exhibit
-26. **Girl checking microscope in biology lab** — curious student wearing goggles studying tiny slide
-27. **Students decorating classroom door banner** — friends taping colorful stars around welcome board
-28. **Boy handing teacher graded paper** — polite student smiling near tidy classroom desk
-29. **Classmates high-fiving after group talk** — team celebrating completed project presentation happily
-30. **Kids waving goodbye at school gate** — happy students walking home at afternoon bell
+1. **Sitting orange tabby kitten** — cute striped cat tilting head with curled tail
+2. **Happy golden puppy with blue collar** — friendly dog sitting calmly wagging fluffy tail
+3. **Chubby panda chewing green bamboo** — black and white bear sitting happily with bamboo
+4. **Clever red fox curled softly** — woodland fox with fluffy white-tipped tail smiling
+5. **Fluffy white bunny holding carrot** — sweet long-eared rabbit nibbling orange carrot
+6. **Sleepy gray koala hugging branch** — round koala resting peacefully on green tree limb
+7. **Friendly brown bear waving paw** — smiling forest bear standing calmly on green grass
+8. **Playful baby lion cub sitting** — cute yellow cub with fluffy orange mane smiling
+9. **Emperor penguin sliding on belly** — cute black-and-white bird waving tiny flippers
+10. **Wise brown owl perched at night** — big-eyed owl resting calmly under crescent moon
+11. **Green frog sitting on lily pad** — smiling pond frog next to soft pink flower
+12. **Yellow baby duckling swimming gently** — tiny duck paddling peacefully through blue ripples
+13. **Tall spotted giraffe reaching leaves** — friendly long-necked giraffe munching green treetop
+14. **Baby gray elephant spraying water** — happy little elephant lifting trunk with water drops
+15. **Playful striped orange tiger cub** — cute tiger peeking happily out of tall grass
+16. **Fluffy white sheep on green hill** — gentle woolly lamb smiling softly in meadow
+17. **Tiny hedgehog carrying red apple** — cute prickly woodland friend walking with apple
+18. **Squirrel holding big brown acorn** — fluffy-tailed squirrel sitting upright on wooden log
+19. **Pink piglet smiling happily** — cute curly-tailed piglet waving little trotters
+20. **Spotted dairy cow eating clover** — gentle black-and-white cow standing in sunny field
+21. **Colorful macaw parrot on swing** — bright red and blue bird smiling on perch
+22. **Brown sea otter floating on back** — playful otter balancing smooth seashell on tummy
+23. **Gentle white swan gliding on pond** — graceful bird curving long neck over calm water
+24. **Happy brown horse running freely** — strong friendly horse galloping across green meadow
+25. **Cute striped black-and-white zebra** — friendly zebra standing tall flicking tail calmly
+26. **Smiling baby turtle peeking out** — green box turtle poking head from patterned shell
+27. **Little deer fawn in flower meadow** — spotted young deer standing gently beside daisies
+28. **Fluffy red squirrel peeking from tree** — cute woodland squirrel looking out of oak hollow
+29. **Sleepy orange cat curled in basket** — cozy kitten napping peacefully on soft blanket
+30. **Tiny yellow canary singing on branch** — cheerful songbird perched on spring twig
 
 #### Composition Notes
 - Full standalone character, object, and scene illustrations ready for any slide
@@ -187,4 +187,4 @@ Each is a complete standalone illustration or scene matching this theme, not a f
 - Good mix of single items, friendly characters, objects, and simple scenes
 
 #### Reference Prompt
-Hand-drawn brush illustration set of school activity — kids raising hands in bright class, group of students reading together, boy giving presentation with chart board, girl writing neatly on green chalkboard, two kids building volcano science model, students painting colorful class mural, kids eating lunch together at cafeteria, students lining up beside yellow bus, and related standalone elements. Warm organic color palette of dark charcoal ink, sage green, mustard yellow, warm coral, and soft cream. Expressive hand-drawn brush linework with playful casual shapes and light flat color fills. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.
+Hand-drawn brush illustration set of animals — sitting orange tabby kitten, happy golden puppy with blue collar, chubby panda chewing green bamboo, clever red fox curled softly, fluffy white bunny holding carrot, sleepy gray koala hugging branch, friendly brown bear waving paw, playful baby lion cub sitting, and related standalone elements. Warm organic color palette of dark charcoal ink, sage green, mustard yellow, warm coral, and soft cream. Expressive hand-drawn brush linework with playful casual shapes and light flat color fills. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.

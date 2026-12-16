@@ -145,41 +145,41 @@
 ### PAGE 11 - RESOURCE PAGE (ILLUSTRATION ELEMENTS)
 **Layout:** Resource page (Canva reusable illustration set)  
 **Visual Style:** Flat Cartoon Illustration  
-**Illustration Theme:** Flowers  
+**Illustration Theme:** Cute Character With Many Poses  
 
 #### Elements (30)
 Each is a complete standalone illustration or scene matching this theme, not a fragment.
 
-1. **Tall sunny yellow sunflower** — bright big sunflower with brown center and green leaves
-2. **Three pink tulips tied with ribbon** — fresh spring bouquet wrapped neatly in kraft paper
-3. **Classic red garden rose stem** — blooming crimson rose with crisp green leaves
-4. **Cheerful white daisy flower bunch** — fresh wild daisies with sunny yellow centers
-5. **Tied purple lavender sprig bundle** — fragrant violet stems wrapped cleanly with twine
-6. **Pink cherry blossom branch** — delicate five-petal blooms along curved brown twig
-7. **Floating pink lotus on green leaf** — calm water flower resting smoothly on wide pad
-8. **Cream trumpet lily on green stem** — graceful white lily with golden stamen glowing
-9. **Soft blue hydrangea cluster** — full fluffy round bloom of tiny sky-blue petals
-10. **Fluffy pink garden peony bloom** — layered soft petals opening brightly in sunshine
-11. **Bright orange marigold blossom** — ruffled golden flower growing in terracotta pot
-12. **White jasmine vine blossoms** — star-shaped tiny white blooms with deep green leaves
-13. **Purple orchid in white ceramic pot** — elegant indoor bloom tied cleanly to wood stake
-14. **Yellow spring daffodil trumpet** — bright golden flower blooming beside green blades
-15. **Red meadow poppy flower swaying** — soft scarlet petals with dark center in breeze
-16. **White dandelion puff ball** — fluffy round seed head floating tiny wishes away
-17. **Curved bluebell forest flower stem** — arched green stem hanging tiny blue bell blooms
-18. **Colorful purple and yellow pansies** — trio of velvet garden flower faces blooming
-19. **Glass mason jar of wildflowers** — clear jar packed brightly with colorful meadow blooms
-20. **Watering pot pouring on flowerbed** — yellow garden can nourishing blooming sunny daisies
-21. **Woven circular daisy flower crown** — braided wreath of tiny pink buds and white petals
-22. **Sunny yellow buttercup flower patch** — glossy golden petals blooming cleanly in spring grass
-23. **Pink carnation in glass bud vase** — ruffled blossom standing upright on wooden table
-24. **Rustic flower shop wooden cart** — two-wheel cart displaying buckets of fresh cut blooms
-25. **Pressed daisy paper bookmark** — clear book ribbon decorated with flat dried flowers
-26. **Hanging ceramic pot of pearls** — green trailing plant overflowing cleanly down planter
-27. **Clover patch with four-leaf bloom** — fresh bright green clovers growing in mossy soil
-28. **Bouquet of mixed yellow and coral blooms** — cheerful wrapped floral bunch tied with ribbon
-29. **Tiny chamomile flowers on wooden tray** — dainty white blossoms gathered gently for tea
-30. **Window box overflowing with geraniums** — red and pink blooms thriving on sunny sill
+1. **Cute bunny character waving happy hello** — pastel pink mascot raising fluffy ear and smiling
+2. **Cute dino buddy typing on laptop** — little green mascot sitting calmly at cozy wooden desk
+3. **Cute cat mascot holding yellow pencil** — striped kitten buddy drawing playful loops on paper
+4. **Cute bear buddy jumping joyfully high** — happy brown mascot throwing tiny arms up cheering
+5. **Cute owl character reading big book** — sweet feathered mascot wearing round glasses smiling
+6. **Cute cloud mascot holding bright bulb** — fluffy white buddy smiling beside glowing yellow idea
+7. **Cute toast buddy sipping warm cocoa** — smiling golden bread character holding cozy mug
+8. **Cute panda character giving peace sign** — happy chubby mascot winking cheerfully with smile
+9. **Cute fox buddy pointing at bar chart** — clever orange mascot gesturing cleanly toward green graph
+10. **Cute frog character wearing big headphones** — relaxed green mascot nodding along to music notes
+11. **Cute strawberry mascot hugging pink heart** — sweet red berry buddy smiling gently with leaves
+12. **Cute moon buddy sleeping on star** — cozy pale yellow mascot wearing striped nightcap
+13. **Cute duckling riding mint green bike** — cheerful yellow mascot pedaling cleanly wearing helmet
+14. **Cute sprout buddy watering tiny flower** — green leafy mascot holding bright watering can
+15. **Cute puppy mascot lifting gold trophy** — proud golden dog buddy smiling broadly on podium
+16. **Cute penguin buddy carrying school bag** — smiling black-and-white mascot walking cheerfully forward
+17. **Cute robot buddy snapping retro photo** — friendly blue bot winking brightly holding camera
+18. **Cute cupcake character piping frosting swirl** — happy pink treat mascot holding baker bag
+19. **Cute lion cub cheering with megaphone** — energetic golden mascot waving colorful team flag
+20. **Cute koala buddy stretching yoga pose** — calm gray mascot balancing peacefully on one foot
+21. **Cute gift box mascot popping confetti** — playful ribboned buddy cheering brightly with stars
+22. **Cute pencil character ticking paper list** — helpful yellow mascot marking bright green ticks
+23. **Cute raindrop buddy holding leaf umbrella** — smiling blue drop staying dry in spring rain
+24. **Cute cat mascot painting sunny canvas** — artistic kitty holding wooden palette and teal brush
+25. **Cute balloon buddy holding tiny cake** — floating pink mascot smiling beside lit candle
+26. **Cute sloth character lounging in hammock** — relaxed brown mascot sipping cool iced drink
+27. **Cute owl buddy wearing graduation cap** — proud wise mascot holding rolled ribbon scroll
+28. **Cute carrot mascot crossing finish tape** — sporty orange buddy jogging cheerfully in headband
+29. **Cute whale character splashing friendly wave** — smiling blue whale mascot waving tiny fin happily
+30. **Two cute cloud buddies hugging warmly** — fluffy happy mascots smiling softly under rainbow
 
 #### Composition Notes
 - Full standalone character, object, and scene illustrations ready for any slide
@@ -187,4 +187,4 @@ Each is a complete standalone illustration or scene matching this theme, not a f
 - Good mix of single items, friendly characters, objects, and simple scenes
 
 #### Reference Prompt
-Flat cartoon illustration set of flowers — tall sunny yellow sunflower, three pink tulips tied with ribbon, classic red garden rose stem, cheerful white daisy flower bunch, tied purple lavender sprig bundle, pink cherry blossom branch, floating pink lotus on green leaf, cream trumpet lily on green stem, and related standalone elements. Bright modern color palette of warm orange, navy blue, sunny yellow, soft teal, and cream white. Rounded friendly cartoon shapes, clean simple shapes, smooth flat color fills without heavy texture. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.
+Flat cartoon illustration set of cute character with many poses — cute bunny character waving happy hello, cute dino buddy typing on laptop, cute cat mascot holding yellow pencil, cute bear buddy jumping joyfully high, cute owl character reading big book, cute cloud mascot holding bright bulb, cute toast buddy sipping warm cocoa, cute panda character giving peace sign, and related standalone elements. Bright modern color palette of warm orange, navy blue, sunny yellow, soft teal, and cream white. Rounded friendly cartoon shapes, clean simple shapes, smooth flat color fills without heavy texture. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.

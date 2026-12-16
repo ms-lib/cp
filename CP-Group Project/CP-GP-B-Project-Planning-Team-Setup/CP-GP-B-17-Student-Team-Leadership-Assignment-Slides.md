@@ -145,41 +145,41 @@
 ### PAGE 11 - RESOURCE PAGE (ILLUSTRATION ELEMENTS)
 **Layout:** Resource page (Canva reusable illustration set)  
 **Visual Style:** Hand-Drawn Brush Illustration  
-**Illustration Theme:** Bakery & Pastry  
+**Illustration Theme:** Camping  
 
 #### Elements (30)
 Each is a complete standalone illustration or scene matching this theme, not a fragment.
 
-1. **Flaky golden crescent butter croissant** — layered baked French pastry resting on small dish
-2. **Frosted pink donut with rainbow sprinkles** — round sweet ring donut glazed brightly on top
-3. **Warm crusty round sourdough loaf** — scored artisan bread dusted lightly with white flour
-4. **Box of four pastel French macarons** — pink, mint, yellow, and lavender cookies lined neatly
-5. **Blueberry muffin in pleated paper cup** — golden dome muffin bursting with juicy blue berries
-6. **Warm swirled cinnamon bun with glaze** — soft sweet roll drizzled neatly with white icing
-7. **Soft golden salted baked pretzel** — twisted bakery knot sprinkled lightly with white salt
-8. **Slice of strawberry cream shortcake** — triangle cake piece layered with fresh red berries
-9. **Warm lattice-crust cherry fruit pie** — golden baked pie dish resting beside dessert server
-10. **Bag of crusty French bread baguettes** — three golden loaves tucked cleanly in paper bag
-11. **Chocolate eclair topped with shiny glaze** — long cream puff bar drizzled cleanly with dark icing
-12. **Stack of crisp chocolate chip cookies** — five warm baked cookies piled neatly on plate
-13. **Baker pulling warm tray from oven** — smiling chef holding baking sheet of fresh rolls
-14. **Pastry chef piping pink cupcake frosting** — friendly baker decorating sweet treat with icing bag
-15. **Strawberry fruit tart with custard glaze** — golden pastry shell filled neatly with bright berries
-16. **Plate of warm golden Belgian waffles** — two crisp square waffles dusted with powdered sugar
-17. **Tall layered rainbow celebration cake** — bright frosted cake topped cleanly with berry crown
-18. **Wooden rolling pin and star cutters** — smooth dough roller beside metal star cookie shapes
-19. **Glass dome cake stand with treats** — clear counter stand protecting freshly frosted cupcakes
-20. **Open pink bakery box tied with string** — sweet pastry box filled neatly with glazed scones
-21. **Tray of warm baked cheese brioche** — fluffy golden pull-apart buns cooling on wire rack
-22. **Lemon meringue tartlet with swirl** — tiny golden pie topped with toasted white peaks
-23. **Crisp sugar-dusted palmier pastry heart** — flaky folded puff cookies resting on doily plate
-24. **Chalkboard bakery menu A-frame sign** — wooden street board sketching warm bread and croissant
-25. **Bowl of whipped vanilla batter and whisk** — mixing bowl beside wire whisk and golden eggs
-26. **Cream-filled cannoli with chocolate chips** — crisp rolled pastry shell dusted with white sugar
-27. **Display rack of colorful glazed donuts** — bakery wall pegs holding six bright ring treats
-28. **Bag of white baking flour and scoop** — kraft paper flour sack beside tidy wooden scoop
-29. **Warm apple strudel slice on plate** — flaky rolled fruit pastry dusted lightly with spice
-30. **Cozy bakery shelf with bread baskets** — wooden counter shelves stacked warmly with loaves
+1. **Cozy orange triangular camping tent** — pitched dome tent glowing warmly beneath starry sky
+2. **Crackling campfire on ring of stones** — warm yellow logs burning calmly with tiny sparks
+3. **Roasting marshmallows on wooden sticks** — two sweet white marshmallows toasting gently over fire
+4. **Tall pine forest under crescent moon** — deep green evergreen trees framing peaceful night hills
+5. **Cozy rolled sleeping bag and pillow** — bright blue plaid camping roll tied with leather straps
+6. **Sturdy green hiking travel backpack** — packed outdoor rucksack strapped cleanly with rolled mat
+7. **Glowing yellow hanging camp lantern** — classic metal oil lantern casting warm golden light
+8. **Blue enamel tin camp coffee mug** — speckled metal mug steaming gently beside log
+9. **Brass pocket hiking compass tool** — open gold-trimmed directional compass pointing clearly north
+10. **Wooden hiking signpost on mountain trail** — rustic trail arrow guiding walkers toward scenic lake
+11. **Black field binoculars on leather strap** — handy birdwatching glasses resting on tree stump
+12. **Folded blue canvas camping chair** — lightweight outdoor chair sitting cleanly beside cooler
+13. **Silver camping cooking pot over tripod** — camp kettle hanging cleanly above warm glowing embers
+14. **Wooden kayak paddle beside red canoe** — clean river canoe resting gently on pebbled shore
+15. **Pair of sturdy brown hiking boots** — laced outdoor trail boots beside coiled climbing rope
+16. **Insulated red outdoor picnic cooler** — sturdy ice chest keeping fresh snacks cold at camp
+17. **Warm cozy flannel plaid camp shirt** — red-and-black folded wool shirt beside knit beanie
+18. **Swiss multi-tool pocket camper gadget** — handy folded red camp tool showing corkscrew and saw
+19. **Open paper forest trail map** — folded green park map marked with red dotted route
+20. **Two hikers walking along sunny ridge** — friends carrying backpacks waving happily on mountain trail
+21. **Cozy tree-strung striped camp hammock** — colorful fabric hammock hanging calmly between two pines
+22. **Retro yellow camper van by lake** — parked adventure van beside awning and camp table
+23. **Friendly acoustic guitar by campfire** — wooden guitar leaning gently against mossy forest log
+24. **Stainless insulated travel water canteen** — sturdy green hiker flask clipped cleanly with carabiner
+25. **Owl sitting calmly above camp tent** — round woodland owl watching quietly from pine branch
+26. **Clear starry Milky Way night sky** — bright stars twinkling peacefully over quiet mountain peaks
+27. **Wooden picnic table under tall trees** — park bench set with metal plates and thermos
+28. **Small red first-aid pouch for trail** — zipped outdoor kit clipped neatly to backpack strap
+29. **Pair of wooden trekking hiking poles** — adjustable walking sticks planted cleanly beside trail stone
+30. **Cozy mug of hot soup by fire** — warm camp dinner held gratefully in wool mittens
 
 #### Composition Notes
 - Full standalone character, object, and scene illustrations ready for any slide
@@ -187,4 +187,4 @@ Each is a complete standalone illustration or scene matching this theme, not a f
 - Good mix of single items, friendly characters, objects, and simple scenes
 
 #### Reference Prompt
-Hand-drawn brush illustration set of bakery & pastry — flaky golden crescent butter croissant, frosted pink donut with rainbow sprinkles, warm crusty round sourdough loaf, box of four pastel french macarons, blueberry muffin in pleated paper cup, warm swirled cinnamon bun with glaze, soft golden salted baked pretzel, slice of strawberry cream shortcake, and related standalone elements. Warm organic color palette of dark charcoal ink, sage green, mustard yellow, warm coral, and soft cream. Expressive hand-drawn brush linework with playful casual shapes and light flat color fills. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.
+Hand-drawn brush illustration set of camping — cozy orange triangular camping tent, crackling campfire on ring of stones, roasting marshmallows on wooden sticks, tall pine forest under crescent moon, cozy rolled sleeping bag and pillow, sturdy green hiking travel backpack, glowing yellow hanging camp lantern, blue enamel tin camp coffee mug, and related standalone elements. Warm organic color palette of dark charcoal ink, sage green, mustard yellow, warm coral, and soft cream. Expressive hand-drawn brush linework with playful casual shapes and light flat color fills. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.

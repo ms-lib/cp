@@ -145,41 +145,41 @@
 ### PAGE 11 - RESOURCE PAGE (ILLUSTRATION ELEMENTS)
 **Layout:** Resource page (Canva reusable illustration set)  
 **Visual Style:** Hand-Drawn Brush Illustration  
-**Illustration Theme:** School Activity  
+**Illustration Theme:** Gardening  
 
 #### Elements (30)
 Each is a complete standalone illustration or scene matching this theme, not a fragment.
 
-1. **Kids raising hands in bright class** — two smiling students eager to answer teacher question
-2. **Group of students reading together** — three classmates sharing books around sunny library table
-3. **Boy giving presentation with chart board** — confident student pointing cleanly at project poster
-4. **Girl writing neatly on green chalkboard** — smiling student holding white chalk writing math sum
-5. **Two kids building volcano science model** — partners carefully adding baking soda in lab apron
-6. **Students painting colorful class mural** — three friends holding brushes painting bright wall canvas
-7. **Kids eating lunch together at cafeteria** — smiling classmates opening colorful bento boxes at table
-8. **Students lining up beside yellow bus** — happy kids wearing backpacks boarding morning school bus
-9. **Girl checking books at school library** — student holding stacked novels by tidy wooden shelves
-10. **Kids planting garden seeds in yard** — classmates pouring water over raised school flower boxes
-11. **Students playing soccer during recess** — energetic kids passing ball on grassy school field
-12. **Two friends studying at laptop desk** — partners taking notes together beside open textbooks
-13. **Kids marching in school music band** — students playing drum, trumpet, and flute cheerfully
-14. **Teacher helping kid with science lens** — kind educator guiding student inspecting leaf sample
-15. **Students putting recycling in green bins** — two classmates sorting paper and bottles cleanly
-16. **Kids sitting on rug for storytime** — young students listening happily while teacher reads
-17. **Girl practicing spelling on tablet** — focused student tapping clean letters on classroom desk
-18. **Two boys sharing art glue and scissors** — helpful friends crafting paper rockets at art table
-19. **Students winning science fair blue ribbon** — proud team smiling beside colorful poster display
-20. **Kids singing together in school choir** — happy children holding music folders singing joyfully
-21. **Boy storing books in hall locker** — tidy student organizing notebooks inside blue school locker
-22. **Girl painting clay bowl in art class** — creative student smiling warmly in splattered apron
-23. **Students stretching in morning gym class** — kids in gym outfits doing cheerful jumping jacks
-24. **Two friends sharing umbrella walking home** — smiling classmates strolling happily under rain clouds
-25. **Kids taking notes during field trip** — students holding clipboards looking at museum exhibit
-26. **Girl checking microscope in biology lab** — curious student wearing goggles studying tiny slide
-27. **Students decorating classroom door banner** — friends taping colorful stars around welcome board
-28. **Boy handing teacher graded paper** — polite student smiling near tidy classroom desk
-29. **Classmates high-fiving after group talk** — team celebrating completed project presentation happily
-30. **Kids waving goodbye at school gate** — happy students walking home at afternoon bell
+1. **Blue galvanized metal watering can** — classic tin pot resting cleanly beside daisy bed
+2. **Boy kneeling planting flowers in yard** — smiling young gardener placing marigolds into soft soil
+3. **Long-handled wooden steel garden spade** — sturdy digging shovel leaning gently against wooden fence
+4. **Two-wheel wooden garden cart full** — rustic yard trolley stacked cleanly with potted herbs
+5. **Trio of painted pastel flower pots** — pink, mint, and yellow clay pots holding succulents
+6. **Striped gardening apron holding hand tools** — neat cotton apron pockets carrying shears and twine
+7. **Wooden seedling tray of green sprouts** — six little peat pots holding crisp tiny seedlings
+8. **Brass outdoor garden tap and hose** — clean wall faucet dripping gently beside coiled green hose
+9. **Stepped wooden vertical herb planter** — three-tier patio ladder displaying basil, mint, and thyme
+10. **Tumbling black backyard compost drum** — elevated rotating barrel turning scraps into garden dirt
+11. **Long hedge trimmer shears with wood grip** — clean dual-blade pruners resting beside shaped bush
+12. **Sun visor and spray mist bottle** — light garden hat resting cleanly beside glass mister
+13. **Glass terrarium jar with tiny ferns** — round clear indoor bottle glowing with soft green moss
+14. **Backyard potting shed with open door** — cozy painted timber shed framed by climbing roses
+15. **Ceramic birdbath surrounded by daisies** — two tiny bluebirds splashing happily in garden water
+16. **Hands holding rich soil and sprout** — caring palms cradling dark fertile dirt with green leaf
+17. **Monarch butterfly perched on purple bloom** — bright orange pollinator resting gently on garden bush
+18. **Drip irrigation tube winding past tomatoes** — tidy black garden hose watering neat veggie rows
+19. **Hand-painted welcome garden stepping stone** — smooth round concrete stone decorated with colorful mosaic
+20. **Wooden crate of fresh picked radishes** — harvest box overflowing cleanly with red crisp roots
+21. **Yellow rubber rain boots by doormat** — cheerful waterproof boots resting neatly beside trowel
+22. **Sunlit backyard pergola covered in vines** — wooden garden arch draped gently with green leaves
+23. **Small hand cultivator claw tool** — three-prong metal rake loosening dark garden soil
+24. **Bundle of bamboo tomato plant stakes** — six slender support canes leaning neatly against shed
+25. **Bag of organic compost beside shovel** — clean brown earth sack opened next to clay pot
+26. **Fuzzy bumblebee visiting bright red tulip** — plump yellow-and-black bee gathering sunny pollen
+27. **Wooden cold frame glass sprout box** — angled sunny garden lid warming young spring lettuce
+28. **Hanging macrame rope indoor planter** — knotted cream cotton holder cradling trailing pothos
+29. **Tidy backyard gravel bed with herbs** — clean border path lined neatly with lavender bushes
+30. **Grandparent and child watering tomato vines** — smiling duo holding cans in sunny vegetable patch
 
 #### Composition Notes
 - Full standalone character, object, and scene illustrations ready for any slide
@@ -187,4 +187,4 @@ Each is a complete standalone illustration or scene matching this theme, not a f
 - Good mix of single items, friendly characters, objects, and simple scenes
 
 #### Reference Prompt
-Hand-drawn brush illustration set of school activity — kids raising hands in bright class, group of students reading together, boy giving presentation with chart board, girl writing neatly on green chalkboard, two kids building volcano science model, students painting colorful class mural, kids eating lunch together at cafeteria, students lining up beside yellow bus, and related standalone elements. Warm organic color palette of dark charcoal ink, sage green, mustard yellow, warm coral, and soft cream. Expressive hand-drawn brush linework with playful casual shapes and light flat color fills. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.
+Hand-drawn brush illustration set of gardening — blue galvanized metal watering can, boy kneeling planting flowers in yard, long-handled wooden steel garden spade, two-wheel wooden garden cart full, trio of painted pastel flower pots, striped gardening apron holding hand tools, wooden seedling tray of green sprouts, brass outdoor garden tap and hose, and related standalone elements. Warm organic color palette of dark charcoal ink, sage green, mustard yellow, warm coral, and soft cream. Expressive hand-drawn brush linework with playful casual shapes and light flat color fills. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.

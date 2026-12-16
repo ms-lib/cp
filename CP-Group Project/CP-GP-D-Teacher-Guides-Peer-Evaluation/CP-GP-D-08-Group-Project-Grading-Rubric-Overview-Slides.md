@@ -145,41 +145,41 @@
 ### PAGE 11 - RESOURCE PAGE (ILLUSTRATION ELEMENTS)
 **Layout:** Resource page (Canva reusable illustration set)  
 **Visual Style:** Hand-Drawn Brush Illustration  
-**Illustration Theme:** Birthday Party  
+**Illustration Theme:** Office Activities  
 
 #### Elements (30)
 Each is a complete standalone illustration or scene matching this theme, not a fragment.
 
-1. **Three-tier birthday cake with candles** — frosted pink cream cake glowing with lit colorful candles
-2. **Bunch of floating colorful helium balloons** — five shiny red, blue, yellow, and pink balloons tied
-3. **Wrapped square gift box with bow** — striped pastel present topped with big curly ribbon
-4. **Colorful cone party hat with pom** — polka-dot birthday hat topped with fluffy yellow pom-pom
-5. **Cupcake topped with swirl and cherry** — sweet frosted muffin glowing with single striped candle
-6. **Triangle bunting party banner flags** — cheerful festive flags hanging cleanly across top arc
-7. **Bright confetti popper bursting stars** — golden party cannon shooting colorful ribbons and stars
-8. **Colorful rainbow pinata hanging on string** — cute star-shaped festive pinata beside wooden stick
-9. **Two kids wearing party hats cheering** — boy and girl smiling brightly beside birthday cake
-10. **Glass punch bowl with ladle and cups** — clear party bowl filled with bright orange fruit punch
-11. **Open birthday greeting card with heart** — pastel folded card decorated with balloon sketch
-12. **Plate of sliced frosted birthday cake** — triangle cake wedge resting neatly beside dessert fork
-13. **Tabletop tower of pastel donuts** — stacked pink and chocolate donuts topped with sprinkles
-14. **Box of colorful party favor bags** — striped goodie bags tied cleanly with curly ribbons
-15. **Camera snapping smiling group selfie** — happy friends posing together wearing funny glasses
-16. **Ice cream sundae bowl with wafer** — three colorful scoops topped with whipped cream and cherry
-17. **Stack of wrapped birthday gifts** — three colorful boxes stacked neatly under ribbon bow
-18. **Glowing yellow star sparkler wand** — bright hand sparkler shooting golden party stars
-19. **Festive paper noisemaker party blower** — rolled colorful horn uncurling cleanly with confetti
-20. **Tray of frosted star sugar cookies** — sweet decorated cookies arranged cleanly on pink plate
-21. **Funny oversized heart party sunglasses** — bright pink novelty glasses lying beside confetti
-22. **Warm glowing string fairy lights** — curved strand of cozy golden bulbs brightening room
-23. **Boy blowing out cake candles happily** — smiling birthday kid leaning forward with eyes shining
-24. **Girl opening giant red gift box** — excited birthday girl lifting lid with joyful surprise
-25. **Wooden table set with party plates** — colorful paper plates, striped napkins, and cups ready
-26. **Big shiny number one gold balloon** — metallic foil balloon floating cheerfully on ribbon
-27. **Pizza box opened for party friends** — cheesy party pizza cut into neat slices for guests
-28. **Balloon dog twisted cleanly in pink** — cute playful party balloon animal standing upright
-29. **Bowl of salty pretzels and popcorn** — snack party bowl overflowing for movie celebration
-30. **Banner sign saying happy party day** — cheerful arched ribbon sign surrounded by tiny stars
+1. **Woman typing calmly on desk laptop** — smiling office worker sitting cleanly at wooden desk
+2. **Two colleagues reviewing paper report** — coworkers pointing happily at rising bar chart
+3. **Team brainstorming around glass whiteboard** — three coworkers sticking bright yellow notes on board
+4. **Man presenting growth slides on screen** — confident speaker standing beside projector bar graph
+5. **Online laptop video call meeting** — open laptop showing four smiling remote teammates on screen
+6. **Tidy wooden desk with plant and coffee** — organized office workspace with notebook, mug, and lamp
+7. **Employee pouring morning break coffee** — smiling coworker filling ceramic mug at office pot
+8. **Stacked neat office document folders** — colorful labeled ring binders arranged on steel shelf
+9. **Sticky notes clustered on office wall** — pink, yellow, and mint idea cards pinned in grid
+10. **Two coworkers shaking hands warmly** — friendly partners smiling after completing team goal
+11. **Office worker carrying box of files** — helpful teammate moving tidy paper box down hall
+12. **Printer tray printing clean color charts** — compact white office printer feeding fresh summary pages
+13. **Person writing schedule in desk planner** — hand holding pen marking clean weekly meeting slots
+14. **Coworkers chatting over lunch break** — two friends sharing sandwiches and tea in lounge
+15. **Tidy desk tray of pens and stapler** — clean wire organizer holding scissors, clips, and pens
+16. **Clock showing nine o'clock work start** — clean minimalist office wall clock above filing cabinet
+17. **Employee watering desk lucky bamboo** — caring coworker misting small potted plant by monitor
+18. **Tablet displaying clean project timeline** — hand holding sleek tablet showing green task bars
+19. **Stack of envelopes in office inbox** — neat wire mail tray holding stamped business letters
+20. **Worker walking happily with briefcase** — smiling commuter carrying coffee cup and leather bag
+21. **Round conference table with four chairs** — bright clean meeting room set with notebooks and water
+22. **Two teammates high-fiving by desk** — excited coworkers celebrating big finished project launch
+23. **Paper shredder standing neatly beside bin** — tidy gray office unit recycling old scratch paper
+24. **Desk calendar showing clean deadline circle** — open stand calendar marked neatly with green star
+25. **Employee wearing headphones focusing calmly** — young worker listening to quiet music while coding
+26. **Cardboard package box taped for mail** — tidy parcel box addressed cleanly for courier pickup
+27. **Checklist clipboard with bright green ticks** — neat task list confirming completed weekly milestones
+28. **Comfortable mesh rolling office chair** — clean ergonomic black desk chair resting beside drawer
+29. **Office microwave warming quick lunch** — tidy breakroom counter beside coffee maker and bowls
+30. **Team waving cheerfully from doorway** — group of four coworkers smiling warmly at end of day
 
 #### Composition Notes
 - Full standalone character, object, and scene illustrations ready for any slide
@@ -187,4 +187,4 @@ Each is a complete standalone illustration or scene matching this theme, not a f
 - Good mix of single items, friendly characters, objects, and simple scenes
 
 #### Reference Prompt
-Hand-drawn brush illustration set of birthday party — three-tier birthday cake with candles, bunch of floating colorful helium balloons, wrapped square gift box with bow, colorful cone party hat with pom, cupcake topped with swirl and cherry, triangle bunting party banner flags, bright confetti popper bursting stars, colorful rainbow pinata hanging on string, and related standalone elements. Warm organic color palette of dark charcoal ink, sage green, mustard yellow, warm coral, and soft cream. Expressive hand-drawn brush linework with playful casual shapes and light flat color fills. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.
+Hand-drawn brush illustration set of office activities — woman typing calmly on desk laptop, two colleagues reviewing paper report, team brainstorming around glass whiteboard, man presenting growth slides on screen, online laptop video call meeting, tidy wooden desk with plant and coffee, employee pouring morning break coffee, stacked neat office document folders, and related standalone elements. Warm organic color palette of dark charcoal ink, sage green, mustard yellow, warm coral, and soft cream. Expressive hand-drawn brush linework with playful casual shapes and light flat color fills. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.

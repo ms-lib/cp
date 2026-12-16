@@ -145,41 +145,41 @@
 ### PAGE 11 - RESOURCE PAGE (ILLUSTRATION ELEMENTS)
 **Layout:** Resource page (Canva reusable illustration set)  
 **Visual Style:** Flat Cartoon Illustration  
-**Illustration Theme:** Fruit  
+**Illustration Theme:** School Activity  
 
 #### Elements (30)
 Each is a complete standalone illustration or scene matching this theme, not a fragment.
 
-1. **Crisp shiny red apple** — round red apple topped with a fresh green leaf
-2. **Curved yellow banana bunch** — three ripe yellow bananas joined neatly at top stem
-3. **Plump red strawberry with cap** — sweet red berry dotted cleanly with tiny yellow seeds
-4. **Juicy red watermelon triangle slice** — fresh melon wedge showing green rind and dark seeds
-5. **Golden tropical mango fruit** — smooth orange-yellow mango resting beside a green leaf
-6. **Spiky-crowned golden pineapple** — sweet patterned yellow pineapple with green leafy top
-7. **Bunch of purple sweet grapes** — round plump grapes hanging cleanly from curly green vine
-8. **Bright orange with sliced half** — round juicy orange beside a bright citrus wedge
-9. **Pair of shiny red cherries** — two glossy red cherries joined on curved green stems
-10. **Halved creamy green avocado** — fresh split green avocado showing smooth brown pit
-11. **Soft fuzzy pink-orange peach** — sweet summer peach decorated with small green leaf
-12. **Cluster of plump blueberries** — handful of round dark-blue berries with tiny green leaves
-13. **Fuzzy brown kiwi cut open** — halved kiwi revealing bright green fruit and tiny seeds
-14. **Tall golden orchard pear** — classic bell-shaped yellow pear standing upright with leaf
-15. **Bright yellow lemon and wheel** — tart yellow lemon resting beside a juicy sliced wheel
-16. **Orange papaya halved lengthwise** — halved tropical fruit showing neat dark round seeds
-17. **Pink scaled dragon fruit half** — bright pink fruit cut open showing white speckled center
-18. **Open ruby red pomegranate** — cracked crimson fruit showing shiny red seed jewels
-19. **Split coconut with white meat** — brown tropical coconut opened to show fresh white inside
-20. **Smooth purple orchard plum** — round deep-purple plum with tiny curved stem
-21. **Pair of sweet orange apricots** — two small fuzzy apricots resting beside green leaf
-22. **Cool green honeydew melon slice** — fresh pale green melon wedge ready for summer snack
-23. **Cluster of bumpy red raspberries** — three bright crimson raspberries grouped with tiny leaf
-24. **Zesty green lime quarters** — fresh cut green limes arranged neatly on small plate
-25. **Spiky red rambutan and lychee** — fuzzy red fruit beside peeled sweet white fruit
-26. **Golden starfruit five-point slices** — yellow tropical fruit sliced cleanly into star shapes
-27. **Halved purple garden fig** — tear-shaped fig showing sweet soft pink inside
-28. **Small wooden box of blackberries** — dark shiny berries heaped cleanly in tiny punnet
-29. **Sweet orange cantaloupe slice** — juicy orange melon wedge resting on clean dish
-30. **Woven basket of mixed fruits** — sunny harvest basket filled with apples, pears, and grapes
+1. **Teacher greeting line of smiling kids** — educator high-fiving students beside open classroom door
+2. **Four kids sitting in book reading circle** — happy students listening eagerly on colorful class rug
+3. **Girl pointing at globe during geography** — smiling student spinning classroom globe beside wooden desk
+4. **Boy writing big spelling words neatly** — focused student holding marker by white classroom board
+5. **Partners building tall wooden bridge model** — boy and girl testing popsicle-stick bridge with weights
+6. **Two girls cutting colorful paper shapes** — creative friends crafting bright solar system mobile
+7. **Students sharing healthy fruit snacks table** — happy classmates opening apples, grapes, and milk boxes
+8. **Kids lining up outside yellow bus** — smiling students carrying backpacks walking toward school
+9. **Boy returning stacked books library cart** — helpful student placing novels neatly onto rolling cart
+10. **Girl measuring sprouting bean plant ruler** — curious student logging plant height in science notebook
+11. **Kids jumping rope together on playground** — three cheerful friends skipping happily on sunny blacktop
+12. **Two students recording audio podcast desk** — partners smiling beside classroom microphone and laptop
+13. **Student conductor leading tiny recorder band** — young musicians playing neat tune together in class
+14. **Boy using compass on math paper** — focused student drawing crisp blue circle geometry chart
+15. **Kids picking stray litter around yard** — helpful eco-club students carrying reusable cloth bags
+16. **Girl presenting diorama shoebox desert scene** — proud student explaining tiny cactus craft to class
+17. **Two boys solving jigsaw map puzzle** — partners fitting colorful continent pieces together calmly
+18. **Students baking simple cookies cooking class** — kids wearing matching aprons mixing dough in bowl
+19. **Kids holding up handmade thank-you banner** — four happy classmates smiling brightly behind poster
+20. **Boy practicing clarinet in music room** — focused student reading notes on folding metal stand
+21. **Girl decorating notebook with shiny stars** — creative student sticking bright shapes onto blue cover
+22. **Kids stretching arms in gym lineup** — smiling classmates doing morning warmup beside cones
+23. **Two students checking classroom weather box** — partners reading outdoor thermometer on sunny porch
+24. **Boy sweeping classroom chalk tray clean** — helpful student wiping wooden chalkboard with felt duster
+25. **Kids smiling holding gold spelling medal** — boy and girl cheering warmly on classroom stage
+26. **Girl typing story on school computer** — happy young writer smiling warmly at bright monitor
+27. **Partners building friendly cardboard robot craft** — two kids taping foil buttons onto recycled box
+28. **Students waving brightly from school balcony** — three cheerful friends smiling together above courtyard
+29. **Kids tying shoes before track race** — focused students crouching cleanly along white start line
+30. **Classmates posing together holding graduation hats** — happy group smiling broadly on sunny school steps
 
 #### Composition Notes
 - Full standalone character, object, and scene illustrations ready for any slide
@@ -187,4 +187,4 @@ Each is a complete standalone illustration or scene matching this theme, not a f
 - Good mix of single items, friendly characters, objects, and simple scenes
 
 #### Reference Prompt
-Flat cartoon illustration set of fruit — crisp shiny red apple, curved yellow banana bunch, plump red strawberry with cap, juicy red watermelon triangle slice, golden tropical mango fruit, spiky-crowned golden pineapple, bunch of purple sweet grapes, bright orange with sliced half, and related standalone elements. Bright modern color palette of warm orange, navy blue, sunny yellow, soft teal, and cream white. Rounded friendly cartoon shapes, clean simple shapes, smooth flat color fills without heavy texture. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.
+Flat cartoon illustration set of school activity — teacher greeting line of smiling kids, four kids sitting in book reading circle, girl pointing at globe during geography, boy writing big spelling words neatly, partners building tall wooden bridge model, two girls cutting colorful paper shapes, students sharing healthy fruit snacks table, kids lining up outside yellow bus, and related standalone elements. Bright modern color palette of warm orange, navy blue, sunny yellow, soft teal, and cream white. Rounded friendly cartoon shapes, clean simple shapes, smooth flat color fills without heavy texture. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.

@@ -145,41 +145,41 @@
 ### PAGE 11 - RESOURCE PAGE (ILLUSTRATION ELEMENTS)
 **Layout:** Resource page (Canva reusable illustration set)  
 **Visual Style:** Flat Cartoon Illustration  
-**Illustration Theme:** Wedding  
+**Illustration Theme:** Magical Fantasy  
 
 #### Elements (30)
 Each is a complete standalone illustration or scene matching this theme, not a fragment.
 
-1. **Happy bride and groom holding hands** — smiling couple standing together in white gown and suit
-2. **Pair of shiny gold wedding rings** — two interlocked golden bands sparkling softly together
-3. **Floral wooden wedding arch with roses** — graceful ceremony arch draped with white and pink blooms
-4. **Three-tier white frosted wedding cake** — elegant floral cake topped cleanly with tiny gold topper
-5. **Hand-tied white rose bridal bouquet** — fresh white roses and eucalyptus wrapped in satin ribbon
-6. **Two champagne flutes toasting cheers** — crystal celebration glasses clinking softly with tiny bubbles
-7. **Folded cream wedding invitation envelope** — elegant card sealed neatly with wax gold stamp
-8. **Classic vintage white wedding car** — decorated getaway car trailing tin cans and ribbon
-9. **Two flying white peace doves** — graceful pair of birds carrying olive twig ribbon
-10. **Warm glowing fairy-light reception tent** — cozy outdoor canopy lit softly for evening dinner
-11. **Boutonniere white rose for suit lapel** — tiny fresh flower pinned neatly with satin tie
-12. **Wooden welcome wedding easel sign** — floral painted board greeting guests to celebration
-13. **Cute flower girl scattering petals** — smiling little girl tossing pink rose petals from basket
-14. **Ring bearer carrying velvet ring pillow** — proud little boy holding white satin cushion carefully
-15. **Couple dancing happily under warm lights** — bride and groom twirling gracefully on wooden floor
-16. **Two white ceramic wedding mugs** — matching bride and groom cups resting on saucer
-17. **Velvet ring box opened cleanly** — tiny emerald velvet case revealing sparkling diamond ring
-18. **Round guest table with floral centerpiece** — clean white linen dining table set with golden plates
-19. **Bride holding bouquet smiling warmly** — radiant bride posing happily in flowing lace veil
-20. **Groom adjusting neat black bow tie** — smiling groom wearing crisp suit and rose lapel
-21. **Wooden seating chart frame with cards** — tidy reception board listing colorful table assignments
-22. **Warm sparklers glowing during send-off** — guests holding golden sparklers over happy walking couple
-23. **Vintage polaroid camera snapping memories** — pastel instant camera beside smiling couple snapshot
-24. **Small boxed wedding favor candies** — tied pastel ribbon gift boxes stacked neatly for guests
-25. **Cozy outdoor garden aisle with petals** — white runner lined neatly with blooming flower jars
-26. **Pair of white pearl wedding shoes** — delicate satin bridal heels resting beside lace veil
-27. **Gold calligraphy place card on napkin** — folded cream dining napkin topped with name card
-28. **Heart-shaped red confetti shower** — tiny paper hearts floating gently over happy celebration
-29. **Cute cake topper silhouette of couple** — sweet golden heart topper resting on whipped cream
-30. **Newlywed couple driving away waving** — happy pair smiling inside decorated vintage car
+1. **Purple wizard hat topped with golden tassel** — curved velvet sorcerer cap resting beside magic scroll
+2. **Crystal star wand emitting pink sparks** — slender silver fairy wand trailing soft twinkling stars
+3. **Playful blue dragon puffing rainbow bubbles** — cute winged little dragon smiling playfully on cloud
+4. **Baby unicorn sitting calmly under rainbow** — sweet pastel foal wearing tiny golden horn smiling
+5. **Floating castle built atop puffy cloud** — dreamy white spire towers resting peacefully in sky
+6. **Glowing enchanted forest lantern on branch** — warm brass hanging light guiding peaceful woodland trail
+7. **Row of three colorful potion vials** — teal, rose, and amber corked glass magic bottles
+8. **Floating open spell book turning pages** — ancient tome glowing warmly with golden dust sparkles
+9. **Tiny golden fairy flying holding flower** — cheerful miniature fairy wearing leaf dress smiling
+10. **Owl wearing tiny round wizard spectacles** — wise snowy owl perched proudly atop thick spellbook
+11. **Golden magic carpet floating peacefully up** — ornate fringed patterned rug gliding smoothly through stars
+12. **Enchanted mirror glowing calm silver ripples** — ornate oval hand mirror reflecting starry night clouds
+13. **Cozy hollow tree stump fairy home** — tiny arched wooden door lit warmly by lantern
+14. **Unicorn cake topped with gold horn** — pastel frosted treat decorated neatly with colorful mane
+15. **Silver compass spinning glowing star needle** — ornate magic pocket dial pointing toward moon
+16. **Witch cauldron bubbling bright harmless stars** — cute black iron pot steaming pastel purple sparkles
+17. **Magical feather quill writing sparkling ink** — white swan pen floating gently over parchment scroll
+18. **Fluffy white cloud pouring rainbow rain** — happy magical cloud dropping tiny colorful star drops
+19. **Dragonfly with glowing stained-glass wings** — shimmering pastel insect hovering cleanly above lotus
+20. **Royal velvet cushion holding silver crown** — tasseled purple pillow cradling shiny jeweled diadem
+21. **Enchanted waterfall flowing glowing blue mist** — dreamy moonlit cascade pouring into starry forest pond
+22. **Tiny gnome smiling holding red mushroom** — cute bearded woodland helper wearing tall pointed cap
+23. **Glowing hourglass floating blue sand dust** — antique brass timer shimmering cleanly in midair
+24. **Crystal cave glowing soft violet gems** — cluster of bright amethyst crystals sparkling in cavern
+25. **Mermaid blowing pink conch shell horn** — smiling ocean maiden perched calmly on moonlit coral
+26. **Golden star bell hanging from ribbon** — delicate magical chime ringing sparkling sound waves
+27. **Pegasus foal learning to flap wings** — cute winged white pony hopping cheerfully on cloud
+28. **Ancient wooden chest spilling star coins** — carved fantasy trunk glowing brightly with treasure
+29. **Fairy mushroom ring in mossy woods** — circle of spotted toadstools glowing softly at dusk
+30. **Young apprentice holding glowing blue orb** — smiling student wizard practicing gentle light spell
 
 #### Composition Notes
 - Full standalone character, object, and scene illustrations ready for any slide
@@ -187,4 +187,4 @@ Each is a complete standalone illustration or scene matching this theme, not a f
 - Good mix of single items, friendly characters, objects, and simple scenes
 
 #### Reference Prompt
-Flat cartoon illustration set of wedding — happy bride and groom holding hands, pair of shiny gold wedding rings, floral wooden wedding arch with roses, three-tier white frosted wedding cake, hand-tied white rose bridal bouquet, two champagne flutes toasting cheers, folded cream wedding invitation envelope, classic vintage white wedding car, and related standalone elements. Bright modern color palette of warm orange, navy blue, sunny yellow, soft teal, and cream white. Rounded friendly cartoon shapes, clean simple shapes, smooth flat color fills without heavy texture. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.
+Flat cartoon illustration set of magical fantasy — purple wizard hat topped with golden tassel, crystal star wand emitting pink sparks, playful blue dragon puffing rainbow bubbles, baby unicorn sitting calmly under rainbow, floating castle built atop puffy cloud, glowing enchanted forest lantern on branch, row of three colorful potion vials, floating open spell book turning pages, and related standalone elements. Bright modern color palette of warm orange, navy blue, sunny yellow, soft teal, and cream white. Rounded friendly cartoon shapes, clean simple shapes, smooth flat color fills without heavy texture. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.

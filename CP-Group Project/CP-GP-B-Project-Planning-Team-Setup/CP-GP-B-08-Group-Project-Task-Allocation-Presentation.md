@@ -145,41 +145,41 @@
 ### PAGE 11 - RESOURCE PAGE (ILLUSTRATION ELEMENTS)
 **Layout:** Resource page (Canva reusable illustration set)  
 **Visual Style:** Flat Cartoon Illustration  
-**Illustration Theme:** Travel  
+**Illustration Theme:** Foods  
 
 #### Elements (30)
 Each is a complete standalone illustration or scene matching this theme, not a fragment.
 
-1. **Rolling pastel hard-shell travel suitcase** — tidy wheeled luggage topped with colorful destination stickers
-2. **White passenger plane circling Earth globe** — clean jet flying smoothly around blue-and-green planet
-3. **Blue passport book with boarding pass** — open passport beside stamped ticket ready at gate
-4. **Retro black travel film camera** — handy camera dangling from colorful woven neck strap
-5. **Opened paper city tourist map** — folded street map marked cleanly with red location pin
-6. **Sunny beach palm tree and lounge chair** — striped umbrella shading cozy seaside chair beside waves
-7. **Classic yellow London or city landmark tower** — cute travel postcard showing famous clock and clouds
-8. **Woven wide straw beach sun hat** — summer travel hat resting beside dark sunglasses
-9. **Colorful adventure travel stickers collage** — heart, compass, mountain, and stamp badges grouped cleanly
-10. **Red double-decker city tour bus** — open-top sightseeing bus cruising past sunny buildings
-11. **Snowy mountain peaks with hiking flag** — tall alpine ridge shining clearly under crisp blue sky
-12. **Blue ocean cruise ship gliding calmly** — sunny white vacation liner sailing smoothly over waves
-13. **Yellow adventure camper road-trip van** — cozy van parked beside pine woods and mountain road
-14. **Hanging leather luggage tag with name** — neat brown suitcase tag fastened cleanly with buckle
-15. **Pair of bright red flip-flops and towel** — beach sandals resting neatly on striped summer towel
-16. **Silver insulated travel coffee flask** — sturdy flask packed beside snacks for train trip
-17. **Directional wooden signpost pointing cities** — four colorful arrows pointing north, south, east, west
-18. **Couple snapping selfie on vacation bridge** — happy travelers smiling warmly with mountain view behind
-19. **Boy rolling blue carry-on suitcase** — smiling traveler walking briskly carrying passport ticket
-20. **Girl looking at scenic city postcard** — cheerful tourist holding colorful mountain postcard happily
-21. **Yellow hot air balloon over valley** — bright balloon drifting gently above colorful sunrise hills
-22. **Cozy hotel keycard and bell desk** — shiny brass hotel service bell beside room key fob
-23. **Train ticket stub and pocket compass** — paper rail pass resting neatly beside brass compass
-24. **Canvas adventure backpack with sleeping roll** — packed explorer bag ready for weekend city train
-25. **Eiffel-inspired iron tower landmark sketch** — charming tall Paris tower framed by soft white clouds
-26. **Venetian wooden gondola on calm canal** — striped oar boat gliding smoothly past pastel houses
-27. **Red cable tram climbing coastal street** — cute vintage streetcar moving down sunny hill track
-28. **Clear glass snow globe travel souvenir** — tiny miniature mountain town glowing inside glass dome
-29. **Passport stamp ink badges collection** — round blue and red arrival stamps arranged cleanly
-30. **Sunset window view from airplane seat** — rounded plane window showing warm orange clouds below
+1. **Whole round cheese pizza cut slices** — large wood-fired pizza topped with basil and mozzarella
+2. **Crispy chicken burger with melted cheddar** — toasted brioche bun stacked cleanly with coleslaw
+3. **Warm bowl of beef noodle pho** — steaming rice noodles topped with lime, basil, and herbs
+4. **Bamboo boat tray of salmon sushi** — assorted nigiri and maki served cleanly beside ginger
+5. **Belgian waffle topped with fresh berries** — golden crisp waffle drizzled lightly with sweet honey
+6. **Two crunchy chicken tacos with lime** — open shell tacos bursting with corn, beans, and cilantro
+7. **Greek salad bowl with feta cubes** — crisp cucumbers, olives, tomatoes, and red onion slices
+8. **Bread bowl filled with broccoli soup** — hollowed crusty sourdough loaf steaming warmly
+9. **Basket of curly golden potato fries** — crispy seasoned fries resting beside red ketchup cup
+10. **Bowl of creamy green pesto pasta** — fusilli pasta tossed brightly with pine nuts and basil
+11. **Wooden lunch tray with rice and curry** — warm Japanese katsu curry plate beside crisp cabbage
+12. **Grilled panini sandwich with golden stripes** — pressed warm Italian bread showing melted cheese
+13. **Bowl of fried egg Bibimbap rice** — colorful Korean veggie rice bowl topped with sesame
+14. **Bamboo steamer of plump pork buns** — three fluffy white baozi resting in wooden basket
+15. **Loaded chili dog with diced onions** — warm sausage roll topped cleanly with cheddar shreds
+16. **Nacho platter covered with melted cheese** — crunchy tortilla chips topped with olives and jalapenos
+17. **Plate of crispy fish and chips** — golden battered fillet served beside peas and lemon
+18. **Croissant egg breakfast sandwich halved** — flaky butter pastry filled with fluffy scrambled eggs
+19. **Bowl of comforting creamy mushroom risotto** — warm arborio rice garnished neatly with fresh parsley
+20. **Banana split sundae boat with cherries** — three ice cream scoops nestled neatly between banana halves
+21. **Red velvet cupcake topped cream cheese** — moist crimson cake piped cleanly with white frosting
+22. **Clay pot of bubbling seafood paella** — golden saffron rice topped cleanly with shrimp and peas
+23. **Box of crispy golden onion rings** — crunchy battered rings served upright with ranch dip
+24. **Plate of warm spinach cheese empanadas** — three crimped golden pastry pockets beside salsa dish
+25. **Skillet of sizzling veggie stir-fry noodles** — colorful wok noodles tossed with peppers and broccoli
+26. **Poached eggs on buttered English muffin** — classic brunch plate drizzled smoothly with yellow sauce
+27. **Parfait glass layered chia pudding berries** — clear cup showing creamy chia, mango, and granola
+28. **Bowl of warm miso soup and tofu** — dark lacquer soup bowl topped with green scallions
+29. **Baked stuffed potato with sour cream** — fluffy split potato topped with chives and cheese
+30. **Charcuterie board of cheese and crackers** — wooden platter holding cheddar wedges, grapes, and bread
 
 #### Composition Notes
 - Full standalone character, object, and scene illustrations ready for any slide
@@ -187,4 +187,4 @@ Each is a complete standalone illustration or scene matching this theme, not a f
 - Good mix of single items, friendly characters, objects, and simple scenes
 
 #### Reference Prompt
-Flat cartoon illustration set of travel — rolling pastel hard-shell travel suitcase, white passenger plane circling earth globe, blue passport book with boarding pass, retro black travel film camera, opened paper city tourist map, sunny beach palm tree and lounge chair, classic yellow london or city landmark tower, woven wide straw beach sun hat, and related standalone elements. Bright modern color palette of warm orange, navy blue, sunny yellow, soft teal, and cream white. Rounded friendly cartoon shapes, clean simple shapes, smooth flat color fills without heavy texture. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.
+Flat cartoon illustration set of foods — whole round cheese pizza cut slices, crispy chicken burger with melted cheddar, warm bowl of beef noodle pho, bamboo boat tray of salmon sushi, belgian waffle topped with fresh berries, two crunchy chicken tacos with lime, greek salad bowl with feta cubes, bread bowl filled with broccoli soup, and related standalone elements. Bright modern color palette of warm orange, navy blue, sunny yellow, soft teal, and cream white. Rounded friendly cartoon shapes, clean simple shapes, smooth flat color fills without heavy texture. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.

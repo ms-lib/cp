@@ -145,41 +145,41 @@
 ### PAGE 11 - RESOURCE PAGE (ILLUSTRATION ELEMENTS)
 **Layout:** Resource page (Canva reusable illustration set)  
 **Visual Style:** Hand-Drawn Brush Illustration  
-**Illustration Theme:** Transportations  
+**Illustration Theme:** Doctor & Medical Equipment  
 
 #### Elements (30)
 Each is a complete standalone illustration or scene matching this theme, not a fragment.
 
-1. **Bright yellow school bus driving** — classic kids bus stopping cleanly with round headlights
-2. **Sleek blue city commuter train** — modern passenger train gliding smoothly along straight track
-3. **Cheerful red double-decker bus** — two-story city tour bus rolling down clean avenue
-4. **Mint green bicycle with basket** — classic city bike fitted with cute brown front basket
-5. **Red retro motor scooter parked** — tidy city scooter with round headlight and mirror
-6. **Compact yellow city taxi cab** — friendly neighborhood car topped with clean taxi sign
-7. **White passenger jet climbing sky** — clean commercial airplane flying upward past soft clouds
-8. **Blue-and-white coastal sailboat** — tall canvas sailboat gliding calmly over blue waves
-9. **Orange city underground metro car** — fast subway train stopped neatly by station sign
-10. **Clean white neighborhood delivery van** — tidy box courier van moving smoothly down street
-11. **Colorful striped hot air balloon** — rainbow adventure balloon floating calmly above clouds
-12. **Shiny red fire ladder truck** — rescue truck carrying white extendable side ladder
-13. **Fast aerodynamic high-speed bullet train** — white-and-blue express train gliding smoothly forward
-14. **Large ocean container freighter ship** — blue-and-red cargo vessel stacked neatly with boxes
-15. **Green city streetcar on rails** — clean electric tram rolling past sunny sidewalk lamp
-16. **Small yellow harbor tugboat** — cute sturdy boat puffing tiny white bubble
-17. **Green electric family hatchback car** — clean compact car parked beside green leaf charger
-18. **Red farm pickup truck carrying crates** — sturdy truck loaded cleanly with wooden fruit boxes
-19. **Blue trail mountain bicycle** — sporty sturdy bike resting upright on kickstand
-20. **Orange rescue helicopter in flight** — tidy chopper spinning wide rotor blades above hills
-21. **Blue folding city kick scooter** — lightweight two-wheel scooter ready for sidewalk ride
-22. **Yellow adventure camper travel van** — cozy road-trip van topped with wooden roof rack
-23. **Yellow farm tractor pulling cart** — friendly tractor rolling along grassy country field
-24. **Double-deck white passenger ferry** — calm harbor ferry gliding smoothly across blue bay
-25. **White medical ambulance vehicle** — helpful emergency van marked with clean red cross
-26. **Three-wheel cargo delivery trike** — pedal bike carrying wooden front delivery box
-27. **Green street traffic signal post** — classic corner signal glowing bright green light
-28. **Shaded city bus stop shelter** — tidy glass transit stop beside wooden seating bench
-29. **Red hillside cable tram car** — charming street trolley riding calmly uphill track
-30. **Wooden lakeside rowboat with oars** — cozy small boat resting gently on clear water
+1. **Smiling female doctor waving hello** — friendly doctor in white coat with stethoscope
+2. **Male doctor holding health clipboard** — smiling physician pointing at clean medical checklist
+3. **Doctor checking teddy bear patient** — caring doctor listening kindly with stethoscope
+4. **Doctor holding digital health tablet** — physician smiling beside heart icon on tablet
+5. **Silver medical chest stethoscope** — classic curved stethoscope with round chest piece
+6. **Digital white clinical thermometer** — clean thermometer displaying safe green check reading
+7. **White first-aid carry box with cross** — sturdy medical kit marked with bright red cross
+8. **Pair of crossed adhesive bandages** — two clean peach bandage strips crossed neatly
+9. **Bottle of sunny yellow vitamins** — clear jar filled with cheerful round health tablets
+10. **Glass dropper bottle beside spoon** — small amber liquid medicine jar with rubber dropper
+11. **Folded blue ear-loop face mask** — clean protective clinic mask with soft pleats
+12. **Blood pressure cuff and dial gauge** — arm wrap connected smoothly to round pressure meter
+13. **Wooden medical clipboard and pen** — tidy patient chart clipped neatly beside blue pen
+14. **Clean optical table microscope** — white medical microscope standing on flat lab base
+15. **Wooden rack of three test tubes** — clear sample tubes resting upright in stand
+16. **Bright white ambulance rescue van** — helpful medical van marked with clean red stripe
+17. **Cozy clinic checkup examination bed** — tidy white hospital bed with folded blue blanket
+18. **Wall eye-vision letter test chart** — simple white chart showing large E letter lines
+19. **Small bedside heart monitor screen** — digital clinic screen displaying steady green wave
+20. **Capped checkup syringe and cotton** — clean plastic syringe resting beside soft cotton pad
+21. **Doctor triangular reflex hammer** — classic rubber checkup hammer with shiny silver handle
+22. **Handheld clinic ear otoscope light** — compact diagnostic tool with bright yellow tip
+23. **Light blue rolling clinic wheelchair** — foldable medical chair with clean black wheels
+24. **Measuring cup and syrup spoon** — clear liquid medicine cup resting beside plastic spoon
+25. **Pair of light blue clinic gloves** — two protective medical gloves lying flat side by side
+26. **Pressed white doctor coat on hanger** — clean medical lab coat with pocket clip pen
+27. **Pair of silver walking crutches** — lightweight adjustable support crutches with soft pads
+28. **Shiny red apple inside stethoscope** — healthy orchard apple framed gently by doctor tube
+29. **Blue reusable cooling ice bag** — soft fabric clinic compress tied neatly at top
+30. **Medical file folder with heart tab** — tidy blue health folder labeled with red heart
 
 #### Composition Notes
 - Full standalone character, object, and scene illustrations ready for any slide
@@ -187,4 +187,4 @@ Each is a complete standalone illustration or scene matching this theme, not a f
 - Good mix of single items, friendly characters, objects, and simple scenes
 
 #### Reference Prompt
-Hand-drawn brush illustration set of transportations — bright yellow school bus driving, sleek blue city commuter train, cheerful red double-decker bus, mint green bicycle with basket, red retro motor scooter parked, compact yellow city taxi cab, white passenger jet climbing sky, blue-and-white coastal sailboat, and related standalone elements. Warm organic color palette of dark charcoal ink, sage green, mustard yellow, warm coral, and soft cream. Expressive hand-drawn brush linework with playful casual shapes and light flat color fills. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.
+Hand-drawn brush illustration set of doctor & medical equipment — smiling female doctor waving hello, male doctor holding health clipboard, doctor checking teddy bear patient, doctor holding digital health tablet, silver medical chest stethoscope, digital white clinical thermometer, white first-aid carry box with cross, pair of crossed adhesive bandages, and related standalone elements. Warm organic color palette of dark charcoal ink, sage green, mustard yellow, warm coral, and soft cream. Expressive hand-drawn brush linework with playful casual shapes and light flat color fills. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.

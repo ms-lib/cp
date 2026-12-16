@@ -145,41 +145,41 @@
 ### PAGE 11 - RESOURCE PAGE (ILLUSTRATION ELEMENTS)
 **Layout:** Resource page (Canva reusable illustration set)  
 **Visual Style:** Hand-Drawn Brush Illustration  
-**Illustration Theme:** Art & Painting  
+**Illustration Theme:** Transportations  
 
 #### Elements (30)
 Each is a complete standalone illustration or scene matching this theme, not a fragment.
 
-1. **Artist painting on wooden studio easel** — smiling painter holding brush beside colorful sunset canvas
-2. **Oval wooden thumb paint palette** — classic board holding six bright acrylic paint blobs
-3. **Glass jar filled with paintbrushes** — mason jar packed cleanly with flat and round brushes
-4. **Open tin box of watercolor pans** — bright metal paint box showing twelve colorful squares
-5. **Squeezed red and yellow paint tubes** — two rolled metal oil paint tubes beside palette knife
-6. **Crisp open sketchbook showing leaf sketch** — heavy white drawing pad lying flat beside pencil
-7. **Fanned rainbow stack of colored pencils** — twelve sharpened wooden pencils arranged neatly
-8. **Set of bright chisel art markers** — six colorful illustration markers standing in tray
-9. **Angled stainless steel palette knife** — metal trowel resting beside thick dab of teal paint
-10. **Ceramic rinse water cup with brushes** — white water jar swirled lightly with colorful paint
-11. **Jointed wooden studio art mannequin** — poseable little wooden figure standing upright on desk
-12. **Clay vase spinning on pottery wheel** — wet terracotta pot shaped gently by potter hands
-13. **Colorful rolled craft paper sheets** — bright construction papers resting neatly inside basket
-14. **Splattered canvas apron hanging on hook** — cotton painter apron holding pocket pencils and rag
-15. **Fanned rainbow paint color swatch deck** — bright pastel and bold color cards arranged cleanly
-16. **Adjustable orange studio desk lamp** — warm metal lamp shining cleanly onto drawing board
-17. **Girl mixing blue and yellow paint** — artist testing fresh green shades on clean paper
-18. **Boy drawing digital art on tablet** — creative illustrator sketching cleanly with white stylus
-19. **Carved linoleum block and ink roller** — green craft print stamp resting beside rubber brayer
-20. **Framed botanical wall art poster** — simple wooden frame displaying painted green monstera
-21. **Black vine charcoal and blending stump** — sketching charcoal sticks resting on textured paper
-22. **Origami colorful folded paper cranes** — three red, yellow, and blue birds standing neatly
-23. **Three pastel patterned washi tapes** — stacked decorative craft tapes next to orange scissors
-24. **Bottle of craft glue and paper stars** — white glue tube resting beside colorful cut shapes
-25. **Two-hole metal sharpener and pink eraser** — tidy sketching tools resting beside curled shavings
-26. **Gallery wall hanging three colorful frames** — bright modern paintings displayed neatly over sofa
-27. **Craft glass jar of shiny confetti** — sparkling paper dots stored neatly on studio shelf
-28. **Sturdy black artist portfolio case** — zipped carry folder protecting large poster drawings
-29. **Painter stepping back to admire mural** — happy artist smiling brightly with roller in hand
-30. **Wooden table packed with craft supplies** — organized creative studio corner bathed in daylight
+1. **Two friends waving from yellow bus** — smiling students looking out clean school bus windows
+2. **Underground metro train entering station** — bright silver subway car stopping by tiled platform
+3. **Vintage mint green camper beetle car** — cute rounded classic car topped with brown luggage
+4. **Bicycle leaning against brick bakery wall** — mint city bike resting neatly outside cafe shop
+5. **Pink pastel Vespa scooter with helmet** — cute parked city scooter wearing cream leather seat
+6. **White taxi van picking up traveler** — friendly airport shuttle van waiting beside rolling bag
+7. **Paper airplane flying alongside passenger jet** — playful origami dart soaring beside sleek white wing
+8. **Orange kayak paddling through calm cove** — wooden double paddle dipping gently in blue bay
+9. **Bright yellow city tram with bell** — charming vintage trolley car gliding down sunny track
+10. **Blue mail carrier postal delivery truck** — tidy neighborhood post van parked beside red mailbox
+11. **Three hot air balloons over valley** — red, teal, and yellow balloons floating cleanly together
+12. **Green ambulance van racing smoothly** — helpful bright rescue vehicle rolling along clean road
+13. **Sleek bullet train passing snowy mountain** — fast modern train crossing high bridge over river
+14. **Red sailboat racing beside sunny island** — tilted white canvas sails catching fresh sea breeze
+15. **Small yellow city street forklift** — tidy warehouse loader lifting wooden box pallets
+16. **Submarine yellow toy boat diving waves** — cute round periscope submarine gliding underwater calmly
+17. **Open convertible red car on highway** — sunny coastal road trip car passing palm trees
+18. **Vintage milk delivery truck painted cream** — retro neighborhood box van stamped with bottle badge
+19. **Unicycle circus bike beside juggling pins** — playful single-wheel cycle resting upright on stand
+20. **Yellow rescue glider soaring above cliffs** — sleek white sailplane catching warm sunny updrafts
+21. **Toddler riding red wooden balance bike** — smiling little kid wearing helmet cruising sidewalk
+22. **Pop-up tent camper trailer opened wide** — cozy blue outdoor trailer shaded beneath green pine
+23. **Red vintage barn tractor resting calmly** — classic farm tractor parked cleanly beside hay bales
+24. **Colorful wooden dragon boat with paddles** — long festive rowing boat skimming calmly across lake
+25. **Clean white electric food delivery van** — zero-emission bakery van carrying fresh warm loaves
+26. **Ice cream truck playing cheerful chime** — pastel pink van serving cones from open window
+27. **Pedestrian crosswalk zebra stripes road** — clean white road markings beside friendly walk sign
+28. **Roundabout traffic circle with green trees** — aerial road view showing smooth circular car flow
+29. **Wooden dock pier with moored rowboats** — three tiny boats bobbing softly beside lakeside posts
+30. **Space shuttle booster riding crawler track** — giant orange tank rolling cleanly toward launch pad
 
 #### Composition Notes
 - Full standalone character, object, and scene illustrations ready for any slide
@@ -187,4 +187,4 @@ Each is a complete standalone illustration or scene matching this theme, not a f
 - Good mix of single items, friendly characters, objects, and simple scenes
 
 #### Reference Prompt
-Hand-drawn brush illustration set of art & painting — artist painting on wooden studio easel, oval wooden thumb paint palette, glass jar filled with paintbrushes, open tin box of watercolor pans, squeezed red and yellow paint tubes, crisp open sketchbook showing leaf sketch, fanned rainbow stack of colored pencils, set of bright chisel art markers, and related standalone elements. Warm organic color palette of dark charcoal ink, sage green, mustard yellow, warm coral, and soft cream. Expressive hand-drawn brush linework with playful casual shapes and light flat color fills. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.
+Hand-drawn brush illustration set of transportations — two friends waving from yellow bus, underground metro train entering station, vintage mint green camper beetle car, bicycle leaning against brick bakery wall, pink pastel vespa scooter with helmet, white taxi van picking up traveler, paper airplane flying alongside passenger jet, orange kayak paddling through calm cove, and related standalone elements. Warm organic color palette of dark charcoal ink, sage green, mustard yellow, warm coral, and soft cream. Expressive hand-drawn brush linework with playful casual shapes and light flat color fills. Isolated on a white background, no text, vector-friendly. Clean vector illustration, no gradients, suitable for stock, white background, high contrast.
